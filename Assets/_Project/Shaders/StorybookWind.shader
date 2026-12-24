@@ -48,6 +48,9 @@ Shader "Heikes Maerchenhof/StorybookWind"
                 half _WindSpeed;
             CBUFFER_END
 
+            // 1 = Winterzauber: Auf den Blättern liegt eine Haube aus Schnee.
+            half _HeikesSchnee;
+
             Varyings StoryVertex(Attributes input)
             {
                 UNITY_SKINNED_VERTEX_COMPUTE(input);
@@ -68,7 +71,10 @@ Shader "Heikes Maerchenhof/StorybookWind"
 
             half4 StoryFragment(Varyings input) : SV_Target
             {
-                return CommonUnlitFragment(input, input.color);
+                half4 c = CommonUnlitFragment(input, input.color);
+                half leaf = smoothstep(0.02, 0.14, c.g - max(c.r, c.b)) * smoothstep(0.16, 0.5, c.g) * _HeikesSchnee;
+                c.rgb = lerp(c.rgb, half3(0.92, 0.96, 1.0) * max(input.color.g, 0.35), leaf * 0.7);
+                return c;
             }
             ENDHLSL
         }

@@ -10,7 +10,9 @@ namespace HeikesMaerchenhof
 
         private readonly List<Flyer> flyers = new List<Flyer>();
         private readonly List<SpriteRenderer> clouds = new List<SpriteRenderer>();
+        private static readonly int SnowId = Shader.PropertyToID("_HeikesSchnee");
         private float smoke, season, bird;
+        private bool snowing;
 
         private void Start()
         {
@@ -104,15 +106,32 @@ namespace HeikesMaerchenhof
 
         private void Season(float dt)
         {
+            Shader.SetGlobalFloat(SnowId, SeasonEventSystem.Current.effect == "schnee" ? 1f : 0f);
             season -= dt;
             if (season > 0f || ParticleEffectsManager.Instance == null || FarmCameraController.Instance == null) return;
             string effect = SeasonEventSystem.Current.effect;
-            season = effect == "schnee" ? 0.16f : 0.8f;
+            season = effect == "schnee" ? 0.09f : 0.8f;
             Camera c = FarmCameraController.Instance.Cam;
             float h = c.orthographicSize;
+            if (effect == "schnee") { Snow(c, h); return; }
             Vector2 at = (Vector2)c.transform.position + new Vector2(Random.Range(-1.1f, 1.1f) * h * c.aspect, h * 1.05f);
             string key = effect == "schnee" ? "fx_schnee" : effect == "laub" ? "fx_blatt" : effect == "blueten" ? "fx_bluete_rosa" : "fx_bluete_weiss";
             ParticleEffectsManager.Instance.Emit(key, at, new Vector2(Random.Range(-0.3f, 0.2f), -Random.Range(0.6f, 1.1f)), 0f, h * 2.2f, Random.Range(0.6f, 1.1f), 0f, effect == "schnee" ? 0f : Random.Range(-60f, 60f), 0.3f, 22000, 0.9f);
+        }
+
+        /// <summary>Winterzauber: weiche Schneebällchen und kleine Schneesterne. Beim ersten Blick schneit es schon überall.</summary>
+        private void Snow(Camera c, float h)
+        {
+            int n = snowing ? 1 : 70;
+            for (int i = 0; i < n; i++)
+            {
+                float up = snowing ? 1.08f : Random.Range(-0.9f, 1.08f);
+                Vector2 at = (Vector2)c.transform.position + new Vector2(Random.Range(-1.15f, 1.15f) * h * c.aspect, h * up);
+                bool star = Random.value < 0.3f;
+                float fall = Random.Range(0.55f, 1.05f) * h * 0.2f;
+                ParticleEffectsManager.Instance.Emit(star ? "fx_flocke" : "fx_schnee", at, new Vector2(Random.Range(-0.25f, 0.2f), -fall), 0f, h * (up + 1.1f) / fall, star ? Random.Range(0.7f, 1.25f) : Random.Range(0.9f, 2f), 0f, star ? Random.Range(-40f, 40f) : 0f, 0.3f, 22000, 0.95f);
+            }
+            snowing = true;
         }
 
         private void Birds(float dt, TimeManager t)

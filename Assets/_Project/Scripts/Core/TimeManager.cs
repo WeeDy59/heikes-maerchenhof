@@ -69,7 +69,7 @@ namespace HeikesMaerchenhof
 
             // Alle 30 Minuten entscheidet der Himmel, ob er 3 Minuten lang die Blumen gießen möchte.
             long slot = now / 1800;
-            bool rainy = !sunny && (slot * 7919 + 13) % 10 < 4 && now % 1800 > 600 && now % 1800 < 780;
+            bool rainy = !sunny && GameManager.Ready && SeasonEventSystem.Current.effect != "schnee" && (slot * 7919 + 13) % 10 < 4 && now % 1800 > 600 && now % 1800 < 780;
             if (rainy && !Raining && GameManager.Ready && slot != rainSlot)
             {
                 rainSlot = slot;

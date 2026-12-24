@@ -17,7 +17,7 @@ namespace HeikesMaerchenhof
 
         private readonly List<P> live = new List<P>();
         private ObjectPool<SpriteRenderer> pool;
-        private const int Limit = 260;
+        private const int Limit = 400;
 
         private void Awake()
         {

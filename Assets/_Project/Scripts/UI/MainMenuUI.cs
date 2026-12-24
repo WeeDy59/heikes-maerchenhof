@@ -20,9 +20,10 @@ namespace HeikesMaerchenhof
             var fit = bg.gameObject.AddComponent<AspectRatioFitter>();
             fit.aspectRatio = 1920f / 900f;
             fit.aspectMode = AspectRatioFitter.AspectMode.EnvelopeParent;
-            petals = new RectTransform[14];
+            petals = new RectTransform[GameManager.Ready && SeasonEventSystem.Current.effect == "schnee" ? 36 : 14];
             fall = new Vector3[petals.Length];
-            string[] kinds = { "fx_bluete_rosa", "fx_bluete_weiss", "fx_bluete_rot" };
+            bool snow = GameManager.Ready && SeasonEventSystem.Current.effect == "schnee";
+            string[] kinds = snow ? new[] { "fx_flocke", "fx_schnee", "fx_flocke" } : new[] { "fx_bluete_rosa", "fx_bluete_weiss", "fx_bluete_rot" };
             for (int i = 0; i < petals.Length; i++)
             {
                 petals[i] = UIFactory.Image("Blüte", root, kinds[i % 3], Random.Range(-1100f, 1100f), Random.Range(-600f, 600f), 34, 34).rectTransform;

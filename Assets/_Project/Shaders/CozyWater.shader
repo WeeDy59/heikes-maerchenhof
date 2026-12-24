@@ -52,6 +52,9 @@ Shader "Heikes Maerchenhof/CozyWater"
                 half _SkyLine;
             CBUFFER_END
 
+            // 1 = Winterzauber: Die grüne Wiese liegt unter Schnee, Wege, Blumen und Wasser bleiben frei.
+            half _HeikesSchnee;
+
             Varyings StoryVertex(Attributes input)
             {
                 UNITY_SKINNED_VERTEX_COMPUTE(input);
@@ -75,6 +78,9 @@ Shader "Heikes Maerchenhof/CozyWater"
                 half4 c = lerp(still, SAMPLE_TEXTURE2D(_MainTex, sampler_MainTex, uv + wave * water), water);
                 half glint = sin(uv.x * 310.0 + t * 1.1) * sin(uv.y * 520.0 - t * 0.9) * sin((uv.x + uv.y) * 190.0 + t * 0.7);
                 c.rgb += smoothstep(0.55, 0.95, glint) * _Sparkle * water;
+                half meadow = smoothstep(0.0, 0.12, still.g - max(still.r, still.b)) * _HeikesSchnee;
+                half3 snow = lerp(half3(0.60, 0.71, 0.90), half3(0.94, 0.97, 1.0), smoothstep(0.12, 0.75, still.g));
+                c.rgb = lerp(c.rgb, snow, meadow * 0.93);
                 return c * input.color;
             }
             ENDHLSL
