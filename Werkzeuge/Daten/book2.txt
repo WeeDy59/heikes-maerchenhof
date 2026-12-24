@@ -1,0 +1,413 @@
+## 11 | Ein Licht auf dem See | 26 | Der Spiegelsee
+I
+e+ Drei Tage nach dem Fest klebt noch immer Zuckerguss an der Mühle. Und Abend für Abend blinkt weit draußen ein Licht.
+p? Kurz, kurz, lang. Kurz, kurz, lang. Ich glaube, es zwinkert mir zu!
+o* Das habe ich auch gesehen! Und ich habe mitgezählt! Es blinkt immer siebenmal!
+h? Nanu? Und wer bist du?
+o+ Ich bin Lotte! Opa Fridolin ist mein Opa! Ich habe die ganzen Ferien Zeit und fünfhundertzwölf Fragen!
+f~ Meine Enkelin. Sie ist gestern angekommen. Ich habe seitdem noch keinen Satz zu Ende gesprochen.
+Q Fünfhundertzwölf Fragen | lotte | pet:10, harvest:pfingstrose:8
+o? Warum summen Bienen? Warum hat der Mond kein Gesicht von hinten? Und darf ich deine Tiere streicheln? Bitte, bitte?
+h+ Die letzte Frage kann ich beantworten: Ja!
+--
+o+ Frau Direktor hat mir zugehört! Sie hat genickt! Und einmal gegackert, aber das war nur, weil ich recht hatte.
+Q Die Flasche im Bach | lotte | clear:5, water:20
+o* Heike! Im Bach steckt etwas Glitzerndes zwischen den Steinen! Es ist kein Fisch! Ich habe es gefragt!
+--
+h* Eine Flaschenpost!
+o+ Da ist ein Zettel drin! Aber er ist ganz nass. Man kann nur noch lesen: „… wenn das Licht siebenmal blinkt …“
+Q Torte zum Nachdenken | berta | craft:mondtorte:1, level:27
+b? Ein geheimnisvolles Licht? Eine Flaschenpost? So etwas kann man unmöglich mit leerem Magen lösen.
+b+ Ich habe da ein Rezept. Mondtorte. Danach denkt man ganz weich und rund.
+--
+o! Ich habe die Lösung! Wir müssen da HIN!
+p* Das hat sie sich mit drei Stücken Torte erarbeitet.
+Q Der überwachsene Uferweg | jonas | order:6, land:14
+j? Zum Spiegelsee führt ein alter Weg. Als Junge war ich oft dort. Dann kam eines Tages der Nebel.
+j+ Ich brauche Bretter für die Stege. Das Holz liegt überall in der Wildnis herum. Wir müssten nur noch ein paar Flecken Land urbar machen.
+--
+j! Der Weg ist frei. Riechst du das? So riecht nur großes Wasser.
+Q Der Spiegelsee | puenktchen | zone:5
+p* Oh. Oh! Heike! Der Himmel ist UNTEN!
+h~ Das ist der See, Pünktchen. Er ist so still, dass sich alles darin spiegelt.
+--
+o~ Da ist noch eine Lotte im Wasser. Sie sieht auch so aus, als hätte sie viele Fragen.
+Q Ein Schwan im Schilf | lotte | build:stall_schwan:1, feed:schwan:2
+o? Da im Schilf sitzt ein Schwan ganz allein. Dürfen wir ihm ein Zuhause bauen? Ich passe auch auf! Ich habe schon mal auf einen Stein aufgepasst!
+--
+o~ Er heißt Admiral. Er hat seinen Kopf auf meine Schulter gelegt. Ich werde mich nie wieder waschen.
+O
+e+ Am Abend sitzen Heike, Lotte und Pünktchen am Ufer. Das Licht blinkt. Siebenmal.
+o? Glaubst du, da drüben sitzt jemand und wartet?
+h~ Ich glaube, wer so geduldig blinkt, der hat jemanden sehr lieb.
+k? Moin. Wer sitzt denn da auf meinem Steg?
+
+## 12 | Kapitän Hinnerk und die „Seerose“ | 28 | Der Spiegelsee
+I
+k+ Hinnerk. Kapitän. Also, früher jedenfalls. Heute bin ich mehr so … Uferbewohner.
+h+ Ich bin Heike. Wir möchten gern zu dem Licht hinüberfahren.
+k~ Nee, min Deern. Da fährt keiner mehr hin. Der Nebel lässt nichts durch. Und meine „Seerose“ hat mehr Löcher als ein Käse.
+o? Welcher Käse?
+k* … Emmentaler.
+Q Ein Fischerfrühstück | hinnerk | harvest:kartoffel:16, collect:ei:12
+k+ Mit leerem Bauch redet es sich schlecht über alte Zeiten. Bratkartoffeln mit Ei, das wäre was.
+--
+k~ Hmm. So hat sie immer Bratkartoffeln gemacht. Die Rosalie.
+h* Du kanntest meine Großtante?!
+Q Löcher stopfen | hinnerk | repair:bootshaus:1
+k? Erst muss das Bootshaus wieder ein Dach haben. Sonst regnet es ins Boot, und dann ist es ja umgekehrt.
+j+ Holz ist da. Und wenn der Kapitän mir hilft, schaffen wir es bis Sonntag.
+--
+k! Das alte Bootshaus! Blau wie am ersten Tag! Dunnerlittchen!
+Q Segel aus Wolken | clara | harvest:wolkenwolle:10
+c+ Ein Segel muss leicht sein und trotzdem den Wind festhalten. Ich habe gehört, dass Wolkenwolle genau das kann!
+l+ Man muss sie pflücken, bevor sie davonschwebt.
+--
+c! Ich habe das halbe Dorf zum Nähen eingeladen. Es wurde mehr geredet als genäht. Aber es ist fertig!
+Q Der Mast der Seerose | jonas | collect:birne:6, craft:honigkuchen:3
+j? Für den Mast nehme ich Birnbaumholz. Einen alten Ast, der sowieso ab muss.
+j+ Der Bauer von drüben gibt ihn her, wenn wir ihm Birnen und Honigkuchen bringen. Ein fairer Mann.
+--
+j! Gerade gewachsen, biegsam, stark. Mehr kann man von niemandem verlangen.
+Q Was Hinnerk nicht erzählt | hinnerk | order:8, craft:apfelpunsch:2
+k? Setz dich mal. Ich glaube, ich muss dir was sagen. Aber dafür brauche ich was Warmes.
+--
+k~ Rosalie ist damals mit mir rausgefahren. Nur eben mal gucken, sagte sie. Dann kam der Nebel. Sie ist auf der Insel ausgestiegen, und ich habe sie nicht wiedergefunden.
+k~ Jeden Tag bin ich rausgefahren. Jeden. Bis die „Seerose“ nicht mehr konnte.
+Q Stapellauf | lotte | level:29, build:deko:24
+o+ Ein Boot wird getauft! Mit Saft! Und alle müssen winken! Machen wir es schön bunt?
+--
+o! Ich taufe dich auf den Namen „Seerose“! Noch mal! Weil du es schon warst!
+k~ Sie schwimmt. Kinners. Sie schwimmt wieder.
+O
+h? Hinnerk … wenn da drüben jeden Abend ein Licht blinkt. Siebenmal. Wie lange blinkt es schon?
+k* Seit … seit Rosalie weg ist.
+e+ Niemand sagt etwas. Nur das Wasser gluckst, als hätte es die ganze Zeit Bescheid gewusst.
+h~ Dann ist sie noch dort.
+
+## 13 | Frische Tinte | 30 | Der Spiegelsee
+I
+e+ Heike schläft in dieser Nacht nicht. Sie liest alle Tagebuchseiten noch einmal, von vorn bis hinten und wieder zurück.
+h? „Der Hof gehört jetzt dir, mein Herz.“ Pünktchen, dieser Brief kam erst in diesem Frühling bei mir an.
+p* Und die Tinte war ganz frisch! Das weiß ich genau! Ich bin hineingetreten!
+o* Dann hat sie dir von der Insel GESCHRIEBEN!
+Q Noch mehr Flaschen | hinnerk | clear:8, harvest:tomate:20
+k+ Die Strömung bringt alles, was drüben ins Wasser fällt, nach zwei Tagen ans Schilf. Manchmal auch erst nach zwei Jahren.
+k? Hilf mir, das Ufer aufzuräumen. Wer weiß, was da alles steckt.
+--
+o! Drei Flaschen! Vier! Und ein Schuh! Der Schuh ist aber von Opa!
+Q Briefe trocknen | berta | craft:pfefferminztee:3, craft:bauernbrot:4
+b+ Nasse Briefe trocknet man im lauwarmen Ofen. Zwischen zwei Broten. Das ist ein altes Hausrezept.
+--
+b~ Heike. Komm, setz dich. Man kann es lesen.
+Q Rosalies erster Brief | puenktchen | collect:entenfeder:6, level:31
+p? Der erste Brief ist ganz verwischt. Vielleicht kann man die Buchstaben mit einer feinen Feder nachziehen?
+--
+r~ „Mein liebes Tal, ich bin wohlauf. Auf der Insel steht ein altes Sternenlicht. Es hält den Nebel vom Dorf fern. Aber jemand muss es jede Nacht anzünden.“
+h~ Sie ist nicht fortgegangen, weil sie uns verlassen wollte. Sie ist geblieben, um das Tal zu beschützen.
+Q Rosalies zweiter Brief | clara | order:10, sell:50
+c~ Ich habe damals geglaubt, sie hätte uns einfach vergessen. Ich war so böse auf sie.
+c? Komm, wir machen etwas Gutes daraus. Heute bekommt jeder am Stand etwas geschenkt dazu.
+--
+r~ „Sagt Clara, dass ich ihren Handkarren vermisse. Und ihr Schimpfen. Vor allem das Schimpfen.“
+c~ Ach, du verflixtes, altes, liebes Huhn …
+Q Rosalies dritter Brief | flora | harvest:feenorchidee:8, pet:15
+l? Der dritte Brief ist nur für uns beide, glaube ich. Er duftet nach Feenorchideen. Bring mir einige, dann wird die Schrift sichtbar.
+--
+r~ „Flora, der Nebel wird dichter. Das alte Lied hielt ihn früher fern. Aber keiner singt es mehr. Findet das Lied.“
+l* Das Lied der vier Steine! Das unvollständige!
+Q Antwort per Flaschenpost | lotte | craft:erdbeermarmelade:5, harvest:regenbogentulpe:8
+o+ Wir müssen ihr zurückschreiben! Ich schreibe! Ich habe ganz viele Fragen! Und ein Glas Marmelade tun wir auch dazu!
+--
+o~ „Liebe Tante Rosalie, wir kommen dich holen. Bitte nicht weggehen. Deine Lotte. PS: Magst du lieber Hunde oder Schwäne?“
+O
+e+ Die Flasche schaukelt in den Abend hinaus. Admiral, der Schwan, begleitet sie bis an die Nebelwand.
+p* Schaut! Das Licht! Es blinkt nicht siebenmal!
+o! Acht! Neun! Zehn! Es hört gar nicht mehr auf!
+h~ Sie hat unsere Marmelade bekommen.
+
+## 14 | Warme Decken für kalte Nächte | 32 | Das ganze Tal
+I
+e+ Am nächsten Morgen ist die Welt weiß. Kein Schnee. Der Nebel ist vom See heraufgekrochen, bis an die Gartenzäune.
+f? Meine Mühle steht still. Kein Lüftchen. Und kalt ist es, bis in den Mehlsack.
+l~ Das Sternenlicht wird schwächer. Der Nebel spürt es.
+h! Dann halten wir zusammen, bis wir das Lied gefunden haben. Als Erstes sorgen wir dafür, dass keiner friert.
+Q Die Strickstube | berta | build:ws_strickstube:1, collect:schafwolle:8
+b+ Wo zusammen gestrickt wird, da ist es warm, noch bevor die erste Socke fertig ist.
+--
+b! Der Ofen bullert, der Tee dampft, und Jonas hat zwei linke Hände. Es ist herrlich.
+Q Socken für alle | lotte | craft:kuschelsocken:4
+o? Bekommen die Hühner auch Socken? Sie haben zwar nur zwei Füße, aber es sind immerhin Füße!
+--
+o+ Frau Direktor trägt jetzt Ringelsocken! Sie tut so, als wäre es ihr peinlich!
+Q Flauschige Nachbarn | clara | build:stall_alpaka:1, collect:alpakawolle:3
+c+ Ein Händler hat mir von Alpakas erzählt. Sie schauen ein bisschen hochnäsig, aber ihre Wolle ist wie eine Umarmung.
+--
+c+ Das eine sieht genauso aus wie mein Onkel Willibald. Nur mit besserer Frisur.
+Q Decken für das Seeufer | hinnerk | craft:alpakadecke:2, craft:wollschal:3
+k~ Bei uns am Ufer ist der Nebel am dicksten. Die alten Fischer sagen nichts. Aber ich sehe, wie sie zittern.
+--
+k~ Du hättest ihre Gesichter sehen sollen. Der olle Piet hat sogar gelächelt. Zum ersten Mal seit neunzehnhundert … na, lange jedenfalls.
+Q Eine warme Suppe Mut | berta | harvest:kartoffel:24, harvest:karotte:24
+b+ Ein großer Topf, mitten auf dem Dorfplatz. Jeder bringt einen Löffel mit und nimmt eine Geschichte mit nach Hause.
+--
+b~ Heute war der Nebel so dick, dass man den Nachbarn nicht sah. Und trotzdem war niemand allein.
+Q Ein Funkeln über dem Nebel | puenktchen | level:33, craft:wolkenpulli:1
+p+ Ich bin ganz hoch geflogen! Mit Pullover! Über dem Nebel ist der Himmel ganz klar! Und da ist ein Hügel! Und darauf steht ein Haus mit einer Kugel!
+--
+l* Der Sternenhügel. Natürlich. Dort oben hat jemand die Sterne gezählt …
+f? Der alte Aurelius! Lebt der denn noch? Der hat mir mal ein Fernrohr als Teigrolle verkauft.
+O
+e+ Das ganze Tal sitzt dicht an dicht um den Ofen der Strickstube. Draußen drückt der Nebel seine Nase an die Scheiben.
+o? Ist der Nebel eigentlich böse?
+l~ Nein, Lotte. Ich glaube, er ist nur einsam.
+o~ Dann braucht er auch eine Decke.
+
+## 15 | Der Sternenhügel | 34 | Der Sternenhügel
+I
+e+ Der Pfad schraubt sich aus dem Weiß hinauf. Oben riecht die Luft nach Heidekraut und altem Papier.
+a* Halt! Nicht bewegen! Sie stehen auf dem Großen Wagen!
+h* Ich … was?
+a+ Auf meiner Sternkarte. Dort, auf dem Boden. Vielen Dank. Aurelius, Sternengucker im Ruhestand. Aber die Sterne haben mich nie in Ruhe gelassen.
+Q Hinauf auf den Hügel | aurelius | zone:6
+a? Sie dürfen bleiben. Unter einer Bedingung: Sie bringen Leben auf diesen Hügel. Es ist sehr still hier. Man hört die Kometen gähnen.
+--
+a+ Ein Vogel! Ein Kind! Und eine Dame, die wie eine Erdbeere aussieht! Welch ein astronomisches Ereignis!
+Q Eine Linse putzen | aurelius | repair:sternwarte:1
+a? Mein großes Fernrohr ist blind geworden. Ein Sprung in der Linse, Rost in den Zahnrädern und ein Vogelnest im Rohr.
+p! Das Nest bleibt!
+a+ Selbstverständlich bleibt das Nest.
+--
+a! Ich sehe … ich sehe die Insel! Ganz klar! Und eine Gestalt in einem Schaukelstuhl. Sie winkt!
+Q Blumen, die bei Nacht erwachen | aurelius | harvest:mondlilie:6, level:38
+a+ Mondlilien öffnen sich nur im Sternenlicht. Pflanzen Sie einige. Ich brauche ihren Glanz, um die Linse zu polieren.
+--
+a~ Jetzt sehe ich sogar, was sie in der Hand hält. Ein Glas Marmelade.
+Q Die sieben Sterne | lotte | build:deko:30, craft:sternenkranz:3
+o? Herr Aurelius! Warum blinkt das Licht siebenmal? Gibt es sieben Sterne?
+a* Kind! Du stellst genau die richtige Frage! Das Siebengestirn! Sieben Sterne, sieben Töne, sieben Strophen!
+--
+a! Das Lied hat sieben Strophen. Und jede wurde einem Menschen im Tal anvertraut. So steht es in meinen Büchern!
+Q Ein Fohlen aus Licht | flora | build:stall_einhorn:1
+l* Heike, sieh dort, zwischen den Heidebüscheln! Ein Einhornfohlen! Ich dachte, es gäbe sie nicht mehr.
+l~ Es ist noch ganz wackelig auf den Beinen. Es braucht jemanden, dem es vertrauen kann.
+--
+o~ Es hat an meiner Hand geschnuppert. Ich glaube, ich habe jetzt magische Finger.
+Q Tee unter den Sternen | aurelius | craft:kamillentee:4, craft:pfefferminztee:4
+a~ Wissen Sie, warum ich hier oben geblieben bin? Ich wartete darauf, dass Rosalie zurückwinkt. Sie war die Einzige, die meine Sternbilder nie verwechselt hat.
+a? Trinken wir einen Tee? Es gibt so viel, was ich lange niemandem erzählt habe.
+--
+a~ Danke. Ich hatte vergessen, wie angenehm es ist, unterbrochen zu werden.
+O
+a! Also: Sieben Strophen, sieben Hüter. Fridolin, Berta, Jonas, Clara, Flora, Hinnerk. Das sind sechs.
+h? Und wer ist der siebte?
+a? Hier steht nur ein Buchstabe. Ein großes „R“.
+h~ Rosalie.
+
+## 16 | Das vergessene Lied | 38 | Das ganze Tal
+I
+e+ Auf Rosalies Dachboden, hinter Koffern und Hutschachteln, findet Lotte eine Spieluhr. Sie spielt sieben Töne. Dann bleibt sie stehen.
+o? Vielleicht will sie, dass jemand mitsingt?
+h! Dann gehen wir jetzt von Haus zu Haus und fragen nach dem Lied.
+f* Singen? Ich? Da fällt ja die Milch um!
+Q Fridolins Strophe | fridolin | harvest:traumweizen:16, craft:futter_koerner:6
+f? Meine Strophe geht nur zum Takt der Mühle. Und meine Mühle braucht Wind. Und der Wind braucht … na ja, Weizen, aus dem er Lieder machen kann.
+--
+f~ „Dreh dich, Mühle, dreh dich sacht, mahle Mehl aus dunkler Nacht …“ Du liebe Zeit. Ich kann es ja noch!
+Q Bertas Strophe | berta | craft:beerentoertchen:4, craft:kuerbistorte:3
+b+ Ich singe nur beim Backen. Also müssen wir backen. Das ist reine Wissenschaft.
+--
+b~ „Back ein Brot und teil es dann, dass es jeden wärmen kann …“ Das hat meine Mutter gesungen. Jeden Morgen um vier.
+Q Jonas' Strophe | jonas | collect:haselnuss:6, build:deko:34
+j* Ich singe nicht.
+o? Und wenn du brummst?
+j? … Brummen könnte gehen. Aber nur in der Werkstatt. Und nur, wenn alle weggucken.
+--
+j~ „Bau ein Haus mit off'ner Tür, wer auch kommt, der findet hier …“ So. Und jetzt redet bitte jemand über das Wetter.
+Q Claras Strophe | clara | sell:80, order:12
+c+ Meine Strophe ist ein Marktruf! Den muss man laut singen! Am Stand! Vor Leuten!
+--
+c! „Bring, was dir am Herzen liegt, weil Geteiltes doppelt wiegt!“ Drei Kunden haben mitgesungen und einer hat geweint!
+Q Floras Strophe | flora | harvest:gluehkuerbis:10, harvest:kristallmohn:12
+l~ Meine Strophe ist so leise, dass man sie nur bei Kerzenlicht hört. Glühkürbisse gehen aber auch.
+--
+l~ „Lausch dem Moos und lausch dem Stein, wer gut zuhört, ist nicht allein …“
+Q Hinnerks Strophe | hinnerk | level:39, craft:apfelpunsch:4
+k? Meine Strophe habe ich zuletzt gesungen, als Rosalie von Bord ging. Seitdem kein Wort mehr.
+k~ Vielleicht … wenn ihr alle leise mitsummt.
+--
+k~ „Und verlierst du dich im Meer, leuchtet dir ein Lichtlein her …“
+o~ Kapitän? Du weinst ja.
+k~ Nee, min Deern. Das ist nur der Nebel.
+O
+e+ Sechs Strophen klingen in Heikes Küche. Und tatsächlich: Vor dem Fenster weicht der Nebel einen Schritt zurück.
+h! Es wirkt! Aber die siebte Strophe fehlt noch.
+l~ Die siebte kennt nur Rosalie.
+h! Dann holen wir uns die Strophe. Und unsere Rosalie gleich mit.
+
+## 17 | Laternen im Nebel | 40 | Der Spiegelsee
+I
+k? Bei dem Nebel sehe ich die eigene Pfeife nicht. Wie soll ich da eine Insel finden?
+a+ Mit Licht, verehrter Kapitän! Eine Kette aus Lichtern, von Ufer zu Ufer. Wie Sterne auf dem Wasser.
+o! Wir basteln eine Milchstraße!
+Q Die Kerzenzieherei | aurelius | build:ws_kerzen:1, collect:honig:10
+a+ Bienenwachs brennt am ruhigsten. Es hat den Sommer gespeichert. Das ist zwar nicht wissenschaftlich, aber wahr.
+--
+a! Eine ganze Werkstatt voller Licht! Ich habe mir nur zweimal den Bart angesengt!
+Q Kerzen für den See | lotte | craft:honigkerze:5, craft:lavendelkerze:2
+o+ Jede Kerze bekommt einen Namen. Diese heißt Gustav. Und die da ist auch Gustav.
+--
+o+ Alle schwimmen! Sogar der dicke Gustav!
+Q Laternen am Ufer | jonas | build:deko:38, charme:520
+j+ Laternen halten länger als Kerzen. Und sie zeigen, dass jemand wartet. Stell so viele auf, wie du magst.
+--
+j~ Meine Bank steht jetzt auch am See. Berta sitzt schon darauf. Mit zwei Tassen.
+Q Sternenlicht im Glas | flora | craft:sternenlicht:2, collect:silbermandel:3
+l? Für die Mitte des Sees brauchen wir ein Licht, das der Nebel nicht verschlucken kann. Aus Sternenfedern und Silbermandeln.
+--
+l* Es brennt ganz ohne Flamme! Als hätte es sich selbst angezündet, weil es gebraucht wird.
+Q Proviant für die große Fahrt | berta | craft:erdbeerkuchen:4, craft:kraeuterkaese:4, craft:apfelmus:4
+b! Niemand fährt ohne Proviant! Kuchen, Käse, Apfelmus. Und für Rosalie extra viel. Sie hat bestimmt nur Fisch gegessen!
+--
+b~ Gib ihr das hier. Es ist ihre alte Schürze. Ich habe sie jeden Frühling gewaschen. Man weiß ja nie.
+Q Mut zum Einpacken | puenktchen | level:41, pet:20
+p? Heike? Ich habe ein bisschen Angst. Vögel fliegen nicht gern in den Nebel. Man weiß dann nicht mehr, wo oben ist.
+h~ Dann setz dich auf meine Schulter. Da ist oben. Immer.
+--
+p! Ich habe allen Tieren Auf Wiedersehen gesagt. Frau Direktor hat mir Glück gewünscht. Glaube ich. Sie hat mich gepickt.
+O
+e+ Hundert kleine Lichter schaukeln auf dem schwarzen Wasser. Am Ufer steht das ganze Tal, Hand in Hand.
+k! Alle Mann an Bord! Und Frau! Und Kind! Und Vogel!
+f+ Und wir singen, bis ihr wieder da seid! Beim Mehlstaub, wir singen die ganze Nacht!
+
+## 18 | Die Fahrt über den Spiegelsee | 42 | Der Spiegelsee
+I
+e+ Die „Seerose“ gleitet ins Weiß. Hinter ihr verklingt das Singen, vor ihr wartet die Stille.
+o? Heike? Sind wir noch auf dem See? Oder schon im Himmel?
+k+ Im Zweifel beides, min Deern.
+h? Da! Das Licht! Es ist ganz schwach geworden …
+Q Wolle gegen das Weiß | lotte | craft:wolkenpulli:2, craft:kuschelsocken:4
+o! Der Nebel ist einsam, hat Flora gesagt. Ich schenke ihm einen Pullover. Und Socken. Vielleicht hat er kalte Füße.
+--
+e* Lotte wirft den Pullover ins Weiß. Der Nebel … hält inne. Und dann, ganz sacht, macht er eine Gasse frei.
+Q Zauberlavendel am Bug | flora | harvest:zauberlavendel:8
+l? Binde Zauberlavendel an den Bug. Er beruhigt das Wasser. Und die Seeleute.
+--
+k+ Riecht wie bei Rosalie im Wäscheschrank. Ich meine … äh … so stelle ich mir das vor.
+Q Futter für den Admiral | hinnerk | feed:schwan:4, collect:schwanenfeder:4
+k! Der Admiral schwimmt voraus! Der kennt den Weg! Gib ihm ordentlich was zu futtern, der arbeitet für zwei!
+--
+k~ In vierzig Jahren auf See habe ich keinen besseren Lotsen gehabt. Und keinen mit so schönem Hals.
+Q Land in Sicht | puenktchen | level:43, order:12
+p? Ich höre etwas! Durch den Nebel! Unser Tal singt noch immer! Schicken wir ihnen eine Nachricht, dass es uns gut geht!
+--
+p* LAND! LAND! Ich habe LAND gerufen! Das wollte ich schon immer mal!
+Q Die Insel der tausend Blüten | heike | harvest:sonnenmelone:8, clear:6
+h* Hier wächst ja alles! Erdbeeren, Melonen, Lilien … Wie ein kleiner Zwilling von unserem Hof!
+o? Aber der Weg zur Tür ist ganz zugewachsen. Ob sie uns gehört hat?
+--
+h~ Da ist die Tür. Sie hat ein kleines Herz eingeritzt. Genau wie auf der Gießkanne.
+Q Leise anklopfen | heike | craft:mondscheintee:2, craft:mondtorte:2
+p? Klopf an, Heike. Leise. So, wie Flora es gesagt hat.
+h~ Meine Hände zittern. Ich habe Tee dabei. Und Torte. Was sagt man denn, nach so langer Zeit?
+--
+r+ Man sagt am besten: „Ist der Kuchen selbst gebacken?“
+h* Tante Rosalie!
+O
+e~ Lange Zeit sagt niemand etwas. Es gibt Umarmungen, die sind wie ganze Bücher.
+r~ Lass dich ansehen. Du hast mein Kleid an.
+h~ Es hing im Schrank. Es hat gepasst. Einfach so.
+r+ Natürlich hat es gepasst. Es hat ja auf dich gewartet. Genau wie ich.
+p~ Piep. Ich habe auf die Zeile aufgepasst. Die ganze Zeit.
+r~ Ich weiß, mein kleiner Pünktchen. Ich weiß.
+
+## 19 | Großtante Rosalie | 44 | Das ganze Tal
+I
+e+ Im Kamin der Inselhütte knistert ein Feuer. Hinnerk steht seit einer Stunde in der Tür und dreht seine Mütze.
+r+ Nun komm schon herein, du alter Seebär. Ich bin dir nicht böse. Ich habe jeden Abend dein Boot gehört.
+k~ Du hast … jeden Abend?
+r~ Jeden Abend. Und jeden Abend habe ich siebenmal geblinkt. „Mir geht es gut, Hinnerk.“ Du hättest zählen müssen.
+h? Tante Rosalie, komm mit uns nach Hause.
+r~ Ach, mein Herz. Wer zündet dann das Sternenlicht an?
+Q Ein Licht, das nie erlischt | aurelius | craft:sternenlicht:3, craft:honigkerze:4
+a* Verehrteste Rosalie! Ich habe über Ihr Problem nachgedacht! Siebzehn Jahre lang! Ich habe die Lösung!
+a+ Eine Lampe, die Sternenlicht sammelt. Tagsüber schläft sie, nachts leuchtet sie. Ganz von allein!
+--
+a! Sie leuchtet! Kein Streichholz! Keine Nachtwache! Rosalie, Sie dürfen ausschlafen!
+r~ Ausschlafen. Dass ich das noch erlebe.
+Q Ein Zimmer mit Aussicht | jonas | build:deko:42, upgrade:haus:3
+j+ Wir bauen dein Haus aus. Mit einem Türmchen! Von dort kann sie den See sehen, ohne hinrudern zu müssen.
+--
+j~ Ich habe das Bettgestell geschnitzt. Mit kleinen Erdbeeren. Es war Bertas Idee. Wir haben … oft gemeinsame Ideen in letzter Zeit.
+Q Rosalies Lieblingsrosen | clara | harvest:rose:20, craft:rosenseife:3
+c+ Sie liebt Rosen! Sie soll nach Hause kommen und denken, der Sommer hätte sich zu ihr ins Zimmer gesetzt!
+--
+c~ Ich habe ihr auch einen Handkarren geschenkt. Einen kleinen. Er ist aus Marzipan.
+Q Das Willkommensessen | berta | craft:erdbeerkuchen:4, craft:ziegenkaese:4, craft:goldkonfituere:3
+b* Sie kommt! Heute! Und ich habe Mehl an den Ohren! Schnell, Heike, alles muss perfekt sein!
+h+ Berta. Sie hat jahrelang Fisch gegessen. Es wird perfekt sein.
+--
+r~ Berta. Du hast ja immer noch so rote Backen.
+b~ Und du redest immer noch zu viel, bevor du isst. Setz dich. Setz dich doch, du liebe, dumme … ach, komm her!
+Q Kirschkerne | fridolin | collect:kirsche:12, level:45
+f! Rosalie! Ich habe trainiert! Elf Schritte! Komm mit unter den Kirschbaum!
+--
+r+ Zwölf Schritte und ein halber. Tut mir leid, Fridolin.
+f~ Tut es gar nicht. Und ich war noch nie so gern Zweiter.
+Q Die siebte Strophe | rosalie | harvest:walderdbeere:40, pet:20
+r? Du möchtest die siebte Strophe wissen, Heike? Ich habe sie dir längst gegeben. Du singst sie jeden Tag, wenn du gießt und erntest und lachst.
+r+ Komm, wir gehen zusammen über den Hof. Zeig mir alles. Und hör auf das, was du dabei summst.
+--
+h~ „Klein beginnt, was Großes wird, wenn man hegt und nicht verliert …“
+r~ „… Erdbeerrot und sternenklar: Alles, was du liebst, ist da.“
+O
+e+ Rosalie geht barfuß durch das nasse Gras und begrüßt jeden Baum mit Namen.
+r~ Als ich dir den Hof schenkte, dachte ich, ich gebe dir ein Zuhause. Dabei hast du uns allen eins gegeben.
+h~ Dann fehlt jetzt nur noch eins. Wir singen das Lied. Zusammen. Alle sieben Strophen.
+o! Darf ich dirigieren? Ich habe einen Kochlöffel!
+
+## 20 | Das Lied des Sternensees | 46 | Das ganze Tal
+I
+e+ Seit Tagen wird im ganzen Tal geprobt. Fridolin singt zu tief, Clara zu laut, Jonas gar nicht, und Lotte dirigiert alles, was sich bewegt.
+r+ Es klingt schrecklich. Es ist wunderbar.
+a+ In drei Nächten steht das Siebengestirn genau über dem See. Dann muss das Lied erklingen!
+h! Dann machen wir den See zur schönsten Bühne, die das Tal je gesehen hat.
+Q Die schwimmende Bühne | jonas | build:deko:46, charme:760
+j+ Eine Bühne auf dem Wasser. Hält. Ich habe Berta darauf tanzen lassen. Also … wir haben getanzt. Beide. Zur Probe.
+--
+j! Alles steht. Und ich habe beschlossen: Ich singe. Eine Zeile. Vielleicht anderthalb.
+Q Kleider für die Sternennacht | clara | craft:wollschal:4, craft:wolkenpulli:2, craft:kuschelsocken:4
+c+ Alle bekommen etwas Warmes und etwas, das glitzert! Auch die Alpakas! Vor allem die Alpakas!
+--
+c! Onkel Willibald … ich meine, das Alpaka … sieht hinreißend aus mit Pailletten!
+Q Regenbogenstaub | lotte | collect:regenbogenstaub:6, harvest:regenbogentulpe:16
+o+ Wenn man Regenbogenstaub in die Laternen tut, leuchten sie in sieben Farben! Ich habe das ausprobiert! Opas Mütze ist jetzt lila!
+--
+f+ Ich lasse sie so. Steht mir.
+Q Das Festessen am See | berta | craft:mondtorte:3, craft:beerentoertchen:4, craft:sahneeis:4
+b+ Rosalie und ich backen zusammen. Wie früher. Sie probiert den Teig, und ich tue so, als sähe ich es nicht.
+--
+r+ Der Teig war übrigens hervorragend. Ich meine: Er sah hervorragend aus.
+Q Eine Einladung an alle | rosalie | order:15, harvest:mondlilie:12
+r~ Weißt du, wen wir noch einladen müssen, Heike? Den Nebel. Er hat so lange zugehört. Er gehört auch dazu.
+o! Habe ich doch GESAGT!
+--
+l~ Er ist gekommen. Seht nur, er sitzt ganz leise über dem Schilf. Und er trägt … einen Pullover.
+Q Das Lied des Sternensees | heike | level:48, craft:sternenlicht:3, craft:erdbeermarmelade:8
+h~ Es ist so weit. Alle sind da. Wirklich alle.
+r+ Dann sing, mein Herz. Du fängst an.
+--
+e~ Sieben Stimmen. Sieben Strophen. Und über dem Wasser beginnen sieben Sterne im Takt zu blinken.
+e~ Der Nebel hebt sich wie ein Vorhang. Darunter liegt der See, glatt und golden, voller Himmel.
+p* Heike! Schau ans Ufer! Da wachsen Erdbeeren! GOLDENE! Nicht eine! Hunderte!
+O
+l~ Alle hundert Jahre blüht eine einzige, hieß es. Wir haben die Geschichte falsch verstanden.
+r~ Sie blüht nicht alle hundert Jahre. Sie blüht jedes Mal, wenn niemand mehr fehlt.
+f+ Beim Mehlstaub. Dann blüht sie ab jetzt wohl öfter!
+b! Und was machen wir mit Hunderten von Goldenen Erdbeeren?
+h+ Marmelade natürlich!
+o? Heike? Ist die Geschichte jetzt zu Ende?
+h~ Nein, Lotte. Jetzt fängt der schönste Teil an. Der ganz normale, jeden Tag.
+r~ Danke, mein Herz. Für alles, was du gießt und hegst und zusammenhältst. Man sagt das viel zu selten.
+e~ Und wenn du abends ganz still am Gartentor stehst, dann hörst du es noch: ein ganzes Tal, das leise singt.
+e+ Hier beginnt dein Leben als Hüterin des Sternensees. Der Hof, die Freunde und jeden Tag neue Wünsche warten auf dich.

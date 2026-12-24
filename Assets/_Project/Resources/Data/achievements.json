@@ -1,0 +1,184 @@
+{
+ "achievements": [
+  {
+   "id": "ernten",
+   "name": "Grüner Daumen",
+   "goal": "harvest",
+   "steps": [
+    50,
+    300,
+    1500,
+    6000
+   ],
+   "text": "Ernte {0} Feldfrüchte."
+  },
+  {
+   "id": "giessen",
+   "name": "Regenmacherin",
+   "goal": "water",
+   "steps": [
+    40,
+    250,
+    1200,
+    5000
+   ],
+   "text": "Gieße {0}-mal eine Pflanze."
+  },
+  {
+   "id": "backen",
+   "name": "Meisterin der Töpfe",
+   "goal": "craft",
+   "steps": [
+    10,
+    60,
+    300,
+    1200
+   ],
+   "text": "Stelle {0} Leckereien und Futter her."
+  },
+  {
+   "id": "tiere",
+   "name": "Freundin aller Tiere",
+   "goal": "pet",
+   "steps": [
+    15,
+    100,
+    500,
+    2000
+   ],
+   "text": "Streichle Tiere {0}-mal."
+  },
+  {
+   "id": "fuettern",
+   "name": "Volle Näpfe",
+   "goal": "feed",
+   "steps": [
+    10,
+    80,
+    400,
+    1500
+   ],
+   "text": "Füttere Tiere {0}-mal."
+  },
+  {
+   "id": "sammeln",
+   "name": "Körbchen voll Glück",
+   "goal": "collect",
+   "steps": [
+    20,
+    150,
+    800,
+    3000
+   ],
+   "text": "Sammle {0} Tierprodukte und Früchte."
+  },
+  {
+   "id": "bestellung",
+   "name": "Herz des Marktes",
+   "goal": "order",
+   "steps": [
+    5,
+    40,
+    200,
+    800
+   ],
+   "text": "Erfülle {0} Bestellungen."
+  },
+  {
+   "id": "verkaufen",
+   "name": "Kluge Händlerin",
+   "goal": "sell",
+   "steps": [
+    40,
+    300,
+    2000,
+    8000
+   ],
+   "text": "Verkaufe {0} Waren."
+  },
+  {
+   "id": "aufraeumen",
+   "name": "Klar Schiff",
+   "goal": "clear",
+   "steps": [
+    10,
+    40,
+    120,
+    300
+   ],
+   "text": "Räume {0} Hindernisse fort."
+  },
+  {
+   "id": "land",
+   "name": "Weites Land",
+   "goal": "land",
+   "steps": [
+    3,
+    12,
+    30,
+    50
+   ],
+   "text": "Lege {0} Flecken Wildnis frei."
+  },
+  {
+   "id": "deko",
+   "name": "Künstlerin des Gartens",
+   "goal": "build:deko",
+   "steps": [
+    5,
+    20,
+    60,
+    150
+   ],
+   "text": "Stelle {0} Dekorationen auf."
+  },
+  {
+   "id": "charme",
+   "name": "Verzauberter Hof",
+   "goal": "charme",
+   "steps": [
+    50,
+    250,
+    800,
+    2000
+   ],
+   "text": "Erreiche {0} Hof-Charme."
+  },
+  {
+   "id": "tagebuch",
+   "name": "Rosalies Spuren",
+   "goal": "diary",
+   "steps": [
+    3,
+    8,
+    16,
+    24
+   ],
+   "text": "Finde {0} Tagebuchseiten."
+  },
+  {
+   "id": "freunde",
+   "name": "Ein Tal voller Freunde",
+   "goal": "friend",
+   "steps": [
+    2,
+    8,
+    20,
+    36
+   ],
+   "text": "Erlebe {0} Freundschaftsgeschichten."
+  },
+  {
+   "id": "geschichte",
+   "name": "Das Geheimnis des Erdbeertals",
+   "goal": "quest",
+   "steps": [
+    12,
+    36,
+    60,
+    120
+   ],
+   "text": "Erlebe {0} Aufgaben der Geschichte."
+  }
+ ]
+}

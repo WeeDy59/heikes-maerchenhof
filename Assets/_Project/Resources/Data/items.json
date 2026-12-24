@@ -1,0 +1,940 @@
+{
+ "items": [
+  {
+   "id": "walderdbeere",
+   "name": "Walderdbeere",
+   "plural": "Walderdbeeren",
+   "category": "feld",
+   "price": 5,
+   "level": 1,
+   "text": "Klein, süß und voller Sommer. Mit ihr fängt im Erdbeertal alles an."
+  },
+  {
+   "id": "weizen",
+   "name": "Weizen",
+   "plural": "Weizen",
+   "category": "feld",
+   "price": 6,
+   "level": 1,
+   "text": "Goldene Ähren für Brot, Kuchen und zufriedene Hühner."
+  },
+  {
+   "id": "salat",
+   "name": "Salat",
+   "plural": "Salatköpfe",
+   "category": "feld",
+   "price": 7,
+   "level": 2,
+   "text": "Knackig, grün und immer ein bisschen gut gelaunt."
+  },
+  {
+   "id": "karotte",
+   "name": "Karotte",
+   "plural": "Karotten",
+   "category": "feld",
+   "price": 8,
+   "level": 2,
+   "text": "Leuchtet sogar unter der Erde. Kaninchen schwören darauf."
+  },
+  {
+   "id": "radieschen",
+   "name": "Radieschen",
+   "plural": "Radieschen",
+   "category": "feld",
+   "price": 8,
+   "level": 3,
+   "text": "Außen rund und rot, innen ein kleiner Frechdachs."
+  },
+  {
+   "id": "klee",
+   "name": "Klee",
+   "plural": "Klee",
+   "category": "feld",
+   "price": 9,
+   "level": 3,
+   "text": "Wer lange genug hinschaut, findet immer ein Blatt mehr."
+  },
+  {
+   "id": "hafer",
+   "name": "Hafer",
+   "plural": "Hafer",
+   "category": "feld",
+   "price": 10,
+   "level": 4,
+   "text": "Raschelt so schön, dass man darüber einschlafen könnte."
+  },
+  {
+   "id": "sonnenblume",
+   "name": "Sonnenblume",
+   "plural": "Sonnenblumen",
+   "category": "feld",
+   "price": 11,
+   "level": 4,
+   "text": "Dreht den Kopf stets dorthin, wo es warm ist."
+  },
+  {
+   "id": "tulpe",
+   "name": "Tulpe",
+   "plural": "Tulpen",
+   "category": "feld",
+   "price": 11,
+   "level": 5,
+   "text": "Ein Frühlingsgruß, der sich nie vordrängelt."
+  },
+  {
+   "id": "kamille",
+   "name": "Kamille",
+   "plural": "Kamille",
+   "category": "feld",
+   "price": 13,
+   "level": 6,
+   "text": "Tröstet Bäuche, Herzen und müde Müller."
+  },
+  {
+   "id": "himbeere",
+   "name": "Himbeere",
+   "plural": "Himbeeren",
+   "category": "feld",
+   "price": 14,
+   "level": 6,
+   "text": "Weich wie ein Kissen und morgens voller Tautropfen."
+  },
+  {
+   "id": "kartoffel",
+   "name": "Kartoffel",
+   "plural": "Kartoffeln",
+   "category": "feld",
+   "price": 16,
+   "level": 7,
+   "text": "Bescheiden, freundlich und zu fast allem zu gebrauchen."
+  },
+  {
+   "id": "tomate",
+   "name": "Tomate",
+   "plural": "Tomaten",
+   "category": "feld",
+   "price": 17,
+   "level": 8,
+   "text": "Hat den ganzen Tag Sonne getankt, und das schmeckt man."
+  },
+  {
+   "id": "mais",
+   "name": "Mais",
+   "plural": "Maiskolben",
+   "category": "feld",
+   "price": 20,
+   "level": 9,
+   "text": "Jeder Kolben trägt eine Goldkette aus Körnern."
+  },
+  {
+   "id": "lavendel",
+   "name": "Lavendel",
+   "plural": "Lavendel",
+   "category": "feld",
+   "price": 22,
+   "level": 10,
+   "text": "Duftet nach Abendruhe und frisch bezogenen Betten."
+  },
+  {
+   "id": "kuerbis",
+   "name": "Kürbis",
+   "plural": "Kürbisse",
+   "category": "feld",
+   "price": 24,
+   "level": 11,
+   "text": "Der gemütlichste Bewohner des ganzen Gartens."
+  },
+  {
+   "id": "mondbeere",
+   "name": "Mondbeere",
+   "plural": "Mondbeeren",
+   "category": "feld",
+   "price": 27,
+   "level": 12,
+   "text": "Sie schimmert silbern, weil sie nachts gelernt hat zu reifen."
+  },
+  {
+   "id": "pfefferminze",
+   "name": "Pfefferminze",
+   "plural": "Pfefferminze",
+   "category": "feld",
+   "price": 21,
+   "level": 13,
+   "text": "Einmal schnuppern, und die Welt ist wieder frisch."
+  },
+  {
+   "id": "blaubeere",
+   "name": "Blaubeere",
+   "plural": "Blaubeeren",
+   "category": "feld",
+   "price": 27,
+   "level": 14,
+   "text": "Färbt Finger, Zungen und gute Laune blau."
+  },
+  {
+   "id": "sternenblume",
+   "name": "Sternenblume",
+   "plural": "Sternenblumen",
+   "category": "feld",
+   "price": 34,
+   "level": 15,
+   "text": "In jeder Blüte steckt der Rest eines Wunsches."
+  },
+  {
+   "id": "vergissmeinnicht",
+   "name": "Vergissmeinnicht",
+   "plural": "Vergissmeinnicht",
+   "category": "feld",
+   "price": 28,
+   "level": 16,
+   "text": "Wächst am liebsten dort, wo jemand an jemanden denkt."
+  },
+  {
+   "id": "honigklee",
+   "name": "Honigklee",
+   "plural": "Honigklee",
+   "category": "feld",
+   "price": 34,
+   "level": 17,
+   "text": "Die Bienen tanzen vor Freude, wenn er aufgeht."
+  },
+  {
+   "id": "rose",
+   "name": "Rose",
+   "plural": "Rosen",
+   "category": "feld",
+   "price": 35,
+   "level": 18,
+   "text": "Rosalies Lieblingsblume. Sie weiß es und ist sehr stolz darauf."
+  },
+  {
+   "id": "kristallmohn",
+   "name": "Kristallmohn",
+   "plural": "Kristallmohn",
+   "category": "feld",
+   "price": 39,
+   "level": 19,
+   "text": "Seine Tautropfen klingen, wenn der Wind sie anstupst."
+  },
+  {
+   "id": "wassermelone",
+   "name": "Wassermelone",
+   "plural": "Wassermelonen",
+   "category": "feld",
+   "price": 40,
+   "level": 20,
+   "text": "Ein grüner Schatz mit rosarotem Sommer darin."
+  },
+  {
+   "id": "gluehkuerbis",
+   "name": "Glühkürbis",
+   "plural": "Glühkürbisse",
+   "category": "feld",
+   "price": 45,
+   "level": 21,
+   "text": "Leuchtet von innen. Eine Laterne, die man essen kann."
+  },
+  {
+   "id": "gold_erdbeere",
+   "name": "Golderdbeere",
+   "plural": "Golderdbeeren",
+   "category": "feld",
+   "price": 44,
+   "level": 21,
+   "text": "Schmeckt, als hätte jemand die Morgensonne eingezuckert."
+  },
+  {
+   "id": "goldene_erdbeere",
+   "name": "Die Goldene Erdbeere",
+   "plural": "Goldene Erdbeeren",
+   "category": "feld",
+   "price": 250,
+   "level": 24,
+   "text": "Sie blüht nur dort, wo Menschen miteinander lachen."
+  },
+  {
+   "id": "pfingstrose",
+   "name": "Pfingstrose",
+   "plural": "Pfingstrosen",
+   "category": "feld",
+   "price": 44,
+   "level": 25,
+   "text": "So viele Blütenblätter wie Komplimente, die man ihr macht."
+  },
+  {
+   "id": "traumweizen",
+   "name": "Traumweizen",
+   "plural": "Traumweizen",
+   "category": "feld",
+   "price": 45,
+   "level": 26,
+   "text": "Wer daneben einnickt, träumt vom Fliegen."
+  },
+  {
+   "id": "wolkenwolle",
+   "name": "Wolkenwolle",
+   "plural": "Wolkenwolle",
+   "category": "feld",
+   "price": 54,
+   "level": 28,
+   "text": "Kleine Wolken, die beschlossen haben, sesshaft zu werden."
+  },
+  {
+   "id": "feenorchidee",
+   "name": "Feenorchidee",
+   "plural": "Feenorchideen",
+   "category": "feld",
+   "price": 58,
+   "level": 30,
+   "text": "Feen benutzen sie als Hut. Nur sonntags."
+  },
+  {
+   "id": "regenbogentulpe",
+   "name": "Regenbogentulpe",
+   "plural": "Regenbogentulpen",
+   "category": "feld",
+   "price": 54,
+   "level": 30,
+   "text": "Sie konnte sich nicht für eine Farbe entscheiden. Zum Glück."
+  },
+  {
+   "id": "mondlilie",
+   "name": "Mondlilie",
+   "plural": "Mondlilien",
+   "category": "feld",
+   "price": 62,
+   "level": 34,
+   "text": "Öffnet sich erst, wenn der erste Stern Guten Abend sagt."
+  },
+  {
+   "id": "sonnenmelone",
+   "name": "Sonnenmelone",
+   "plural": "Sonnenmelonen",
+   "category": "feld",
+   "price": 66,
+   "level": 35,
+   "text": "Man sollte sie nicht zu lange ansehen. Sie wird sonst verlegen."
+  },
+  {
+   "id": "zauberlavendel",
+   "name": "Zauberlavendel",
+   "plural": "Zauberlavendel",
+   "category": "feld",
+   "price": 73,
+   "level": 42,
+   "text": "Sein Duft vertreibt den dichtesten Nebel."
+  },
+  {
+   "id": "apfel",
+   "name": "Apfel",
+   "plural": "Äpfel",
+   "category": "obst",
+   "price": 18,
+   "level": 4,
+   "text": "Frisch gepflückt vom Apfelbaum."
+  },
+  {
+   "id": "kirsche",
+   "name": "Kirsche",
+   "plural": "Kirschen",
+   "category": "obst",
+   "price": 21,
+   "level": 6,
+   "text": "Frisch gepflückt vom Kirschbaum."
+  },
+  {
+   "id": "birne",
+   "name": "Birne",
+   "plural": "Birnen",
+   "category": "obst",
+   "price": 23,
+   "level": 8,
+   "text": "Frisch gepflückt vom Birnbaum."
+  },
+  {
+   "id": "walnuss",
+   "name": "Walnuss",
+   "plural": "Walnüsse",
+   "category": "obst",
+   "price": 25,
+   "level": 10,
+   "text": "Frisch gepflückt vom Walnussbaum."
+  },
+  {
+   "id": "pflaume",
+   "name": "Pflaume",
+   "plural": "Pflaumen",
+   "category": "obst",
+   "price": 25,
+   "level": 11,
+   "text": "Frisch gepflückt vom Pflaumenbaum."
+  },
+  {
+   "id": "haselnuss",
+   "name": "Haselnuss",
+   "plural": "Haselnüsse",
+   "category": "obst",
+   "price": 28,
+   "level": 13,
+   "text": "Frisch gepflückt vom Haselnussstrauch."
+  },
+  {
+   "id": "lindenbluete",
+   "name": "Lindenblüte",
+   "plural": "Lindenblüten",
+   "category": "obst",
+   "price": 29,
+   "level": 14,
+   "text": "Frisch gepflückt von der Honiglinde."
+  },
+  {
+   "id": "baumerdbeere",
+   "name": "Baumerdbeere",
+   "plural": "Baumerdbeeren",
+   "category": "obst",
+   "price": 30,
+   "level": 16,
+   "text": "Frisch gepflückt vom Erdbeerbaum."
+  },
+  {
+   "id": "orange",
+   "name": "Orange",
+   "plural": "Orangen",
+   "category": "obst",
+   "price": 32,
+   "level": 19,
+   "text": "Frisch gepflückt vom Orangenbaum."
+  },
+  {
+   "id": "sternkirsche",
+   "name": "Sternkirsche",
+   "plural": "Sternkirschen",
+   "category": "obst",
+   "price": 33,
+   "level": 20,
+   "text": "Frisch gepflückt vom Sternkirschbaum."
+  },
+  {
+   "id": "holunderbeere",
+   "name": "Holunderbeere",
+   "plural": "Holunderbeeren",
+   "category": "obst",
+   "price": 33,
+   "level": 22,
+   "text": "Frisch gepflückt vom Zauberholunder."
+  },
+  {
+   "id": "pfirsich",
+   "name": "Pfirsich",
+   "plural": "Pfirsiche",
+   "category": "obst",
+   "price": 35,
+   "level": 23,
+   "text": "Frisch gepflückt vom Pfirsichbaum."
+  },
+  {
+   "id": "goldapfel",
+   "name": "Goldapfel",
+   "plural": "Goldäpfel",
+   "category": "obst",
+   "price": 39,
+   "level": 27,
+   "text": "Frisch gepflückt vom Goldapfelbaum."
+  },
+  {
+   "id": "silbermandel",
+   "name": "Silbermandel",
+   "plural": "Silbermandeln",
+   "category": "obst",
+   "price": 42,
+   "level": 33,
+   "text": "Frisch gepflückt vom Silbermandelbaum."
+  },
+  {
+   "id": "ei",
+   "name": "Ei",
+   "plural": "Eier",
+   "category": "tier",
+   "price": 16,
+   "level": 2,
+   "text": "Noch warm und mit Stolz gelegt."
+  },
+  {
+   "id": "flauschwolle",
+   "name": "Flauschwolle",
+   "plural": "Flauschwolle",
+   "category": "tier",
+   "price": 22,
+   "level": 4,
+   "text": "So weich, dass man sie kaum spürt."
+  },
+  {
+   "id": "milch",
+   "name": "Milch",
+   "plural": "Milch",
+   "category": "tier",
+   "price": 24,
+   "level": 5,
+   "text": "Frisch, sahnig und mit einem Muh dazu."
+  },
+  {
+   "id": "entenfeder",
+   "name": "Entenfeder",
+   "plural": "Entenfedern",
+   "category": "tier",
+   "price": 27,
+   "level": 6,
+   "text": "Leicht wie ein guter Gedanke."
+  },
+  {
+   "id": "honig",
+   "name": "Honig",
+   "plural": "Honig",
+   "category": "tier",
+   "price": 30,
+   "level": 8,
+   "text": "Flüssiges Gold aus tausend Blüten."
+  },
+  {
+   "id": "ziegenmilch",
+   "name": "Ziegenmilch",
+   "plural": "Ziegenmilch",
+   "category": "tier",
+   "price": 33,
+   "level": 9,
+   "text": "Mild, frisch und ein kleines bisschen frech."
+  },
+  {
+   "id": "schafwolle",
+   "name": "Schafwolle",
+   "plural": "Schafwolle",
+   "category": "tier",
+   "price": 38,
+   "level": 11,
+   "text": "Warm, wollig und voller Winterträume."
+  },
+  {
+   "id": "trueffel",
+   "name": "Trüffel",
+   "plural": "Trüffel",
+   "category": "tier",
+   "price": 40,
+   "level": 13,
+   "text": "Eine Kostbarkeit, erschnüffelt mit rosa Nase."
+  },
+  {
+   "id": "sternenfeder",
+   "name": "Sternenfeder",
+   "plural": "Sternenfedern",
+   "category": "tier",
+   "price": 46,
+   "level": 15,
+   "text": "Wer sie ans Ohr hält, hört die Nacht flüstern."
+  },
+  {
+   "id": "glueckshufeisen",
+   "name": "Glückshufeisen",
+   "plural": "Glückshufeisen",
+   "category": "tier",
+   "price": 52,
+   "level": 17,
+   "text": "Bringt Glück, wenn man es verschenkt."
+  },
+  {
+   "id": "waldpilz",
+   "name": "Waldpilz",
+   "plural": "Waldpilze",
+   "category": "tier",
+   "price": 54,
+   "level": 20,
+   "text": "Heimlich gesammelt, stolz überreicht."
+  },
+  {
+   "id": "schwanenfeder",
+   "name": "Schwanenfeder",
+   "plural": "Schwanenfedern",
+   "category": "tier",
+   "price": 57,
+   "level": 26,
+   "text": "Rein wie der erste Schnee."
+  },
+  {
+   "id": "alpakawolle",
+   "name": "Alpakawolle",
+   "plural": "Alpakawolle",
+   "category": "tier",
+   "price": 60,
+   "level": 30,
+   "text": "Weicher als ein Sonntagmorgen."
+  },
+  {
+   "id": "regenbogenstaub",
+   "name": "Regenbogenstaub",
+   "plural": "Regenbogenstaub",
+   "category": "tier",
+   "price": 76,
+   "level": 34,
+   "text": "Ein Hauch davon, und alles glitzert."
+  },
+  {
+   "id": "hofmist",
+   "name": "Hof-Mist",
+   "plural": "Hof-Mist",
+   "category": "besonderes",
+   "price": 6,
+   "level": 1,
+   "text": "Riecht nach Arbeit und wirkt Wunder: Pflanzen reifen damit schneller."
+  },
+  {
+   "id": "feenduenger",
+   "name": "Feen-Dünger",
+   "plural": "Feen-Dünger",
+   "category": "besonderes",
+   "price": 90,
+   "level": 1,
+   "text": "Eine Prise davon, und die Pflanze ist sofort reif."
+  },
+  {
+   "id": "zaubergiesskanne",
+   "name": "Zaubergießkanne",
+   "plural": "Zaubergießkannen",
+   "category": "besonderes",
+   "price": 120,
+   "level": 1,
+   "text": "Ein Guss daraus verdoppelt die nächste Ernte."
+  },
+  {
+   "id": "futter_koerner",
+   "name": "Körnerfutter",
+   "plural": "Körnerfutter",
+   "category": "futter",
+   "price": 4,
+   "level": 2,
+   "text": "Hühner, Enten und Schwäne picken es am liebsten."
+  },
+  {
+   "id": "futter_klee",
+   "name": "Kleefutter",
+   "plural": "Kleefutter",
+   "category": "futter",
+   "price": 6,
+   "level": 4,
+   "text": "Frisch und saftig für Kaninchen und Ziegen."
+  },
+  {
+   "id": "futter_heu",
+   "name": "Heu-Mischung",
+   "plural": "Heu-Mischung",
+   "category": "futter",
+   "price": 10,
+   "level": 5,
+   "text": "Duftet nach Sommerwiese. Für Kühe, Schafe und Alpakas."
+  },
+  {
+   "id": "futter_blueten",
+   "name": "Blütenschmaus",
+   "plural": "Blütenschmaus",
+   "category": "futter",
+   "price": 4,
+   "level": 8,
+   "text": "Ein Festessen für fleißige Bienen."
+  },
+  {
+   "id": "futter_ruebe",
+   "name": "Rübchen-Mix",
+   "plural": "Rübchen-Mix",
+   "category": "futter",
+   "price": 6,
+   "level": 11,
+   "text": "Knackig! Für Schweine, Ponys und Igel."
+  },
+  {
+   "id": "futter_stern",
+   "name": "Sternenfutter",
+   "plural": "Sternenfutter",
+   "category": "futter",
+   "price": 21,
+   "level": 15,
+   "text": "Glitzert im Napf. Für Eulen und Einhörner."
+  },
+  {
+   "id": "butter",
+   "name": "Frische Butter",
+   "plural": "Frische Butter",
+   "category": "leckerei",
+   "price": 82,
+   "level": 7,
+   "text": "Mit Gänseblümchen gestempelt."
+  },
+  {
+   "id": "erdbeermarmelade",
+   "name": "Erdbeermarmelade",
+   "plural": "Erdbeermarmelade",
+   "category": "leckerei",
+   "price": 30,
+   "level": 4,
+   "text": "Ein Löffel davon, und der Tag fängt noch einmal von vorn an."
+  },
+  {
+   "id": "apfelmus",
+   "name": "Apfelmus",
+   "plural": "Apfelmus",
+   "category": "leckerei",
+   "price": 90,
+   "level": 5,
+   "text": "Schmeckt wie früher bei Oma."
+  },
+  {
+   "id": "waldbeergelee",
+   "name": "Waldbeerengelee",
+   "plural": "Waldbeerengelee",
+   "category": "leckerei",
+   "price": 140,
+   "level": 14,
+   "text": "Der ganze Waldrand in einem Glas."
+  },
+  {
+   "id": "goldkonfituere",
+   "name": "Gold-Konfitüre",
+   "plural": "Gold-Konfitüre",
+   "category": "leckerei",
+   "price": 270,
+   "level": 21,
+   "text": "Sie leuchtet auf dem Frühstückstisch."
+  },
+  {
+   "id": "sternengelee",
+   "name": "Sternengelee",
+   "plural": "Sternengelee",
+   "category": "leckerei",
+   "price": 203,
+   "level": 23,
+   "text": "Prickelt auf der Zunge wie eine klare Nacht."
+  },
+  {
+   "id": "bauernbrot",
+   "name": "Bauernbrot",
+   "plural": "Bauernbrote",
+   "category": "leckerei",
+   "price": 45,
+   "level": 4,
+   "text": "Außen knusprig, innen Geborgenheit."
+  },
+  {
+   "id": "erdbeerkuchen",
+   "name": "Heikes Erdbeerkuchen",
+   "plural": "Erdbeerkuchen",
+   "category": "leckerei",
+   "price": 78,
+   "level": 4,
+   "text": "Das berühmteste Stück Glück im ganzen Tal."
+  },
+  {
+   "id": "honigkuchen",
+   "name": "Honigkuchen",
+   "plural": "Honigkuchen",
+   "category": "leckerei",
+   "price": 102,
+   "level": 8,
+   "text": "In Herzform, weil es gar nicht anders geht."
+  },
+  {
+   "id": "kuerbistorte",
+   "name": "Kürbistorte",
+   "plural": "Kürbistorten",
+   "category": "leckerei",
+   "price": 151,
+   "level": 11,
+   "text": "Schmeckt nach buntem Laub und Kaminfeuer."
+  },
+  {
+   "id": "beerentoertchen",
+   "name": "Beerentörtchen",
+   "plural": "Beerentörtchen",
+   "category": "leckerei",
+   "price": 238,
+   "level": 15,
+   "text": "Klein genug, um zwei zu essen."
+  },
+  {
+   "id": "mondtorte",
+   "name": "Mondtorte",
+   "plural": "Mondtorten",
+   "category": "leckerei",
+   "price": 363,
+   "level": 26,
+   "text": "Wer ein Stück isst, denkt schöne Gedanken."
+  },
+  {
+   "id": "ziegenkaese",
+   "name": "Ziegenkäse",
+   "plural": "Ziegenkäse",
+   "category": "leckerei",
+   "price": 114,
+   "level": 9,
+   "text": "Cremig und ein kleines bisschen eigensinnig."
+  },
+  {
+   "id": "kraeuterkaese",
+   "name": "Kräuterkäse",
+   "plural": "Kräuterkäse",
+   "category": "leckerei",
+   "price": 112,
+   "level": 10,
+   "text": "Eine ganze Wiese, liebevoll verpackt."
+  },
+  {
+   "id": "sahneeis",
+   "name": "Sahneeis",
+   "plural": "Sahneeis",
+   "category": "leckerei",
+   "price": 137,
+   "level": 12,
+   "text": "Drei Kugeln Sommer, bitte!"
+  },
+  {
+   "id": "fruehlingsstrauss",
+   "name": "Frühlingsstrauß",
+   "plural": "Frühlingssträuße",
+   "category": "leckerei",
+   "price": 77,
+   "level": 10,
+   "text": "Sagt „Ich hab dich lieb“, ganz ohne Worte."
+  },
+  {
+   "id": "lavendelsaeckchen",
+   "name": "Lavendelsäckchen",
+   "plural": "Lavendelsäckchen",
+   "category": "leckerei",
+   "price": 114,
+   "level": 11,
+   "text": "Unters Kopfkissen gelegt, bringt es sanfte Träume."
+  },
+  {
+   "id": "sternenkranz",
+   "name": "Sternenkranz",
+   "plural": "Sternenkränze",
+   "category": "leckerei",
+   "price": 214,
+   "level": 15,
+   "text": "Glimmt im Dunkeln wie ein stilles Versprechen."
+  },
+  {
+   "id": "rosenkranz",
+   "name": "Rosenkranz",
+   "plural": "Rosenkränze",
+   "category": "leckerei",
+   "price": 204,
+   "level": 18,
+   "text": "Aus Rosalies Lieblingsrosen gewunden."
+  },
+  {
+   "id": "kamillentee",
+   "name": "Kamillentee",
+   "plural": "Kamillentee",
+   "category": "leckerei",
+   "price": 50,
+   "level": 14,
+   "text": "Eine Umarmung in der Tasse."
+  },
+  {
+   "id": "pfefferminztee",
+   "name": "Pfefferminztee",
+   "plural": "Pfefferminztee",
+   "category": "leckerei",
+   "price": 120,
+   "level": 15,
+   "text": "Macht wache Augen und warme Hände."
+  },
+  {
+   "id": "apfelpunsch",
+   "name": "Apfelpunsch",
+   "plural": "Apfelpunsch",
+   "category": "leckerei",
+   "price": 119,
+   "level": 19,
+   "text": "Dampft, duftet und macht gesprächig."
+  },
+  {
+   "id": "mondscheintee",
+   "name": "Mondscheintee",
+   "plural": "Mondscheintee",
+   "category": "leckerei",
+   "price": 259,
+   "level": 38,
+   "text": "Schmeckt am besten, wenn man dabei schweigt."
+  },
+  {
+   "id": "kuschelsocken",
+   "name": "Kuschelsocken",
+   "plural": "Kuschelsocken",
+   "category": "leckerei",
+   "price": 82,
+   "level": 18,
+   "text": "Kalte Füße haben ab heute frei."
+  },
+  {
+   "id": "wollschal",
+   "name": "Wollschal",
+   "plural": "Wollschals",
+   "category": "leckerei",
+   "price": 133,
+   "level": 19,
+   "text": "Lang genug für zwei."
+  },
+  {
+   "id": "alpakadecke",
+   "name": "Alpakadecke",
+   "plural": "Alpakadecken",
+   "category": "leckerei",
+   "price": 296,
+   "level": 31,
+   "text": "Wer daruntersitzt, will nie wieder aufstehen."
+  },
+  {
+   "id": "wolkenpulli",
+   "name": "Wolkenpulli",
+   "plural": "Wolkenpullis",
+   "category": "leckerei",
+   "price": 252,
+   "level": 32,
+   "text": "So leicht, dass man ihn an windigen Tagen festhalten muss."
+  },
+  {
+   "id": "honigkerze",
+   "name": "Honigkerze",
+   "plural": "Honigkerzen",
+   "category": "leckerei",
+   "price": 102,
+   "level": 22,
+   "text": "Brennt mit goldener, ruhiger Flamme."
+  },
+  {
+   "id": "rosenseife",
+   "name": "Rosenseife",
+   "plural": "Rosenseifen",
+   "category": "leckerei",
+   "price": 172,
+   "level": 23,
+   "text": "Duftet wie ein Spaziergang durch den Ziergarten."
+  },
+  {
+   "id": "lavendelkerze",
+   "name": "Lavendelkerze",
+   "plural": "Lavendelkerzen",
+   "category": "leckerei",
+   "price": 128,
+   "level": 24,
+   "text": "Für Abende, die ein wenig länger dauern dürfen."
+  },
+  {
+   "id": "sternenlicht",
+   "name": "Sternenlicht im Glas",
+   "plural": "Sternenlichter",
+   "category": "leckerei",
+   "price": 206,
+   "level": 34,
+   "text": "Ein eingefangenes Funkeln. Es ist freiwillig geblieben."
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "buildings": [
+  {
+   "id": "haus",
+   "name": "Heikes Häuschen",
+   "level": 1,
+   "cost": 0,
+   "w": 4,
+   "h": 3,
+   "max": 1,
+   "buyable": false,
+   "text": "Dein Zuhause. Klein, windschief und voller guter Geister."
+  },
+  {
+   "id": "brunnen",
+   "name": "Alter Brunnen",
+   "level": 1,
+   "cost": 0,
+   "w": 2,
+   "h": 2,
+   "max": 1,
+   "buyable": false,
+   "text": "Füllt deine Gießkanne, so oft du magst."
+  },
+  {
+   "id": "scheune",
+   "name": "Scheune",
+   "level": 1,
+   "cost": 30,
+   "w": 4,
+   "h": 3,
+   "max": 1,
+   "buyable": true,
+   "text": "Hier lagert deine Ernte. Platz ist immer genug!"
+  },
+  {
+   "id": "muehle",
+   "name": "Windmühle",
+   "level": 2,
+   "cost": 230,
+   "w": 2,
+   "h": 2,
+   "max": 1,
+   "buyable": true,
+   "text": "Mahlt Futter für alle Tiere und klappert dabei gemütlich."
+  },
+  {
+   "id": "stand",
+   "name": "Verkaufsstand",
+   "level": 2,
+   "cost": 90,
+   "w": 3,
+   "h": 2,
+   "max": 1,
+   "buyable": true,
+   "text": "Hier klingeln die Kunden aus dem Dorf mit ihren Wünschen."
+  },
+  {
+   "id": "markt",
+   "name": "Marktstand",
+   "level": 4,
+   "cost": 320,
+   "w": 3,
+   "h": 2,
+   "max": 1,
+   "buyable": true,
+   "text": "Claras Lieblingsplatz: Alles, was du verkaufst, bringt 10 % mehr ein."
+  },
+  {
+   "id": "kompost",
+   "name": "Komposthaufen",
+   "level": 5,
+   "cost": 260,
+   "w": 2,
+   "h": 2,
+   "max": 2,
+   "buyable": true,
+   "text": "Macht aus Blättern und Geduld ganz von allein Hof-Mist."
+  },
+  {
+   "id": "silo",
+   "name": "Futtersilo",
+   "level": 12,
+   "cost": 1600,
+   "w": 2,
+   "h": 2,
+   "max": 1,
+   "buyable": true,
+   "text": "Die Mühle bekommt zwei zusätzliche Plätze in der Warteschlange."
+  }
+ ],
+ "upgrades": [
+  {
+   "target": "haus",
+   "stage": 2,
+   "level": 11,
+   "cost": 2600,
+   "stars": 0,
+   "name": "Das Fachwerkhaus",
+   "text": "Mehr Zimmer, rote Ziegel und Platz für Gäste. Du bekommst +5 % Erfahrung auf alles."
+  },
+  {
+   "target": "haus",
+   "stage": 3,
+   "level": 40,
+   "cost": 48000,
+   "stars": 0,
+   "name": "Das Hofhaus mit Türmchen",
+   "text": "Mit einem runden Fenster bis zum See. Du bekommst +10 % Erfahrung auf alles."
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "sideQuests": [
+  {
+   "giver": "fridolin",
+   "type": "harvest",
+   "title": "Fridolins kleiner Hunger",
+   "start": "Sag, Heike, hättest du Zeit für einen alten Müller? Ich brauche ein wenig Nachschub.",
+   "done": "Prächtig! Dafür spiele ich dir heute Abend etwas auf dem Kamm vor."
+  },
+  {
+   "giver": "fridolin",
+   "type": "feed",
+   "title": "Volle Bäuche",
+   "start": "Mir ist, als hätte ich heute Nacht einen Magen knurren hören. Meiner war es nicht.",
+   "done": "So klingt ein zufriedener Stall. Wie Musik!"
+  },
+  {
+   "giver": "berta",
+   "type": "craft",
+   "title": "Ofenwarm",
+   "start": "Mein Teig ist heute störrisch, und die Leute stehen Schlange. Hilfst du mir aus, Kindchen?",
+   "done": "Du bist meine Rettung! Hier, ein Küsschen auf jede Wange."
+  },
+  {
+   "giver": "berta",
+   "type": "harvest",
+   "title": "Zutaten gesucht",
+   "start": "In meiner Vorratskammer sitzt nur noch eine Maus. Und die guckt vorwurfsvoll.",
+   "done": "Die Maus und ich danken dir von Herzen!"
+  },
+  {
+   "giver": "flora",
+   "type": "water",
+   "title": "Leises Wasser",
+   "start": "Die Wurzeln flüstern heute besonders deutlich. Sie wünschen sich ein bisschen Regen aus deiner Kanne.",
+   "done": "Hörst du? Jetzt summen sie."
+  },
+  {
+   "giver": "flora",
+   "type": "harvest",
+   "title": "Für meine Kräuterkammer",
+   "start": "Ich sammle Vorräte für stille Tage. Magst du mir etwas mitbringen?",
+   "done": "Das wird viele kleine Kümmernisse heilen."
+  },
+  {
+   "giver": "jonas",
+   "type": "clear",
+   "title": "Platz schaffen",
+   "start": "Da liegt einiges herum. Zu zweit geht das schneller.",
+   "done": "Sauber. Sehr sauber."
+  },
+  {
+   "giver": "jonas",
+   "type": "collect",
+   "title": "Etwas für die Werkbank",
+   "start": "Bräuchte was Bestimmtes. Für ein Geschenk. Mehr sage ich nicht.",
+   "done": "Danke. Wird schön. Du wirst sehen."
+  },
+  {
+   "giver": "clara",
+   "type": "sell",
+   "title": "Marktfieber",
+   "start": "Der Markt brummt! Bring alles unter die Leute, was du entbehren kannst!",
+   "done": "Fantastisch! Du bist ein Naturtalent, und ich muss es wissen."
+  },
+  {
+   "giver": "clara",
+   "type": "order",
+   "title": "Treue Kundschaft",
+   "start": "Die Leute fragen nach dir! Kümmerst du dich um ein paar Bestellungen?",
+   "done": "Sie schwärmen alle. Einer hat sogar geseufzt!"
+  },
+  {
+   "giver": "clara",
+   "type": "craft",
+   "title": "Etwas Besonderes",
+   "start": "Ein Händler aus der Ferne sucht das Außergewöhnliche. Da dachte ich sofort an dich.",
+   "done": "Er hat zweimal hingeschaut und dreimal bezahlt!"
+  },
+  {
+   "giver": "puenktchen",
+   "type": "pet",
+   "title": "Streichelstunde",
+   "start": "Piep! Die Tiere haben sich beschwert. Es wird zu wenig gestreichelt! Ich habe es mir aufgeschrieben.",
+   "done": "Alle glücklich! Und ich? Na gut, einmal Köpfchen kraulen bitte."
+  },
+  {
+   "giver": "puenktchen",
+   "type": "harvest",
+   "title": "Pünktchens Einkaufszettel",
+   "start": "Ich habe eine Liste gemacht. Nun ja. Ich habe darauf herumgepickt. Aber man kann noch alles lesen!",
+   "done": "Perfekt! Ich habe nur ganz wenig davon gekostet."
+  },
+  {
+   "giver": "lotte",
+   "type": "collect",
+   "title": "Lottes Sammlung",
+   "start": "Ich lege eine Sammlung an! Von was, weiß ich noch nicht genau. Aber DAVON brauche ich etwas!",
+   "done": "Das kommt auf den Ehrenplatz! Gleich neben den Stein, der aussieht wie ein Pfannkuchen."
+  },
+  {
+   "giver": "lotte",
+   "type": "pet",
+   "title": "Alle liebhaben",
+   "start": "Ich habe ausgerechnet, dass jedes Tier mindestens drei Streichler am Tag braucht. Hilfst du mir?",
+   "done": "Geschafft! Meine Hände riechen jetzt nach allem gleichzeitig!"
+  },
+  {
+   "giver": "hinnerk",
+   "type": "craft",
+   "title": "Proviant an Bord",
+   "start": "Ohne ordentlichen Proviant legt kein Schiff ab. Hättest du etwas Gutes für mich, min Deern?",
+   "done": "Aye! Damit komme ich dreimal um den See."
+  },
+  {
+   "giver": "hinnerk",
+   "type": "harvest",
+   "title": "Kombüsendienst",
+   "start": "In meiner Kombüse herrscht Flaute. Etwas Frisches wäre fein.",
+   "done": "Jetzt gibt es Eintopf. Und du bist eingeladen."
+  },
+  {
+   "giver": "aurelius",
+   "type": "craft",
+   "title": "Eine wissenschaftliche Angelegenheit",
+   "start": "Für meine heutige Beobachtung benötige ich dringend etwas Stärkendes. Rein wissenschaftlich, versteht sich.",
+   "done": "Hervorragend! Das Ergebnis lautet: köstlich."
+  },
+  {
+   "giver": "aurelius",
+   "type": "harvest",
+   "title": "Seltene Studien",
+   "start": "Dürfte ich um ein paar Exemplare bitten? Ich möchte sie vermessen. Und dann vermutlich essen.",
+   "done": "Erstaunlich! Sie sind genau so groß wie ihre Schatten!"
+  },
+  {
+   "giver": "rosalie",
+   "type": "harvest",
+   "title": "Rosalies Körbchen",
+   "start": "Meine Knie sind heute ein wenig müde, mein Herz. Pflückst du für mich mit?",
+   "done": "Danke, mein Schatz. Du machst das alles so viel schöner, als ich es je konnte."
+  },
+  {
+   "giver": "rosalie",
+   "type": "craft",
+   "title": "Wie früher",
+   "start": "Ich hätte solche Lust auf etwas, das nach zu Hause schmeckt.",
+   "done": "Genau so. Ein bisschen schief und voller Liebe."
+  }
+ ],
+ "daily": [
+  {
+   "type": "harvest",
+   "text": "Ernte {0} {1}."
+  },
+  {
+   "type": "water",
+   "text": "Gieße {0}-mal deine Pflanzen."
+  },
+  {
+   "type": "order",
+   "text": "Erfülle {0} Bestellungen."
+  },
+  {
+   "type": "pet",
+   "text": "Streichle deine Tiere {0}-mal."
+  },
+  {
+   "type": "sell",
+   "text": "Verkaufe {0} Waren."
+  },
+  {
+   "type": "feed",
+   "text": "Füttere deine Tiere {0}-mal."
+  },
+  {
+   "type": "craft",
+   "text": "Stelle {0} Dinge in Mühle oder Werkstuben her."
+  },
+  {
+   "type": "collect",
+   "text": "Sammle {0} Tierprodukte oder Früchte."
+  }
+ ]
+}

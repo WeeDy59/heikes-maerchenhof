@@ -1,0 +1,148 @@
+@ fridolin | bauernbrot, walnuss, apfel, weizen
+1 Die Mäuse von der Mühle
+f+ Weißt du, wie die Mäuse heißen? Krümel, Kleie, Schrot und Sieglinde.
+h? Warum Sieglinde?
+f+ Das hat sie selbst entschieden. Sie hat dabei sehr streng geguckt.
+2 Der Kamm
+f~ Auf diesem Kamm habe ich meiner Frau Elsbeth ihr erstes Ständchen gebracht. Sie fand es furchtbar.
+f+ Dann hat sie gelacht. Vierzig Jahre lang. Ich habe den Kamm nie gewaschen, damit das Lachen drinbleibt.
+h~ Spielst du ihn mir einmal vor?
+f~ Nur, wenn du auch lachst.
+3 Der große Wettstreit
+f? Rosalie und ich haben einmal gewettet, wer länger schweigen kann. Es war der schlimmste Dienstag meines Lebens.
+h+ Und wer hat gewonnen?
+f! Ihr Hahn.
+4 Ein Müllersegen
+f~ Ich habe dir etwas geschnitzt. Eine kleine Mühle. Wenn du pustest, dreht sie sich.
+f~ Mein Großvater sagte: Wer eine Mühle verschenkt, der verschenkt Rückenwind.
+h~ Dann weiß ich jetzt, woher der Wind in meinem Leben kommt.
+@ berta | erdbeerkuchen, butter, himbeere, ei
+1 Das geheime Notizbuch
+b? Ich habe ein Buch, in dem steht von jedem im Dorf der Lieblingskuchen. Von dir steht da noch nichts.
+h+ Erdbeerkuchen! Oder Honigkuchen. Oder … ach, Berta, das ist gemein!
+b+ „Heike: alle.“ So. Notiert.
+2 Der verbrannte Kuchen
+b~ Meinen allerersten Kuchen habe ich so verbrannt, dass man damit die Kellertür aufhalten konnte.
+b+ Er hält sie heute noch auf. Ich sage ihm jeden Morgen Guten Tag. Damit ich nicht vergesse, dass man klein anfangen darf.
+3 Jonas und die Brötchen
+b? Sag mal, Heike. Kommt der Jonas eigentlich jeden Tag an deinem Hof vorbei? Zu mir kommt er jeden Tag und kauft EIN Brötchen.
+h+ Ein einziges? Jeden Tag?
+b* Und dabei hat er mir gestern verraten, dass er gar keine Brötchen mag!
+4 Teig muss ruhen
+b~ Ich habe mein Leben lang für andere gebacken und nie gefragt, was ich selbst gern hätte.
+h? Und? Was hättest du gern?
+b~ Einen Nachmittag wie diesen. Mit dir auf der Bank. Und jemand anderes macht den Kaffee.
+h+ Bleib sitzen. Der Kaffee kommt sofort.
+@ flora | kamille, mondbeere, lavendelsaeckchen, sternenblume
+1 Zu leise
+l~ Ich spreche so leise, weil ich lange nur mit Moos gesprochen habe. Moos hört sehr gut.
+h+ Und was sagt es so?
+l+ „Wart's ab.“ Meistens sagt es: „Wart's ab.“
+2 Der Lieblingspilz
+l? Dieser Pilz hier heißt Kunibert. Er leuchtet nur, wenn man ihm etwas Nettes sagt.
+h+ Kunibert, du hast einen sehr eleganten Hut!
+l* Oh. So hell war er noch nie. Jetzt wird er wochenlang unerträglich sein.
+3 Warum Feen Schuhe tragen
+l~ Früher ging ich barfuß. Dann schenkte mir Rosalie ein Paar Schuhe. „Damit du auch mal wiederkommst“, sagte sie.
+l~ Wer Schuhe hat, der hat auch einen Weg nach Hause. Das hatte ich vorher nicht gewusst.
+4 Ein Name im Wind
+l+ Feen haben einen zweiten Namen. Den verraten wir nur einem einzigen Menschen.
+h~ Du musst ihn mir nicht sagen.
+l~ Darum möchte ich es ja. Komm näher … So. Jetzt weht er auch in deinem Garten.
+@ jonas | walnuss, bauernbrot, honigkuchen, birne
+1 Wenige Worte
+j+ Schöner Tag.
+h+ Ja, wunderbar! Die Sonne, der Bach und die Vögel …
+j! Genau. Sage ich doch.
+2 Der schiefe Stuhl
+j~ Mein erster Stuhl hatte drei gleiche Beine und ein eigensinniges. Meine Mutter saß trotzdem jeden Tag darauf.
+j~ „Er wackelt nicht“, sagte sie. „Er wiegt mich.“
+3 Ein Brötchen am Tag
+j? Heike. Wenn jemand jeden Tag ein Brötchen kauft. Und das Brötchen gar nicht will. Merkt man das?
+h+ Jonas. Ich glaube, sie wartet darauf, dass du zwei kaufst. Und fragst, ob sie eines davon mit dir isst.
+j* … Zwei. Darauf wäre ich nie gekommen.
+4 Das Vogelhaus
+j! Hier. Ein Vogelhaus für Pünktchen. Mit Veranda.
+p* EINE VERANDA! ICH HABE EINE VERANDA!
+j~ Ich rede nicht viel. Aber ich dachte, das hier sagt: Danke, dass es euch gibt.
+@ clara | erdbeermarmelade, rose, honig, fruehlingsstrauss
+1 Handeln will gelernt sein
+c+ Regel Nummer eins: Nie den ersten Preis nehmen!
+h? Und wenn der erste Preis gut ist?
+c+ Dann nimmst du ihn, aber du seufzt dabei!
+2 Der Handkarren
+c~ Dieser Karren hat einmal alles getragen, was ich besaß. Zwei Koffer, einen Kaktus und einen großen Kummer.
+h~ Und heute?
+c+ Heute trägt er Kürbisse. Der Kaktus heißt Manfred und blüht. Den Kummer habe ich unterwegs verloren.
+3 Das Lächeln auf dem Preisschild
+c? Siehst du das kleine Gesicht auf meinen Preisschildern? Das zeichne ich jeden Morgen neu.
+c~ An Tagen, an denen ich selbst nicht lächeln kann, macht das Schild es für mich. Bis ich wieder mitkomme.
+4 Angekommen
+c~ Weißt du, was ich gestern getan habe? Ich habe die Räder von meinem Karren abmontiert.
+h* Aber dann kannst du ja gar nicht mehr weiterziehen!
+c+ Eben.
+@ lotte | sahneeis, walderdbeere, kuschelsocken, apfel
+1 Wichtige Forschungen
+o! Ich habe erforscht, wie viele Erdbeeren in einen Lotte-Mund passen! Es sind neun!
+h* Neun?!
+o+ Beim zehnten Mal sind sie alle wieder rausgekommen. Das war AUCH sehr interessant!
+2 Der Brief nach Hause
+o~ Ich habe Mama geschrieben, dass es mir gut geht. Und dass ich zwei Schwäne, ein Huhn und eine Heike habe.
+o? Du bist jetzt auch ein bisschen meine Familie. Ist das in Ordnung?
+h~ Das ist mehr als in Ordnung, Lotte.
+3 Angst im Dunkeln
+o? Heike? Haben Erwachsene auch Angst im Dunkeln?
+h~ Manchmal. Dann mache ich mir eine Laterne an und denke an alle, die ich lieb habe.
+o~ Ich habe dir eine Liste geschrieben. Falls dir mal jemand nicht einfällt.
+4 Wenn ich groß bin
+o! Wenn ich groß bin, werde ich Müllerin-Kapitänin-Sterneguckerin! Und nachmittags Schwan!
+h+ Und welchen Beruf hast du am Wochenende?
+o+ Da bin ich deine Freundin. Das mache ich ja jetzt schon.
+@ hinnerk | apfelpunsch, kartoffel, wollschal, butter
+1 Seemannsgarn
+k! Einmal habe ich einen Fisch gefangen, der war sooo groß!
+h? So groß wie dein Boot?
+k~ Na ja. So groß wie ein Brötchen. Aber er hat sich benommen wie ein Wal.
+2 Knotenkunde
+k+ Das hier ist ein Palstek. Der hält alles. Boote, Masten und Versprechen.
+h~ Welches Versprechen?
+k~ Dass ich sie eines Tages wieder nach Hause hole. Der Knoten hat gehalten.
+3 Der stille Morgen
+k~ Morgens um fünf ist der See ein Spiegel. Da sehe ich einen alten Mann drin. Und dahinter einen kleinen Jungen, der es nicht erwarten kann, rauszufahren.
+k+ Wir winken uns immer zu.
+4 Neuer Heimathafen
+k? Ich habe mein Leben lang gedacht, ein Hafen ist ein Ort.
+k~ Stimmt gar nicht. Ein Hafen ist, wenn jemand das Licht anlässt. Danke, min Deern.
+@ aurelius | pfefferminztee, sternenlicht, mondlilie, mondtorte
+1 Der verlegte Stern
+a* Ich habe einen Stern verlegt! Gestern war er noch da!
+h? Vielleicht hinter der Wolke dort?
+a+ Sie sind ein Genie! Notieren Sie: Stern Nummer viertausendzwölf, hinter Wolke.
+2 Zwei linke Pantoffeln
+a+ Ich trage übrigens seit neunzehn Jahren zwei linke Pantoffeln. Der Verkäufer war sehr überzeugend.
+h+ Warum hast du sie nie umgetauscht?
+a! Im Dunkeln weiß ich dadurch immer, welcher Fuß zuerst kommt. Der andere.
+3 Das Sternbild
+a! Ich habe ein neues Sternbild entdeckt. Fünf Sterne und ein kleiner Punkt daneben.
+h? Was stellt es dar?
+a~ Eine Dame mit einer Gießkanne. Und einen Vogel, der nicht stillhalten kann.
+4 Das Einfachste im Universum
+a~ Ich habe fünfzig Jahre lang nach dem Geheimnis des Himmels gesucht. Mit Tabellen, Linsen und viel Tee.
+a~ Heute glaube ich, es ist ganz einfach: Selbst Sterne leuchten nicht für sich allein.
+@ rosalie | walderdbeere, rosenseife, mondscheintee, erdbeerkuchen
+1 Das Kleid
+r+ Das Erdbeerkleid habe ich mit zwanzig genäht. Es war mein erster Versuch. Der linke Ärmel ist verkehrt herum.
+h* Das ist mir nie aufgefallen!
+r+ Siehst du. Die meisten Fehler bemerkt nur die, die sie gemacht hat.
+2 Barfuß
+r? Weißt du, warum ich immer barfuß durch das Gras gehe?
+h? Weil es sich schön anfühlt?
+r~ Ja. Und weil die Erde dann weiß, dass man wieder da ist.
+3 Was ich dir sagen wollte
+r~ Auf der Insel habe ich dir viele Briefe geschrieben. Die meisten habe ich nie abgeschickt.
+h~ Was stand darin?
+r~ Immer dasselbe, in anderen Worten: Ich bin stolz auf dich. Auch an den Tagen, an denen du nichts geschafft hast. Gerade an denen.
+4 Das Erbe
+r~ Die Leute denken, ich hätte dir einen Hof geschenkt. Dabei war es etwas viel Größeres.
+h~ Das ganze Tal?
+r+ Nein, mein Herz. Einen Grund, morgens die Fensterläden aufzustoßen.

@@ -1,0 +1,733 @@
+{
+ "workshops": [
+  {
+   "id": "muehle",
+   "name": "Windmühle",
+   "level": 2,
+   "cost": 230,
+   "text": "Mahlt Futter für alle Tiere und klappert dabei gemütlich."
+  },
+  {
+   "id": "ws_marmelade",
+   "name": "Erdbeer-Marmeladenküche",
+   "level": 4,
+   "cost": 300,
+   "text": "Hier blubbert der Sommer im Kupferkessel."
+  },
+  {
+   "id": "ws_baeckerei",
+   "name": "Dorf-Bäckerei",
+   "level": 4,
+   "cost": 380,
+   "text": "Der Duft weckt das ganze Tal, sogar Fridolin."
+  },
+  {
+   "id": "ws_kaeserei",
+   "name": "Hof-Käserei",
+   "level": 7,
+   "cost": 950,
+   "text": "Kühl, sauber und voller runder Schätze."
+  },
+  {
+   "id": "ws_binderei",
+   "name": "Blumen- & Kranzbinderei",
+   "level": 10,
+   "cost": 1700,
+   "text": "Bänder, Blüten und sehr viel Fingerspitzengefühl."
+  },
+  {
+   "id": "ws_teestube",
+   "name": "Kräuter-Teestube",
+   "level": 14,
+   "cost": 3000,
+   "text": "Ein Plätzchen, an dem die Zeit gern sitzen bleibt."
+  },
+  {
+   "id": "ws_strickstube",
+   "name": "Kuschel-Strickstube",
+   "level": 18,
+   "cost": 5200,
+   "text": "Zwei rechts, zwei links, und der Winter kann kommen."
+  },
+  {
+   "id": "ws_kerzen",
+   "name": "Kerzenzieherei",
+   "level": 22,
+   "cost": 7800,
+   "text": "Hier wird Licht für dunkle Abende gemacht."
+  }
+ ],
+ "recipes": [
+  {
+   "id": "futter_koerner",
+   "workshop": "muehle",
+   "name": "Körnerfutter",
+   "level": 2,
+   "seconds": 120,
+   "amount": 3,
+   "ep": 3,
+   "ingredients": [
+    {
+     "item": "weizen",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "futter_klee",
+   "workshop": "muehle",
+   "name": "Kleefutter",
+   "level": 4,
+   "seconds": 180,
+   "amount": 3,
+   "ep": 3,
+   "ingredients": [
+    {
+     "item": "klee",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "futter_heu",
+   "workshop": "muehle",
+   "name": "Heu-Mischung",
+   "level": 5,
+   "seconds": 240,
+   "amount": 3,
+   "ep": 4,
+   "ingredients": [
+    {
+     "item": "hafer",
+     "amount": 2
+    },
+    {
+     "item": "klee",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "futter_blueten",
+   "workshop": "muehle",
+   "name": "Blütenschmaus",
+   "level": 8,
+   "seconds": 300,
+   "amount": 3,
+   "ep": 4,
+   "ingredients": [
+    {
+     "item": "sonnenblume",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "futter_ruebe",
+   "workshop": "muehle",
+   "name": "Rübchen-Mix",
+   "level": 11,
+   "seconds": 360,
+   "amount": 3,
+   "ep": 4,
+   "ingredients": [
+    {
+     "item": "karotte",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "futter_stern",
+   "workshop": "muehle",
+   "name": "Sternenfutter",
+   "level": 15,
+   "seconds": 720,
+   "amount": 3,
+   "ep": 6,
+   "ingredients": [
+    {
+     "item": "mondbeere",
+     "amount": 1
+    },
+    {
+     "item": "sternenblume",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "butter",
+   "workshop": "ws_kaeserei",
+   "name": "Frische Butter",
+   "level": 7,
+   "seconds": 600,
+   "amount": 1,
+   "ep": 11,
+   "ingredients": [
+    {
+     "item": "milch",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "erdbeermarmelade",
+   "workshop": "ws_marmelade",
+   "name": "Erdbeermarmelade",
+   "level": 4,
+   "seconds": 300,
+   "amount": 1,
+   "ep": 8,
+   "ingredients": [
+    {
+     "item": "walderdbeere",
+     "amount": 3
+    }
+   ]
+  },
+  {
+   "id": "apfelmus",
+   "workshop": "ws_marmelade",
+   "name": "Apfelmus",
+   "level": 5,
+   "seconds": 600,
+   "amount": 1,
+   "ep": 11,
+   "ingredients": [
+    {
+     "item": "apfel",
+     "amount": 3
+    }
+   ]
+  },
+  {
+   "id": "waldbeergelee",
+   "workshop": "ws_marmelade",
+   "name": "Waldbeerengelee",
+   "level": 14,
+   "seconds": 1500,
+   "amount": 1,
+   "ep": 16,
+   "ingredients": [
+    {
+     "item": "himbeere",
+     "amount": 2
+    },
+    {
+     "item": "blaubeere",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "goldkonfituere",
+   "workshop": "ws_marmelade",
+   "name": "Gold-Konfitüre",
+   "level": 21,
+   "seconds": 3600,
+   "amount": 1,
+   "ep": 25,
+   "ingredients": [
+    {
+     "item": "gold_erdbeere",
+     "amount": 3
+    },
+    {
+     "item": "honig",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "sternengelee",
+   "workshop": "ws_marmelade",
+   "name": "Sternengelee",
+   "level": 23,
+   "seconds": 2700,
+   "amount": 1,
+   "ep": 22,
+   "ingredients": [
+    {
+     "item": "sternkirsche",
+     "amount": 2
+    },
+    {
+     "item": "mondbeere",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "bauernbrot",
+   "workshop": "ws_baeckerei",
+   "name": "Bauernbrot",
+   "level": 4,
+   "seconds": 480,
+   "amount": 1,
+   "ep": 10,
+   "ingredients": [
+    {
+     "item": "weizen",
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "id": "erdbeerkuchen",
+   "workshop": "ws_baeckerei",
+   "name": "Heikes Erdbeerkuchen",
+   "level": 4,
+   "seconds": 900,
+   "amount": 1,
+   "ep": 13,
+   "ingredients": [
+    {
+     "item": "weizen",
+     "amount": 2
+    },
+    {
+     "item": "walderdbeere",
+     "amount": 3
+    },
+    {
+     "item": "ei",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "honigkuchen",
+   "workshop": "ws_baeckerei",
+   "name": "Honigkuchen",
+   "level": 8,
+   "seconds": 1200,
+   "amount": 1,
+   "ep": 14,
+   "ingredients": [
+    {
+     "item": "weizen",
+     "amount": 2
+    },
+    {
+     "item": "honig",
+     "amount": 1
+    },
+    {
+     "item": "ei",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "kuerbistorte",
+   "workshop": "ws_baeckerei",
+   "name": "Kürbistorte",
+   "level": 11,
+   "seconds": 1800,
+   "amount": 1,
+   "ep": 18,
+   "ingredients": [
+    {
+     "item": "kuerbis",
+     "amount": 2
+    },
+    {
+     "item": "ei",
+     "amount": 1
+    },
+    {
+     "item": "milch",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "beerentoertchen",
+   "workshop": "ws_baeckerei",
+   "name": "Beerentörtchen",
+   "level": 15,
+   "seconds": 1800,
+   "amount": 1,
+   "ep": 18,
+   "ingredients": [
+    {
+     "item": "blaubeere",
+     "amount": 2
+    },
+    {
+     "item": "butter",
+     "amount": 1
+    },
+    {
+     "item": "weizen",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "mondtorte",
+   "workshop": "ws_baeckerei",
+   "name": "Mondtorte",
+   "level": 26,
+   "seconds": 3600,
+   "amount": 1,
+   "ep": 25,
+   "ingredients": [
+    {
+     "item": "traumweizen",
+     "amount": 2
+    },
+    {
+     "item": "mondbeere",
+     "amount": 2
+    },
+    {
+     "item": "butter",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "ziegenkaese",
+   "workshop": "ws_kaeserei",
+   "name": "Ziegenkäse",
+   "level": 9,
+   "seconds": 1200,
+   "amount": 1,
+   "ep": 14,
+   "ingredients": [
+    {
+     "item": "ziegenmilch",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "kraeuterkaese",
+   "workshop": "ws_kaeserei",
+   "name": "Kräuterkäse",
+   "level": 10,
+   "seconds": 1800,
+   "amount": 1,
+   "ep": 18,
+   "ingredients": [
+    {
+     "item": "milch",
+     "amount": 2
+    },
+    {
+     "item": "kamille",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "sahneeis",
+   "workshop": "ws_kaeserei",
+   "name": "Sahneeis",
+   "level": 12,
+   "seconds": 1200,
+   "amount": 1,
+   "ep": 14,
+   "ingredients": [
+    {
+     "item": "milch",
+     "amount": 1
+    },
+    {
+     "item": "himbeere",
+     "amount": 2
+    },
+    {
+     "item": "honig",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "fruehlingsstrauss",
+   "workshop": "ws_binderei",
+   "name": "Frühlingsstrauß",
+   "level": 10,
+   "seconds": 720,
+   "amount": 1,
+   "ep": 11,
+   "ingredients": [
+    {
+     "item": "tulpe",
+     "amount": 2
+    },
+    {
+     "item": "sonnenblume",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "lavendelsaeckchen",
+   "workshop": "ws_binderei",
+   "name": "Lavendelsäckchen",
+   "level": 11,
+   "seconds": 1200,
+   "amount": 1,
+   "ep": 14,
+   "ingredients": [
+    {
+     "item": "lavendel",
+     "amount": 3
+    }
+   ]
+  },
+  {
+   "id": "sternenkranz",
+   "workshop": "ws_binderei",
+   "name": "Sternenkranz",
+   "level": 15,
+   "seconds": 2400,
+   "amount": 1,
+   "ep": 20,
+   "ingredients": [
+    {
+     "item": "sternenblume",
+     "amount": 3
+    },
+    {
+     "item": "entenfeder",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "rosenkranz",
+   "workshop": "ws_binderei",
+   "name": "Rosenkranz",
+   "level": 18,
+   "seconds": 2100,
+   "amount": 1,
+   "ep": 19,
+   "ingredients": [
+    {
+     "item": "rose",
+     "amount": 3
+    },
+    {
+     "item": "klee",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "kamillentee",
+   "workshop": "ws_teestube",
+   "name": "Kamillentee",
+   "level": 14,
+   "seconds": 600,
+   "amount": 1,
+   "ep": 11,
+   "ingredients": [
+    {
+     "item": "kamille",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "pfefferminztee",
+   "workshop": "ws_teestube",
+   "name": "Pfefferminztee",
+   "level": 15,
+   "seconds": 900,
+   "amount": 1,
+   "ep": 13,
+   "ingredients": [
+    {
+     "item": "pfefferminze",
+     "amount": 2
+    },
+    {
+     "item": "honig",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "apfelpunsch",
+   "workshop": "ws_teestube",
+   "name": "Apfelpunsch",
+   "level": 19,
+   "seconds": 1500,
+   "amount": 1,
+   "ep": 16,
+   "ingredients": [
+    {
+     "item": "apfel",
+     "amount": 2
+    },
+    {
+     "item": "orange",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "mondscheintee",
+   "workshop": "ws_teestube",
+   "name": "Mondscheintee",
+   "level": 38,
+   "seconds": 3000,
+   "amount": 1,
+   "ep": 23,
+   "ingredients": [
+    {
+     "item": "mondlilie",
+     "amount": 2
+    },
+    {
+     "item": "holunderbeere",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "kuschelsocken",
+   "workshop": "ws_strickstube",
+   "name": "Kuschelsocken",
+   "level": 18,
+   "seconds": 1200,
+   "amount": 1,
+   "ep": 14,
+   "ingredients": [
+    {
+     "item": "flauschwolle",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "wollschal",
+   "workshop": "ws_strickstube",
+   "name": "Wollschal",
+   "level": 19,
+   "seconds": 1800,
+   "amount": 1,
+   "ep": 18,
+   "ingredients": [
+    {
+     "item": "schafwolle",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "alpakadecke",
+   "workshop": "ws_strickstube",
+   "name": "Alpakadecke",
+   "level": 31,
+   "seconds": 3600,
+   "amount": 1,
+   "ep": 25,
+   "ingredients": [
+    {
+     "item": "alpakawolle",
+     "amount": 3
+    }
+   ]
+  },
+  {
+   "id": "wolkenpulli",
+   "workshop": "ws_strickstube",
+   "name": "Wolkenpulli",
+   "level": 32,
+   "seconds": 4500,
+   "amount": 1,
+   "ep": 28,
+   "ingredients": [
+    {
+     "item": "wolkenwolle",
+     "amount": 2
+    },
+    {
+     "item": "schafwolle",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "honigkerze",
+   "workshop": "ws_kerzen",
+   "name": "Honigkerze",
+   "level": 22,
+   "seconds": 900,
+   "amount": 1,
+   "ep": 13,
+   "ingredients": [
+    {
+     "item": "honig",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "rosenseife",
+   "workshop": "ws_kerzen",
+   "name": "Rosenseife",
+   "level": 23,
+   "seconds": 1800,
+   "amount": 1,
+   "ep": 18,
+   "ingredients": [
+    {
+     "item": "rose",
+     "amount": 2
+    },
+    {
+     "item": "ziegenmilch",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "lavendelkerze",
+   "workshop": "ws_kerzen",
+   "name": "Lavendelkerze",
+   "level": 24,
+   "seconds": 1500,
+   "amount": 1,
+   "ep": 16,
+   "ingredients": [
+    {
+     "item": "lavendel",
+     "amount": 2
+    },
+    {
+     "item": "honig",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "sternenlicht",
+   "workshop": "ws_kerzen",
+   "name": "Sternenlicht im Glas",
+   "level": 34,
+   "seconds": 3600,
+   "amount": 1,
+   "ep": 25,
+   "ingredients": [
+    {
+     "item": "sternenfeder",
+     "amount": 1
+    },
+    {
+     "item": "silbermandel",
+     "amount": 1
+    },
+    {
+     "item": "honig",
+     "amount": 1
+    }
+   ]
+  }
+ ]
+}

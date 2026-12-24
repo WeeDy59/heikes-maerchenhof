@@ -1,0 +1,1 @@
+Eigene Bilder hier ablegen. Der Dateiname muss dem Original entsprechen, zum Beispiel bld_haus_1.png. Danach: Tools > Heikes Maerchenhof > 2. Refresh Custom Art & Music Overrides

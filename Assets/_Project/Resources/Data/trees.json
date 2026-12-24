@@ -1,0 +1,172 @@
+{
+ "trees": [
+  {
+   "id": "apfelbaum",
+   "name": "Apfelbaum",
+   "level": 4,
+   "cost": 260,
+   "fruit": "apfel",
+   "amount": 4,
+   "seconds": 1800,
+   "growSeconds": 600,
+   "ep": 16,
+   "text": "Trägt unermüdlich und freut sich über jeden Besuch."
+  },
+  {
+   "id": "kirschbaum",
+   "name": "Kirschbaum",
+   "level": 6,
+   "cost": 420,
+   "fruit": "kirsche",
+   "amount": 4,
+   "seconds": 2400,
+   "growSeconds": 600,
+   "ep": 18,
+   "text": "Im Frühling ein Blütenmeer, danach ein Wettspucken."
+  },
+  {
+   "id": "birnbaum",
+   "name": "Birnbaum",
+   "level": 8,
+   "cost": 640,
+   "fruit": "birne",
+   "amount": 4,
+   "seconds": 3000,
+   "growSeconds": 600,
+   "ep": 20,
+   "text": "Seine Früchte kichern, wenn man sie pflückt."
+  },
+  {
+   "id": "walnussbaum",
+   "name": "Walnussbaum",
+   "level": 10,
+   "cost": 900,
+   "fruit": "walnuss",
+   "amount": 4,
+   "seconds": 3600,
+   "growSeconds": 1800,
+   "ep": 21,
+   "text": "Weise, knorrig und ein guter Zuhörer."
+  },
+  {
+   "id": "pflaumenbaum",
+   "name": "Pflaumenbaum",
+   "level": 11,
+   "cost": 1100,
+   "fruit": "pflaume",
+   "amount": 4,
+   "seconds": 3600,
+   "growSeconds": 1800,
+   "ep": 21,
+   "text": "Blau bereift wie ein Morgen im September."
+  },
+  {
+   "id": "haselnuss",
+   "name": "Haselnussstrauch",
+   "level": 13,
+   "cost": 1500,
+   "fruit": "haselnuss",
+   "amount": 4,
+   "seconds": 4200,
+   "growSeconds": 1800,
+   "ep": 23,
+   "text": "Eichhörnchen führen über ihn genau Buch."
+  },
+  {
+   "id": "honiglinde",
+   "name": "Honiglinde",
+   "level": 14,
+   "cost": 1800,
+   "fruit": "lindenbluete",
+   "amount": 4,
+   "seconds": 4500,
+   "growSeconds": 1800,
+   "ep": 24,
+   "text": "Summt im Sommer ganz von allein."
+  },
+  {
+   "id": "erdbeerbaum",
+   "name": "Erdbeerbaum",
+   "level": 16,
+   "cost": 2300,
+   "fruit": "baumerdbeere",
+   "amount": 4,
+   "seconds": 4800,
+   "growSeconds": 1800,
+   "ep": 25,
+   "text": "Ja, es gibt ihn wirklich. Nur im Erdbeertal."
+  },
+  {
+   "id": "orangenbaum",
+   "name": "Orangenbaum",
+   "level": 19,
+   "cost": 3100,
+   "fruit": "orange",
+   "amount": 4,
+   "seconds": 5400,
+   "growSeconds": 1800,
+   "ep": 26,
+   "text": "Hat die Sonne eingeladen, über Nacht zu bleiben."
+  },
+  {
+   "id": "sternenkirsche",
+   "name": "Sternkirschbaum",
+   "level": 20,
+   "cost": 3600,
+   "fruit": "sternkirsche",
+   "amount": 4,
+   "seconds": 6000,
+   "growSeconds": 1800,
+   "ep": 28,
+   "text": "Bei jeder Sternschnuppe wächst ihm eine Kirsche mehr."
+  },
+  {
+   "id": "zauberholunder",
+   "name": "Zauberholunder",
+   "level": 22,
+   "cost": 4300,
+   "fruit": "holunderbeere",
+   "amount": 4,
+   "seconds": 6000,
+   "growSeconds": 1800,
+   "ep": 28,
+   "text": "Unter ihm wohnen, so sagt man, die besten Ideen."
+  },
+  {
+   "id": "pfirsichbaum",
+   "name": "Pfirsichbaum",
+   "level": 23,
+   "cost": 4800,
+   "fruit": "pfirsich",
+   "amount": 4,
+   "seconds": 6600,
+   "growSeconds": 1800,
+   "ep": 29,
+   "text": "Seine Früchte tragen einen Pelz, falls es kühl wird."
+  },
+  {
+   "id": "goldapfelbaum",
+   "name": "Goldapfelbaum",
+   "level": 27,
+   "cost": 6500,
+   "fruit": "goldapfel",
+   "amount": 4,
+   "seconds": 7800,
+   "growSeconds": 1800,
+   "ep": 32,
+   "text": "Ein Apfel wie ein kleiner Sonnenaufgang."
+  },
+  {
+   "id": "silbermandel",
+   "name": "Silbermandelbaum",
+   "level": 33,
+   "cost": 9500,
+   "fruit": "silbermandel",
+   "amount": 4,
+   "seconds": 9000,
+   "growSeconds": 1800,
+   "ep": 34,
+   "text": "Seine Blätter klingen im Wind wie winzige Glöckchen."
+  }
+ ]
+}

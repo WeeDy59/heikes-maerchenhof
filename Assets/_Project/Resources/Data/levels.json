@@ -1,0 +1,704 @@
+{
+ "levels": [
+  {
+   "level": 1,
+   "ep": 41,
+   "taler": 18,
+   "stars": 1,
+   "title": "Neue Hofbesitzerin"
+  },
+  {
+   "level": 2,
+   "ep": 68,
+   "taler": 38,
+   "stars": 1,
+   "title": "Neue Hofbesitzerin"
+  },
+  {
+   "level": 3,
+   "ep": 102,
+   "taler": 60,
+   "stars": 1,
+   "title": "Fleißiges Gartenkind"
+  },
+  {
+   "level": 4,
+   "ep": 143,
+   "taler": 80,
+   "stars": 1,
+   "title": "Fleißiges Gartenkind"
+  },
+  {
+   "level": 5,
+   "ep": 191,
+   "taler": 100,
+   "stars": 2,
+   "title": "Freundin der Hühner"
+  },
+  {
+   "level": 6,
+   "ep": 244,
+   "taler": 125,
+   "stars": 1,
+   "title": "Freundin der Hühner"
+  },
+  {
+   "level": 7,
+   "ep": 304,
+   "taler": 145,
+   "stars": 1,
+   "title": "Freundin der Hühner"
+  },
+  {
+   "level": 8,
+   "ep": 371,
+   "taler": 170,
+   "stars": 1,
+   "title": "Honigsammlerin"
+  },
+  {
+   "level": 9,
+   "ep": 443,
+   "taler": 195,
+   "stars": 1,
+   "title": "Honigsammlerin"
+  },
+  {
+   "level": 10,
+   "ep": 522,
+   "taler": 215,
+   "stars": 3,
+   "title": "Hofherrin mit Herz"
+  },
+  {
+   "level": 11,
+   "ep": 606,
+   "taler": 240,
+   "stars": 1,
+   "title": "Hofherrin mit Herz"
+  },
+  {
+   "level": 12,
+   "ep": 696,
+   "taler": 265,
+   "stars": 1,
+   "title": "Lichtungswandlerin"
+  },
+  {
+   "level": 13,
+   "ep": 792,
+   "taler": 290,
+   "stars": 1,
+   "title": "Lichtungswandlerin"
+  },
+  {
+   "level": 14,
+   "ep": 894,
+   "taler": 320,
+   "stars": 1,
+   "title": "Lichtungswandlerin"
+  },
+  {
+   "level": 15,
+   "ep": 1002,
+   "taler": 340,
+   "stars": 2,
+   "title": "Sternengärtnerin"
+  },
+  {
+   "level": 16,
+   "ep": 1116,
+   "taler": 370,
+   "stars": 1,
+   "title": "Sternengärtnerin"
+  },
+  {
+   "level": 17,
+   "ep": 1235,
+   "taler": 390,
+   "stars": 1,
+   "title": "Sternengärtnerin"
+  },
+  {
+   "level": 18,
+   "ep": 1360,
+   "taler": 420,
+   "stars": 1,
+   "title": "Hüterin des Bachgartens"
+  },
+  {
+   "level": 19,
+   "ep": 1490,
+   "taler": 440,
+   "stars": 1,
+   "title": "Hüterin des Bachgartens"
+  },
+  {
+   "level": 20,
+   "ep": 1626,
+   "taler": 470,
+   "stars": 3,
+   "title": "Hüterin des Bachgartens"
+  },
+  {
+   "level": 21,
+   "ep": 1768,
+   "taler": 500,
+   "stars": 1,
+   "title": "Goldfinderin"
+  },
+  {
+   "level": 22,
+   "ep": 1915,
+   "taler": 520,
+   "stars": 1,
+   "title": "Goldfinderin"
+  },
+  {
+   "level": 23,
+   "ep": 2068,
+   "taler": 550,
+   "stars": 1,
+   "title": "Goldfinderin"
+  },
+  {
+   "level": 24,
+   "ep": 2226,
+   "taler": 580,
+   "stars": 1,
+   "title": "Festkönigin"
+  },
+  {
+   "level": 25,
+   "ep": 2390,
+   "taler": 610,
+   "stars": 2,
+   "title": "Festkönigin"
+  },
+  {
+   "level": 26,
+   "ep": 2559,
+   "taler": 630,
+   "stars": 1,
+   "title": "Seerosenfreundin"
+  },
+  {
+   "level": 27,
+   "ep": 2734,
+   "taler": 660,
+   "stars": 1,
+   "title": "Seerosenfreundin"
+  },
+  {
+   "level": 28,
+   "ep": 2914,
+   "taler": 690,
+   "stars": 1,
+   "title": "Seerosenfreundin"
+  },
+  {
+   "level": 29,
+   "ep": 3099,
+   "taler": 720,
+   "stars": 1,
+   "title": "Seerosenfreundin"
+  },
+  {
+   "level": 30,
+   "ep": 3290,
+   "taler": 750,
+   "stars": 3,
+   "title": "Briefhüterin"
+  },
+  {
+   "level": 31,
+   "ep": 3486,
+   "taler": 770,
+   "stars": 1,
+   "title": "Briefhüterin"
+  },
+  {
+   "level": 32,
+   "ep": 3688,
+   "taler": 800,
+   "stars": 1,
+   "title": "Briefhüterin"
+  },
+  {
+   "level": 33,
+   "ep": 3895,
+   "taler": 830,
+   "stars": 1,
+   "title": "Briefhüterin"
+  },
+  {
+   "level": 34,
+   "ep": 4107,
+   "taler": 860,
+   "stars": 1,
+   "title": "Sternenguckerin"
+  },
+  {
+   "level": 35,
+   "ep": 4324,
+   "taler": 890,
+   "stars": 2,
+   "title": "Sternenguckerin"
+  },
+  {
+   "level": 36,
+   "ep": 4547,
+   "taler": 920,
+   "stars": 1,
+   "title": "Sternenguckerin"
+  },
+  {
+   "level": 37,
+   "ep": 4775,
+   "taler": 950,
+   "stars": 1,
+   "title": "Sternenguckerin"
+  },
+  {
+   "level": 38,
+   "ep": 5008,
+   "taler": 980,
+   "stars": 1,
+   "title": "Liedersammlerin"
+  },
+  {
+   "level": 39,
+   "ep": 5247,
+   "taler": 1010,
+   "stars": 1,
+   "title": "Liedersammlerin"
+  },
+  {
+   "level": 40,
+   "ep": 5490,
+   "taler": 1040,
+   "stars": 3,
+   "title": "Liedersammlerin"
+  },
+  {
+   "level": 41,
+   "ep": 5739,
+   "taler": 1070,
+   "stars": 1,
+   "title": "Liedersammlerin"
+  },
+  {
+   "level": 42,
+   "ep": 5993,
+   "taler": 1100,
+   "stars": 1,
+   "title": "Nebelbezwingerin"
+  },
+  {
+   "level": 43,
+   "ep": 6252,
+   "taler": 1130,
+   "stars": 1,
+   "title": "Nebelbezwingerin"
+  },
+  {
+   "level": 44,
+   "ep": 6517,
+   "taler": 1160,
+   "stars": 1,
+   "title": "Nebelbezwingerin"
+  },
+  {
+   "level": 45,
+   "ep": 6786,
+   "taler": 1190,
+   "stars": 2,
+   "title": "Nebelbezwingerin"
+  },
+  {
+   "level": 46,
+   "ep": 7061,
+   "taler": 1220,
+   "stars": 1,
+   "title": "Seele des Erdbeertals"
+  },
+  {
+   "level": 47,
+   "ep": 7341,
+   "taler": 1250,
+   "stars": 1,
+   "title": "Seele des Erdbeertals"
+  },
+  {
+   "level": 48,
+   "ep": 7626,
+   "taler": 1280,
+   "stars": 1,
+   "title": "Seele des Erdbeertals"
+  },
+  {
+   "level": 49,
+   "ep": 7916,
+   "taler": 1310,
+   "stars": 1,
+   "title": "Seele des Erdbeertals"
+  },
+  {
+   "level": 50,
+   "ep": 8211,
+   "taler": 1340,
+   "stars": 3,
+   "title": "Märchenbäuerin"
+  },
+  {
+   "level": 51,
+   "ep": 8498,
+   "taler": 1370,
+   "stars": 1,
+   "title": "Märchenbäuerin"
+  },
+  {
+   "level": 52,
+   "ep": 8786,
+   "taler": 1400,
+   "stars": 1,
+   "title": "Märchenbäuerin"
+  },
+  {
+   "level": 53,
+   "ep": 9073,
+   "taler": 1430,
+   "stars": 1,
+   "title": "Märchenbäuerin"
+  },
+  {
+   "level": 54,
+   "ep": 9361,
+   "taler": 1460,
+   "stars": 1,
+   "title": "Märchenbäuerin"
+  },
+  {
+   "level": 55,
+   "ep": 9648,
+   "taler": 1500,
+   "stars": 2,
+   "title": "Märchenbäuerin"
+  },
+  {
+   "level": 56,
+   "ep": 9935,
+   "taler": 1530,
+   "stars": 1,
+   "title": "Märchenbäuerin"
+  },
+  {
+   "level": 57,
+   "ep": 10223,
+   "taler": 1560,
+   "stars": 1,
+   "title": "Märchenbäuerin"
+  },
+  {
+   "level": 58,
+   "ep": 10510,
+   "taler": 1590,
+   "stars": 1,
+   "title": "Märchenbäuerin"
+  },
+  {
+   "level": 59,
+   "ep": 10797,
+   "taler": 1620,
+   "stars": 1,
+   "title": "Märchenbäuerin"
+  },
+  {
+   "level": 60,
+   "ep": 11085,
+   "taler": 1650,
+   "stars": 3,
+   "title": "Gärtnerin der Träume"
+  },
+  {
+   "level": 61,
+   "ep": 11372,
+   "taler": 1690,
+   "stars": 1,
+   "title": "Gärtnerin der Träume"
+  },
+  {
+   "level": 62,
+   "ep": 11660,
+   "taler": 1720,
+   "stars": 1,
+   "title": "Gärtnerin der Träume"
+  },
+  {
+   "level": 63,
+   "ep": 11947,
+   "taler": 1750,
+   "stars": 1,
+   "title": "Gärtnerin der Träume"
+  },
+  {
+   "level": 64,
+   "ep": 12234,
+   "taler": 1780,
+   "stars": 1,
+   "title": "Gärtnerin der Träume"
+  },
+  {
+   "level": 65,
+   "ep": 12522,
+   "taler": 1820,
+   "stars": 2,
+   "title": "Gärtnerin der Träume"
+  },
+  {
+   "level": 66,
+   "ep": 12809,
+   "taler": 1850,
+   "stars": 1,
+   "title": "Gärtnerin der Träume"
+  },
+  {
+   "level": 67,
+   "ep": 13097,
+   "taler": 1880,
+   "stars": 1,
+   "title": "Gärtnerin der Träume"
+  },
+  {
+   "level": 68,
+   "ep": 13384,
+   "taler": 1910,
+   "stars": 1,
+   "title": "Gärtnerin der Träume"
+  },
+  {
+   "level": 69,
+   "ep": 13671,
+   "taler": 1950,
+   "stars": 1,
+   "title": "Gärtnerin der Träume"
+  },
+  {
+   "level": 70,
+   "ep": 13959,
+   "taler": 1980,
+   "stars": 3,
+   "title": "Gärtnerin der Träume"
+  },
+  {
+   "level": 71,
+   "ep": 14246,
+   "taler": 2000,
+   "stars": 1,
+   "title": "Gärtnerin der Träume"
+  },
+  {
+   "level": 72,
+   "ep": 14533,
+   "taler": 2050,
+   "stars": 1,
+   "title": "Gärtnerin der Träume"
+  },
+  {
+   "level": 73,
+   "ep": 14821,
+   "taler": 2100,
+   "stars": 1,
+   "title": "Gärtnerin der Träume"
+  },
+  {
+   "level": 74,
+   "ep": 15108,
+   "taler": 2100,
+   "stars": 1,
+   "title": "Gärtnerin der Träume"
+  },
+  {
+   "level": 75,
+   "ep": 15396,
+   "taler": 2150,
+   "stars": 2,
+   "title": "Legende des Tals"
+  },
+  {
+   "level": 76,
+   "ep": 15683,
+   "taler": 2200,
+   "stars": 1,
+   "title": "Legende des Tals"
+  },
+  {
+   "level": 77,
+   "ep": 15970,
+   "taler": 2200,
+   "stars": 1,
+   "title": "Legende des Tals"
+  },
+  {
+   "level": 78,
+   "ep": 16258,
+   "taler": 2250,
+   "stars": 1,
+   "title": "Legende des Tals"
+  },
+  {
+   "level": 79,
+   "ep": 16545,
+   "taler": 2300,
+   "stars": 1,
+   "title": "Legende des Tals"
+  },
+  {
+   "level": 80,
+   "ep": 16833,
+   "taler": 2300,
+   "stars": 3,
+   "title": "Legende des Tals"
+  },
+  {
+   "level": 81,
+   "ep": 17120,
+   "taler": 2350,
+   "stars": 1,
+   "title": "Legende des Tals"
+  },
+  {
+   "level": 82,
+   "ep": 17407,
+   "taler": 2400,
+   "stars": 1,
+   "title": "Legende des Tals"
+  },
+  {
+   "level": 83,
+   "ep": 17695,
+   "taler": 2400,
+   "stars": 1,
+   "title": "Legende des Tals"
+  },
+  {
+   "level": 84,
+   "ep": 17982,
+   "taler": 2450,
+   "stars": 1,
+   "title": "Legende des Tals"
+  },
+  {
+   "level": 85,
+   "ep": 18269,
+   "taler": 2500,
+   "stars": 2,
+   "title": "Legende des Tals"
+  },
+  {
+   "level": 86,
+   "ep": 18557,
+   "taler": 2500,
+   "stars": 1,
+   "title": "Legende des Tals"
+  },
+  {
+   "level": 87,
+   "ep": 18844,
+   "taler": 2550,
+   "stars": 1,
+   "title": "Legende des Tals"
+  },
+  {
+   "level": 88,
+   "ep": 19132,
+   "taler": 2600,
+   "stars": 1,
+   "title": "Legende des Tals"
+  },
+  {
+   "level": 89,
+   "ep": 19419,
+   "taler": 2600,
+   "stars": 1,
+   "title": "Legende des Tals"
+  },
+  {
+   "level": 90,
+   "ep": 19706,
+   "taler": 2650,
+   "stars": 3,
+   "title": "Herz des Sternensees"
+  },
+  {
+   "level": 91,
+   "ep": 19994,
+   "taler": 2700,
+   "stars": 1,
+   "title": "Herz des Sternensees"
+  },
+  {
+   "level": 92,
+   "ep": 20281,
+   "taler": 2700,
+   "stars": 1,
+   "title": "Herz des Sternensees"
+  },
+  {
+   "level": 93,
+   "ep": 20569,
+   "taler": 2750,
+   "stars": 1,
+   "title": "Herz des Sternensees"
+  },
+  {
+   "level": 94,
+   "ep": 20856,
+   "taler": 2800,
+   "stars": 1,
+   "title": "Herz des Sternensees"
+  },
+  {
+   "level": 95,
+   "ep": 21143,
+   "taler": 2850,
+   "stars": 2,
+   "title": "Herz des Sternensees"
+  },
+  {
+   "level": 96,
+   "ep": 21431,
+   "taler": 2850,
+   "stars": 1,
+   "title": "Herz des Sternensees"
+  },
+  {
+   "level": 97,
+   "ep": 21718,
+   "taler": 2900,
+   "stars": 1,
+   "title": "Herz des Sternensees"
+  },
+  {
+   "level": 98,
+   "ep": 22005,
+   "taler": 2950,
+   "stars": 1,
+   "title": "Herz des Sternensees"
+  },
+  {
+   "level": 99,
+   "ep": 22293,
+   "taler": 2950,
+   "stars": 1,
+   "title": "Herz des Sternensees"
+  },
+  {
+   "level": 100,
+   "ep": 22580,
+   "taler": 3000,
+   "stars": 3,
+   "title": "Königin aller Erdbeeren"
+  }
+ ]
+}

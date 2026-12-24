@@ -1,0 +1,466 @@
+## 1 | Willkommen im Erdbeertal | 1 | Heikes Hauptwiese
+I
+e+ Hinter dem letzten Hügel, dort, wo die Landkarten einfach aufhören, liegt ein Tal, das nach Erdbeeren duftet.
+e+ An einem hellen Frühlingsmorgen öffnet sich quietschend ein altes Gartentor – und Heike tritt ein.
+h* Das ist er also … der Hof von Großtante Rosalie. Du meine Güte, ist der verwildert!
+p+ Piep! Endlich! Ich sitze schon seit Sonnenaufgang auf diesem Pfosten und übe meine Begrüßung!
+h? Ein Rotkehlchen, das spricht?
+p! Pünktchen, zu deinen Diensten. Und im Erdbeertal spricht so manches, wenn man nur freundlich zuhört.
+h~ Rosalie hat mir nur einen Brief geschickt: „Der Hof gehört jetzt dir, mein Herz. Er braucht jemanden, der ihn lieb hat.“
+p~ Dann bist du genau richtig hier. Komm, ich zeige dir alles!
+Q Ein Beet voller Anfang | puenktchen | plant:walderdbeere:3
+p+ Fangen wir mit dem Schönsten an: Erdbeeren! Rosalie hat dir ein paar Beete hinterlassen.
+p? Wische einfach mit dem Finger über die leeren Beete und lass die Samen hineinpurzeln.
+--
+h+ Meine ersten eigenen Erdbeerpflänzchen! Seht euch das an!
+p+ Klein, grün und voller Vorfreude. Genau wie ich vor dem Frühstück!
+Q Durstige Pflänzchen | puenktchen | water:3
+p? Hörst du das leise Schlürfen? Unsere Pflänzchen haben Durst.
+p+ Mit Wasser wachsen sie viel schneller. Nimm die kleine Kupferkanne, sie hat schon Rosalie gute Dienste geleistet.
+--
+h~ Auf dem Henkel ist ein winziges Herz eingeritzt.
+p~ Rosalie sagte immer: „Gießen ist wie Streicheln, nur nasser.“
+Q Die erste Ernte | puenktchen | harvest:walderdbeere:8
+p* Riechst du das? Sie sind reif! Die allerersten Erdbeeren seit so langer Zeit!
+p+ Schnell, tippe sie an, bevor ich eine stibitze. Ich verspreche nämlich nichts.
+--
+h~ Hmm … sie schmecken nach Sommerferien. Nach barfuß laufen.
+p! Das ist das Geheimnis des Tals. Jede Erdbeere merkt sich einen schönen Tag.
+Q Klar Schiff auf der Wiese | puenktchen | clear:4, build:scheune:1
+p? Unter all dem Unkraut und den Moossteinen steckt eine richtig schöne Wiese, ganz bestimmt!
+h+ Dann kremple ich mal die Ärmel hoch. Also … ich würde, wenn dieses Kleid welche hätte.
+p+ Und wo Platz ist, da passt auch eine Scheune hin! Such dir selbst aus, wo sie stehen soll. Hier bestimmst du!
+--
+p+ Schau, wie viel Platz! Und unsere Scheune steht, als hätte sie nie woanders hingewollt.
+h! Es sieht jeden Augenblick mehr nach Zuhause aus.
+Q Der stille Brunnen | jonas | repair:brunnen:1, harvest:weizen:6
+j+ Tag. Ich bin Jonas, der Schreiner. Hab gehört, hier zieht wieder jemand ein.
+j? Der Brunnen ist seit Jahren verstummt. Seil gerissen, Kurbel morsch. Das kriege ich hin, wenn du mir ein paar Taler für das Holz gibst.
+h+ Von Herzen gern! Und du bekommst Weizen für ein ordentliches Vesperbrot dazu.
+--
+j! Hörst du es plätschern? Gutes, altes Holz vergisst nicht, wofür es da ist.
+h+ Danke, Jonas! Jetzt habe ich immer frisches Wasser.
+j~ Schön, dass hier wieder Licht im Fenster brennt.
+Q Ein Zuhause mit Herz | puenktchen | level:2, build:deko:1, sell:6
+p? Eine Kleinigkeit fehlt noch. Etwas Hübsches! Etwas, das sagt: Hier wohnt jemand Liebes.
+p+ Verkaufe ein paar Früchte auf dem Markt und such dir im Hofladen etwas Schönes für den Garten aus.
+--
+h~ Jetzt weiß jeder, der vorbeikommt: Dieser Hof ist wieder wach.
+p~ Und weißt du was? Mein Nest liegt genau über deiner Haustür. Wir sind jetzt Nachbarn!
+O
+e+ An diesem Abend brennt auf dem alten Hof zum ersten Mal seit Langem wieder eine Laterne.
+h? Pünktchen, was ist das für ein Büchlein, das da hinter dem Kaminstein klemmt?
+p* Oh! Das ist Rosalies Tagebuch! Aber da fehlen ja fast alle Seiten …
+h? Auf der ersten steht nur ein Satz: „Wer die Goldene Erdbeere sucht, soll zuerst den Müller fragen.“
+p+ Die Goldene Erdbeere! Die gibt es doch nur in Märchen! … Oder?
+
+## 2 | Die Flügel der alten Mühle | 2 | Heikes Hauptwiese
+I
+e+ Am nächsten Morgen quietscht ein Handkarren den Weg entlang. Darauf liegen ein Mühlstein, vier zerzauste Flügel und eine schlafende Mäusefamilie.
+f? Na, da soll mich doch der Mehlstaub kitzeln! Besuch auf Rosalies Hof?
+h+ Guten Morgen! Ich bin Heike, Rosalies Großnichte. Und Sie sind bestimmt der Müller.
+f+ Opa Fridolin, für alle im Tal. Und bitte sag du, sonst schaue ich mich immer nach meinem Vater um.
+h? In Rosalies Tagebuch steht, ich soll dich nach der Goldenen Erdbeere fragen.
+f~ Ach, die Rosalie … Die alte Geschichte erzähle ich dir. Aber nur, wenn dazu eine Mühle klappert. Ohne das Klappern fallen mir die Worte nicht ein.
+Q Gackernde Gesellschaft | fridolin | build:stall_huhn:1
+f+ Ein Hof ohne Hühner ist wie ein Brot ohne Kruste. Ich hätte da ein paar Damen, die ein neues Zuhause suchen.
+p* Hühner? Sind das die mit den Meinungen?
+--
+h+ Willkommen, ihr Lieben! Sucht euch ein schönes Plätzchen aus.
+p? Das eine Huhn schaut mich an, als schuldete ich ihm Geld.
+Q Goldene Ähren | fridolin | harvest:weizen:16
+f? Für die Mühle brauchen wir Korn. Viel Korn! Der Mahlstein hat Jahre nichts zwischen die Zähne bekommen.
+f+ Weizen ist genügsam. Ein bisschen Sonne, ein bisschen Wasser, und schon wogt es golden.
+--
+f~ Wie das duftet! Als wäre die Zeit stehen geblieben und hätte auf uns gewartet.
+Q Wind in den Flügeln | fridolin | build:muehle:1
+f~ Der letzte Sturm hat meine alte Mühle umgeworfen. Nur den Mahlstein und die Flügel konnte ich retten. Und die Mäuse, die dürfen natürlich mit umziehen.
+j+ Ich habe die Balken schon zugesägt. Such ihr auf deinem Hof einen schönen Platz, dann bauen wir sie neu auf.
+--
+f* Sie dreht sich! Heike, sie dreht sich! Hörst du das? Klapp, klapp, klapp!
+f~ Seit dem Sturm war es so still in meinen Ohren. Entschuldige … da ist mir wohl Mehl ins Auge gekommen.
+Q Das erste Futter | fridolin | craft:futter_koerner:3
+f+ Und jetzt mahlen wir! Wirf den Weizen in die Mühle, und heraus kommt das beste Körnerfutter im ganzen Tal.
+--
+f! Fein geschrotet und mit Liebe gemischt. Das Geheimnis ist übrigens, dabei zu pfeifen.
+Q Frühstück im Hühnerstall | fridolin | feed:huhn:1, collect:ei:3
+f+ Bring deinen Hühnern ihr Futter und schau, was sie dir dafür schenken.
+p+ Und streicheln nicht vergessen! Hühner tun immer so, als wäre es ihnen egal. Ist es aber nicht.
+--
+h+ Noch ganz warm! Mein erstes Frühstücksei vom eigenen Hof.
+p! Das Huhn mit den Meinungen heißt jetzt Frau Direktor. Sie hat darauf bestanden.
+Q Die Geschichte des Müllers | fridolin | harvest:karotte:8, build:stand:1, order:1
+f? Meine Kehle ist noch trocken vom Mehl. Ein paar knackige Karotten, und ich erzähle dir, was ich weiß.
+f+ Und bau doch einen Verkaufsstand auf! Im Dorf spricht sich herum, dass es hier wieder frisches Gemüse gibt.
+--
+f~ Also, hör zu: Es heißt, alle hundert Jahre blüht im Erdbeertal eine einzige Goldene Erdbeere.
+f? Doch sie blüht nicht für den, der sie sucht. „Sie blüht erst“, sagte Rosalie immer, „wenn das Tal wieder gemeinsam lacht.“
+O
+h? „Wenn das Tal wieder gemeinsam lacht“ … Lacht es denn nicht mehr?
+f~ Ach, Kind. Früher feierten wir Feste, da wackelten die Dächer. Dann ging Rosalie auf Reisen, und jeder blieb mehr und mehr für sich.
+p! Dann ändern wir das! Piep! Ich bin hervorragend im Lachen!
+f+ Frag Berta, die Bäckerin. Wenn eine das Tal an einen Tisch bringt, dann sie.
+
+## 3 | Duft von frischem Kuchen | 4 | Heikes Hauptwiese
+I
+e+ Eine Nase voll Zimt weht über den Gartenzaun, dicht gefolgt von einer Frau mit Mehl auf beiden Wangen.
+b+ Schätzchen! Du bist also die mit den Erdbeeren! Lass dich anschauen. Zu dünn. Alle sind zu dünn.
+h+ Dann bist du sicher Berta! Fridolin sagt, du könntest das ganze Tal an einen Tisch bringen.
+b~ Das konnte ich mal. Aber seit Rosalies Erdbeerkuchen nicht mehr auf dem Tisch steht, kommt keiner mehr zusammen.
+h? Und wenn wir den Kuchen wieder backen?
+b* Du würdest …? Ach, komm her, lass dich drücken!
+Q Die Marmeladenküche | berta | build:ws_marmelade:1
+b+ Zuerst brauchst du eine ordentliche Küche. Mit großem Kupfertopf und Holzlöffeln in allen Größen!
+b? Eine Erdbeere hält zwei Tage. Eine Erdbeermarmelade hält einen ganzen Winter lang gute Laune.
+--
+b! Schau dir diese Küche an! Da möchte man ja selbst gleich als Erdbeere hineinhüpfen.
+Q Rot und süß im Glas | berta | craft:erdbeermarmelade:2
+b+ Drei Handvoll Walderdbeeren, langsam rühren, und immer nur in eine Richtung.
+p? Und was passiert, wenn man andersherum rührt?
+b* Das hat noch niemand gewagt, mein Kleiner.
+--
+h+ Es blubbert wie ein kleiner, roter Vulkan! Und wie es duftet!
+b~ Genau so roch es in Rosalies Küche. Ganz genau so.
+Q Ein Ofen für das Dorf | berta | land:1, build:ws_baeckerei:1
+b? Mein alter Ofen zieht nicht mehr, und allein kann ich keinen neuen setzen.
+b+ Was hältst du davon: Du machst ein Stück Wildnis urbar und baust dort die Backstube, und ich verrate dir alle meine Kniffe?
+--
+b! Unsere Backstube! Ich habe drinnen schon einen Haken für deine Schürze angebracht.
+Q Brot für alle | berta | craft:bauernbrot:2, sell:10
+b+ Wer backen lernen will, fängt mit Brot an. Knusprig außen, weich innen. Wie der Jonas.
+j* Das habe ich gehört.
+--
+b+ Hör mal hin, wie die Kruste knistert. So klingt ein Brot, das sich freut.
+Q Heikes Erdbeerkuchen | berta | craft:erdbeerkuchen:1
+b? Und jetzt … der Kuchen. In Rosalies Rezept steht am Ende: „Und dann gib hinein, was nur du hast.“
+h? Was nur ich habe? … Vielleicht mein Lachen. Ich lache beim Backen immer.
+--
+b* Heike. Der ist nicht wie Rosalies Kuchen.
+b~ Der ist wie deiner. Und genau so muss es sein.
+Q Das kleine Dorffest | clara | build:markt:1, build:deko:3, order:3
+c+ Hallo, ich bin Clara vom Markt! Ich habe Kuchen gerochen und sofort drei Leute mitgebracht. Und die haben auch wieder drei mitgebracht.
+c? Stell mir doch einen kleinen Marktstand auf deinen Hof, und schmück ein bisschen. Dann machen wir daraus ein richtiges Fest!
+--
+c! Schau dich um, Heike. Da sitzen welche an einem Tisch, die sich jahrelang nur zugenickt haben.
+O
+e+ Bis tief in den Abend klirren die Teller. Fridolin spielt auf einem Kamm, und Frau Direktor tanzt.
+b~ Zum ersten Mal seit Jahren habe ich zu wenig Kuchen gebacken. Was für ein Glück!
+f? Heike, unter Rosalies altem Kuchenblech klebte dieser Zettel. Der ist für dich, glaube ich.
+h? „Die Bäume im Hain erinnern sich. Reparier die Brücke, und hör ihnen zu.“
+p* Der Erdbeer-Hain! Auf der anderen Seite vom Bach! Da war seit einer Ewigkeit niemand mehr!
+
+## 4 | Der vergessene Erdbeer-Hain | 6 | Der Erdbeer-Hain
+I
+e+ Morgennebel liegt über dem Bach. Am anderen Ufer schimmert etwas Rotes zwischen den Blättern.
+j? Die Brücke hat mein Großvater gebaut. Ein Sturm hat sie zerbrochen, und dann ist keiner mehr hinüber.
+h+ Dann bauen wir sie zusammen wieder auf.
+j~ Zusammen. Das Wort habe ich lange nicht benutzt. Klingt gut.
+Q Ein Apfelbäumchen | jonas | build:baum_apfelbaum:1, build:kompost:1
+j+ Bevor man Holz nimmt, pflanzt man einen Baum. So haben wir das immer gehalten.
+j? Ein Apfelbaum trägt immer wieder. Und mit einem Komposthaufen daneben gedeiht er doppelt so gern.
+--
+h+ In ein paar Jahren sitze ich darunter und lese.
+j! Und der Baum wird sich an heute erinnern.
+Q Balken für die Brücke | jonas | repair:bruecke:1
+j+ Die Pfeiler halten noch. Ich habe Eichenbohlen besorgt, jetzt fehlen nur noch Nägel, Seile und zwei starke Hände.
+p! Zwei starke Hände und zwei starke Flügel! Ich halte das Seil!
+--
+j! Fertig. Geh du zuerst. Es ist deine Brücke.
+h~ Sie knarrt ein bisschen. Als würde sie Danke sagen.
+Q Auf der anderen Seite | puenktchen | zone:2
+p* Piep! Schau dir das an! So viele Bäume! Und dazwischen überall kleine Erdbeeren!
+p? Hier gedeihen Beeren und Obst besonders gut. Das liegt am Boden. Oder an den Glühwürmchen, die Schlaflieder summen.
+--
+h~ Es ist, als hätte der Hain die ganze Zeit auf uns gewartet.
+Q Himbeeren im Morgentau | berta | harvest:himbeere:10
+b+ Himbeeren! Kind, weißt du, wie lange ich keine Himbeeren mehr aus dem Hain hatte?
+b? Bring mir ein Körbchen. Aber zähl nicht nach, wie viele auf dem Weg verschwinden.
+--
+b+ Ich sehe da einen roten Fleck auf deinem Kinn. Und einen auf Pünktchens Schnabel.
+p* Das ist Farbe! Von … einem Zaun!
+Q Kirschen für den Müller | fridolin | build:baum_kirschbaum:1, water:12
+f~ Früher saßen Rosalie und ich im Kirschbaum und haben um die Wette Kerne gespuckt. Sie hat immer gewonnen.
+f+ Pflanz uns doch einen neuen. Ich will eine Revanche.
+--
+f! Prächtig! Und wenn er trägt, wird geübt. Elf Schritte weit, das war ihr Rekord.
+Q Was die Bäume flüstern | puenktchen | collect:apfel:4, build:deko:5
+p? Rosalie hat geschrieben, wir sollen den Bäumen zuhören. Setz dich einmal ganz still hin.
+h+ Ich höre Blätter. Und einen Specht. Und deinen Magen.
+p* Mach es hier ein bisschen gemütlicher, dann erzählen sie bestimmt mehr!
+--
+h* Pünktchen, da ist etwas in die Rinde geritzt! „R. war hier. Folge den Bienen.“
+p+ Rosalie hat an alles gedacht. Sogar an die Schnitzeljagd!
+O
+h? „Folge den Bienen“ … Aber hier sind gar keine Bienen.
+j~ Die sind weggezogen, als die Wildblumen verschwanden. Ohne Blüten keine Bienen.
+h! Dann pflanzen wir Blüten! So viele, dass sie sich vor Freude verfliegen.
+j+ Du bist deiner Großtante wirklich ähnlich.
+
+## 5 | Bienen, Blüten und Honiggold | 8 | Der Erdbeer-Hain
+I
+e+ Eine einzelne, kleine Biene landet auf Heikes Hand. Sie sieht sehr müde aus und sehr hoffnungsvoll.
+h~ Na, du? Bist du die Vorhut?
+p? Sie sagt … Moment, mein Bienisch ist eingerostet … sie sagt: „Gibt es hier Kuchen?“
+h+ Kuchen nicht, aber gleich ganz viele Blüten!
+Q Ein Meer aus Sonnenblumen | puenktchen | land:3, harvest:sonnenblume:10
+p+ Sonnenblumen sind für Bienen wie Leuchttürme. Aber wir brauchen mehr Platz! Da drüben wartet noch so viel Wildnis auf dich.
+--
+h+ Sie drehen alle die Köpfe nach der Sonne. Wie Leute im Café.
+p! Unsere Biene hat gerade einen Freudentanz aufgeführt. Mit Doppelschraube!
+Q Drei Körbe voller Summen | jonas | build:stall_biene:1
+j+ Ich habe Körbe aus Stroh geflochten, wie früher. Bienen mögen kein neumodisches Zeug.
+j? Stell sie in die Sonne, mit Blick auf die Blumen. Bienen haben gern eine schöne Aussicht.
+--
+j* Sieh nur! Da kommt ja ein ganzer Schwarm über den Hügel!
+h~ Sie sind wieder da. Hört doch, wie das Tal summt!
+Q Blütenschmaus | fridolin | craft:futter_blueten:3, feed:biene:2
+f+ Für die Bienen mahlen wir eine feine Blütenmischung. Ganz zart, wie Puderzucker.
+--
+f+ Eine hat sich auf meine Nase gesetzt und Danke gebrummt. Ich habe mich nicht zu niesen getraut.
+Q Flüssiges Gold | berta | collect:honig:4
+b? Weißt du, was meinem Honigkuchen seit Jahren fehlt? Richtig. Honig!
+b+ Bring mir ein paar Gläser, und ich vergesse, wer neulich die Himbeeren gegessen hat.
+--
+b~ Da steckt ein ganzer Sommer drin. Man muss ihn nur auf ein Brot streichen.
+Q Honigkuchen für die Nachbarn | berta | craft:honigkuchen:2, order:4
+b+ Und nun bringen wir jedem Haus im Tal ein Stück Honigkuchen. Einfach so. Das sind die besten Gründe.
+--
+b! Die alte Frau Lindner hat mir ein Glas Gurken zurückgegeben und dazu die ganze Familiengeschichte.
+Q Der Bienenstock mit dem Geheimnis | puenktchen | level:9, harvest:klee:12, pet:5
+p? Die Bienen benehmen sich seltsam. Sie fliegen immer wieder zu der alten, hohlen Linde.
+h? „Folge den Bienen“ … Pünktchen, das ist es!
+p+ Pflücken wir ihnen etwas Klee, dann zeigen sie uns bestimmt, was darin steckt.
+--
+h* Eine Blechdose! Und darin … Tagebuchseiten! Ganz viele!
+p* Und ein getrocknetes Kleeblatt! Mit vier Blättern!
+O
+h~ „Liebes Tagebuch. Heute bin ich der Kräuterfee begegnet. Sie sagt, die Goldene Erdbeere sei kein Schatz, sondern eine Antwort.“
+p? Eine Antwort? Worauf denn?
+h? Das steht hier nicht. Nur: „Flora wohnt dort, wo die Pilze leuchten. Sie öffnet nur denen, die leise anklopfen.“
+p* Der Märchenwald. Piep. Da leuchtet es nachts. Ich fliege vor! Also … ich fliege knapp hinter dir.
+
+## 6 | Geflüster im Märchenwald | 12 | Die Märchen-Lichtung
+I
+e+ Hinter dem Hain wird das Licht grüner. Pilze so groß wie Schemel glimmen zwischen den Farnen.
+h? Hallo? Ist hier jemand? Ich klopfe auch ganz leise an diesen … Pilz.
+l+ Wer so sanft klopft, der hat ein sanftes Herz. Willkommen, Heike.
+h* Du kennst meinen Namen?
+l~ Die Blätter haben ihn geflüstert. Seit Wochen reden sie von nichts anderem.
+Q Der Weg zur Lichtung | flora | clear:5, zone:3
+l? Der Pfad zu meiner Lichtung ist zugewachsen. Nicht aus Bosheit. Er hat nur vergessen, dass er ein Pfad ist.
+l+ Räum ihn behutsam frei, und er wird sich erinnern.
+--
+l~ Sieh, wie die Glockenblumen sich aufrichten. Sie haben lange keinen Besuch gehabt.
+Q Die ersten Mondbeeren | flora | plant:mondbeere:4, harvest:mondbeere:10
+l+ Ich schenke dir etwas Kostbares: Samen der Mondbeere. Sie schmeckt nach dem, wovon man gern träumt.
+p? Also nach Würmern?
+l+ Für dich vielleicht, kleiner Freund.
+--
+h~ Nach Omas Küche. Und nach frisch gewaschener Bettwäsche.
+l! Dann träumst du von Geborgenheit. Das sind die besten Träume.
+Q Kräuter gegen Kummer | flora | harvest:kamille:10, harvest:lavendel:8
+l? Im Dorf schläft jemand schlecht. Ich höre es an den Schafen. Sie werden zu oft gezählt.
+l+ Kamille und Lavendel helfen. Und jemand, der fragt, wie es geht.
+--
+l~ Es war Clara. Sie sorgt sich um alle und vergisst sich dabei selbst.
+h! Dann bringe ich ihr die Kräuter selbst vorbei. Und bleibe auf ein Tässchen.
+Q Ein Säckchen Ruhe | clara | build:ws_binderei:1, craft:lavendelsaeckchen:2
+c~ Du hast mir Kräuter gebracht? Und du hast zwei Stunden zugehört? Heike, das hat lange niemand getan.
+c+ Weißt du was? Daraus machen wir Lavendelsäckchen. Für alle, die viel um die Ohren haben!
+--
+c! Schon sind alle vergeben. Fridolin wollte drei. Eines ist für die Mäuse in der Mühle.
+Q Leise wie der Wald | flora | pet:12, water:20
+l? Magie, Heike, ist nichts anderes als Aufmerksamkeit. Willst du es üben?
+l+ Streichle deine Tiere und sprich beim Gießen mit den Pflanzen. Sie antworten nur langsam.
+--
+h+ Ich glaube, meine Karotten haben mir einen Witz erzählt.
+l+ Den mit dem Radieschen? Den erzählen sie immer.
+Q Rosalies Antwort | flora | upgrade:haus:2, charme:60
+l~ Rosalie saß oft hier, auf diesem Stein. Sie fragte: „Was macht ein Tal zu einem Zuhause?“
+l? Bau dein Häuschen aus, damit Gäste darin Platz finden. Dann verrate ich dir, was die Goldene Erdbeere darauf antwortet.
+--
+l! Sie antwortet nicht mit Worten. Sie antwortet, indem sie blüht. Wenn alle da sind, die dazugehören.
+O
+h? Alle, die dazugehören … Aber fast alle sind doch schon wieder da.
+l~ Fast. Das Tal hat vier Jahreszeitensteine. Sie wachten früher über unsere Feste. Und sie schlafen.
+l? Heute Nacht fallen Sterne. Komm wieder, wenn es dunkel ist, und bring eine Decke mit.
+p* Es fallen STERNE? Einfach so? Ich brauche einen Helm!
+
+## 7 | Der Sternenregen über dem Tal | 15 | Die Märchen-Lichtung
+I
+e+ Die Nacht ist klar wie Glas. Über dem Tal zieht ein Stern nach dem anderen seinen silbernen Faden.
+h~ Ich habe noch nie so viele auf einmal gesehen.
+l+ Wünsch dir etwas. Aber leise, die Sterne sind schreckhaft.
+p+ Ich habe mir sieben Dinge gewünscht! Zur Sicherheit!
+h? Und dort unten? Da leuchtet etwas im Gras.
+Q Blumen aus Sternenstaub | flora | harvest:sternenblume:10
+l+ Wo ein Stern den Boden berührt, wächst eine Sternenblume. Sie öffnet sich nur, wenn jemand zusieht, der staunen kann.
+--
+l~ Du staunst sehr schön, Heike. Das können nur wenige Erwachsene.
+Q Wer ruft da im Dunkeln? | puenktchen | build:stall_eule:1
+p* Huuuh! Hast du das gehört? Huuuh!
+l+ Das ist Frau Minerva. Die Märchen-Eule. Sie sucht einen Baum mit guter Aussicht und wenig Zugluft.
+--
+p+ Sie ist sehr nett! Sie hat mich „Häppchen“ genannt! … Moment mal.
+h+ Ich glaube, das war liebevoll gemeint.
+Q Sternenfutter für die Eule | fridolin | craft:futter_stern:3, feed:eule:1
+f? Mondbeeren und Sternenblumen? In MEINER Mühle?
+f+ Na schön. Beim Mehlstaub, warum nicht! Auf meine alten Tage mahle ich also Sterne.
+--
+f! Die ganze Mühle hat geglitzert. Die Mäuse haben Beifall geklatscht!
+Q Ein Kranz aus Sternen | clara | craft:sternenkranz:2
+c+ Heike, ein Kranz aus Sternenblumen! Wenn wir den über den Festplatz hängen, brauchen wir keine Lampen mehr.
+--
+c~ Er leuchtet noch heller, wenn jemand darunter lacht. Ich habe es ausprobiert.
+Q Die schlafenden Steine | jonas | land:6, build:deko:9
+j? Die Jahreszeitensteine. Mein Großvater hat von ihnen erzählt. Vier Stück, bemoost, mitten im Wald.
+j+ Ich putze das Moos ab, und du machst es ihnen ringsum schön. Wer wacht schon gern in einer unordentlichen Stube auf?
+--
+j* Hast du das gespürt? Der Frühlingsstein ist warm geworden!
+h* Und der Sommerstein auch! Sie wachen auf!
+Q Das Lied der vier Steine | flora | level:16, order:6, collect:sternenfeder:2
+l? Zwei Steine schlummern noch. Der Herbst braucht Großzügigkeit. Der Winter braucht Nähe.
+l+ Schenk dem Dorf, was dein Hof hergibt, und bring den Steinen zwei Federn von Frau Minerva.
+--
+l* Hörst du? Alle vier summen! Das ist das alte Lied!
+h? Aber es hört mittendrin auf. Als würde etwas fehlen.
+l~ Ja. Ein Stück vom Lied fehlt schon lange …
+O
+e+ In dieser Nacht träumt das ganze Tal denselben Traum: von einem Garten, durch den ein Bach singt.
+h? Ein verzauberter Garten am Bach … Gibt es den wirklich?
+l~ Es gab ihn. Rosalie hat ihn angelegt. Als sie fortging, versiegte seine Quelle.
+h! Dann wecken wir ihn auch noch auf. Wir sind ja gerade gut in Übung.
+
+## 8 | Der verzauberte Bachgarten | 18 | Der Ziergarten am Bach
+I
+e+ Ein rostiges Tor, ein ausgetrocknetes Bachbett und auf einer Bank ein vergessener Strohhut.
+h~ Der gehörte Rosalie. Er riecht noch ein bisschen nach Lavendel.
+c~ Hier haben wir früher alle Hochzeiten gefeiert. Und Geburtstage. Und manchmal einfach den Dienstag.
+b+ Dann wird es Zeit, dass hier wieder ein Dienstag gefeiert wird!
+Q Das Gartentor öffnet sich | clara | zone:4
+c+ Den Schlüssel hatte ich die ganze Zeit an meinem Bund. Ich dachte immer, der gehört zu meinem Keller!
+--
+c* Seht euch das an! Unter dem Laub blühen ja noch Rosen!
+Q Die versiegte Quelle | jonas | repair:quelle:1
+j? Die Quelle ist nicht versiegt. Sie ist nur verstopft. Laub, Wurzeln und ein sehr alter Gartenzwerg.
+j+ Ich brauche ein paar gute Rohre und jemanden mit schmalen Händen.
+--
+j! Da kommt es! Klar und kalt! Der Bach läuft wieder!
+p+ Und der Gartenzwerg hat sich bedankt! … Ganz bestimmt! Er hat genickt!
+Q Rosen für Rosalie | berta | harvest:rose:10
+b~ Rosalie hatte zu jeder Rose eine Geschichte. Die rosafarbene hieß nach mir, weil ich immer rote Backen habe.
+b+ Pflanz wieder welche. Dann erzähle ich dir die Geschichten weiter.
+--
+b+ Die hier nennen wir „Heike“. Kräftig, fröhlich, und sie wächst einfach überall.
+h~ Jetzt habe ich auch rote Backen.
+Q Dorfwünsche | clara | order:8, craft:rosenkranz:2
+c? Ich habe einen Wunschkasten aufgestellt. Weißt du, was die Leute sich wünschen? Lauter Kleinigkeiten!
+c+ Ein Glas Marmelade. Ein Stück Kuchen. Jemand, der mal wieder klingelt.
+--
+c~ Wir haben jeden einzelnen Wunsch erfüllt. Sogar den vom Briefträger. Er wollte selbst einmal einen Brief bekommen.
+Q Ein Garten zum Verweilen | jonas | charme:160, build:deko:14
+j+ Ein Garten braucht Plätze zum Sitzen. Und etwas zum Schauen. Und Schatten für die, die viel nachdenken.
+--
+j~ Ich habe eine Bank gebaut. Für zwei. Man weiß ja nie, wer sich dazusetzt.
+b? Ist da noch frei, Jonas?
+j* Ähm. Ja. Ja, da ist noch frei.
+Q Das Gemälde im Gartenhaus | puenktchen | level:19, pet:15
+p* Heike! Im Gartenhaus hängt ein Bild unter einem Tuch! Ein ganz großes!
+p? Es klemmt aber fest. Vielleicht hilft uns ein Pony ziehen. Oder zwei Kaninchen. Oder wir streicheln alle, bis jemand freiwillig mitmacht.
+--
+h* Das ist ja das ganze Dorf! Und alle lachen! Und in der Mitte …
+p* … eine Erdbeere, die leuchtet wie die Sonne!
+O
+f~ Das war das letzte große Erdbeerfest. Da war sie. Ganz kurz, nur einen Augenblick lang.
+h? Du hast sie gesehen, Fridolin? Die Goldene Erdbeere?
+f~ Wir alle. Aber am nächsten Tag wusste jeder etwas anderes darüber. Und irgendwann glaubte keiner mehr dem anderen.
+h! Dann legen wir eure Erinnerungen jetzt zusammen. Wie ein Puzzle.
+
+## 9 | Die Spur der Goldenen Erdbeere | 21 | Das ganze Tal
+I
+e+ Auf Heikes Küchentisch liegen Tagebuchseiten, ein Blechdosendeckel, vier Kieselsteine und ein halber Honigkuchen.
+p? Der Kuchen ist kein Hinweis, oder?
+h+ Der Kuchen ist Nervennahrung.
+h? Also: Sie blüht, wenn alle gemeinsam lachen. Sie ist eine Antwort. Und beim letzten Fest gab es etwas ganz Bestimmtes zu essen.
+b* Der Gemeinschaftskuchen! Jeder gab eine Zutat dazu! Aber das Rezept … das hatten wir in Stücke geteilt.
+Q Fridolins Zutat | fridolin | craft:bauernbrot:3, harvest:weizen:30
+f~ Meine Zeile heißt: „Mehl, so fein, dass der Wind es tragen kann.“ Ich habe sie all die Jahre in meiner Mütze getragen.
+--
+f! Nimm. Und sag nicht, dass Fett darauf ist. Das sind Erinnerungen.
+Q Jonas' Zutat | jonas | collect:walnuss:4, build:baum_walnussbaum:1
+j? „Nüsse von einem Baum, den ein Freund gepflanzt hat.“ Das ist meine Zeile.
+j~ Der Baum ist alt geworden. Pflanzt du einen neuen? Dann ist der Freund wieder einer, den ich kenne.
+--
+j! Ein guter Baum. Eine gute Freundin.
+Q Claras Zutat | clara | sell:40, collect:honig:6
+c+ „Honig, der weit gereist ist, um hier zu bleiben.“ So wie ich! Ich kam mit einem Handkarren und wollte nur eine Nacht bleiben.
+c? Meine Zeile habe ich leider beim Kartenspielen verloren. An die Eierfrau zwei Dörfer weiter. Ich tausche sie zurück, wenn ich genug Ware habe!
+--
+c! Hier ist sie! Hat mich zwölf Gläser Honig und eine Partie Rommé gekostet.
+Q Floras Zutat | flora | harvest:kristallmohn:8, harvest:mondbeere:12
+l~ „Ein Körnchen Staunen.“ Mehr steht hier nicht. Aber Kristallmohn trägt es in sich.
+--
+l+ Hör, wie die Kapseln klingen. Wie kleine Glöckchen, die sich nicht trauen.
+Q Bertas Zutat | berta | craft:butter:3, collect:ei:15
+b~ „Butter und Eier und eine Umarmung.“ Rosalie hat das extra für mich hineingeschrieben.
+b? Heike, weißt du, dass sie mir gefehlt hat? Ich habe es nie laut gesagt.
+--
+h~ Komm her, Berta. Die Umarmung geben wir gleich dazu.
+Q Die letzte Zeile | puenktchen | level:22, harvest:gold_erdbeere:12
+p? Fünf Zeilen haben wir. Aber unten fehlt eine Ecke. Und auf dem Papier ist ein kleiner Krallenabdruck.
+p~ Heike … ich muss dir etwas sagen. Die letzte Zeile habe ICH. Rosalie hat sie mir gegeben. Ich sollte warten, bis jemand kommt, der das Tal wirklich lieb hat.
+--
+p~ Hier. „Zum Schluss: eine Erdbeere, verschenkt, obwohl man sie selbst gern gegessen hätte.“
+h~ Pünktchen. Danke, dass du so lange darauf aufgepasst hast.
+O
+b! Das Rezept ist vollständig!
+c+ Der Festplatz ist frei!
+f+ Die Mühle ist geschmiert!
+j+ Die Tische sind gezimmert.
+l~ Und die Steine summen.
+h! Dann laden wir jetzt das ganze Tal ein. Zum großen Erdbeerfest!
+
+## 10 | Das Große Erdbeerfest | 24 | Das ganze Tal
+I
+e+ Girlanden flattern von Dach zu Dach. In der Luft liegt ein Kribbeln, wie kurz vor dem ersten Schluck Limonade.
+b* Schätzchen, es kommen ALLE. Sogar die aus den Nachbartälern!
+h* Alle? Dann brauchen wir mehr Kuchen!
+p! Keine Sorge! Ich habe mich zum Festleiter ernannt. Ich habe eine Liste! Sie ist auf ein Blatt geschrieben! Das Blatt habe ich gegessen!
+Q Marmelade für hundert Brötchen | berta | craft:erdbeermarmelade:6, craft:goldkonfituere:2
+b+ Rote Marmelade für den Magen, goldene für das Herz. Auf jeden Tisch kommt beides!
+--
+b! Der Löffel steht darin! So muss sie sein!
+Q Das Tal wird festlich | jonas | build:deko:20, charme:260
+j+ Ich habe eine Bühne gezimmert. Fehlt nur noch alles andere. Bogen, Lichter, Blumen. Das ist dein Gebiet.
+--
+j! Wenn mein Großvater das sehen könnte. Er würde nicken. Und das hieß bei ihm sehr viel.
+Q Blumen im Haar | flora | craft:fruehlingsstrauss:3, craft:sternenkranz:2
+l+ Jeder Gast soll eine Blüte tragen. Dann duften die Umarmungen besser.
+--
+l~ Sogar Fridolin trägt eine. Er behauptet, sie sei ihm zugeflogen.
+Q Der Gemeinschaftskuchen | berta | craft:erdbeerkuchen:3, craft:honigkuchen:3, craft:kuerbistorte:2
+b~ Es ist so weit. Alle zusammen in einer Küche. Fridolin siebt, Jonas knackt, Clara rührt, Flora summt.
+b? Und du, Heike, machst, was nur du kannst.
+--
+h+ Ich lache! Seht euch doch an! Ihr habt alle Mehl im Gesicht!
+b+ Der Kuchen ist so groß, dass wir die Tür aushängen müssen!
+Q Verschenkt von Herzen | puenktchen | order:10
+p? Eine Zutat fehlt noch. Du weißt, welche.
+h~ „Eine Erdbeere, verschenkt, obwohl man sie selbst gern gegessen hätte.“
+p+ Dann verschenken wir jetzt, bis die Körbe leer sind!
+--
+h~ Mein Korb ist leer. Und ich war noch nie so reich.
+Q Die Goldene Erdbeere | heike | plant:goldene_erdbeere:1, harvest:goldene_erdbeere:1
+h? Pünktchen, was ist das für ein Samenkorn auf dem Boden meines Korbes? Der war doch eben noch leer.
+p* Es … es leuchtet! Heike! Schnell! Pflanz es ein!
+--
+e~ Alle halten den Atem an. Ein Blatt. Eine Knospe. Und dann, mitten im Lachen des ganzen Tals …
+h~ … blüht sie. Seht doch. Sie blüht!
+O
+f~ Genau wie damals. Nein. Schöner.
+l~ Rosalie fragte, was ein Tal zu einem Zuhause macht. Schau dich um, Heike. Das hier ist die Antwort.
+c! Drei Hochrufe auf Heike, die Meisterin des Erdbeertals!
+h~ Nicht auf mich. Auf uns alle.
+b+ Und jetzt wird gegessen!
+e+ Es wird getanzt, bis die Sterne müde werden. Nur Pünktchen sitzt noch auf dem Dachfirst und blinzelt in die Ferne.
+p? Komisch … Da hinten, ganz weit draußen, auf dem alten See … Da blinkt doch ein Licht.

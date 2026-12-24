@@ -1,0 +1,49 @@
+# Von Unity erzeugte Ordner
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+
+# Editoren
+.vs/
+.vscode/
+.idea/
+.gradle/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+*.unityproj
+*.DotSettings.user
+
+# Fertige Pakete und Fehlerberichte
+*.apk
+*.aab
+*.unitypackage
+sysinfo.txt
+crashlytics-build.properties
+
+# Signaturschlüssel gehören niemals ins Repository
+*.keystore
+*.jks
+*.ulf
+
+.DS_Store
+Thumbs.db
+
+# Persönliche Arbeitsnotiz, nicht für das öffentliche Repository
+/UEBERGABE.md
+
+# Automatischer Spieltest, nur lokal
+/Assets/_Test/
+/Assets/_Test.meta

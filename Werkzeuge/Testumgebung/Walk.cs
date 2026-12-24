@@ -1,0 +1,7 @@
+using System; using System.Linq; using UnityEngine; using HeikesMaerchenhof;
+static class Walk{public static void Run(){ UnityEngine.SceneManagement.SceneManager.cur="FarmGameplay";GameManager.EnsureSave();GameManager.Save.letterRead=true;Prog.Load("FarmGameplay");Prog.F(40);for(int i=0;i<4;i++){Prog.Talk();foreach(var w in Engine.All().SelectMany(g=>g.comps).OfType<UIWindow>().ToArray())if(w.IsOpen)w.Close();Prog.F(20);}
+ int ok=0,n=0;var cam=FarmCameraController.Instance;
+ foreach(var p in new[]{new Vector2(0,-1),new Vector2(-3,-2),new Vector2(3,-2.5f),new Vector2(-1.5f,1),new Vector2(2.6f,.2f),new Vector2(-6,-1),new Vector2(6,-3),new Vector2(0,4.9f),new Vector2(-9,3),new Vector2(9,-6),new Vector2(0,-7),new Vector2(10,4)}){
+  cam.CenterOn(p,false);Prog.F(3);UIWindow.CloseAll();Prog.F(10);var t=cam.ToScreen(p);var b=Sim.Draw.ButtonAt(t);var hh=Sim.Draw.Hit(t);if(hh!=null)Console.WriteLine("  Oberfläche davor: "+hh.name);if(b!=null){Console.WriteLine("Knopf liegt davor "+p);continue;}Prog.Touches(t);int f=0;for(;f<300;f++){Prog.F(1);if(Vector2.Distance(HeikeController.Instance.transform.position,p)<.2f)break;}
+  n++;float d=Vector2.Distance(HeikeController.Instance.transform.position,p);if(d<1.9f)ok++;Console.WriteLine($"Tipp {p}: Heike steht {HeikeController.Instance.transform.position.x:0.0},{HeikeController.Instance.transform.position.y:0.0} Abstand {d:0.0} nach {f/30f:0.0}s offen={UIWindow.AnyOpen}");}
+ Console.WriteLine($"{ok}/{n}");}}

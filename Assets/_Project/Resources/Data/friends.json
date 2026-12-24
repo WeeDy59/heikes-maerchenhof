@@ -1,0 +1,825 @@
+{
+ "friends": [
+  {
+   "id": "fridolin",
+   "name": "Opa Fridolin",
+   "chapter": 1,
+   "text": "Plaudert gern über früher und spielt auf dem Kamm.",
+   "gifts": [
+    "bauernbrot",
+    "walnuss",
+    "apfel",
+    "weizen"
+   ],
+   "episodes": [
+    {
+     "title": "Die Mäuse von der Mühle",
+     "lines": [
+      {
+       "speaker": "fridolin",
+       "mood": "froehlich",
+       "text": "Weißt du, wie die Mäuse heißen? Krümel, Kleie, Schrot und Sieglinde."
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Warum Sieglinde?"
+      },
+      {
+       "speaker": "fridolin",
+       "mood": "froehlich",
+       "text": "Das hat sie selbst entschieden. Sie hat dabei sehr streng geguckt."
+      }
+     ]
+    },
+    {
+     "title": "Der Kamm",
+     "lines": [
+      {
+       "speaker": "fridolin",
+       "mood": "geruehrt",
+       "text": "Auf diesem Kamm habe ich meiner Frau Elsbeth ihr erstes Ständchen gebracht. Sie fand es furchtbar."
+      },
+      {
+       "speaker": "fridolin",
+       "mood": "froehlich",
+       "text": "Dann hat sie gelacht. Vierzig Jahre lang. Ich habe den Kamm nie gewaschen, damit das Lachen drinbleibt."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Spielst du ihn mir einmal vor?"
+      },
+      {
+       "speaker": "fridolin",
+       "mood": "geruehrt",
+       "text": "Nur, wenn du auch lachst."
+      }
+     ]
+    },
+    {
+     "title": "Der große Wettstreit",
+     "lines": [
+      {
+       "speaker": "fridolin",
+       "mood": "neugierig",
+       "text": "Rosalie und ich haben einmal gewettet, wer länger schweigen kann. Es war der schlimmste Dienstag meines Lebens."
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Und wer hat gewonnen?"
+      },
+      {
+       "speaker": "fridolin",
+       "mood": "stolz",
+       "text": "Ihr Hahn."
+      }
+     ]
+    },
+    {
+     "title": "Ein Müllersegen",
+     "lines": [
+      {
+       "speaker": "fridolin",
+       "mood": "geruehrt",
+       "text": "Ich habe dir etwas geschnitzt. Eine kleine Mühle. Wenn du pustest, dreht sie sich."
+      },
+      {
+       "speaker": "fridolin",
+       "mood": "geruehrt",
+       "text": "Mein Großvater sagte: Wer eine Mühle verschenkt, der verschenkt Rückenwind."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Dann weiß ich jetzt, woher der Wind in meinem Leben kommt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "berta",
+   "name": "Bäckerin Berta",
+   "chapter": 3,
+   "text": "Backt mit Herz und schimpft mit verbranntem Kuchen.",
+   "gifts": [
+    "erdbeerkuchen",
+    "butter",
+    "himbeere",
+    "ei"
+   ],
+   "episodes": [
+    {
+     "title": "Das geheime Notizbuch",
+     "lines": [
+      {
+       "speaker": "berta",
+       "mood": "neugierig",
+       "text": "Ich habe ein Buch, in dem steht von jedem im Dorf der Lieblingskuchen. Von dir steht da noch nichts."
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Erdbeerkuchen! Oder Honigkuchen. Oder … ach, Berta, das ist gemein!"
+      },
+      {
+       "speaker": "berta",
+       "mood": "froehlich",
+       "text": "„Heike: alle.“ So. Notiert."
+      }
+     ]
+    },
+    {
+     "title": "Der verbrannte Kuchen",
+     "lines": [
+      {
+       "speaker": "berta",
+       "mood": "geruehrt",
+       "text": "Meinen allerersten Kuchen habe ich so verbrannt, dass man damit die Kellertür aufhalten konnte."
+      },
+      {
+       "speaker": "berta",
+       "mood": "froehlich",
+       "text": "Er hält sie heute noch auf. Ich sage ihm jeden Morgen Guten Tag. Damit ich nicht vergesse, dass man klein anfangen darf."
+      }
+     ]
+    },
+    {
+     "title": "Jonas und die Brötchen",
+     "lines": [
+      {
+       "speaker": "berta",
+       "mood": "neugierig",
+       "text": "Sag mal, Heike. Kommt der Jonas eigentlich jeden Tag an deinem Hof vorbei? Zu mir kommt er jeden Tag und kauft EIN Brötchen."
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Ein einziges? Jeden Tag?"
+      },
+      {
+       "speaker": "berta",
+       "mood": "ueberrascht",
+       "text": "Und dabei hat er mir gestern verraten, dass er gar keine Brötchen mag!"
+      }
+     ]
+    },
+    {
+     "title": "Teig muss ruhen",
+     "lines": [
+      {
+       "speaker": "berta",
+       "mood": "geruehrt",
+       "text": "Ich habe mein Leben lang für andere gebacken und nie gefragt, was ich selbst gern hätte."
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Und? Was hättest du gern?"
+      },
+      {
+       "speaker": "berta",
+       "mood": "geruehrt",
+       "text": "Einen Nachmittag wie diesen. Mit dir auf der Bank. Und jemand anderes macht den Kaffee."
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Bleib sitzen. Der Kaffee kommt sofort."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flora",
+   "name": "Kräuterfee Flora",
+   "chapter": 6,
+   "text": "Spricht leise, weil das Moos so gut zuhört.",
+   "gifts": [
+    "kamille",
+    "mondbeere",
+    "lavendelsaeckchen",
+    "sternenblume"
+   ],
+   "episodes": [
+    {
+     "title": "Zu leise",
+     "lines": [
+      {
+       "speaker": "flora",
+       "mood": "geruehrt",
+       "text": "Ich spreche so leise, weil ich lange nur mit Moos gesprochen habe. Moos hört sehr gut."
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Und was sagt es so?"
+      },
+      {
+       "speaker": "flora",
+       "mood": "froehlich",
+       "text": "„Wart's ab.“ Meistens sagt es: „Wart's ab.“"
+      }
+     ]
+    },
+    {
+     "title": "Der Lieblingspilz",
+     "lines": [
+      {
+       "speaker": "flora",
+       "mood": "neugierig",
+       "text": "Dieser Pilz hier heißt Kunibert. Er leuchtet nur, wenn man ihm etwas Nettes sagt."
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Kunibert, du hast einen sehr eleganten Hut!"
+      },
+      {
+       "speaker": "flora",
+       "mood": "ueberrascht",
+       "text": "Oh. So hell war er noch nie. Jetzt wird er wochenlang unerträglich sein."
+      }
+     ]
+    },
+    {
+     "title": "Warum Feen Schuhe tragen",
+     "lines": [
+      {
+       "speaker": "flora",
+       "mood": "geruehrt",
+       "text": "Früher ging ich barfuß. Dann schenkte mir Rosalie ein Paar Schuhe. „Damit du auch mal wiederkommst“, sagte sie."
+      },
+      {
+       "speaker": "flora",
+       "mood": "geruehrt",
+       "text": "Wer Schuhe hat, der hat auch einen Weg nach Hause. Das hatte ich vorher nicht gewusst."
+      }
+     ]
+    },
+    {
+     "title": "Ein Name im Wind",
+     "lines": [
+      {
+       "speaker": "flora",
+       "mood": "froehlich",
+       "text": "Feen haben einen zweiten Namen. Den verraten wir nur einem einzigen Menschen."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Du musst ihn mir nicht sagen."
+      },
+      {
+       "speaker": "flora",
+       "mood": "geruehrt",
+       "text": "Darum möchte ich es ja. Komm näher … So. Jetzt weht er auch in deinem Garten."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jonas",
+   "name": "Schreiner Jonas",
+   "chapter": 1,
+   "text": "Sagt wenig und baut dafür umso mehr.",
+   "gifts": [
+    "walnuss",
+    "bauernbrot",
+    "honigkuchen",
+    "birne"
+   ],
+   "episodes": [
+    {
+     "title": "Wenige Worte",
+     "lines": [
+      {
+       "speaker": "jonas",
+       "mood": "froehlich",
+       "text": "Schöner Tag."
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Ja, wunderbar! Die Sonne, der Bach und die Vögel …"
+      },
+      {
+       "speaker": "jonas",
+       "mood": "stolz",
+       "text": "Genau. Sage ich doch."
+      }
+     ]
+    },
+    {
+     "title": "Der schiefe Stuhl",
+     "lines": [
+      {
+       "speaker": "jonas",
+       "mood": "geruehrt",
+       "text": "Mein erster Stuhl hatte drei gleiche Beine und ein eigensinniges. Meine Mutter saß trotzdem jeden Tag darauf."
+      },
+      {
+       "speaker": "jonas",
+       "mood": "geruehrt",
+       "text": "„Er wackelt nicht“, sagte sie. „Er wiegt mich.“"
+      }
+     ]
+    },
+    {
+     "title": "Ein Brötchen am Tag",
+     "lines": [
+      {
+       "speaker": "jonas",
+       "mood": "neugierig",
+       "text": "Heike. Wenn jemand jeden Tag ein Brötchen kauft. Und das Brötchen gar nicht will. Merkt man das?"
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Jonas. Ich glaube, sie wartet darauf, dass du zwei kaufst. Und fragst, ob sie eines davon mit dir isst."
+      },
+      {
+       "speaker": "jonas",
+       "mood": "ueberrascht",
+       "text": "… Zwei. Darauf wäre ich nie gekommen."
+      }
+     ]
+    },
+    {
+     "title": "Das Vogelhaus",
+     "lines": [
+      {
+       "speaker": "jonas",
+       "mood": "stolz",
+       "text": "Hier. Ein Vogelhaus für Pünktchen. Mit Veranda."
+      },
+      {
+       "speaker": "puenktchen",
+       "mood": "ueberrascht",
+       "text": "EINE VERANDA! ICH HABE EINE VERANDA!"
+      },
+      {
+       "speaker": "jonas",
+       "mood": "geruehrt",
+       "text": "Ich rede nicht viel. Aber ich dachte, das hier sagt: Danke, dass es euch gibt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clara",
+   "name": "Markthändlerin Clara",
+   "chapter": 3,
+   "text": "Handelt mit allem, am liebsten mit guter Laune.",
+   "gifts": [
+    "erdbeermarmelade",
+    "rose",
+    "honig",
+    "fruehlingsstrauss"
+   ],
+   "episodes": [
+    {
+     "title": "Handeln will gelernt sein",
+     "lines": [
+      {
+       "speaker": "clara",
+       "mood": "froehlich",
+       "text": "Regel Nummer eins: Nie den ersten Preis nehmen!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Und wenn der erste Preis gut ist?"
+      },
+      {
+       "speaker": "clara",
+       "mood": "froehlich",
+       "text": "Dann nimmst du ihn, aber du seufzt dabei!"
+      }
+     ]
+    },
+    {
+     "title": "Der Handkarren",
+     "lines": [
+      {
+       "speaker": "clara",
+       "mood": "geruehrt",
+       "text": "Dieser Karren hat einmal alles getragen, was ich besaß. Zwei Koffer, einen Kaktus und einen großen Kummer."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Und heute?"
+      },
+      {
+       "speaker": "clara",
+       "mood": "froehlich",
+       "text": "Heute trägt er Kürbisse. Der Kaktus heißt Manfred und blüht. Den Kummer habe ich unterwegs verloren."
+      }
+     ]
+    },
+    {
+     "title": "Das Lächeln auf dem Preisschild",
+     "lines": [
+      {
+       "speaker": "clara",
+       "mood": "neugierig",
+       "text": "Siehst du das kleine Gesicht auf meinen Preisschildern? Das zeichne ich jeden Morgen neu."
+      },
+      {
+       "speaker": "clara",
+       "mood": "geruehrt",
+       "text": "An Tagen, an denen ich selbst nicht lächeln kann, macht das Schild es für mich. Bis ich wieder mitkomme."
+      }
+     ]
+    },
+    {
+     "title": "Angekommen",
+     "lines": [
+      {
+       "speaker": "clara",
+       "mood": "geruehrt",
+       "text": "Weißt du, was ich gestern getan habe? Ich habe die Räder von meinem Karren abmontiert."
+      },
+      {
+       "speaker": "heike",
+       "mood": "ueberrascht",
+       "text": "Aber dann kannst du ja gar nicht mehr weiterziehen!"
+      },
+      {
+       "speaker": "clara",
+       "mood": "froehlich",
+       "text": "Eben."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lotte",
+   "name": "Lotte",
+   "chapter": 11,
+   "text": "Stellt fünfhundertzwölf Fragen am Tag.",
+   "gifts": [
+    "sahneeis",
+    "walderdbeere",
+    "kuschelsocken",
+    "apfel"
+   ],
+   "episodes": [
+    {
+     "title": "Wichtige Forschungen",
+     "lines": [
+      {
+       "speaker": "lotte",
+       "mood": "stolz",
+       "text": "Ich habe erforscht, wie viele Erdbeeren in einen Lotte-Mund passen! Es sind neun!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "ueberrascht",
+       "text": "Neun?!"
+      },
+      {
+       "speaker": "lotte",
+       "mood": "froehlich",
+       "text": "Beim zehnten Mal sind sie alle wieder rausgekommen. Das war AUCH sehr interessant!"
+      }
+     ]
+    },
+    {
+     "title": "Der Brief nach Hause",
+     "lines": [
+      {
+       "speaker": "lotte",
+       "mood": "geruehrt",
+       "text": "Ich habe Mama geschrieben, dass es mir gut geht. Und dass ich zwei Schwäne, ein Huhn und eine Heike habe."
+      },
+      {
+       "speaker": "lotte",
+       "mood": "neugierig",
+       "text": "Du bist jetzt auch ein bisschen meine Familie. Ist das in Ordnung?"
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Das ist mehr als in Ordnung, Lotte."
+      }
+     ]
+    },
+    {
+     "title": "Angst im Dunkeln",
+     "lines": [
+      {
+       "speaker": "lotte",
+       "mood": "neugierig",
+       "text": "Heike? Haben Erwachsene auch Angst im Dunkeln?"
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Manchmal. Dann mache ich mir eine Laterne an und denke an alle, die ich lieb habe."
+      },
+      {
+       "speaker": "lotte",
+       "mood": "geruehrt",
+       "text": "Ich habe dir eine Liste geschrieben. Falls dir mal jemand nicht einfällt."
+      }
+     ]
+    },
+    {
+     "title": "Wenn ich groß bin",
+     "lines": [
+      {
+       "speaker": "lotte",
+       "mood": "stolz",
+       "text": "Wenn ich groß bin, werde ich Müllerin-Kapitänin-Sterneguckerin! Und nachmittags Schwan!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Und welchen Beruf hast du am Wochenende?"
+      },
+      {
+       "speaker": "lotte",
+       "mood": "froehlich",
+       "text": "Da bin ich deine Freundin. Das mache ich ja jetzt schon."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hinnerk",
+   "name": "Kapitän Hinnerk",
+   "chapter": 12,
+   "text": "Ein alter Seebär mit weichem Kern.",
+   "gifts": [
+    "apfelpunsch",
+    "kartoffel",
+    "wollschal",
+    "butter"
+   ],
+   "episodes": [
+    {
+     "title": "Seemannsgarn",
+     "lines": [
+      {
+       "speaker": "hinnerk",
+       "mood": "stolz",
+       "text": "Einmal habe ich einen Fisch gefangen, der war sooo groß!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "So groß wie dein Boot?"
+      },
+      {
+       "speaker": "hinnerk",
+       "mood": "geruehrt",
+       "text": "Na ja. So groß wie ein Brötchen. Aber er hat sich benommen wie ein Wal."
+      }
+     ]
+    },
+    {
+     "title": "Knotenkunde",
+     "lines": [
+      {
+       "speaker": "hinnerk",
+       "mood": "froehlich",
+       "text": "Das hier ist ein Palstek. Der hält alles. Boote, Masten und Versprechen."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Welches Versprechen?"
+      },
+      {
+       "speaker": "hinnerk",
+       "mood": "geruehrt",
+       "text": "Dass ich sie eines Tages wieder nach Hause hole. Der Knoten hat gehalten."
+      }
+     ]
+    },
+    {
+     "title": "Der stille Morgen",
+     "lines": [
+      {
+       "speaker": "hinnerk",
+       "mood": "geruehrt",
+       "text": "Morgens um fünf ist der See ein Spiegel. Da sehe ich einen alten Mann drin. Und dahinter einen kleinen Jungen, der es nicht erwarten kann, rauszufahren."
+      },
+      {
+       "speaker": "hinnerk",
+       "mood": "froehlich",
+       "text": "Wir winken uns immer zu."
+      }
+     ]
+    },
+    {
+     "title": "Neuer Heimathafen",
+     "lines": [
+      {
+       "speaker": "hinnerk",
+       "mood": "neugierig",
+       "text": "Ich habe mein Leben lang gedacht, ein Hafen ist ein Ort."
+      },
+      {
+       "speaker": "hinnerk",
+       "mood": "geruehrt",
+       "text": "Stimmt gar nicht. Ein Hafen ist, wenn jemand das Licht anlässt. Danke, min Deern."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aurelius",
+   "name": "Aurelius",
+   "chapter": 15,
+   "text": "Zählt Sterne und verlegt gelegentlich welche.",
+   "gifts": [
+    "pfefferminztee",
+    "sternenlicht",
+    "mondlilie",
+    "mondtorte"
+   ],
+   "episodes": [
+    {
+     "title": "Der verlegte Stern",
+     "lines": [
+      {
+       "speaker": "aurelius",
+       "mood": "ueberrascht",
+       "text": "Ich habe einen Stern verlegt! Gestern war er noch da!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Vielleicht hinter der Wolke dort?"
+      },
+      {
+       "speaker": "aurelius",
+       "mood": "froehlich",
+       "text": "Sie sind ein Genie! Notieren Sie: Stern Nummer viertausendzwölf, hinter Wolke."
+      }
+     ]
+    },
+    {
+     "title": "Zwei linke Pantoffeln",
+     "lines": [
+      {
+       "speaker": "aurelius",
+       "mood": "froehlich",
+       "text": "Ich trage übrigens seit neunzehn Jahren zwei linke Pantoffeln. Der Verkäufer war sehr überzeugend."
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Warum hast du sie nie umgetauscht?"
+      },
+      {
+       "speaker": "aurelius",
+       "mood": "stolz",
+       "text": "Im Dunkeln weiß ich dadurch immer, welcher Fuß zuerst kommt. Der andere."
+      }
+     ]
+    },
+    {
+     "title": "Das Sternbild",
+     "lines": [
+      {
+       "speaker": "aurelius",
+       "mood": "stolz",
+       "text": "Ich habe ein neues Sternbild entdeckt. Fünf Sterne und ein kleiner Punkt daneben."
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Was stellt es dar?"
+      },
+      {
+       "speaker": "aurelius",
+       "mood": "geruehrt",
+       "text": "Eine Dame mit einer Gießkanne. Und einen Vogel, der nicht stillhalten kann."
+      }
+     ]
+    },
+    {
+     "title": "Das Einfachste im Universum",
+     "lines": [
+      {
+       "speaker": "aurelius",
+       "mood": "geruehrt",
+       "text": "Ich habe fünfzig Jahre lang nach dem Geheimnis des Himmels gesucht. Mit Tabellen, Linsen und viel Tee."
+      },
+      {
+       "speaker": "aurelius",
+       "mood": "geruehrt",
+       "text": "Heute glaube ich, es ist ganz einfach: Selbst Sterne leuchten nicht für sich allein."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rosalie",
+   "name": "Großtante Rosalie",
+   "chapter": 19,
+   "text": "Hat dir das schönste Geschenk der Welt gemacht.",
+   "gifts": [
+    "walderdbeere",
+    "rosenseife",
+    "mondscheintee",
+    "erdbeerkuchen"
+   ],
+   "episodes": [
+    {
+     "title": "Das Kleid",
+     "lines": [
+      {
+       "speaker": "rosalie",
+       "mood": "froehlich",
+       "text": "Das Erdbeerkleid habe ich mit zwanzig genäht. Es war mein erster Versuch. Der linke Ärmel ist verkehrt herum."
+      },
+      {
+       "speaker": "heike",
+       "mood": "ueberrascht",
+       "text": "Das ist mir nie aufgefallen!"
+      },
+      {
+       "speaker": "rosalie",
+       "mood": "froehlich",
+       "text": "Siehst du. Die meisten Fehler bemerkt nur die, die sie gemacht hat."
+      }
+     ]
+    },
+    {
+     "title": "Barfuß",
+     "lines": [
+      {
+       "speaker": "rosalie",
+       "mood": "neugierig",
+       "text": "Weißt du, warum ich immer barfuß durch das Gras gehe?"
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Weil es sich schön anfühlt?"
+      },
+      {
+       "speaker": "rosalie",
+       "mood": "geruehrt",
+       "text": "Ja. Und weil die Erde dann weiß, dass man wieder da ist."
+      }
+     ]
+    },
+    {
+     "title": "Was ich dir sagen wollte",
+     "lines": [
+      {
+       "speaker": "rosalie",
+       "mood": "geruehrt",
+       "text": "Auf der Insel habe ich dir viele Briefe geschrieben. Die meisten habe ich nie abgeschickt."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Was stand darin?"
+      },
+      {
+       "speaker": "rosalie",
+       "mood": "geruehrt",
+       "text": "Immer dasselbe, in anderen Worten: Ich bin stolz auf dich. Auch an den Tagen, an denen du nichts geschafft hast. Gerade an denen."
+      }
+     ]
+    },
+    {
+     "title": "Das Erbe",
+     "lines": [
+      {
+       "speaker": "rosalie",
+       "mood": "geruehrt",
+       "text": "Die Leute denken, ich hätte dir einen Hof geschenkt. Dabei war es etwas viel Größeres."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Das ganze Tal?"
+      },
+      {
+       "speaker": "rosalie",
+       "mood": "froehlich",
+       "text": "Nein, mein Herz. Einen Grund, morgens die Fensterläden aufzustoßen."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

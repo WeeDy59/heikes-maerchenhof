@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "letters": [
+    {
+      "id": "weihnachten_2026",
+      "text": "Frohe Weihnachten, liebe Mama!\nIm Erdbeertal schneit es, und in jedem Fenster brennt ein Licht nur für dich. Mach es dir gemütlich, nimm dir einen Keks und lass es dir gut gehen.",
+      "from": "In Liebe, dein Kind",
+      "since": "2026-12-24",
+      "until": "2027-01-06",
+      "giftItem": "stars",
+      "giftAmount": 10
+    },
+    {
+      "id": "muttertag_2027",
+      "text": "Alles Liebe zum Muttertag!\nHeute blühen im Erdbeertal alle Blumen nur für dich. Danke für jedes Pflaster, jedes Butterbrot und jede Umarmung.",
+      "from": "In Liebe, dein Kind",
+      "since": "2027-05-08",
+      "until": "2027-05-16",
+      "giftItem": "feenduenger",
+      "giftAmount": 5
+    },
+    {
+      "id": "ueberraschung_1",
+      "text": "Ein kleiner Gruß zwischendurch:\nMach dir einen Tee, setz dich hin und lass die Schafe Schafe sein. Du hast es dir verdient!",
+      "from": "Dein größter Fan",
+      "since": "2027-02-01",
+      "until": "2027-12-31",
+      "giftItem": "zaubergiesskanne",
+      "giftAmount": 2
+    }
+  ],
+  "quests": [
+    {
+      "id": "bonus_fruehstueck",
+      "giver": "berta",
+      "title": "Frühstück ans Bett",
+      "start": "Psst, Heike! Ich plane ein Überraschungsfrühstück für jemanden ganz Besonderen. Bringst du mir Walderdbeeren?",
+      "done": "Wunderbar! Und jetzt setz dich, meine Liebe. Das Frühstück ist nämlich für dich.",
+      "goal": {
+        "type": "harvest",
+        "target": "walderdbeere",
+        "amount": 20
+      },
+      "taler": 250,
+      "ep": 60
+    }
+  ]
+}

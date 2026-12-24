@@ -1,0 +1,313 @@
+{
+ "events": [
+  {
+   "id": "fruehling",
+   "name": "Frühlingsblüte",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "text": "Das Tal reibt sich die Augen und zieht sein schönstes Kleid an.",
+   "letter": "Liebe Heike, die ersten Blüten sind da! Komm, wir schmücken das Tal, bis sogar die Schnecken staunen. Deine Clara",
+   "effect": "blueten",
+   "decorations": [
+    "osternest"
+   ],
+   "tasks": [
+    {
+     "id": "fruehling_1",
+     "title": "Blütenmeer",
+     "goal": {
+      "type": "harvest",
+      "target": "tulpe",
+      "amount": 20
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 1
+    },
+    {
+     "id": "fruehling_2",
+     "title": "Frühjahrsputz",
+     "goal": {
+      "type": "clear",
+      "target": "",
+      "amount": 6
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 1
+    },
+    {
+     "id": "fruehling_3",
+     "title": "Durstige Knospen",
+     "goal": {
+      "type": "water",
+      "target": "",
+      "amount": 40
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 1
+    },
+    {
+     "id": "fruehling_4",
+     "title": "Osterüberraschung",
+     "goal": {
+      "type": "collect",
+      "target": "ei",
+      "amount": 16
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 1
+    },
+    {
+     "id": "fruehling_5",
+     "title": "Ein Nest im Gras",
+     "goal": {
+      "type": "build",
+      "target": "deko_osternest",
+      "amount": 2
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 2
+    }
+   ]
+  },
+  {
+   "id": "sommer",
+   "name": "Das große Erdbeerfest",
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "text": "Alles ist rot, süß und voller Lachen.",
+   "letter": "Mein liebes Kind, heute ist kein Tag für Sorgen. Heute ist ein Tag für Erdbeeren! Deine Berta",
+   "effect": "erdbeeren",
+   "decorations": [
+    "erdbeerfahne"
+   ],
+   "tasks": [
+    {
+     "id": "sommer_1",
+     "title": "Rote Berge",
+     "goal": {
+      "type": "harvest",
+      "target": "walderdbeere",
+      "amount": 60
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 1
+    },
+    {
+     "id": "sommer_2",
+     "title": "Marmeladenzeit",
+     "goal": {
+      "type": "craft",
+      "target": "erdbeermarmelade",
+      "amount": 6
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 1
+    },
+    {
+     "id": "sommer_3",
+     "title": "Kuchen für alle",
+     "goal": {
+      "type": "craft",
+      "target": "erdbeerkuchen",
+      "amount": 3
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 1
+    },
+    {
+     "id": "sommer_4",
+     "title": "Festgäste",
+     "goal": {
+      "type": "order",
+      "target": "",
+      "amount": 8
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 1
+    },
+    {
+     "id": "sommer_5",
+     "title": "Wimpel im Wind",
+     "goal": {
+      "type": "build",
+      "target": "deko_erdbeerfahne",
+      "amount": 2
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 2
+    }
+   ]
+  },
+  {
+   "id": "herbst",
+   "name": "Goldener Herbst",
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "text": "Die Blätter tanzen, und in jeder Küche duftet es.",
+   "letter": "Heike! Die Blätter fallen, und ich habe jedes einzeln begrüßt. Hilfst du mir beim Ernten? Dein Fridolin",
+   "effect": "laub",
+   "decorations": [
+    "kuerbislaterne"
+   ],
+   "tasks": [
+    {
+     "id": "herbst_1",
+     "title": "Goldene Felder",
+     "goal": {
+      "type": "harvest",
+      "target": "weizen",
+      "amount": 60
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 1
+    },
+    {
+     "id": "herbst_2",
+     "title": "Apfelernte",
+     "goal": {
+      "type": "collect",
+      "target": "apfel",
+      "amount": 12
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 1
+    },
+    {
+     "id": "herbst_3",
+     "title": "Körbe voller Karotten",
+     "goal": {
+      "type": "harvest",
+      "target": "karotte",
+      "amount": 30
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 1
+    },
+    {
+     "id": "herbst_4",
+     "title": "Gemütliche Tiere",
+     "goal": {
+      "type": "pet",
+      "target": "",
+      "amount": 15
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 1
+    },
+    {
+     "id": "herbst_5",
+     "title": "Leuchtende Gesichter",
+     "goal": {
+      "type": "build",
+      "target": "deko_kuerbislaterne",
+      "amount": 2
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 2
+    }
+   ]
+  },
+  {
+   "id": "winter",
+   "name": "Winterzauber",
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "text": "Sanfte Flocken fallen, und in jedem Fenster steht ein Licht.",
+   "letter": "Liebste Heike, wenn es draußen still wird, hört man das Glück am besten. Zünde ein Licht an. Deine Flora",
+   "effect": "schnee",
+   "decorations": [
+    "schneemann",
+    "lichterbaum"
+   ],
+   "tasks": [
+    {
+     "id": "winter_1",
+     "title": "Wärme verschenken",
+     "goal": {
+      "type": "order",
+      "target": "",
+      "amount": 8
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 1
+    },
+    {
+     "id": "winter_2",
+     "title": "Brot für den Winter",
+     "goal": {
+      "type": "craft",
+      "target": "bauernbrot",
+      "amount": 6
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 1
+    },
+    {
+     "id": "winter_3",
+     "title": "Vorräte für die Tiere",
+     "goal": {
+      "type": "craft",
+      "target": "futter_koerner",
+      "amount": 12
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 1
+    },
+    {
+     "id": "winter_4",
+     "title": "Kuschelstunde",
+     "goal": {
+      "type": "pet",
+      "target": "",
+      "amount": 20
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 1
+    },
+    {
+     "id": "winter_5",
+     "title": "Ein Freund aus Schnee",
+     "goal": {
+      "type": "build",
+      "target": "deko_schneemann",
+      "amount": 2
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 2
+    }
+   ]
+  }
+ ]
+}

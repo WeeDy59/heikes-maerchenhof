@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heikes Märchenhof</title>
+<meta name="description" content="Dein eigener kleiner Märchenhof zum Abschalten, Träumen und Genießen.">
+<meta property="og:title" content="Heikes Märchenhof">
+<meta property="og:description" content="Dein eigener kleiner Märchenhof zum Abschalten, Träumen und Genießen.">
+<meta property="og:image" content="https://weedy59.github.io/heikes-maerchenhof/bilder/titel.jpg">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#c8322f">
+<link rel="icon" href="bilder/icon.png">
+<style>
+@font-face{font-family:Headline;src:url(headline.ttf);font-display:swap}
+@font-face{font-family:Text;src:url(text.ttf);font-display:swap}
+*{box-sizing:border-box;margin:0}
+body{font:1.25rem/1.5 Text,system-ui,sans-serif;color:#4a2c1a;background:#fbf1d8}
+h1,h2,.knopf{font-family:Headline,Georgia,serif;font-weight:400;line-height:1.15}
+.titel{position:relative;background:#8fc354}
+.titel img{display:block;width:100%;height:min(72vh,900px);object-fit:cover;object-position:50% 100%}
+main{max-width:44rem;margin:0 auto;padding:0 1.25rem 3rem}
+.karte{position:relative;margin-top:-5rem;padding:2rem 1.25rem 1.75rem;text-align:center;background:#fff8e6;border:6px solid #a5673a;border-radius:1.75rem;box-shadow:0 10px 0 #7d4826}
+h1{font-size:clamp(2.3rem,10vw,3.6rem);color:#b8272a}
+.karte p{margin-top:.6rem}
+.knopf{display:flex;align-items:center;justify-content:center;min-height:5rem;margin-top:1.4rem;padding:.8rem 1rem;font-size:clamp(1.6rem,7vw,2.1rem);color:#fff;text-decoration:none;background:#c8322f;border:0;border-radius:1.4rem;box-shadow:0 7px 0 #8c1c1e}
+.knopf:active{transform:translateY(5px);box-shadow:0 2px 0 #8c1c1e}
+.knopf:focus-visible,summary:focus-visible{outline:4px solid #2f6d1f;outline-offset:4px}
+.knopf[hidden]{display:none}
+.klein{font-size:1.05rem;color:#6d4a33}
+h2{margin:2.75rem 0 1rem;font-size:1.9rem;color:#8a3a1c}
+ol{padding:0;list-style:none;counter-reset:schritt}
+li{position:relative;padding:.35rem 0 1.1rem 3.9rem;counter-increment:schritt}
+li::before{content:counter(schritt);position:absolute;left:0;top:0;width:2.8rem;height:2.8rem;line-height:2.8rem;text-align:center;font-family:Headline,serif;font-size:1.5rem;color:#fff;background:#5a9a34;border-radius:50%}
+.bilder{display:grid;gap:1rem}
+.bilder img{display:block;width:100%;height:auto;border:5px solid #a5673a;border-radius:1rem}
+summary{padding:.9rem 0;font-size:1.25rem;cursor:pointer}
+details{border-top:2px solid #e2c998}
+details p{padding-bottom:1rem}
+footer{margin-top:2.5rem;text-align:center}
+</style>
+</head>
+<body>
+<div class="titel"><picture><source media="(max-width:700px)" srcset="bilder/titel_hoch.jpg"><img src="bilder/titel.jpg" alt="Heike winkt vor ihrem Häuschen mit Mühle, Scheune und Brunnen"></picture></div>
+<main>
+  <section class="karte">
+    <h1>Heikes Märchenhof</h1>
+    <p>Dein eigener kleiner Märchenhof zum Abschalten, Träumen und Genießen.</p>
+    <a class="knopf" id="knopf" hidden>Spiel installieren</a>
+    <p class="klein" id="info" role="status">Einen Moment, ich schaue nach dem Spiel …</p>
+  </section>
+
+  <h2>So kommt das Spiel aufs Handy</h2>
+  <ol>
+    <li>Tippe oben auf <b>„Spiel installieren“</b>. Fragt das Handy, ob du die Datei wirklich laden möchtest, tippe auf <b>„Trotzdem herunterladen“</b>.</li>
+    <li>Wenn sie fertig geladen ist, tippe auf <b>„Öffnen“</b>.</li>
+    <li>Nur beim ersten Mal: Das Handy fragt nach einer Erlaubnis. Tippe auf <b>„Einstellungen“</b>, schalte <b>„Dieser Quelle vertrauen“</b> ein und gehe zurück.</li>
+    <li>Tippe auf <b>„Installieren“</b> und danach auf <b>„Öffnen“</b>. Viel Freude!</li>
+  </ol>
+  <p>Ab dann findest du Heike mit ihrem Strohhut bei deinen anderen Apps.</p>
+
+  <h2>Das erwartet dich</h2>
+  <div class="bilder">
+    <img src="bilder/hof.jpg" alt="Der Hof am Anfang mit Häuschen, Brunnen und ersten Beeten" loading="lazy" width="1200" height="540">
+    <img src="bilder/tiere.jpg" alt="Ställe mit Schafen, Schwänen, Ponys, Schweinen und einem Einhorn am See" loading="lazy" width="1200" height="540">
+    <img src="bilder/karte.jpg" alt="Die Landkarte des Erdbeertals mit sechs Gebieten" loading="lazy" width="1200" height="540">
+  </div>
+
+  <h2>Gut zu wissen</h2>
+  <details><summary>Warum warnt mich das Handy?</summary><p>Das Spiel kommt nicht aus dem Play Store, sondern wurde nur für dich gemacht. Deshalb fragt Android vorsichtshalber nach. Installiere es nur über diese Seite.</p></details>
+  <details><summary>Wie bekomme ich eine neue Version?</summary><p>Das Spiel sagt dir selbst Bescheid. Oder du öffnest diese Seite noch einmal und tippst wieder auf „Spiel installieren“. Dein Hof bleibt dabei erhalten.</p></details>
+  <details><summary>Kostet das etwas?</summary><p>Nein. Kein echtes Geld, keine Werbung, keine Zeitnot.</p></details>
+  <footer class="klein">Mit Liebe gemacht</footer>
+</main>
+<script>
+(function () {
+  var knopf = document.getElementById('knopf'), info = document.getElementById('info');
+  var besitzer = location.hostname.split('.')[0], projekt = location.pathname.split('/')[1];
+  var android = /Android/i.test(navigator.userAgent);
+  function zeigen(link, text) { knopf.href = link; knopf.hidden = false; info.textContent = text; }
+  if (!/\.github\.io$/.test(location.hostname) || !projekt) { info.textContent = 'Vorschau: Der Knopf erscheint, sobald die Seite auf GitHub liegt.'; return; }
+  var basis = 'https://github.com/' + besitzer + '/' + projekt + '/releases/latest';
+  fetch('https://api.github.com/repos/' + besitzer + '/' + projekt + '/releases/latest').then(function (r) {
+    if (r.status === 404) return null;
+    if (!r.ok) throw new Error('Antwort ' + r.status);
+    return r.json();
+  }).then(function (r) {
+    var apk = r && r.assets.filter(function (a) { return /\.apk$/i.test(a.name); })[0];
+    if (!apk) { info.textContent = 'Der Hof wird gerade noch geschmückt. Schau bald wieder vorbei!'; return; }
+    var text = 'Version ' + r.tag_name.replace(/^v/i, '') + ', ' + Math.round(apk.size / 1048576) + ' MB';
+    zeigen(apk.browser_download_url, android ? text : text + '. Öffne diese Seite bitte auf einem Android-Handy.');
+  }).catch(function () { zeigen(basis, 'Tippe auf der nächsten Seite auf die Datei, die auf „.apk“ endet.'); });
+})();
+</script>
+</body>
+</html>

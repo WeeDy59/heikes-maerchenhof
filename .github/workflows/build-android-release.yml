@@ -1,0 +1,116 @@
+# Baut die Android-APK und legt sie als Release bereit.
+# Auslöser: ein Tag wie v1.0.1 oder der Knopf „Run workflow“ im Reiter Actions.
+name: Android-APK bauen
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Versionsnummer, zum Beispiel 1.0.1'
+        required: true
+        default: '1.0.1'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      HAS_LICENSE: ${{ secrets.UNITY_LICENSE != '' && secrets.UNITY_EMAIL != '' && secrets.UNITY_PASSWORD != '' }}
+      HAS_KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' && secrets.ANDROID_KEYSTORE_PASS != '' && secrets.ANDROID_KEYALIAS_NAME != '' && secrets.ANDROID_KEYALIAS_PASS != '' }}
+    steps:
+      - name: Geheimnisse prüfen
+        run: |
+          if [ "$HAS_LICENSE" != "true" ]; then
+            echo "::error::Es fehlen UNITY_LICENSE, UNITY_EMAIL oder UNITY_PASSWORD. Die README erklärt unter „Automatisch über GitHub“, wie du sie anlegst."
+            exit 1
+          fi
+          if [ "$HAS_KEYSTORE" != "true" ]; then
+            echo "::error::Es fehlt der Signaturschlüssel (ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASS, ANDROID_KEYALIAS_NAME, ANDROID_KEYALIAS_PASS). Ohne denselben Schlüssel lassen sich Updates nicht über das installierte Spiel legen."
+            exit 1
+          fi
+
+      - name: Version bestimmen
+        id: version
+        env:
+          INPUT_VERSION: ${{ inputs.version }}
+        run: |
+          if [ "$GITHUB_REF_TYPE" = "tag" ]; then V="${GITHUB_REF_NAME#v}"; else V="${INPUT_VERSION#v}"; fi
+          if ! [[ "$V" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then echo "::error::Die Version muss aussehen wie 1.0.1"; exit 1; fi
+          IFS=. read -r A B C <<< "$V"
+          echo "version=$V" >> "$GITHUB_OUTPUT"
+          echo "code=$((10#$A * 10000 + 10#$B * 100 + 10#$C))" >> "$GITHUB_OUTPUT"
+
+      - name: Platz schaffen
+        run: sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /opt/hostedtoolcache/CodeQL
+
+      - name: Projekt laden
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          lfs: true
+
+      - name: Zwischenspeicher
+        uses: actions/cache@v4
+        with:
+          path: Library
+          key: Library-Android-${{ hashFiles('Assets/**', 'Packages/**', 'ProjectSettings/**') }}
+          restore-keys: Library-Android-
+
+      - name: APK bauen
+        uses: game-ci/unity-builder@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+        with:
+          targetPlatform: Android
+          unityVersion: auto
+          containerRegistryImageVersion: '4'
+          buildMethod: HeikesMaerchenhof.EditorTools.BuildScript.BuildAndroid
+          buildName: HeikesMaerchenhof-v${{ steps.version.outputs.version }}
+          buildsPath: build
+          versioning: Custom
+          version: ${{ steps.version.outputs.version }}
+          androidVersionCode: ${{ steps.version.outputs.code }}
+          androidExportType: androidPackage
+          androidKeystoreName: heike.keystore
+          androidKeystoreBase64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          androidKeystorePass: ${{ secrets.ANDROID_KEYSTORE_PASS }}
+          androidKeyaliasName: ${{ secrets.ANDROID_KEYALIAS_NAME }}
+          androidKeyaliasPass: ${{ secrets.ANDROID_KEYALIAS_PASS }}
+          allowDirtyBuild: true
+
+      - name: Änderungen zusammenstellen
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          APK=$(find build -name '*.apk' | head -n 1)
+          if [ -z "$APK" ]; then echo "::error::Es wurde keine APK erzeugt."; exit 1; fi
+          sudo mv "$APK" "HeikesMaerchenhof-v$VERSION.apk"
+          PREVIOUS=$(git tag --list 'v*' --sort=-v:refname | grep -vx "v$VERSION" | head -n 1 || true)
+          {
+            echo "Neu in Version $VERSION:"
+            echo
+            if [ -n "$PREVIOUS" ]; then git log --no-merges --pretty='- %s' "$PREVIOUS..HEAD"; else echo "- Willkommen im Erdbeertal!"; fi
+          } > changelog.md
+
+      - name: Release veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          if gh release view "v$VERSION" > /dev/null 2>&1; then
+            gh release upload "v$VERSION" "HeikesMaerchenhof-v$VERSION.apk" --clobber
+          else
+            gh release create "v$VERSION" "HeikesMaerchenhof-v$VERSION.apk" --target "$GITHUB_SHA" --title "Heikes Märchenhof $VERSION" --notes-file changelog.md
+          fi

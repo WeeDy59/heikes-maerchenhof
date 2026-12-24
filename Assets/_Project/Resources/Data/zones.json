@@ -1,0 +1,111 @@
+{
+ "zones": [
+  {
+   "id": 1,
+   "name": "Heikes Hauptwiese",
+   "level": 1,
+   "cost": 0,
+   "text": "Hier hat alles angefangen.",
+   "bonus": "",
+   "parcelCost": 60,
+   "parcelLevel": 2
+  },
+  {
+   "id": 2,
+   "name": "Der Erdbeer-Hain",
+   "level": 6,
+   "cost": 800,
+   "text": "Alte Bäume, süße Beeren und leises Blätterrauschen.",
+   "bonus": "Beeren und Obstbäume tragen hier 15 % mehr.",
+   "parcelCost": 300,
+   "parcelLevel": 6
+  },
+  {
+   "id": 3,
+   "name": "Die Märchen-Lichtung",
+   "level": 12,
+   "cost": 3000,
+   "text": "Wo Pilze leuchten und Eulen Geschichten erzählen.",
+   "bonus": "Magische Pflanzen wachsen hier 20 % schneller und tragen 15 % mehr.",
+   "parcelCost": 800,
+   "parcelLevel": 12
+  },
+  {
+   "id": 4,
+   "name": "Der Ziergarten am Bach",
+   "level": 18,
+   "cost": 8000,
+   "text": "Rosalies verwunschener Garten zum Verweilen.",
+   "bonus": "Dekorationen zaubern hier doppelt so viel Hof-Charme.",
+   "parcelCost": 1700,
+   "parcelLevel": 18
+  },
+  {
+   "id": 5,
+   "name": "Der Spiegelsee",
+   "level": 26,
+   "cost": 18000,
+   "text": "So still, dass sich die Wolken darin kämmen.",
+   "bonus": "Tiere schenken dir hier 20 % mehr.",
+   "parcelCost": 3200,
+   "parcelLevel": 26
+  },
+  {
+   "id": 6,
+   "name": "Der Sternenhügel",
+   "level": 34,
+   "cost": 32000,
+   "text": "Näher kommt man den Sternen zu Fuß nicht.",
+   "bonus": "Magische Pflanzen wachsen hier 20 % schneller und tragen 15 % mehr.",
+   "parcelCost": 5200,
+   "parcelLevel": 34
+  }
+ ],
+ "repairs": [
+  {
+   "id": "brunnen",
+   "name": "Der alte Brunnen",
+   "zone": 1,
+   "cost": 25,
+   "level": 1,
+   "items": [],
+   "text": "Ein neues Seil, eine neue Kurbel, und das Wasser singt wieder."
+  },
+  {
+   "id": "bruecke",
+   "name": "Die Holzbrücke",
+   "zone": 1,
+   "cost": 450,
+   "level": 6,
+   "items": [],
+   "text": "Sie führt über den Bach hinüber in den Erdbeer-Hain."
+  },
+  {
+   "id": "quelle",
+   "name": "Die versiegte Quelle",
+   "zone": 4,
+   "cost": 5000,
+   "level": 18,
+   "items": [],
+   "text": "Hinter Laub und Steinen wartet das Wasser schon ungeduldig."
+  },
+  {
+   "id": "bootshaus",
+   "name": "Das Bootshaus",
+   "zone": 5,
+   "cost": 12000,
+   "level": 28,
+   "items": [],
+   "text": "Neue Bretter, neue Taue, und die „Seerose“ schwimmt wieder."
+  },
+  {
+   "id": "sternwarte",
+   "name": "Die Sternwarte",
+   "zone": 6,
+   "cost": 24000,
+   "level": 34,
+   "items": [],
+   "text": "Eine neue Linse, damit der Himmel wieder näher rückt."
+  }
+ ]
+}
