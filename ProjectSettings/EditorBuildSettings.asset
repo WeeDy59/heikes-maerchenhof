@@ -4,6 +4,12 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_Project/Scenes/MainMenu.unity
+    guid: fe527016b102d5841add0ced96d72bbc
+  - enabled: 1
+    path: Assets/_Project/Scenes/FarmGameplay.unity
+    guid: be2c3bf4f24dc424eb9ae42d5a9a4791
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0

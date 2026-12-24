@@ -122,7 +122,7 @@ namespace HeikesMaerchenhof
                 p.Fill(PaintPath.RoundRect(3, -14, 94, 70, 15), B(Pal.C(255, 246, 222), Pal.C(252, 236, 202)).Vol(0.35f).Wash(0.4f).Ink(1.4f));
                 p.Stroke(PaintPath.Open(12, 49, 88, 49), 2.2f, Pal.Strawberry, 0.9f);
             });
-            Ui("letter", 512, 640, 90, p =>
+            Ui("letter", 512, 640, 150, p =>
             {
                 float h = p.LogicalHeight;
                 p.Fill(PaintPath.Smooth(4, 5, 3, h * 0.35f, 5, h * 0.7f, 4, h - 5, 30, h - 3.5f, 70, h - 5.5f, 96, h - 4, 95, h * 0.68f, 97, h * 0.33f, 95, 5, 68, 3.5f, 32, 5.5f), B(Pal.C(255, 248, 226), Pal.C(248, 228, 188)).Vol(0.45f).Wash(0.8f).Ink(0.8f));

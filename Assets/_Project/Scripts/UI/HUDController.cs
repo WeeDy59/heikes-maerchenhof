@@ -195,7 +195,7 @@ namespace HeikesMaerchenhof
             }
             UIFactory.SetSprite(questFace, q == null ? "portrait_puenktchen_neugierig" : DialogueUI.Portrait(q.giver, "froehlich"));
             questTitle.text = q == null ? "Kapitel " + c.number : q.title;
-            if (q == null) { questGoals.text = "Beginnt mit Level " + c.level + ". Genieß bis dahin einfach deinen Hof!"; return; }
+            if (q == null) { questGoals.text = GameManager.Save.level >= c.level ? "Gleich geht es los!" : "Beginnt mit Level " + c.level + ". Genieß bis dahin einfach deinen Hof!"; return; }
             string t = "";
             for (int i = 0; i < q.goals.Count; i++)
             {

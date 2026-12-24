@@ -251,7 +251,7 @@ namespace HeikesMaerchenhof
             if (ring != null && ring.Visible) ring.Hide();
             Select(null);
 
-            if (CompanionBird.Instance != null && CompanionBird.Instance.Hit(w)) { CompanionBird.Instance.Tapped(); return; }
+            if (Tool != FarmTool.Umbauen && CompanionBird.Instance != null && CompanionBird.Instance.Hit(w)) { CompanionBird.Instance.Tapped(); return; }
             if (Tool != FarmTool.Umbauen && VillagerController.Instance != null && VillagerController.Instance.TapAt(w)) { AudioManager.Play("tipp"); return; }
 
             FarmObject v = FarmGridManager.Instance != null ? FarmGridManager.Instance.Pick(w) : null;
