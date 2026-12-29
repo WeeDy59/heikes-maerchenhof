@@ -33,7 +33,7 @@ namespace HeikesMaerchenhof
             {
                 ItemData d = pool[Random.Range(0, pool.Count)];
                 pool.Remove(d);
-                int n = d.category == "feld" ? Random.Range(3, 7 + Mathf.Min(8, s.level / 4)) : d.category == "leckerei" ? Random.Range(1, 3) : Random.Range(2, 5);
+                int n = d.category == "feld" ? Random.Range(3, 7 + Mathf.Min(8, s.level / 4)) : d.category == "leckerei" || d.category == "fisch" ? Random.Range(1, 3) : Random.Range(2, 5);
                 o.wishes.Add(new ItemStack { id = d.id, count = n });
                 worth += d.price * n;
             }

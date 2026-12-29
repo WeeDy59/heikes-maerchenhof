@@ -13,7 +13,7 @@ namespace HeikesMaerchenhof
             return n;
         }
 
-        public static float Speed(PlacedObject o) { return 1f + (o.level - 1) * 0.2f; }
+        public static float Speed(PlacedObject o) { return (1f + (o.level - 1) * 0.2f) * (o.zone == 9 ? 1.25f : 1f); }
         public static int Seconds(PlacedObject o, RecipeData r) { return Mathf.Max(5, Mathf.RoundToInt(r.seconds / Speed(o))); }
         public static int UpgradeCost(PlacedObject o) { return GameDatabase.Workshop(o.id).cost * (o.level == 1 ? 3 : 8); }
         public static int UpgradeLevel(PlacedObject o) { return GameDatabase.Workshop(o.id).level + o.level * 5; }

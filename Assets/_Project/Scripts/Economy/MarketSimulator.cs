@@ -22,7 +22,7 @@ namespace HeikesMaerchenhof
                 cachedDay = GameTime.Today;
                 cachedLevel = level;
                 wanted.Clear();
-                var pool = GameDatabase.Items.items.FindAll(i => i.level <= level && i.category != "besonderes" && i.category != "futter" && i.id != "goldene_erdbeere");
+                var pool = GameDatabase.Items.items.FindAll(i => i.level <= level && i.category != "besonderes" && i.category != "futter" && i.id != "goldene_erdbeere" && (i.category != "fisch" || FishingSystem.Known(i.id)));
                 for (int k = 0; k < 40 && wanted.Count < 3 && pool.Count > 0; k++)
                 {
                     string id = pool[DaySeed("markt" + k) % pool.Count].id;

@@ -22,7 +22,11 @@ namespace HeikesMaerchenhof
             new Landmark { Id = "pilzhaus", Repair = "", Good = "bld_pilzhaus", Broken = "", Zone = 3, Pos = new Vector2(-3f, 5.75f) },
             new Landmark { Id = "quelle", Repair = "quelle", Good = "bld_quelle", Broken = "bld_quelle_alt", Zone = 4, Pos = new Vector2(-3.5f, 6.75f) },
             new Landmark { Id = "bootshaus", Repair = "bootshaus", Good = "bld_boathouse", Broken = "bld_boathouse_alt", Zone = 5, Pos = new Vector2(4.5f, 5.05f) },
-            new Landmark { Id = "sternwarte", Repair = "sternwarte", Good = "bld_observatory", Broken = "bld_observatory_alt", Zone = 6, Pos = new Vector2(0f, 5.95f) }
+            new Landmark { Id = "sternwarte", Repair = "sternwarte", Good = "bld_observatory", Broken = "bld_observatory_alt", Zone = 6, Pos = new Vector2(0f, 5.95f) },
+            new Landmark { Id = "sonnenhaus", Repair = "", Good = "bld_sonnenhaus", Broken = "", Zone = 7, Pos = new Vector2(-4f, 5.7f) },
+            new Landmark { Id = "riesenbaum", Repair = "", Good = "bld_riesenbaum", Broken = "", Zone = 8, Pos = new Vector2(2.6f, 6.75f) },
+            new Landmark { Id = "schneehuette", Repair = "", Good = "bld_schneehuette", Broken = "", Zone = 9, Pos = new Vector2(3.8f, 5.75f) },
+            new Landmark { Id = "apfelhaus", Repair = "", Good = "bld_apfelhaus", Broken = "", Zone = 10, Pos = new Vector2(-1.2f, 6.85f) }
         };
 
         private SpriteRenderer background;
@@ -91,6 +95,8 @@ namespace HeikesMaerchenhof
 
         // ------------------------------------------------------------------ Wildnis
 
+        private static readonly int[] Usual = { 1, 2, 5, 1, 2, 5, 5, 0, 3, 4, 1, 2 }, DeepWood = { 0, 2, 0, 1, 2, 4, 0, 2, 3, 4, 0, 2 }, Meadow = { 5, 5, 1, 5, 2, 5, 5, 0, 3, 5, 1, 5 };
+
         private void BuildWild(int zone)
         {
             foreach (List<SpriteRenderer> l in wild.Values) foreach (SpriteRenderer r in l) if (r != null) Destroy(r.gameObject);
@@ -103,17 +109,18 @@ namespace HeikesMaerchenhof
                     int parcel = IsoGrid.Parcel(x, y);
                     if (parcel < 0 || !IsoGrid.InField(zone, x, y) || IsParcelFree(zone, parcel)) continue;
                     int h = Mix(zone, x, y);
-                    if (h % 100 >= 72) continue;
+                    if (h % 100 >= (zone >= 7 ? 80 : 72)) continue; // hinter dem Hof ist es noch dichter zugewachsen
                     // Büsche, Farne und hohes Gras überwiegen; Bäumchen, Felsen und Stämme setzen Akzente.
-                    int[] mix = { 1, 2, 5, 1, 2, 5, 5, 0, 3, 4, 1, 2 };
+                    int[] mix = zone == 8 ? DeepWood : zone == 7 ? Meadow : Usual;
                     SpriteRenderer r = NewSprite("Wild", wildRoot);
-                    r.sprite = Art.Get("wild_" + mix[h / 100 % mix.Length]);
+                    r.sprite = Art.Get((zone == 9 ? "wild_schnee_" : "wild_") + mix[h / 100 % mix.Length]);
                     if (Art.Wind != null) r.sharedMaterial = Art.Wind;
                     Vector2 w = IsoGrid.ToWorld(x, y);
                     r.transform.position = new Vector3(w.x + (h / 7 % 21 - 10) * 0.016f, w.y + (h / 11 % 21 - 10) * 0.008f, 0f);
                     r.flipX = h / 13 % 2 == 0;
                     r.sortingOrder = IsoGrid.SortOrder(r.transform.position.y);
                     if (zone == 3 || zone == 6) r.color = new Color(0.86f, 0.88f, 1f, 1f);
+                    else if (zone == 7) r.color = new Color(1f, 0.96f, 0.72f, 1f);
                     wild[parcel].Add(r);
                 }
             }
@@ -186,8 +193,10 @@ namespace HeikesMaerchenhof
         {
             ZoneState z = State(zone);
             if (z == null || !z.open || parcel < 0 || z.freeParcels.Contains(parcel) || !TouchesFreeLand(zone, parcel)) return false;
-            if (GameManager.Save.level < ParcelLevel(zone) || !GameManager.Pay(ParcelCost(zone))) return false;
+            int paid = ParcelCost(zone);
+            if (GameManager.Save.level < ParcelLevel(zone) || !GameManager.Pay(paid)) return false;
             z.freeParcels.Add(parcel);
+            ForageSystem.Basket(zone, paid, IsoGrid.ParcelCenter(parcel));
             GameManager.Count("land", 1);
             LevelSystem.AddEp(10 + GameManager.Save.level * 2, IsoGrid.ParcelCenter(parcel));
             StoryManager.Found(3);
@@ -204,8 +213,9 @@ namespace HeikesMaerchenhof
             ZoneData d = GameDatabase.Zone(zone);
             SaveData s = GameManager.Save;
             if (s.level < d.level) return "Ab Level " + d.level;
+            if (s.chapter < d.chapter) return "Erst geht die Geschichte weiter.";
             if (zone == 2 && !s.repairs.Contains("bruecke")) return "Zuerst muss die Holzbrücke repariert werden.";
-            if (zone > 2 && !IsOpen(zone - 1)) return "Erst das Gebiet davor entdecken.";
+            if (d.needs > 1 && !IsOpen(d.needs)) return "Zuerst: " + GameDatabase.Zone(d.needs).name;
             if (!GameManager.CanPay(d.cost)) return "Es fehlen noch " + (d.cost - s.taler) + " Hof-Taler.";
             return "";
         }
@@ -218,7 +228,8 @@ namespace HeikesMaerchenhof
             z.open = true;
             z.freeParcels = new List<int> { 5, 6, 9 };
             FarmGridManager.GrowObstacles(zone, 6);
-            LevelSystem.AddEp(30 + zone * 40);
+            LevelSystem.AddEp(30 + GameDatabase.Zone(zone).level * 10);
+            for (int i = 0; i < ForageSystem.PerZone; i++) ForageSystem.Grow(zone);
             EventBus.RaiseProgress("zone", zone.ToString(), 1);
             EventBus.RaiseFarm();
             GameManager.SaveSoon();

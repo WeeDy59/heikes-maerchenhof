@@ -180,6 +180,19 @@ def _(g):
     for t in np.linspace(0,6.283,18,endpoint=False): rock(g,.42*math.cos(t),.42*math.sin(t),-.01,.085,STONEL)
     g.lathe([(.38,0),(.36,.05),(.001,.09)],SOIL,'soil',20)
     for i in range(60): t=i*2.4;r=.37*math.sqrt(i/60); F_FLOW(g,(r*math.cos(t),r*math.sin(t),.03),.62); g.leaf((r*math.cos(t),r*math.sin(t),.03),(rv(g,-1,1),rv(g,-1,1),1),.16,.05,LEAF)
+@dd('hundehuette')
+def _(g):
+    planks(g,(-.30,-.26,0),(.30,-.26,0),.36,WOODL,.10); planks(g,(.30,-.26,0),(.30,.30,0),.36,WOODL,.10); g.box(0,.02,0,.58,.52,.36,WOOD); g.raw([(-.30,-.265,.36),(.30,-.265,.36),(0,-.265,.60),(-.30,.30,.36),(.30,.30,.36),(0,.30,.60)],[(0,1,2),(4,3,5)],WOODL,'wood')
+    g.box(0,-.285,.0,.27,.03,.17,rgb('452a1c'),'flat',jit=0); g.cyl(0,-.27,.17,.135,.03,rgb('452a1c'),'flat',M=R(90,0,0)); shingles(g,(-.39,.34,.31),(-.39,-.34,.31),(0,-.34,.65),(0,.34,.65),BERRY,.12,.025); shingles(g,(.39,-.34,.31),(.39,.34,.31),(0,.34,.65),(0,-.34,.65),BERRY,.12,.025); g.beam((0,-.36,.655),(0,.36,.655),.05,WOODD)
+    g.ball(-.05,-.30,.42,.030,.014,.030,col=WHITE,kind='skin',n=8); g.ball(.05,-.30,.42,.030,.014,.030,col=WHITE,kind='skin',n=8); g.ball(0,-.30,.42,.055,.013,.017,col=WHITE,kind='skin',n=8)
+    g.lathe([(.12,0),(.10,.07),(.085,.07)],rgb('5a94c8'),'fruit',18,M=T(.40,-.42,0)); [g.ball(.40+.045*math.cos(t),-.42+.045*math.sin(t),.07,.028,col=rgb('b8743c'),kind='skin',n=7) for t in range(6)]; g.ball(-.34,-.44,.05,.05,col=BERRY,n=10); flowersline(g,(-.42,-.2,0),(-.42,.25,0),6)
+@dd('katzenkorb')
+def _(g):
+    for k in range(5): g.tube([((.30+.022*k)*math.cos(t),(.25+.018*k)*math.sin(t),.04+.052*k+(.0 if k<3 or math.sin(t)>-.5 else -.05)) for t in np.linspace(0,6.283,25)],.034,.034,WOODL if k%2 else rgb('c99a5c'),'straw',n=8)
+    g.ball(0,0,.10,.30,.25,.10,col=PINK,kind='cloth',n=16); [g.ball(.18*math.cos(t),.14*math.sin(t),.175,.018,.018,.010,col=WHITE,kind='cloth',n=6) for t in np.linspace(0,6,8)]
+    g.ball(.30,-.36,.07,.075,col=rgb('6db1e6'),kind='cloth',n=12)
+    for a in range(6): t=a*.5; g.tube([(.30+.078*math.cos(t)*math.cos(u),-.36+.078*math.sin(u),.07+.078*math.sin(t)*math.cos(u)) for u in np.linspace(-2.6,.2,7)],.005,.005,rgb('4a8ac0'),'cloth',n=4)
+    g.tube([(.24,-.40,.02),(.10,-.44,.012),(-.02,-.38,.012),(-.14,-.43,.012)],.007,.007,rgb('6db1e6'),'cloth'); flowersline(g,(-.42,-.18,0),(-.30,-.38,0),4)
 @dd('vogelhaus')
 def _(g):
     g.cyl(0,0,0,.035,.85,WOOD); g.push(T(0,0,.85)); g.box(0,0,0,.36,.30,.04,WOODL); g.box(0,0,.04,.26,.22,.24,rgb('fbe3a8')); g.raw([(-.13,-.11,.28),(.13,-.11,.28),(0,-.11,.42),(-.13,.11,.28),(.13,.11,.28),(0,.11,.42)],[(0,1,2),(4,3,5)],rgb('fbe3a8'),'wood'); g.cyl(0,-.115,.17,.05,.01,EYE,'flat',M=R(90,0,0),n=14); g.tube([(0,-.11,.09),(0,-.17,.09)],.01,.01,WOODD)

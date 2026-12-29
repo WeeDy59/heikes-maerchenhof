@@ -5869,6 +5869,2580 @@
    ],
    "rewardStars": 8,
    "rewardTaler": 6600
+  },
+  {
+   "number": 21,
+   "title": "Ein Ring im Brötchenteig",
+   "level": 48,
+   "place": "Das ganze Tal",
+   "intro": [
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Der Sommer ist zurück im Tal. Es duftet nach warmem Brot, und irgendwo klopft ein Hammer. Immer dreimal, dann lange gar nicht."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "neugierig",
+     "text": "Jonas ist komisch, Heike. Er hat heute Morgen einen Zaunpfahl gegrüßt. Zweimal!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "Jonas? Der grüßt doch sonst nicht einmal Menschen zweimal."
+    },
+    {
+     "speaker": "jonas",
+     "mood": "geruehrt",
+     "text": "Heike. Gut, dass du da bist. Ich muss was fragen. Also nicht dich. Aber dich zuerst."
+    },
+    {
+     "speaker": "jonas",
+     "mood": "ueberrascht",
+     "text": "Ich möchte Berta heiraten."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "ueberrascht",
+     "text": "PIEP!"
+    }
+   ],
+   "quests": [
+    {
+     "id": "k21_1",
+     "title": "Das kleinste Werkstück",
+     "giver": "jonas",
+     "goals": [
+      {
+       "type": "build",
+       "target": "deko",
+       "amount": 48
+      },
+      {
+       "type": "harvest",
+       "target": "margerite",
+       "amount": 30
+      }
+     ],
+     "start": [
+      {
+       "speaker": "jonas",
+       "mood": "froehlich",
+       "text": "Ich habe einen Ring geschnitzt. Aus dem Holz vom alten Mühlrad. Unter dem haben wir als Kinder Verstecken gespielt."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Oh, Jonas. Der ist wunderschön."
+      },
+      {
+       "speaker": "jonas",
+       "mood": "neugierig",
+       "text": "Aber wie fragt man so was? Hilf mir. Mach den Hof schön. Und bring Blumen. Viele. Falls mir die Worte ausgehen."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "jonas",
+       "mood": "geruehrt",
+       "text": "Margeriten. Die mag sie am liebsten. Sie zupft daran und sagt: „Er liebt mich.“ Das „nicht“ lässt sie immer weg."
+      }
+     ],
+     "taler": 2650,
+     "ep": 1525,
+     "stars": 0
+    },
+    {
+     "id": "k21_2",
+     "title": "Übung macht den Bräutigam",
+     "giver": "fridolin",
+     "goals": [
+      {
+       "type": "craft",
+       "target": "apfelpunsch",
+       "amount": 3
+      },
+      {
+       "type": "pet",
+       "target": "",
+       "amount": 15
+      }
+     ],
+     "start": [
+      {
+       "speaker": "fridolin",
+       "mood": "stolz",
+       "text": "Einen Antrag muss man üben! Ich spiele die Berta. Mit Schürze und allem!"
+      },
+      {
+       "speaker": "jonas",
+       "mood": "ueberrascht",
+       "text": "Muss das sein?"
+      },
+      {
+       "speaker": "fridolin",
+       "mood": "froehlich",
+       "text": "Junge, ich habe damals meiner Käthe den Antrag im Schweinestall gemacht. Weil ich vorher nicht geübt hatte!"
+      }
+     ],
+     "done": [
+      {
+       "speaker": "fridolin",
+       "mood": "geruehrt",
+       "text": "Er hat vor mir gekniet und kein Wort herausgebracht. Und ich alter Esel habe trotzdem Ja gesagt."
+      }
+     ],
+     "taler": 2650,
+     "ep": 1525,
+     "stars": 0
+    },
+    {
+     "id": "k21_3",
+     "title": "Ein Zettel im Mehl",
+     "giver": "clara",
+     "goals": [
+      {
+       "type": "order",
+       "target": "",
+       "amount": 12
+      },
+      {
+       "type": "sell",
+       "target": "",
+       "amount": 60
+      }
+     ],
+     "start": [
+      {
+       "speaker": "clara",
+       "mood": "stolz",
+       "text": "Ich weiß von NICHTS! Aber falls jemand heiraten sollte, rein zufällig, dann bräuchte man Bänder, Gläser und eine Kapelle!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "ueberrascht",
+       "text": "Clara! Wer hat es dir verraten?"
+      },
+      {
+       "speaker": "clara",
+       "mood": "froehlich",
+       "text": "Der Zaunpfahl. Halte bitte Berta auf dem Markt beschäftigt, ja? Mit gaaanz vielen Bestellungen!"
+      }
+     ],
+     "done": [
+      {
+       "speaker": "clara",
+       "mood": "geruehrt",
+       "text": "Sie hat nichts gemerkt! Dabei hat Jonas sie dreimal mit „Frau Berta Schreiner“ angeredet!"
+      }
+     ],
+     "taler": 2650,
+     "ep": 1525,
+     "stars": 0
+    },
+    {
+     "id": "k21_4",
+     "title": "Der Ring ist weg!",
+     "giver": "jonas",
+     "goals": [
+      {
+       "type": "clear",
+       "target": "",
+       "amount": 6
+      },
+      {
+       "type": "water",
+       "target": "",
+       "amount": 30
+      },
+      {
+       "type": "level",
+       "target": "",
+       "amount": 49
+      }
+     ],
+     "start": [
+      {
+       "speaker": "jonas",
+       "mood": "ueberrascht",
+       "text": "Heike! Der Ring! Er lag auf der Fensterbank in der Backstube. Zum Lüften. Jetzt ist er weg!"
+      },
+      {
+       "speaker": "puenktchen",
+       "mood": "stolz",
+       "text": "Wir suchen! Ich übernehme die Krümel. Also, ich suche UNTER den Krümeln."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "puenktchen",
+       "mood": "neugierig",
+       "text": "Hier ist er nicht. Da auch nicht. Heike, sag mal, wo stand eigentlich Bertas Teigschüssel?"
+      },
+      {
+       "speaker": "jonas",
+       "mood": "geruehrt",
+       "text": "Unter der Fensterbank."
+      }
+     ],
+     "taler": 2650,
+     "ep": 1525,
+     "stars": 0
+    },
+    {
+     "id": "k21_5",
+     "title": "Hundert Brötchen",
+     "giver": "berta",
+     "goals": [
+      {
+       "type": "craft",
+       "target": "bauernbrot",
+       "amount": 8
+      },
+      {
+       "type": "craft",
+       "target": "butter",
+       "amount": 4
+      }
+     ],
+     "start": [
+      {
+       "speaker": "berta",
+       "mood": "froehlich",
+       "text": "Kindchen, was guckt ihr denn alle so? Es ist Brötchentag! Hundert Stück! Wer hilft mir beim Aufschneiden?"
+      },
+      {
+       "speaker": "jonas",
+       "mood": "ueberrascht",
+       "text": "Ich! Alle! Ganz vorsichtig!"
+      }
+     ],
+     "done": [
+      {
+       "speaker": "berta",
+       "mood": "neugierig",
+       "text": "Siebenundneunzig, achtundneunzig, neunundneunzig. Nanu? Dieses hier klappert ja."
+      }
+     ],
+     "taler": 2650,
+     "ep": 1525,
+     "stars": 0
+    },
+    {
+     "id": "k21_6",
+     "title": "Die Frage aller Fragen",
+     "giver": "berta",
+     "goals": [
+      {
+       "type": "craft",
+       "target": "fruehlingsstrauss",
+       "amount": 4
+      },
+      {
+       "type": "harvest",
+       "target": "rose",
+       "amount": 24
+      }
+     ],
+     "start": [
+      {
+       "speaker": "berta",
+       "mood": "ueberrascht",
+       "text": "Da ist ein RING in meinem Brötchen. Jonas? Warum kniest du denn? Hast du etwas verloren?"
+      },
+      {
+       "speaker": "jonas",
+       "mood": "geruehrt",
+       "text": "Ja. Mein Herz. Schon vor vierzig Jahren. An dich."
+      },
+      {
+       "speaker": "erzaehler",
+       "mood": "geruehrt",
+       "text": "Es wird so still in der Backstube, dass man den Teig aufgehen hört."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "berta",
+       "mood": "geruehrt",
+       "text": "Du lieber, dummer, wunderbarer Mann. Vierzig Jahre! Der Teig wäre längst übergelaufen!"
+      },
+      {
+       "speaker": "berta",
+       "mood": "stolz",
+       "text": "Ja! Natürlich ja! Und jetzt steh auf, du kniest in der Butter."
+      }
+     ],
+     "taler": 2650,
+     "ep": 1525,
+     "stars": 2
+    }
+   ],
+   "outro": [
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "An diesem Abend essen alle Brötchen. Sehr langsam und sehr vorsichtig, falls noch jemand einen Antrag versteckt hat."
+    },
+    {
+     "speaker": "fridolin",
+     "mood": "geruehrt",
+     "text": "Weißt du, Heike, ich habe immer gewusst, dass die zwei zusammengehören. Ich hab's nur keinem gesagt."
+    },
+    {
+     "speaker": "lotte",
+     "mood": "neugierig",
+     "text": "Darf ich Blumen streuen? Und den Ring tragen? Und die Torte anschneiden? Und vorher schon mal probieren?"
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Dann haben wir wohl eine Hochzeit vorzubereiten!"
+    }
+   ],
+   "rewardStars": 8,
+   "rewardTaler": 6950
+  },
+  {
+   "number": 22,
+   "title": "Die große Hochzeit",
+   "level": 49,
+   "place": "Das ganze Tal",
+   "intro": [
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Seit dem Brötchentag hängt an jeder Tür im Tal ein Zettel: „Hochzeit! Alle! Auch die Hühner!“"
+    },
+    {
+     "speaker": "berta",
+     "mood": "ueberrascht",
+     "text": "Ich habe eine Liste gemacht. Und eine Liste für die Listen. Und die ist mir in den Teig gefallen!"
+    },
+    {
+     "speaker": "rosalie",
+     "mood": "froehlich",
+     "text": "Setz dich, Berta. Eine Braut soll tanzen und nicht backen."
+    },
+    {
+     "speaker": "berta",
+     "mood": "neugierig",
+     "text": "Aber wer macht denn dann die Torte?"
+    },
+    {
+     "speaker": "heike",
+     "mood": "stolz",
+     "text": "Na, wer wohl?"
+    }
+   ],
+   "quests": [
+    {
+     "id": "k22_1",
+     "title": "Die Farbe des Glücks",
+     "giver": "clara",
+     "goals": [
+      {
+       "type": "harvest",
+       "target": "hortensie",
+       "amount": 24
+      },
+      {
+       "type": "craft",
+       "target": "rosenkranz",
+       "amount": 4
+      }
+     ],
+     "start": [
+      {
+       "speaker": "clara",
+       "mood": "froehlich",
+       "text": "Wir brauchen eine Hochzeitsfarbe! Ich habe zweiundvierzig Muster mitgebracht!"
+      },
+      {
+       "speaker": "jonas",
+       "mood": "froehlich",
+       "text": "Holz."
+      },
+      {
+       "speaker": "clara",
+       "mood": "ueberrascht",
+       "text": "Holz ist doch keine Farbe! Hortensien! Rosa UND Blau! Dann streitet sich niemand!"
+      }
+     ],
+     "done": [
+      {
+       "speaker": "clara",
+       "mood": "geruehrt",
+       "text": "Wie die Blüten nebeneinander stehen, rosa und blau. Fast wie die beiden, findest du nicht?"
+      }
+     ],
+     "taler": 2750,
+     "ep": 1583,
+     "stars": 0
+    },
+    {
+     "id": "k22_2",
+     "title": "Etwas Altes, etwas Neues",
+     "giver": "rosalie",
+     "goals": [
+      {
+       "type": "craft",
+       "target": "wolkenpulli",
+       "amount": 2
+      },
+      {
+       "type": "craft",
+       "target": "lavendelsaeckchen",
+       "amount": 5
+      }
+     ],
+     "start": [
+      {
+       "speaker": "rosalie",
+       "mood": "geruehrt",
+       "text": "Etwas Altes, etwas Neues, etwas Geliehenes und etwas Blaues. So will es der Brauch."
+      },
+      {
+       "speaker": "rosalie",
+       "mood": "froehlich",
+       "text": "Das Alte habe ich schon: meinen Schleier. Er lag dreißig Jahre im Schrank und hat auf jemanden gewartet."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "berta",
+       "mood": "geruehrt",
+       "text": "Rosalie. Er passt. Als hättest du immer gewusst, für wen er ist."
+      },
+      {
+       "speaker": "rosalie",
+       "mood": "geruehrt",
+       "text": "Hab ich auch, meine Liebe. Hab ich auch."
+      }
+     ],
+     "taler": 2750,
+     "ep": 1583,
+     "stars": 0
+    },
+    {
+     "id": "k22_3",
+     "title": "Der Junggesellenabend",
+     "giver": "hinnerk",
+     "goals": [
+      {
+       "type": "fish",
+       "target": "",
+       "amount": 15
+      },
+      {
+       "type": "craft",
+       "target": "raeucherforelle",
+       "amount": 4
+      }
+     ],
+     "start": [
+      {
+       "speaker": "hinnerk",
+       "mood": "stolz",
+       "text": "Ein Bräutigam muss noch einmal mit Männern aufs Wasser! So ist das Brauch bei uns auf See!"
+      },
+      {
+       "speaker": "jonas",
+       "mood": "neugierig",
+       "text": "Was macht man da?"
+      },
+      {
+       "speaker": "hinnerk",
+       "mood": "froehlich",
+       "text": "Angeln. Schweigen. Und um acht ins Bett."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "jonas",
+       "mood": "geruehrt",
+       "text": "Schönster Abend meines Lebens. Bis morgen jedenfalls."
+      }
+     ],
+     "taler": 2750,
+     "ep": 1583,
+     "stars": 0
+    },
+    {
+     "id": "k22_4",
+     "title": "Das große Kochen",
+     "giver": "fridolin",
+     "goals": [
+      {
+       "type": "craft",
+       "target": "hochzeitssuppe",
+       "amount": 5
+      },
+      {
+       "type": "craft",
+       "target": "omas_rotkohl",
+       "amount": 4
+      }
+     ],
+     "start": [
+      {
+       "speaker": "fridolin",
+       "mood": "froehlich",
+       "text": "Eine Hochzeit ohne Hochzeitssuppe ist wie eine Mühle ohne Wind! Mein Rezept ist von meiner Käthe."
+      },
+      {
+       "speaker": "fridolin",
+       "mood": "geruehrt",
+       "text": "Ich habe sie seit Jahren nicht gekocht. Allein schmeckt sie nicht. Aber für alle? Für alle schmeckt sie wieder."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "fridolin",
+       "mood": "stolz",
+       "text": "Drei Teller hab ich gegessen! Nur zum Prüfen. Käthe hätte gesagt: Mehr Petersilie. Und sie hätte recht gehabt."
+      }
+     ],
+     "taler": 2750,
+     "ep": 1583,
+     "stars": 0
+    },
+    {
+     "id": "k22_5",
+     "title": "Fünf Stockwerke Liebe",
+     "giver": "lotte",
+     "goals": [
+      {
+       "type": "craft",
+       "target": "hochzeitstorte",
+       "amount": 1
+      },
+      {
+       "type": "level",
+       "target": "",
+       "amount": 50
+      }
+     ],
+     "start": [
+      {
+       "speaker": "lotte",
+       "mood": "stolz",
+       "text": "Ich habe eine Torte GEZEICHNET! Sie hat fünf Stockwerke, eine Rutsche und einen Balkon!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Dann fangen wir unten an. Und die Rutsche machen wir aus Zuckerguss."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "lotte",
+       "mood": "ueberrascht",
+       "text": "Sie ist höher als ich! Und sie steht! Niemand niest, bitte! NIEMAND NIEST!"
+      }
+     ],
+     "taler": 2750,
+     "ep": 1583,
+     "stars": 0
+    },
+    {
+     "id": "k22_6",
+     "title": "Ja, ich will",
+     "giver": "rosalie",
+     "goals": [
+      {
+       "type": "build",
+       "target": "deko_rosenbogen",
+       "amount": 1
+      },
+      {
+       "type": "charme",
+       "target": "",
+       "amount": 800
+      }
+     ],
+     "start": [
+      {
+       "speaker": "rosalie",
+       "mood": "froehlich",
+       "text": "Ein Bogen voller Rosen, Heike. Da sollen sie hindurchgehen. Den Rest macht das Glück ganz allein."
+      },
+      {
+       "speaker": "puenktchen",
+       "mood": "stolz",
+       "text": "Ich singe! Ich habe geübt! Der Kater vom Müller ist deswegen ausgezogen!"
+      }
+     ],
+     "done": [
+      {
+       "speaker": "erzaehler",
+       "mood": "geruehrt",
+       "text": "Unter dem Rosenbogen stehen zwei Menschen und haben alles vergessen, was sie sagen wollten."
+      },
+      {
+       "speaker": "jonas",
+       "mood": "geruehrt",
+       "text": "Ja."
+      },
+      {
+       "speaker": "berta",
+       "mood": "geruehrt",
+       "text": "Das war sein ganzer Text. Und es war der schönste, den ich je gehört habe."
+      }
+     ],
+     "taler": 2750,
+     "ep": 1583,
+     "stars": 2
+    }
+   ],
+   "outro": [
+    {
+     "speaker": "erzaehler",
+     "mood": "geruehrt",
+     "text": "Es wird getanzt, bis der Mond müde wird. Sogar Aurelius tanzt, allerdings nach einer Sternkarte."
+    },
+    {
+     "speaker": "clara",
+     "mood": "ueberrascht",
+     "text": "Der Brautstrauß! Achtung! Sie wirft!"
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Der Strauß fliegt hoch, dreht sich zweimal und landet genau in Kapitän Hinnerks Suppenteller."
+    },
+    {
+     "speaker": "hinnerk",
+     "mood": "ueberrascht",
+     "text": "Donnerlittchen."
+    },
+    {
+     "speaker": "rosalie",
+     "mood": "froehlich",
+     "text": "Schau mich nicht so an, Hinnerk. Iss deine Suppe."
+    }
+   ],
+   "rewardStars": 8,
+   "rewardTaler": 7150
+  },
+  {
+   "number": 23,
+   "title": "Zirkus Sternenzelt",
+   "level": 50,
+   "place": "Heikes Hauptwiese",
+   "intro": [
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Zwei Wochen nach der Hochzeit steht am Morgen ein Plakat an der Mühle. Es ist verblichen, eingerissen und voller Sterne."
+    },
+    {
+     "speaker": "lotte",
+     "mood": "ueberrascht",
+     "text": "„Zirkus Sternenzelt! Heute! Oder morgen! Je nachdem, wie der Esel geht!“ Heike! Ein ZIRKUS!"
+    },
+    {
+     "speaker": "bruno",
+     "mood": "neugierig",
+     "text": "Dieses Plakat. Das habe ich selbst gemalt. Vor zwölf Jahren."
+    },
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "Bruno? Was ist denn? Du bist ja ganz blass."
+    },
+    {
+     "speaker": "bruno",
+     "mood": "neugierig",
+     "text": "Nichts, nichts. Ich habe nur gerade zum ersten Mal in meinem Leben eine Tomate fallen lassen."
+    }
+   ],
+   "quests": [
+    {
+     "id": "k23_1",
+     "title": "Der Koch, der verschwand",
+     "giver": "lotte",
+     "goals": [
+      {
+       "type": "harvest",
+       "target": "tomate",
+       "amount": 40
+      },
+      {
+       "type": "craft",
+       "target": "ofengemuese",
+       "amount": 3
+      }
+     ],
+     "start": [
+      {
+       "speaker": "lotte",
+       "mood": "neugierig",
+       "text": "Warum bist du nicht mehr beim Zirkus, Bruno? Hat dich der Löwe gefressen? Nein, oder? Dann wärst du ja nicht hier."
+      },
+      {
+       "speaker": "bruno",
+       "mood": "froehlich",
+       "text": "Kluges Kind. Kommt, wir kochen etwas. Beim Schnippeln erzählt es sich leichter."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "bruno",
+       "mood": "neugierig",
+       "text": "Ich war Koch und Jongleur. Eines Abends fiel mir die große Jubiläumstorte aus der Hand. Vor allen Leuten. Da habe ich mich so geschämt, dass ich gegangen bin. Einfach so, bei Nacht."
+      }
+     ],
+     "taler": 2800,
+     "ep": 1642,
+     "stars": 0
+    },
+    {
+     "id": "k23_2",
+     "title": "Hufspuren am Bach",
+     "giver": "aurelius",
+     "goals": [
+      {
+       "type": "water",
+       "target": "",
+       "amount": 40
+      },
+      {
+       "type": "fish",
+       "target": "",
+       "amount": 10
+      }
+     ],
+     "start": [
+      {
+       "speaker": "aurelius",
+       "mood": "neugierig",
+       "text": "Höchst bemerkenswert! Am Bach fand ich Spuren. Hufe, Räder und etwas mit sehr großen, sehr weichen Pfoten!"
+      },
+      {
+       "speaker": "puenktchen",
+       "mood": "ueberrascht",
+       "text": "Wie weich? Wie groß? Ich frage nur für einen Freund, der ein Vogel ist!"
+      }
+     ],
+     "done": [
+      {
+       "speaker": "aurelius",
+       "mood": "stolz",
+       "text": "Meine Berechnung ergibt: ein Esel, zwei Wagen und eine Matratze. Oder ein Löwe. Ich tippe auf Matratze."
+      }
+     ],
+     "taler": 2800,
+     "ep": 1642,
+     "stars": 0
+    },
+    {
+     "id": "k23_3",
+     "title": "Zwei Wagen und ein Esel",
+     "giver": "clara",
+     "goals": [
+      {
+       "type": "order",
+       "target": "",
+       "amount": 14
+      },
+      {
+       "type": "craft",
+       "target": "zitronenlimonade",
+       "amount": 4
+      }
+     ],
+     "start": [
+      {
+       "speaker": "clara",
+       "mood": "ueberrascht",
+       "text": "Sie sind da! Zwei bunte Wagen! Aber sie sehen so müde aus, die Leute. Und so staubig!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Dann brauchen sie zuerst etwas zu trinken. Und zwar das Gute."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "erzaehler",
+       "mood": "froehlich",
+       "text": "Eine alte Zirkusdirektorin mit silbernem Zopf trinkt ihr Glas leer und seufzt: „So freundlich war seit hundert Dörfern niemand zu uns.“"
+      },
+      {
+       "speaker": "erzaehler",
+       "mood": "neugierig",
+       "text": "Dann hebt sie die Nase. „Moment. Das riecht hier nach Brunos Ofengemüse.“"
+      }
+     ],
+     "taler": 2800,
+     "ep": 1642,
+     "stars": 0
+    },
+    {
+     "id": "k23_4",
+     "title": "Der Löwe Gurke",
+     "giver": "mila",
+     "goals": [
+      {
+       "type": "harvest",
+       "target": "gurke",
+       "amount": 40
+      },
+      {
+       "type": "pet",
+       "target": "",
+       "amount": 25
+      },
+      {
+       "type": "level",
+       "target": "",
+       "amount": 51
+      }
+     ],
+     "start": [
+      {
+       "speaker": "mila",
+       "mood": "neugierig",
+       "text": "Heike! Da liegt ein Löwe in deiner Wiese! Ein richtiger! Er hat sich auf den Rücken gerollt!"
+      },
+      {
+       "speaker": "bruno",
+       "mood": "neugierig",
+       "text": "Gurke? GURKE! Mein alter Freund! Du bist ja ganz grau um die Schnauze!"
+      }
+     ],
+     "done": [
+      {
+       "speaker": "erzaehler",
+       "mood": "geruehrt",
+       "text": "Der Löwe legt Bruno beide Pfoten auf die Schultern und schleckt ihm die Kochmütze vom Kopf."
+      },
+      {
+       "speaker": "mila",
+       "mood": "stolz",
+       "text": "Er frisst nur Gurken. Wirklich nur Gurken. Das erklärt den Namen."
+      }
+     ],
+     "taler": 2800,
+     "ep": 1642,
+     "stars": 0
+    },
+    {
+     "id": "k23_5",
+     "title": "Zwölf Jahre alte Krümel",
+     "giver": "berta",
+     "goals": [
+      {
+       "type": "craft",
+       "target": "erdbeerkuchen",
+       "amount": 4
+      },
+      {
+       "type": "craft",
+       "target": "rhabarberkuchen",
+       "amount": 3
+      }
+     ],
+     "start": [
+      {
+       "speaker": "berta",
+       "mood": "neugierig",
+       "text": "Bruno hockt hinter dem Schuppen und traut sich nicht heraus. Wegen einer Torte! Wegen EINER Torte!"
+      },
+      {
+       "speaker": "berta",
+       "mood": "froehlich",
+       "text": "Ich backe jetzt Kuchen, Heike. Und dann lassen wir alle einen fallen. Mit Absicht."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "erzaehler",
+       "mood": "froehlich",
+       "text": "Es macht platsch. Und noch einmal platsch. Dann lacht die Zirkusdirektorin, bis ihr die Tränen kommen."
+      },
+      {
+       "speaker": "bruno",
+       "mood": "froehlich",
+       "text": "Ihr … ihr habt extra … ach, ihr seid ja alle völlig verrückt. Danke."
+      }
+     ],
+     "taler": 2800,
+     "ep": 1642,
+     "stars": 0
+    },
+    {
+     "id": "k23_6",
+     "title": "Ein Loch im Sternenzelt",
+     "giver": "rosalie",
+     "goals": [
+      {
+       "type": "craft",
+       "target": "wollschal",
+       "amount": 4
+      },
+      {
+       "type": "craft",
+       "target": "alpakadecke",
+       "amount": 3
+      }
+     ],
+     "start": [
+      {
+       "speaker": "rosalie",
+       "mood": "geruehrt",
+       "text": "Ihr Zelt ist so zerrissen, dass sie seit Monaten nicht mehr auftreten konnten. Man sieht die echten Sterne hindurch."
+      },
+      {
+       "speaker": "rosalie",
+       "mood": "froehlich",
+       "text": "Hol Wolle, mein Herz. Wir flicken. Und wo ein Loch zu groß ist, da nähen wir einen Stern darüber."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "rosalie",
+       "mood": "stolz",
+       "text": "Siebenundvierzig Löcher. Siebenundvierzig Sterne. Jetzt ist es schöner als neu."
+      }
+     ],
+     "taler": 2800,
+     "ep": 1642,
+     "stars": 2
+    }
+   ],
+   "outro": [
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Am Abend steht das Zelt mitten auf der Hauptwiese. Es leuchtet wie eine Laterne, die jemand sehr groß geträumt hat."
+    },
+    {
+     "speaker": "bruno",
+     "mood": "froehlich",
+     "text": "Zwölf Jahre lang dachte ich, sie wären böse auf mich. Dabei haben sie mich zwölf Jahre lang gesucht."
+    },
+    {
+     "speaker": "lotte",
+     "mood": "stolz",
+     "text": "Dann MÜSST ihr jetzt eine Vorstellung geben! Und ich bin die Ansagerin! Ich habe schon eine Stimme!"
+    }
+   ],
+   "rewardStars": 8,
+   "rewardTaler": 7350
+  },
+  {
+   "number": 24,
+   "title": "Das Zelt unter den Kirschbäumen",
+   "level": 51,
+   "place": "Heikes Hauptwiese",
+   "intro": [
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "„In fünf Tagen spielen wir“, sagt die Zirkusdirektorin. „Aber uns fehlen zwei Akrobaten, ein Zauberer und die halbe Kapelle.“"
+    },
+    {
+     "speaker": "fridolin",
+     "mood": "stolz",
+     "text": "Ich kann auf dem Kamm blasen!"
+    },
+    {
+     "speaker": "clara",
+     "mood": "stolz",
+     "text": "Ich kann aus einer Marktfrau zwei machen! Mit Spiegeln!"
+    },
+    {
+     "speaker": "jonas",
+     "mood": "neugierig",
+     "text": "Ich kann … still sein."
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Seht ihr? Wir haben alles, was wir brauchen."
+    }
+   ],
+   "quests": [
+    {
+     "id": "k24_1",
+     "title": "Das alte Karussell",
+     "giver": "jonas",
+     "goals": [
+      {
+       "type": "build",
+       "target": "deko_karussell",
+       "amount": 1
+      }
+     ],
+     "start": [
+      {
+       "speaker": "jonas",
+       "mood": "geruehrt",
+       "text": "Hinten im Wagen liegt ein Karussell. In Einzelteilen. Pferdchen ohne Schweif, ein Dach ohne Fahne."
+      },
+      {
+       "speaker": "jonas",
+       "mood": "stolz",
+       "text": "Ich habe geheiratet, Heike. Ich kann alles. Such du einen schönen Platz dafür aus."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "lotte",
+       "mood": "ueberrascht",
+       "text": "Es DREHT sich! Darf ich auf das gelbe? Darf Opa auf das gelbe? Darf Gurke auf das gelbe?"
+      },
+      {
+       "speaker": "fridolin",
+       "mood": "froehlich",
+       "text": "Huiiii! Ich nehme alles zurück, was ich je über Schwindel gesagt habe!"
+      }
+     ],
+     "taler": 2900,
+     "ep": 1702,
+     "stars": 0
+    },
+    {
+     "id": "k24_2",
+     "title": "Popcorn für das ganze Tal",
+     "giver": "anton",
+     "goals": [
+      {
+       "type": "harvest",
+       "target": "mais",
+       "amount": 60
+      },
+      {
+       "type": "craft",
+       "target": "butter",
+       "amount": 5
+      }
+     ],
+     "start": [
+      {
+       "speaker": "anton",
+       "mood": "froehlich",
+       "text": "Mädchen, zum Zirkus gehört Mais, der springt. Das hab ich als Bub gelernt. Nur einen Deckel, den hab ich damals vergessen."
+      },
+      {
+       "speaker": "anton",
+       "mood": "stolz",
+       "text": "Diesmal nehm ich einen Deckel."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "anton",
+       "mood": "neugierig",
+       "text": "Er war zu klein, der Deckel. Es schneit jetzt Popcorn. Schau, wie sich die Hühner freuen!"
+      }
+     ],
+     "taler": 2900,
+     "ep": 1702,
+     "stars": 0
+    },
+    {
+     "id": "k24_3",
+     "title": "Der Zauberer mit dem falschen Hut",
+     "giver": "aurelius",
+     "goals": [
+      {
+       "type": "harvest",
+       "target": "sternenblume",
+       "amount": 24
+      },
+      {
+       "type": "craft",
+       "target": "sternenkranz",
+       "amount": 3
+      }
+     ],
+     "start": [
+      {
+       "speaker": "aurelius",
+       "mood": "stolz",
+       "text": "Ich übernehme die Zauberei! Ein Wissenschaftler zaubert nicht, er staunt nur besonders gründlich!"
+      },
+      {
+       "speaker": "aurelius",
+       "mood": "neugierig",
+       "text": "Allerdings ist in meinem Hut bisher nur mein Kopf erschienen."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "puenktchen",
+       "mood": "stolz",
+       "text": "Ta-daa! Ich war im Hut! Ich habe geschlafen, deswegen kam ich erst nach der Pause!"
+      }
+     ],
+     "taler": 2900,
+     "ep": 1702,
+     "stars": 0
+    },
+    {
+     "id": "k24_4",
+     "title": "Kostüme mit Glitzer",
+     "giver": "clara",
+     "goals": [
+      {
+       "type": "craft",
+       "target": "kuschelsocken",
+       "amount": 5
+      },
+      {
+       "type": "collect",
+       "target": "regenbogenstaub",
+       "amount": 6
+      }
+     ],
+     "start": [
+      {
+       "speaker": "clara",
+       "mood": "froehlich",
+       "text": "Alle brauchen Kostüme! Die Hühner bekommen Halskrausen, und Fridolin bekommt eine Hose mit Punkten!"
+      },
+      {
+       "speaker": "fridolin",
+       "mood": "ueberrascht",
+       "text": "Mit Punkten? In meinem Alter?"
+      },
+      {
+       "speaker": "clara",
+       "mood": "stolz",
+       "text": "Mit GROSSEN Punkten!"
+      }
+     ],
+     "done": [
+      {
+       "speaker": "fridolin",
+       "mood": "froehlich",
+       "text": "Weißt du was? Die behalte ich an. Die Mühle hat sich schon daran gewöhnt."
+      }
+     ],
+     "taler": 2900,
+     "ep": 1702,
+     "stars": 0
+    },
+    {
+     "id": "k24_5",
+     "title": "Oskars Sprung",
+     "giver": "oskar",
+     "goals": [
+      {
+       "type": "collect",
+       "target": "kirsche",
+       "amount": 16
+      },
+      {
+       "type": "collect",
+       "target": "orange",
+       "amount": 12
+      },
+      {
+       "type": "level",
+       "target": "",
+       "amount": 52
+      }
+     ],
+     "start": [
+      {
+       "speaker": "oskar",
+       "mood": "stolz",
+       "text": "Ich mache den Hochseilakt! Von Kirschbaum zu Kirschbaum! Ich bin schon als Baby … na ja, ich bin schon oft geklettert!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "ueberrascht",
+       "text": "Oskar! Und wenn du fällst?"
+      },
+      {
+       "speaker": "oskar",
+       "mood": "froehlich",
+       "text": "Dann falle ich in Bertas Teig. Der ist weicher als jedes Netz. Wir haben es ausprobiert."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "berta",
+       "mood": "froehlich",
+       "text": "Er ist nicht gefallen. Aber er ist nachher freiwillig hineingesprungen."
+      }
+     ],
+     "taler": 2900,
+     "ep": 1702,
+     "stars": 0
+    },
+    {
+     "id": "k24_6",
+     "title": "Manege frei!",
+     "giver": "bruno",
+     "goals": [
+      {
+       "type": "craft",
+       "target": "hochzeitstorte",
+       "amount": 1
+      },
+      {
+       "type": "craft",
+       "target": "gemuesesuppe",
+       "amount": 5
+      },
+      {
+       "type": "order",
+       "target": "",
+       "amount": 12
+      }
+     ],
+     "start": [
+      {
+       "speaker": "bruno",
+       "mood": "froehlich",
+       "text": "Die Direktorin hat gefragt, ob ich heute Abend wieder jongliere. Mit einer Torte. Mit DER Torte."
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Und? Was hast du gesagt?"
+      },
+      {
+       "speaker": "bruno",
+       "mood": "stolz",
+       "text": "Dass ich eine Freundin habe, die mir dabei zusieht. Dann geht es."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "erzaehler",
+       "mood": "geruehrt",
+       "text": "Die Torte fliegt. Einmal, zweimal, dreimal. Sie dreht sich im Licht wie ein kleiner weißer Mond. Und Bruno fängt sie."
+      },
+      {
+       "speaker": "erzaehler",
+       "mood": "froehlich",
+       "text": "Es ist einen Atemzug lang ganz still. Dann jubelt das Tal so laut, dass am Himmel zwei Sterne umfallen."
+      }
+     ],
+     "taler": 2900,
+     "ep": 1702,
+     "stars": 2
+    }
+   ],
+   "outro": [
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Am nächsten Morgen packt der Zirkus seine Wagen. Man hört Lachen und ein sehr zufriedenes Schnarchen."
+    },
+    {
+     "speaker": "lotte",
+     "mood": "geruehrt",
+     "text": "Müssen sie wirklich weg? Auch Gurke?"
+    },
+    {
+     "speaker": "bruno",
+     "mood": "froehlich",
+     "text": "Ein Zirkus muss reisen, Lotte. Aber er kommt jeden Sommer wieder. Das hat er versprochen, und er hat einen Löwen als Zeugen."
+    },
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "Und du, Bruno? Gehst du mit?"
+    },
+    {
+     "speaker": "bruno",
+     "mood": "stolz",
+     "text": "Ich? Nein. Ich habe zwölf Jahre gebraucht, um zu merken, wo ich zu Hause bin. Gib mir mal die Gießkanne."
+    }
+   ],
+   "rewardStars": 9,
+   "rewardTaler": 7550
+  },
+  {
+   "number": 25,
+   "title": "Der Leuchtturm",
+   "level": 52,
+   "place": "Der Spiegelsee",
+   "intro": [
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Herbstwind streicht über den Spiegelsee. Hinnerk steht am Ufer, die Mütze in der Hand, und schaut aufs Wasser."
+    },
+    {
+     "speaker": "hinnerk",
+     "mood": "geruehrt",
+     "text": "Früher stand hier ein Leuchtturm, min Deern. Rot und weiß. Den hat ein Sturm mitgenommen, als ich ein Jung war."
+    },
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "Und warum denkst du heute daran?"
+    },
+    {
+     "speaker": "hinnerk",
+     "mood": "neugierig",
+     "text": "Weil ein Kapitän einen Ort braucht, an dem Licht brennt. Einen, zu dem er heimkommen kann."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "Er meint Rosalie. Das weiß sogar der Karpfen."
+    }
+   ],
+   "quests": [
+    {
+     "id": "k25_1",
+     "title": "Steine für den Turm",
+     "giver": "hinnerk",
+     "goals": [
+      {
+       "type": "clear",
+       "target": "",
+       "amount": 6
+      },
+      {
+       "type": "build",
+       "target": "deko",
+       "amount": 52
+      }
+     ],
+     "start": [
+      {
+       "speaker": "hinnerk",
+       "mood": "froehlich",
+       "text": "Zuerst das Fundament. Ein Turm ohne Fundament ist nur ein sehr nervöser Stein."
+      },
+      {
+       "speaker": "jonas",
+       "mood": "stolz",
+       "text": "Ich helfe. Berta auch. Sie hat Muskeln vom Kneten, die glaubst du nicht."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "hinnerk",
+       "mood": "stolz",
+       "text": "Steht wie ein Fels. Weil es einer ist."
+      }
+     ],
+     "taler": 2950,
+     "ep": 1763,
+     "stars": 0
+    },
+    {
+     "id": "k25_2",
+     "title": "Rot und weiß",
+     "giver": "lotte",
+     "goals": [
+      {
+       "type": "harvest",
+       "target": "rotkohl",
+       "amount": 40
+      },
+      {
+       "type": "harvest",
+       "target": "paprika",
+       "amount": 40
+      }
+     ],
+     "start": [
+      {
+       "speaker": "lotte",
+       "mood": "stolz",
+       "text": "Wir brauchen Farbe! Rot aus Paprika! Und Weiß aus … aus … Milch? Nein, dann kommt die Katze."
+      },
+      {
+       "speaker": "rosalie",
+       "mood": "froehlich",
+       "text": "Kalk, Lottchen. Aber die Paprika nehmen wir trotzdem. Für das Mittagessen."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "lotte",
+       "mood": "froehlich",
+       "text": "Ich bin jetzt auch rot und weiß! Man kann mich kaum noch vom Turm unterscheiden!"
+      }
+     ],
+     "taler": 2950,
+     "ep": 1763,
+     "stars": 0
+    },
+    {
+     "id": "k25_3",
+     "title": "Die fünf Briefe",
+     "giver": "rosalie",
+     "goals": [
+      {
+       "type": "fish",
+       "target": "",
+       "amount": 20
+      },
+      {
+       "type": "craft",
+       "target": "feigensenf",
+       "amount": 4
+      }
+     ],
+     "start": [
+      {
+       "speaker": "rosalie",
+       "mood": "geruehrt",
+       "text": "Ich finde neuerdings Briefe in meiner Schürzentasche. Ohne Absender. In sehr krakeliger Schrift."
+      },
+      {
+       "speaker": "rosalie",
+       "mood": "neugierig",
+       "text": "„Verehrte Rosalie, der See ist heute blau. Das wollte ich nur sagen.“ Fünf Stück davon. Wer schreibt denn so etwas?"
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Hm. Wer riecht denn nach Fisch und hat Tinte am Daumen?"
+      }
+     ],
+     "done": [
+      {
+       "speaker": "rosalie",
+       "mood": "geruehrt",
+       "text": "Er hat mir auch Feigensenf dazugelegt. Woher weiß er, dass ich den so gern mag? Den habe ich ihm vor zwanzig Jahren EINMAL erzählt."
+      }
+     ],
+     "taler": 2950,
+     "ep": 1763,
+     "stars": 0
+    },
+    {
+     "id": "k25_4",
+     "title": "Der Turm wächst",
+     "giver": "jonas",
+     "goals": [
+      {
+       "type": "build",
+       "target": "deko_leuchtturm",
+       "amount": 1
+      },
+      {
+       "type": "level",
+       "target": "",
+       "amount": 53
+      }
+     ],
+     "start": [
+      {
+       "speaker": "jonas",
+       "mood": "froehlich",
+       "text": "Fehlt nur noch, dass er steht, wo er stehen soll. Das entscheidest du, Heike. Du hast das Auge dafür."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "hinnerk",
+       "mood": "geruehrt",
+       "text": "Da ist er. Ganz genau wie früher. Nein. Schöner. Früher waren keine Blumen dran."
+      }
+     ],
+     "taler": 2950,
+     "ep": 1763,
+     "stars": 0
+    },
+    {
+     "id": "k25_5",
+     "title": "Das Licht für oben",
+     "giver": "aurelius",
+     "goals": [
+      {
+       "type": "craft",
+       "target": "sternenlicht",
+       "amount": 4
+      },
+      {
+       "type": "craft",
+       "target": "lavendelkerze",
+       "amount": 4
+      }
+     ],
+     "start": [
+      {
+       "speaker": "aurelius",
+       "mood": "stolz",
+       "text": "Eine gewöhnliche Lampe? Niemals! Hier oben gehört gebündeltes Sternenlicht hinein! Mit Lavendelduft!"
+      },
+      {
+       "speaker": "hinnerk",
+       "mood": "neugierig",
+       "text": "Ein Leuchtturm, der duftet?"
+      },
+      {
+       "speaker": "aurelius",
+       "mood": "froehlich",
+       "text": "Dann finden auch Schiffe mit geschlossenen Augen nach Hause!"
+      }
+     ],
+     "done": [
+      {
+       "speaker": "aurelius",
+       "mood": "ueberrascht",
+       "text": "Es leuchtet bis zu den Hügeln! Sogar DARÜBER hinaus! Ich frage mich, wer das wohl dort drüben sieht."
+      }
+     ],
+     "taler": 2950,
+     "ep": 1763,
+     "stars": 0
+    },
+    {
+     "id": "k25_6",
+     "title": "Sieben Stufen und ein Herz",
+     "giver": "hinnerk",
+     "goals": [
+      {
+       "type": "harvest",
+       "target": "hortensie",
+       "amount": 30
+      },
+      {
+       "type": "craft",
+       "target": "fruehlingsstrauss",
+       "amount": 5
+      }
+     ],
+     "start": [
+      {
+       "speaker": "hinnerk",
+       "mood": "geruehrt",
+       "text": "Heute Abend frage ich sie. Nicht, ob sie mich heiratet. Dafür sind wir beide zu stur. Ich frage, ob sie mit mir das Licht anzündet. Jeden Abend."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Das ist die schönste Frage, die ich je gehört habe."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "rosalie",
+       "mood": "froehlich",
+       "text": "Sieben Stufen hat er für mich mit Kissen belegt. Wegen der Knie. SEINER Knie, sagt er."
+      },
+      {
+       "speaker": "rosalie",
+       "mood": "geruehrt",
+       "text": "Ja, du alter Seebär. Jeden Abend."
+      }
+     ],
+     "taler": 2950,
+     "ep": 1763,
+     "stars": 2
+    }
+   ],
+   "outro": [
+    {
+     "speaker": "erzaehler",
+     "mood": "geruehrt",
+     "text": "Zum ersten Mal seit sechzig Jahren streicht wieder ein warmer Lichtstrahl über den Spiegelsee."
+    },
+    {
+     "speaker": "hinnerk",
+     "mood": "stolz",
+     "text": "Kurz, kurz, lang. Kennst du das noch?"
+    },
+    {
+     "speaker": "rosalie",
+     "mood": "geruehrt",
+     "text": "Kurz, kurz, lang. „Ich bin da.“"
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "neugierig",
+     "text": "Und weit, weit hinter den Hügeln, wo noch nie jemand aus dem Tal gewesen ist, blinkt etwas zurück."
+    }
+   ],
+   "rewardStars": 9,
+   "rewardTaler": 7700
+  },
+  {
+   "number": 26,
+   "title": "Post aus der Ferne",
+   "level": 53,
+   "place": "Der Spiegelsee",
+   "intro": [
+    {
+     "speaker": "lotte",
+     "mood": "ueberrascht",
+     "text": "HEIKE! Es hat geantwortet! Hinter den Hügeln! Kurz, kurz, lang!"
+    },
+    {
+     "speaker": "aurelius",
+     "mood": "ueberrascht",
+     "text": "Unmöglich! Auf meiner Karte steht dort nur „Hier weiß ich nicht weiter“!"
+    },
+    {
+     "speaker": "jette",
+     "mood": "froehlich",
+     "text": "Ich … ich weiß, was dort ist."
+    },
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "Jette? Du?"
+    },
+    {
+     "speaker": "jette",
+     "mood": "neugierig",
+     "text": "Dort liegt das Apfeltal. Da komme ich her."
+    }
+   ],
+   "quests": [
+    {
+     "id": "k26_1",
+     "title": "Woher die Jette kommt",
+     "giver": "jette",
+     "goals": [
+      {
+       "type": "collect",
+       "target": "apfel",
+       "amount": 30
+      },
+      {
+       "type": "craft",
+       "target": "apfelmus",
+       "amount": 4
+      }
+     ],
+     "start": [
+      {
+       "speaker": "jette",
+       "mood": "froehlich",
+       "text": "Bei uns wachsen Äpfel, so weit man schauen kann. Oder wuchsen. Der Bach wurde dünner, die Bäume trugen weniger, und die Leute wurden still."
+      },
+      {
+       "speaker": "jette",
+       "mood": "neugierig",
+       "text": "Ich bin losgegangen, um Hilfe zu suchen. Und dann war es bei dir so schön, dass ich mich nicht mehr getraut habe, davon anzufangen."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Ach, Jette. Und wir haben immer nur gehört: „Ach, das bisschen.“"
+      }
+     ],
+     "done": [
+      {
+       "speaker": "jette",
+       "mood": "froehlich",
+       "text": "Das Apfelmus schmeckt wie bei meiner Großmutter Mathilde. Sie schreibt gern Briefe. Und wirft sie in den Bach."
+      }
+     ],
+     "taler": 3050,
+     "ep": 1825,
+     "stars": 0
+    },
+    {
+     "id": "k26_2",
+     "title": "Hundert Flaschen",
+     "giver": "hinnerk",
+     "goals": [
+      {
+       "type": "fish",
+       "target": "",
+       "amount": 25
+      },
+      {
+       "type": "clear",
+       "target": "",
+       "amount": 5
+      }
+     ],
+     "start": [
+      {
+       "speaker": "hinnerk",
+       "mood": "ueberrascht",
+       "text": "Augenblick. In den Bach? In Flaschen? Dann ist DAS die Flaschenpost, die uns ständig an die Angel geht!"
+      },
+      {
+       "speaker": "lotte",
+       "mood": "froehlich",
+       "text": "Die mit der Socke? Die auf den Namen Bertram hört?"
+      },
+      {
+       "speaker": "jette",
+       "mood": "neugierig",
+       "text": "Das ist Omas Socke!"
+      }
+     ],
+     "done": [
+      {
+       "speaker": "lotte",
+       "mood": "stolz",
+       "text": "Ich habe alle Zettel aufgehoben! In einer Kiste! Ich wusste, dass das mal wichtig wird! Ich hebe ALLES auf!"
+      }
+     ],
+     "taler": 3050,
+     "ep": 1825,
+     "stars": 0
+    },
+    {
+     "id": "k26_3",
+     "title": "Zwischen den Zeilen",
+     "giver": "flora",
+     "goals": [
+      {
+       "type": "craft",
+       "target": "kamillentee",
+       "amount": 5
+      },
+      {
+       "type": "craft",
+       "target": "mondscheintee",
+       "amount": 3
+      }
+     ],
+     "start": [
+      {
+       "speaker": "flora",
+       "mood": "geruehrt",
+       "text": "Lies sie noch einmal, Heike. Ganz langsam. Sie sind lustig. Aber zwischen den Zeilen sitzt jemand am Ufer und wartet."
+      },
+      {
+       "speaker": "flora",
+       "mood": "neugierig",
+       "text": "„Ich sitze am anderen Ufer und winke.“ Hast du das je für einen Scherz gehalten?"
+      }
+     ],
+     "done": [
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Sie hat die ganze Zeit gewunken. Und wir haben gelacht und den Zettel in die Kiste gelegt."
+      },
+      {
+       "speaker": "flora",
+       "mood": "froehlich",
+       "text": "Dann winken wir jetzt zurück. Dafür ist es nie zu spät."
+      }
+     ],
+     "taler": 3050,
+     "ep": 1825,
+     "stars": 0
+    },
+    {
+     "id": "k26_4",
+     "title": "Warum der Bach dünner wurde",
+     "giver": "aurelius",
+     "goals": [
+      {
+       "type": "water",
+       "target": "",
+       "amount": 60
+      },
+      {
+       "type": "level",
+       "target": "",
+       "amount": 54
+      }
+     ],
+     "start": [
+      {
+       "speaker": "aurelius",
+       "mood": "stolz",
+       "text": "Ich habe den Bach vermessen! Mit einem Zollstock und nassen Socken! Er teilt sich oben am Berg. Ein Arm fließt zu uns, einer hinüber zu ihnen."
+      },
+      {
+       "speaker": "jonas",
+       "mood": "neugierig",
+       "text": "Und unserer wurde stärker, als wir die Quelle freigeräumt haben."
+      },
+      {
+       "speaker": "heike",
+       "mood": "ueberrascht",
+       "text": "Dann haben wir ihnen das Wasser weggenommen? Ohne es zu wissen?"
+      }
+     ],
+     "done": [
+      {
+       "speaker": "aurelius",
+       "mood": "froehlich",
+       "text": "Nur ein wenig, Verehrteste! Der größte Teil liegt an einem Haufen Geröll. Den kann man wegräumen. Mit genügend Händen und genügend Suppe!"
+      }
+     ],
+     "taler": 3050,
+     "ep": 1825,
+     "stars": 0
+    },
+    {
+     "id": "k26_5",
+     "title": "Genügend Hände",
+     "giver": "knut",
+     "goals": [
+      {
+       "type": "craft",
+       "target": "gemuesesuppe",
+       "amount": 8
+      },
+      {
+       "type": "craft",
+       "target": "bauernbrot",
+       "amount": 8
+      }
+     ],
+     "start": [
+      {
+       "speaker": "knut",
+       "mood": "froehlich",
+       "text": "Moin. Ich habe gehört, da liegt ein Haufen Steine. Ich habe große Hände. Frieda hat gezählt, wie viele wir sind."
+      },
+      {
+       "speaker": "frieda",
+       "mood": "stolz",
+       "text": "Siebzehn! Und Gurke, falls er zufällig vorbeikommt. Also ungefähr achtzehn!"
+      }
+     ],
+     "done": [
+      {
+       "speaker": "knut",
+       "mood": "stolz",
+       "text": "Der dickste war so groß wie ein Schaf. Ich habe ihm Guten Morgen gesagt. Dann ging es."
+      }
+     ],
+     "taler": 3050,
+     "ep": 1825,
+     "stars": 0
+    },
+    {
+     "id": "k26_6",
+     "title": "Eine Flasche zurück",
+     "giver": "rosalie",
+     "goals": [
+      {
+       "type": "craft",
+       "target": "brombeermarmelade",
+       "amount": 4
+      },
+      {
+       "type": "craft",
+       "target": "goldkonfituere",
+       "amount": 3
+      }
+     ],
+     "start": [
+      {
+       "speaker": "rosalie",
+       "mood": "geruehrt",
+       "text": "Ich weiß noch, wie es war, als bei mir auf der Insel die erste Marmelade ankam. Ich habe die ganze Nacht getanzt."
+      },
+      {
+       "speaker": "rosalie",
+       "mood": "froehlich",
+       "text": "Leg ihr etwas dazu, Heike. Und schreib. Nur einen Satz. Den richtigen."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "„Liebe Mathilde, wir haben dein Winken gesehen. Wir kommen.“"
+      }
+     ],
+     "taler": 3050,
+     "ep": 1825,
+     "stars": 2
+    }
+   ],
+   "outro": [
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Die Flasche schaukelt davon, hinauf in die Hügel, gezogen von einem sehr stolzen Rotkehlchen mit einem Faden im Schnabel."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "Das war der weiteste Flug meines Lebens! Und der einzige mit Gepäck!"
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "geruehrt",
+     "text": "In dieser Nacht rauscht der Bach auf der anderen Seite des Berges zum ersten Mal seit Jahren wieder so laut, dass ein ganzes Dorf davon aufwacht."
+    }
+   ],
+   "rewardStars": 9,
+   "rewardTaler": 7900
+  },
+  {
+   "number": 27,
+   "title": "Besuch aus dem Apfeltal",
+   "level": 54,
+   "place": "Das ganze Tal",
+   "intro": [
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Drei Tage später rumpelt ein Karren den Hügel herunter. Darauf sitzt eine winzige alte Frau mit einer sehr großen Mütze."
+    },
+    {
+     "speaker": "jette",
+     "mood": "neugierig",
+     "text": "OMA!"
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "geruehrt",
+     "text": "„Da bist du ja, mein Mädchen“, sagt sie. „Ich habe mir schon gedacht, dass du irgendwo bist, wo es gut riecht.“"
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Dann dreht sie sich um. „Und du bist Heike. Du schreibst sehr kurze Briefe. Aber es sind die richtigen.“"
+    },
+    {
+     "speaker": "lotte",
+     "mood": "stolz",
+     "text": "Hast du die zweite Socke noch? Die rechte?"
+    }
+   ],
+   "quests": [
+    {
+     "id": "k27_1",
+     "title": "Mathilde hat Hunger",
+     "giver": "berta",
+     "goals": [
+      {
+       "type": "craft",
+       "target": "zwiebelkuchen",
+       "amount": 4
+      },
+      {
+       "type": "craft",
+       "target": "gurkensalat",
+       "amount": 4
+      }
+     ],
+     "start": [
+      {
+       "speaker": "berta",
+       "mood": "ueberrascht",
+       "text": "Die Ärmste ist den ganzen Berg heruntergekommen, und niemand hat ihr etwas zu essen gegeben! Aus dem Weg!"
+      }
+     ],
+     "done": [
+      {
+       "speaker": "erzaehler",
+       "mood": "froehlich",
+       "text": "Mathilde isst vier Teller, legt die Gabel hin und sagt: „Kindchen, ich ziehe hier ein. Nur bis zum Nachtisch.“"
+      },
+      {
+       "speaker": "berta",
+       "mood": "froehlich",
+       "text": "Dann mache ich den Nachtisch morgen. Und übermorgen auch."
+      }
+     ],
+     "taler": 3100,
+     "ep": 1888,
+     "stars": 0
+    },
+    {
+     "id": "k27_2",
+     "title": "Ein Koffer voller Kerne",
+     "giver": "frieda",
+     "goals": [
+      {
+       "type": "harvest",
+       "target": "laternenblume",
+       "amount": 24
+      },
+      {
+       "type": "plant",
+       "target": "laternenblume",
+       "amount": 6
+      }
+     ],
+     "start": [
+      {
+       "speaker": "frieda",
+       "mood": "neugierig",
+       "text": "Heike! Sie hat einen Koffer voller Samen dabei! Laternenblumen! Die leuchten, wenn jemand freundlich zu ihnen ist!"
+      },
+      {
+       "speaker": "frieda",
+       "mood": "neugierig",
+       "text": "Ich habe schon mit der Tüte gesprochen. Sie hat geflackert."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "frieda",
+       "mood": "stolz",
+       "text": "Sie blühen! Sie leuchten! Ich lese ihnen jeden Abend etwas vor. Am liebsten mögen sie Kochrezepte."
+      }
+     ],
+     "taler": 3100,
+     "ep": 1888,
+     "stars": 0
+    },
+    {
+     "id": "k27_3",
+     "title": "Fünf leere Bäume",
+     "giver": "oskar",
+     "goals": [
+      {
+       "type": "build",
+       "target": "baum_laternenbaum",
+       "amount": 2
+      },
+      {
+       "type": "water",
+       "target": "",
+       "amount": 50
+      }
+     ],
+     "start": [
+      {
+       "speaker": "oskar",
+       "mood": "froehlich",
+       "text": "Oma Mathilde sagt, bei ihnen drüben stehen so viele leere Bäume. Sie braucht neue. Ich klettere rauf und hole die besten Triebe!"
+      },
+      {
+       "speaker": "jonas",
+       "mood": "froehlich",
+       "text": "Und ich baue einen Wagen dafür. Mit Federung. Bäume mögen keine Schlaglöcher."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "oskar",
+       "mood": "stolz",
+       "text": "Zwei behalten wir hier. Damit sich die Täler auch im Dunkeln wiederfinden."
+      }
+     ],
+     "taler": 3100,
+     "ep": 1888,
+     "stars": 0
+    },
+    {
+     "id": "k27_4",
+     "title": "Ein Tanz mit Hindernissen",
+     "giver": "fridolin",
+     "goals": [
+      {
+       "type": "pet",
+       "target": "",
+       "amount": 30
+      },
+      {
+       "type": "craft",
+       "target": "zitronenlimonade",
+       "amount": 5
+      },
+      {
+       "type": "level",
+       "target": "",
+       "amount": 55
+      }
+     ],
+     "start": [
+      {
+       "speaker": "fridolin",
+       "mood": "froehlich",
+       "text": "Diese Mathilde spuckt Apfelkerne! ELF Schritte weit! Aus dem Stand!"
+      },
+      {
+       "speaker": "rosalie",
+       "mood": "neugierig",
+       "text": "Elf? Das lasse ich nicht auf mir sitzen."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "fridolin",
+       "mood": "geruehrt",
+       "text": "Rosalie hat gewonnen. Mathilde auch. Sie haben sich beide zum Sieger erklärt und sind Arm in Arm davongegangen."
+      }
+     ],
+     "taler": 3100,
+     "ep": 1888,
+     "stars": 0
+    },
+    {
+     "id": "k27_5",
+     "title": "Lieder aus zwei Tälern",
+     "giver": "greta",
+     "goals": [
+      {
+       "type": "harvest",
+       "target": "klangglocke",
+       "amount": 20
+      },
+      {
+       "type": "harvest",
+       "target": "mondlilie",
+       "amount": 16
+      }
+     ],
+     "start": [
+      {
+       "speaker": "greta",
+       "mood": "neugierig",
+       "text": "Heike! Die im Apfeltal haben auch ein Lied! Es hat dieselbe Melodie wie unseres! Nur andere Wörter!"
+      },
+      {
+       "speaker": "rosalie",
+       "mood": "geruehrt",
+       "text": "Dieselbe Melodie? Dann haben unsere Urgroßmütter wohl einmal am selben Feuer gesessen."
+      },
+      {
+       "speaker": "greta",
+       "mood": "stolz",
+       "text": "Klangglocken! Wir brauchen Klangglocken für den Refrain!"
+      }
+     ],
+     "done": [
+      {
+       "speaker": "greta",
+       "mood": "froehlich",
+       "text": "Jetzt kann ich ZWEI Lieder! Knut sagt, die Tulpen sind völlig aus dem Häuschen!"
+      }
+     ],
+     "taler": 3100,
+     "ep": 1888,
+     "stars": 0
+    },
+    {
+     "id": "k27_6",
+     "title": "Der Weg über den Berg",
+     "giver": "jonas",
+     "goals": [
+      {
+       "type": "zone",
+       "target": "",
+       "amount": 10
+      },
+      {
+       "type": "clear",
+       "target": "",
+       "amount": 6
+      },
+      {
+       "type": "order",
+       "target": "",
+       "amount": 15
+      }
+     ],
+     "start": [
+      {
+       "speaker": "jonas",
+       "mood": "stolz",
+       "text": "Wir bauen eine Straße. Von Tal zu Tal. Mit Bänken. Und einer Stelle, an der man stehen bleibt und „Ach“ sagt."
+      },
+      {
+       "speaker": "clara",
+       "mood": "froehlich",
+       "text": "Und mit einem Markt genau in der Mitte!"
+      }
+     ],
+     "done": [
+      {
+       "speaker": "jonas",
+       "mood": "froehlich",
+       "text": "Fertig. An der höchsten Stelle steht ein Wegweiser. Auf beiden Armen steht dasselbe Wort: „Freunde“."
+      }
+     ],
+     "taler": 3100,
+     "ep": 1888,
+     "stars": 2
+    }
+   ],
+   "outro": [
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Zum Abschied drückt Mathilde Heike einen Apfelkern in die Hand. „Für dein nächstes Abenteuer. Bis dahin tut es auch ein Kuchen.“"
+    },
+    {
+     "speaker": "jette",
+     "mood": "froehlich",
+     "text": "Ich bringe Oma heim. Und dann komme ich wieder. Wenn ich darf."
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Jette. Dein Zimmer ist doch deins."
+    },
+    {
+     "speaker": "jette",
+     "mood": "stolz",
+     "text": "Ach, das bisschen Weg. Das laufe ich vor dem Frühstück."
+    }
+   ],
+   "rewardStars": 9,
+   "rewardTaler": 8100
+  },
+  {
+   "number": 28,
+   "title": "Das Fest der hundert Laternen",
+   "level": 55,
+   "place": "Das ganze Tal",
+   "intro": [
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Es wird Winter, ganz leise. Die ersten Flocken setzen sich auf den Leuchtturm und schauen sich um."
+    },
+    {
+     "speaker": "rosalie",
+     "mood": "geruehrt",
+     "text": "Weißt du, was für ein Tag bald ist, mein Herz? Es ist genau so viele Jahre her, seit du durch das Gartentor gekommen bist, wie es Kirschkernspuck-Schritte bis zur Mühle sind."
+    },
+    {
+     "speaker": "lotte",
+     "mood": "neugierig",
+     "text": "Wie viele sind das?"
+    },
+    {
+     "speaker": "fridolin",
+     "mood": "froehlich",
+     "text": "Kommt darauf an, wer spuckt."
+    },
+    {
+     "speaker": "berta",
+     "mood": "stolz",
+     "text": "Wir machen ein Fest! Mit hundert Laternen! Für jeden, der im Tal ein Licht angezündet hat!"
+    }
+   ],
+   "quests": [
+    {
+     "id": "k28_1",
+     "title": "Hundert Laternen",
+     "giver": "lotte",
+     "goals": [
+      {
+       "type": "harvest",
+       "target": "laternenblume",
+       "amount": 36
+      },
+      {
+       "type": "collect",
+       "target": "leuchtfrucht",
+       "amount": 12
+      }
+     ],
+     "start": [
+      {
+       "speaker": "lotte",
+       "mood": "stolz",
+       "text": "Ich habe eine Liste! Hundert Leute, hundert Laternen! Die Hühner habe ich mitgezählt! Und den Karpfen Theodor. Er bekommt eine wasserdichte!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Theodor ist doch gar kein Karpfen."
+      },
+      {
+       "speaker": "lotte",
+       "mood": "neugierig",
+       "text": "Was ist er denn dann?"
+      }
+     ],
+     "done": [
+      {
+       "speaker": "hinnerk",
+       "mood": "neugierig",
+       "text": "Darüber streiten die Gelehrten, seit es Gelehrte gibt. Er selbst sagt nichts dazu."
+      }
+     ],
+     "taler": 3200,
+     "ep": 1952,
+     "stars": 0
+    },
+    {
+     "id": "k28_2",
+     "title": "Warm bis in die Zehen",
+     "giver": "rosalie",
+     "goals": [
+      {
+       "type": "craft",
+       "target": "kuschelsocken",
+       "amount": 6
+      },
+      {
+       "type": "craft",
+       "target": "alpakadecke",
+       "amount": 3
+      },
+      {
+       "type": "craft",
+       "target": "wollschal",
+       "amount": 4
+      }
+     ],
+     "start": [
+      {
+       "speaker": "rosalie",
+       "mood": "froehlich",
+       "text": "Wer im Schnee feiern will, braucht warme Füße. Und für Mathilde stricken wir eine einzelne Socke. Links, blau."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "rosalie",
+       "mood": "geruehrt",
+       "text": "„Bertram“, hat sie gesagt. Mehr nicht. Und dann hat sie mich ganz fest gedrückt."
+      }
+     ],
+     "taler": 3200,
+     "ep": 1952,
+     "stars": 0
+    },
+    {
+     "id": "k28_3",
+     "title": "Das längste Büfett der Welt",
+     "giver": "berta",
+     "goals": [
+      {
+       "type": "craft",
+       "target": "hochzeitssuppe",
+       "amount": 6
+      },
+      {
+       "type": "craft",
+       "target": "kuerbistorte",
+       "amount": 4
+      },
+      {
+       "type": "craft",
+       "target": "krebssuppe",
+       "amount": 3
+      }
+     ],
+     "start": [
+      {
+       "speaker": "berta",
+       "mood": "stolz",
+       "text": "Der Tisch geht von der Mühle bis zum Brunnen! Jonas hat ihn in einem Stück gebaut!"
+      },
+      {
+       "speaker": "jonas",
+       "mood": "froehlich",
+       "text": "In zwei. Aber man sieht es nicht."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "berta",
+       "mood": "geruehrt",
+       "text": "Schau dir das an, Heike. So viele Teller. Weißt du noch, wie wir am Anfang zu dritt auf der Treppe gesessen haben? Mit einem halben Kuchen?"
+      }
+     ],
+     "taler": 3200,
+     "ep": 1952,
+     "stars": 0
+    },
+    {
+     "id": "k28_4",
+     "title": "Eine Laterne für jeden",
+     "giver": "flora",
+     "goals": [
+      {
+       "type": "craft",
+       "target": "sternenlicht",
+       "amount": 5
+      },
+      {
+       "type": "craft",
+       "target": "honigkerze",
+       "amount": 6
+      },
+      {
+       "type": "level",
+       "target": "",
+       "amount": 56
+      }
+     ],
+     "start": [
+      {
+       "speaker": "flora",
+       "mood": "geruehrt",
+       "text": "In jede Laterne kommt ein Wunsch. Man flüstert ihn hinein, bevor man die Kerze anzündet. Dann leuchtet er mit."
+      },
+      {
+       "speaker": "puenktchen",
+       "mood": "neugierig",
+       "text": "Ich habe mir gewünscht, dass alles so bleibt, wie es ist. Mit etwas mehr Krümeln."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "flora",
+       "mood": "froehlich",
+       "text": "Neunundneunzig Laternen brennen, Heike. Eine ist noch dunkel."
+      }
+     ],
+     "taler": 3200,
+     "ep": 1952,
+     "stars": 0
+    },
+    {
+     "id": "k28_5",
+     "title": "Die neunundneunzigste Nacht",
+     "giver": "aurelius",
+     "goals": [
+      {
+       "type": "harvest",
+       "target": "aurorarose",
+       "amount": 24
+      },
+      {
+       "type": "charme",
+       "target": "",
+       "amount": 950
+      }
+     ],
+     "start": [
+      {
+       "speaker": "aurelius",
+       "mood": "ueberrascht",
+       "text": "Verehrteste! Heute Nacht tanzt am Himmel das große Nordlicht! Ich habe es ausgerechnet! Es hat rosa Ränder!"
+      },
+      {
+       "speaker": "aurelius",
+       "mood": "geruehrt",
+       "text": "Und wissen Sie, was es anlockt? Schönheit. Machen Sie den Hof so schön, wie Sie nur können."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "aurelius",
+       "mood": "geruehrt",
+       "text": "Da! Da ist es! Und ich habe vergessen, es zu vermessen. Zum ersten Mal in meinem Leben habe ich nur geschaut."
+      }
+     ],
+     "taler": 3200,
+     "ep": 1952,
+     "stars": 0
+    },
+    {
+     "id": "k28_6",
+     "title": "Die hundertste Laterne",
+     "giver": "puenktchen",
+     "goals": [
+      {
+       "type": "harvest",
+       "target": "walderdbeere",
+       "amount": 50
+      },
+      {
+       "type": "craft",
+       "target": "erdbeermarmelade",
+       "amount": 6
+      },
+      {
+       "type": "craft",
+       "target": "hochzeitstorte",
+       "amount": 1
+      }
+     ],
+     "start": [
+      {
+       "speaker": "puenktchen",
+       "mood": "stolz",
+       "text": "Heike! Die letzte Laterne! Die ist nämlich für dich! Und ich darf es dir endlich sagen! Ich platze seit DREI WOCHEN!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "ueberrascht",
+       "text": "Für mich?"
+      },
+      {
+       "speaker": "puenktchen",
+       "mood": "geruehrt",
+       "text": "Alle haben etwas hineingelegt. Ich eine Feder. Fridolin einen Kirschkern. Lotte ihre allerletzte Frage."
+      }
+     ],
+     "done": [
+      {
+       "speaker": "lotte",
+       "mood": "geruehrt",
+       "text": "Die Frage ist: „Bleiben wir für immer Freunde?“"
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Ja, Lotte. Das ist die leichteste von allen fünfhundertdreizehn."
+      }
+     ],
+     "taler": 3200,
+     "ep": 1952,
+     "stars": 2
+    }
+   ],
+   "outro": [
+    {
+     "speaker": "erzaehler",
+     "mood": "geruehrt",
+     "text": "Heike zündet die hundertste Laterne an. Und von der Mühle bis zum See, vom Sternenhügel bis hinüber ins Apfeltal wird es hell."
+    },
+    {
+     "speaker": "fridolin",
+     "mood": "geruehrt",
+     "text": "Als du kamst, Heike, da war hier nur ein altes Dach mit vier Löchern und ein müder Müller."
+    },
+    {
+     "speaker": "berta",
+     "mood": "geruehrt",
+     "text": "Und ein Ofen, in dem ich nur noch für mich allein gebacken habe."
+    },
+    {
+     "speaker": "jonas",
+     "mood": "geruehrt",
+     "text": "Und einer, der sich vierzig Jahre nicht getraut hat."
+    },
+    {
+     "speaker": "hinnerk",
+     "mood": "geruehrt",
+     "text": "Und ein Kahn ohne Hafen."
+    },
+    {
+     "speaker": "rosalie",
+     "mood": "geruehrt",
+     "text": "Und ein Licht, das niemand gesehen hat."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "geruehrt",
+     "text": "Und ein ganz kleiner Vogel. Mit einem ganz großen Hunger. Aber der ist geblieben."
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Und eine Heike, die dachte, sie müsste das alles allein schaffen."
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "geruehrt",
+     "text": "Der Schnee fällt weich auf hundert Lichter. Keines davon geht aus."
+    },
+    {
+     "speaker": "lotte",
+     "mood": "neugierig",
+     "text": "Heike? Ist die Geschichte JETZT zu Ende?"
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Komm, Lotte. Wir gehen hinein, es gibt Kakao. Und morgen früh müssen die Hühner gefüttert werden."
+    },
+    {
+     "speaker": "lotte",
+     "mood": "stolz",
+     "text": "Also nicht!"
+    }
+   ],
+   "rewardStars": 10,
+   "rewardTaler": 8300
   }
  ]
 }

@@ -1,0 +1,98 @@
+{
+ "pets": [
+  {
+   "id": "hund",
+   "name": "Krümel",
+   "level": 3,
+   "house": "hundehuette",
+   "title": "Ein Gast am Gartenzaun",
+   "lines": [
+    {
+     "speaker": "puenktchen",
+     "mood": "ueberrascht",
+     "text": "Piep! Heike! Da sitzt jemand am Gartenzaun. Mit Ohren!"
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Ein kleiner Hund schaut herüber. Sein Schwanz wedelt so schnell, dass man ihn kaum sieht."
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Na, du? Hast du dich verlaufen?"
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Der Hund legt den Kopf schief, setzt sich auf Heikes Füße und bleibt dort einfach sitzen."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "neugierig",
+     "text": "Ich glaube, er hat sich nicht verlaufen. Ich glaube, er ist angekommen."
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Dann heißt du ab heute Krümel. Willkommen zu Hause, mein Kleiner!"
+    }
+   ],
+   "texts": [
+    "{0} wirft sich auf den Rücken: Bauch, bitte!",
+    "{0} wedelt so doll, dass der ganze Hund mitwackelt.",
+    "{0} drückt die Nase in deine Hand. Feucht, aber herzlich.",
+    "{0} hat dir etwas Wichtiges zu sagen: Wuff!",
+    "{0} bringt dir einen Stock. Es ist der beste Stock der Welt."
+   ],
+   "find": "{0} hat etwas für dich ausgebuddelt:"
+  },
+  {
+   "id": "katze",
+   "name": "Mimi",
+   "level": 6,
+   "house": "katzenkorb",
+   "title": "Samtpfoten",
+   "lines": [
+    {
+     "speaker": "puenktchen",
+     "mood": "ueberrascht",
+     "text": "Heike, nicht bewegen! Auf deinem Strohhaufen liegt eine … eine … KATZE!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Oh, wie hübsch sie ist! Keine Angst, Pünktchen. Sie schläft doch."
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Die Katze öffnet ein Auge, betrachtet das Rotkehlchen und schließt es wieder. Zu viel Aufwand."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "Sie hat mich angesehen. Ich glaube, wir haben uns auf Frieden geeinigt."
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Möchtest du bleiben, kleine Mimi? Hier ist es warm, und Milch gibt es auch."
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Mimi gähnt, streckt sich und streicht einmal um Heikes Beine. Das heißt: Ja."
+    }
+   ],
+   "texts": [
+    "{0} schnurrt wie eine kleine Mühle.",
+    "{0} blinzelt dir langsam zu. Das ist Katzensprache für „Ich hab dich lieb“.",
+    "{0} erlaubt dir drei Streichler. Na gut, vier.",
+    "{0} hat heute schon viel geschlafen und ist davon sehr müde.",
+    "{0} tut so, als wäre das Zufall gewesen, und kommt noch einmal vorbei."
+   ],
+   "find": "{0} legt dir ein Geschenk vor die Füße:"
+  }
+ ]
+}

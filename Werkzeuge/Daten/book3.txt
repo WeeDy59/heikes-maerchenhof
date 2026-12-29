@@ -1,0 +1,380 @@
+## 21 | Ein Ring im Brötchenteig | 48 | Das ganze Tal
+I
+e+ Der Sommer ist zurück im Tal. Es duftet nach warmem Brot, und irgendwo klopft ein Hammer. Immer dreimal, dann lange gar nicht.
+p? Jonas ist komisch, Heike. Er hat heute Morgen einen Zaunpfahl gegrüßt. Zweimal!
+h? Jonas? Der grüßt doch sonst nicht einmal Menschen zweimal.
+j~ Heike. Gut, dass du da bist. Ich muss was fragen. Also nicht dich. Aber dich zuerst.
+j* Ich möchte Berta heiraten.
+p* PIEP!
+Q Das kleinste Werkstück | jonas | build:deko:48, harvest:margerite:30
+j+ Ich habe einen Ring geschnitzt. Aus dem Holz vom alten Mühlrad. Unter dem haben wir als Kinder Verstecken gespielt.
+h~ Oh, Jonas. Der ist wunderschön.
+j? Aber wie fragt man so was? Hilf mir. Mach den Hof schön. Und bring Blumen. Viele. Falls mir die Worte ausgehen.
+--
+j~ Margeriten. Die mag sie am liebsten. Sie zupft daran und sagt: „Er liebt mich.“ Das „nicht“ lässt sie immer weg.
+Q Übung macht den Bräutigam | fridolin | craft:apfelpunsch:3, pet:15
+f! Einen Antrag muss man üben! Ich spiele die Berta. Mit Schürze und allem!
+j* Muss das sein?
+f+ Junge, ich habe damals meiner Käthe den Antrag im Schweinestall gemacht. Weil ich vorher nicht geübt hatte!
+--
+f~ Er hat vor mir gekniet und kein Wort herausgebracht. Und ich alter Esel habe trotzdem Ja gesagt.
+Q Ein Zettel im Mehl | clara | order:12, sell:60
+c! Ich weiß von NICHTS! Aber falls jemand heiraten sollte, rein zufällig, dann bräuchte man Bänder, Gläser und eine Kapelle!
+h* Clara! Wer hat es dir verraten?
+c+ Der Zaunpfahl. Halte bitte Berta auf dem Markt beschäftigt, ja? Mit gaaanz vielen Bestellungen!
+--
+c~ Sie hat nichts gemerkt! Dabei hat Jonas sie dreimal mit „Frau Berta Schreiner“ angeredet!
+Q Der Ring ist weg! | jonas | clear:6, water:30, level:49
+j* Heike! Der Ring! Er lag auf der Fensterbank in der Backstube. Zum Lüften. Jetzt ist er weg!
+p! Wir suchen! Ich übernehme die Krümel. Also, ich suche UNTER den Krümeln.
+--
+p? Hier ist er nicht. Da auch nicht. Heike, sag mal, wo stand eigentlich Bertas Teigschüssel?
+j~ Unter der Fensterbank.
+Q Hundert Brötchen | berta | craft:bauernbrot:8, craft:butter:4
+b+ Kindchen, was guckt ihr denn alle so? Es ist Brötchentag! Hundert Stück! Wer hilft mir beim Aufschneiden?
+j* Ich! Alle! Ganz vorsichtig!
+--
+b? Siebenundneunzig, achtundneunzig, neunundneunzig. Nanu? Dieses hier klappert ja.
+Q Die Frage aller Fragen | berta | craft:fruehlingsstrauss:4, harvest:rose:24
+b* Da ist ein RING in meinem Brötchen. Jonas? Warum kniest du denn? Hast du etwas verloren?
+j~ Ja. Mein Herz. Schon vor vierzig Jahren. An dich.
+e~ Es wird so still in der Backstube, dass man den Teig aufgehen hört.
+--
+b~ Du lieber, dummer, wunderbarer Mann. Vierzig Jahre! Der Teig wäre längst übergelaufen!
+b! Ja! Natürlich ja! Und jetzt steh auf, du kniest in der Butter.
+O
+e+ An diesem Abend essen alle Brötchen. Sehr langsam und sehr vorsichtig, falls noch jemand einen Antrag versteckt hat.
+f~ Weißt du, Heike, ich habe immer gewusst, dass die zwei zusammengehören. Ich hab's nur keinem gesagt.
+o? Darf ich Blumen streuen? Und den Ring tragen? Und die Torte anschneiden? Und vorher schon mal probieren?
+h+ Dann haben wir wohl eine Hochzeit vorzubereiten!
+
+## 22 | Die große Hochzeit | 49 | Das ganze Tal
+I
+e+ Seit dem Brötchentag hängt an jeder Tür im Tal ein Zettel: „Hochzeit! Alle! Auch die Hühner!“
+b* Ich habe eine Liste gemacht. Und eine Liste für die Listen. Und die ist mir in den Teig gefallen!
+r+ Setz dich, Berta. Eine Braut soll tanzen und nicht backen.
+b? Aber wer macht denn dann die Torte?
+h! Na, wer wohl?
+Q Die Farbe des Glücks | clara | harvest:hortensie:24, craft:rosenkranz:4
+c+ Wir brauchen eine Hochzeitsfarbe! Ich habe zweiundvierzig Muster mitgebracht!
+j+ Holz.
+c* Holz ist doch keine Farbe! Hortensien! Rosa UND Blau! Dann streitet sich niemand!
+--
+c~ Wie die Blüten nebeneinander stehen, rosa und blau. Fast wie die beiden, findest du nicht?
+Q Etwas Altes, etwas Neues | rosalie | craft:wolkenpulli:2, craft:lavendelsaeckchen:5
+r~ Etwas Altes, etwas Neues, etwas Geliehenes und etwas Blaues. So will es der Brauch.
+r+ Das Alte habe ich schon: meinen Schleier. Er lag dreißig Jahre im Schrank und hat auf jemanden gewartet.
+--
+b~ Rosalie. Er passt. Als hättest du immer gewusst, für wen er ist.
+r~ Hab ich auch, meine Liebe. Hab ich auch.
+Q Der Junggesellenabend | hinnerk | fish:15, craft:raeucherforelle:4
+k! Ein Bräutigam muss noch einmal mit Männern aufs Wasser! So ist das Brauch bei uns auf See!
+j? Was macht man da?
+k+ Angeln. Schweigen. Und um acht ins Bett.
+--
+j~ Schönster Abend meines Lebens. Bis morgen jedenfalls.
+Q Das große Kochen | fridolin | craft:hochzeitssuppe:5, craft:omas_rotkohl:4
+f+ Eine Hochzeit ohne Hochzeitssuppe ist wie eine Mühle ohne Wind! Mein Rezept ist von meiner Käthe.
+f~ Ich habe sie seit Jahren nicht gekocht. Allein schmeckt sie nicht. Aber für alle? Für alle schmeckt sie wieder.
+--
+f! Drei Teller hab ich gegessen! Nur zum Prüfen. Käthe hätte gesagt: Mehr Petersilie. Und sie hätte recht gehabt.
+Q Fünf Stockwerke Liebe | lotte | craft:hochzeitstorte:1, level:50
+o! Ich habe eine Torte GEZEICHNET! Sie hat fünf Stockwerke, eine Rutsche und einen Balkon!
+h+ Dann fangen wir unten an. Und die Rutsche machen wir aus Zuckerguss.
+--
+o* Sie ist höher als ich! Und sie steht! Niemand niest, bitte! NIEMAND NIEST!
+Q Ja, ich will | rosalie | build:deko_rosenbogen:1, charme:800
+r+ Ein Bogen voller Rosen, Heike. Da sollen sie hindurchgehen. Den Rest macht das Glück ganz allein.
+p! Ich singe! Ich habe geübt! Der Kater vom Müller ist deswegen ausgezogen!
+--
+e~ Unter dem Rosenbogen stehen zwei Menschen und haben alles vergessen, was sie sagen wollten.
+j~ Ja.
+b~ Das war sein ganzer Text. Und es war der schönste, den ich je gehört habe.
+O
+e~ Es wird getanzt, bis der Mond müde wird. Sogar Aurelius tanzt, allerdings nach einer Sternkarte.
+c* Der Brautstrauß! Achtung! Sie wirft!
+e+ Der Strauß fliegt hoch, dreht sich zweimal und landet genau in Kapitän Hinnerks Suppenteller.
+k* Donnerlittchen.
+r+ Schau mich nicht so an, Hinnerk. Iss deine Suppe.
+
+## 23 | Zirkus Sternenzelt | 50 | Heikes Hauptwiese
+I
+e+ Zwei Wochen nach der Hochzeit steht am Morgen ein Plakat an der Mühle. Es ist verblichen, eingerissen und voller Sterne.
+o* „Zirkus Sternenzelt! Heute! Oder morgen! Je nachdem, wie der Esel geht!“ Heike! Ein ZIRKUS!
+B* Dieses Plakat. Das habe ich selbst gemalt. Vor zwölf Jahren.
+h? Bruno? Was ist denn? Du bist ja ganz blass.
+B? Nichts, nichts. Ich habe nur gerade zum ersten Mal in meinem Leben eine Tomate fallen lassen.
+Q Der Koch, der verschwand | lotte | harvest:tomate:40, craft:ofengemuese:3
+o? Warum bist du nicht mehr beim Zirkus, Bruno? Hat dich der Löwe gefressen? Nein, oder? Dann wärst du ja nicht hier.
+B+ Kluges Kind. Kommt, wir kochen etwas. Beim Schnippeln erzählt es sich leichter.
+--
+B? Ich war Koch und Jongleur. Eines Abends fiel mir die große Jubiläumstorte aus der Hand. Vor allen Leuten. Da habe ich mich so geschämt, dass ich gegangen bin. Einfach so, bei Nacht.
+Q Hufspuren am Bach | aurelius | water:40, fish:10
+a? Höchst bemerkenswert! Am Bach fand ich Spuren. Hufe, Räder und etwas mit sehr großen, sehr weichen Pfoten!
+p* Wie weich? Wie groß? Ich frage nur für einen Freund, der ein Vogel ist!
+--
+a! Meine Berechnung ergibt: ein Esel, zwei Wagen und eine Matratze. Oder ein Löwe. Ich tippe auf Matratze.
+Q Zwei Wagen und ein Esel | clara | order:14, craft:zitronenlimonade:4
+c* Sie sind da! Zwei bunte Wagen! Aber sie sehen so müde aus, die Leute. Und so staubig!
+h+ Dann brauchen sie zuerst etwas zu trinken. Und zwar das Gute.
+--
+e+ Eine alte Zirkusdirektorin mit silbernem Zopf trinkt ihr Glas leer und seufzt: „So freundlich war seit hundert Dörfern niemand zu uns.“
+e? Dann hebt sie die Nase. „Moment. Das riecht hier nach Brunos Ofengemüse.“
+Q Der Löwe Gurke | mila | harvest:gurke:40, pet:25, level:51
+M* Heike! Da liegt ein Löwe in deiner Wiese! Ein richtiger! Er hat sich auf den Rücken gerollt!
+B* Gurke? GURKE! Mein alter Freund! Du bist ja ganz grau um die Schnauze!
+--
+e~ Der Löwe legt Bruno beide Pfoten auf die Schultern und schleckt ihm die Kochmütze vom Kopf.
+M! Er frisst nur Gurken. Wirklich nur Gurken. Das erklärt den Namen.
+Q Zwölf Jahre alte Krümel | berta | craft:erdbeerkuchen:4, craft:rhabarberkuchen:3
+b? Bruno hockt hinter dem Schuppen und traut sich nicht heraus. Wegen einer Torte! Wegen EINER Torte!
+b+ Ich backe jetzt Kuchen, Heike. Und dann lassen wir alle einen fallen. Mit Absicht.
+--
+e+ Es macht platsch. Und noch einmal platsch. Dann lacht die Zirkusdirektorin, bis ihr die Tränen kommen.
+B~ Ihr … ihr habt extra … ach, ihr seid ja alle völlig verrückt. Danke.
+Q Ein Loch im Sternenzelt | rosalie | craft:wollschal:4, craft:alpakadecke:3
+r~ Ihr Zelt ist so zerrissen, dass sie seit Monaten nicht mehr auftreten konnten. Man sieht die echten Sterne hindurch.
+r+ Hol Wolle, mein Herz. Wir flicken. Und wo ein Loch zu groß ist, da nähen wir einen Stern darüber.
+--
+r! Siebenundvierzig Löcher. Siebenundvierzig Sterne. Jetzt ist es schöner als neu.
+O
+e+ Am Abend steht das Zelt mitten auf der Hauptwiese. Es leuchtet wie eine Laterne, die jemand sehr groß geträumt hat.
+B~ Zwölf Jahre lang dachte ich, sie wären böse auf mich. Dabei haben sie mich zwölf Jahre lang gesucht.
+o! Dann MÜSST ihr jetzt eine Vorstellung geben! Und ich bin die Ansagerin! Ich habe schon eine Stimme!
+
+## 24 | Das Zelt unter den Kirschbäumen | 51 | Heikes Hauptwiese
+I
+e+ „In fünf Tagen spielen wir“, sagt die Zirkusdirektorin. „Aber uns fehlen zwei Akrobaten, ein Zauberer und die halbe Kapelle.“
+f! Ich kann auf dem Kamm blasen!
+c! Ich kann aus einer Marktfrau zwei machen! Mit Spiegeln!
+j? Ich kann … still sein.
+h+ Seht ihr? Wir haben alles, was wir brauchen.
+Q Das alte Karussell | jonas | build:deko_karussell:1
+j~ Hinten im Wagen liegt ein Karussell. In Einzelteilen. Pferdchen ohne Schweif, ein Dach ohne Fahne.
+j! Ich habe geheiratet, Heike. Ich kann alles. Such du einen schönen Platz dafür aus.
+--
+o* Es DREHT sich! Darf ich auf das gelbe? Darf Opa auf das gelbe? Darf Gurke auf das gelbe?
+f+ Huiiii! Ich nehme alles zurück, was ich je über Schwindel gesagt habe!
+Q Popcorn für das ganze Tal | anton | harvest:mais:60, craft:butter:5
+A+ Mädchen, zum Zirkus gehört Mais, der springt. Das hab ich als Bub gelernt. Nur einen Deckel, den hab ich damals vergessen.
+A! Diesmal nehm ich einen Deckel.
+--
+A? Er war zu klein, der Deckel. Es schneit jetzt Popcorn. Schau, wie sich die Hühner freuen!
+Q Der Zauberer mit dem falschen Hut | aurelius | harvest:sternenblume:24, craft:sternenkranz:3
+a! Ich übernehme die Zauberei! Ein Wissenschaftler zaubert nicht, er staunt nur besonders gründlich!
+a? Allerdings ist in meinem Hut bisher nur mein Kopf erschienen.
+--
+p! Ta-daa! Ich war im Hut! Ich habe geschlafen, deswegen kam ich erst nach der Pause!
+Q Kostüme mit Glitzer | clara | craft:kuschelsocken:5, collect:regenbogenstaub:6
+c+ Alle brauchen Kostüme! Die Hühner bekommen Halskrausen, und Fridolin bekommt eine Hose mit Punkten!
+f* Mit Punkten? In meinem Alter?
+c! Mit GROSSEN Punkten!
+--
+f+ Weißt du was? Die behalte ich an. Die Mühle hat sich schon daran gewöhnt.
+Q Oskars Sprung | oskar | collect:kirsche:16, collect:orange:12, level:52
+O! Ich mache den Hochseilakt! Von Kirschbaum zu Kirschbaum! Ich bin schon als Baby … na ja, ich bin schon oft geklettert!
+h* Oskar! Und wenn du fällst?
+O+ Dann falle ich in Bertas Teig. Der ist weicher als jedes Netz. Wir haben es ausprobiert.
+--
+b+ Er ist nicht gefallen. Aber er ist nachher freiwillig hineingesprungen.
+Q Manege frei! | bruno | craft:hochzeitstorte:1, craft:gemuesesuppe:5, order:12
+B~ Die Direktorin hat gefragt, ob ich heute Abend wieder jongliere. Mit einer Torte. Mit DER Torte.
+h+ Und? Was hast du gesagt?
+B! Dass ich eine Freundin habe, die mir dabei zusieht. Dann geht es.
+--
+e~ Die Torte fliegt. Einmal, zweimal, dreimal. Sie dreht sich im Licht wie ein kleiner weißer Mond. Und Bruno fängt sie.
+e+ Es ist einen Atemzug lang ganz still. Dann jubelt das Tal so laut, dass am Himmel zwei Sterne umfallen.
+O
+e+ Am nächsten Morgen packt der Zirkus seine Wagen. Man hört Lachen und ein sehr zufriedenes Schnarchen.
+o~ Müssen sie wirklich weg? Auch Gurke?
+B~ Ein Zirkus muss reisen, Lotte. Aber er kommt jeden Sommer wieder. Das hat er versprochen, und er hat einen Löwen als Zeugen.
+h? Und du, Bruno? Gehst du mit?
+B! Ich? Nein. Ich habe zwölf Jahre gebraucht, um zu merken, wo ich zu Hause bin. Gib mir mal die Gießkanne.
+
+## 25 | Der Leuchtturm | 52 | Der Spiegelsee
+I
+e+ Herbstwind streicht über den Spiegelsee. Hinnerk steht am Ufer, die Mütze in der Hand, und schaut aufs Wasser.
+k~ Früher stand hier ein Leuchtturm, min Deern. Rot und weiß. Den hat ein Sturm mitgenommen, als ich ein Jung war.
+h? Und warum denkst du heute daran?
+k? Weil ein Kapitän einen Ort braucht, an dem Licht brennt. Einen, zu dem er heimkommen kann.
+p! Er meint Rosalie. Das weiß sogar der Karpfen.
+Q Steine für den Turm | hinnerk | clear:6, build:deko:52
+k+ Zuerst das Fundament. Ein Turm ohne Fundament ist nur ein sehr nervöser Stein.
+j! Ich helfe. Berta auch. Sie hat Muskeln vom Kneten, die glaubst du nicht.
+--
+k! Steht wie ein Fels. Weil es einer ist.
+Q Rot und weiß | lotte | harvest:rotkohl:40, harvest:paprika:40
+o! Wir brauchen Farbe! Rot aus Paprika! Und Weiß aus … aus … Milch? Nein, dann kommt die Katze.
+r+ Kalk, Lottchen. Aber die Paprika nehmen wir trotzdem. Für das Mittagessen.
+--
+o+ Ich bin jetzt auch rot und weiß! Man kann mich kaum noch vom Turm unterscheiden!
+Q Die fünf Briefe | rosalie | fish:20, craft:feigensenf:4
+r~ Ich finde neuerdings Briefe in meiner Schürzentasche. Ohne Absender. In sehr krakeliger Schrift.
+r? „Verehrte Rosalie, der See ist heute blau. Das wollte ich nur sagen.“ Fünf Stück davon. Wer schreibt denn so etwas?
+h+ Hm. Wer riecht denn nach Fisch und hat Tinte am Daumen?
+--
+r~ Er hat mir auch Feigensenf dazugelegt. Woher weiß er, dass ich den so gern mag? Den habe ich ihm vor zwanzig Jahren EINMAL erzählt.
+Q Der Turm wächst | jonas | build:deko_leuchtturm:1, level:53
+j+ Fehlt nur noch, dass er steht, wo er stehen soll. Das entscheidest du, Heike. Du hast das Auge dafür.
+--
+k~ Da ist er. Ganz genau wie früher. Nein. Schöner. Früher waren keine Blumen dran.
+Q Das Licht für oben | aurelius | craft:sternenlicht:4, craft:lavendelkerze:4
+a! Eine gewöhnliche Lampe? Niemals! Hier oben gehört gebündeltes Sternenlicht hinein! Mit Lavendelduft!
+k? Ein Leuchtturm, der duftet?
+a+ Dann finden auch Schiffe mit geschlossenen Augen nach Hause!
+--
+a* Es leuchtet bis zu den Hügeln! Sogar DARÜBER hinaus! Ich frage mich, wer das wohl dort drüben sieht.
+Q Sieben Stufen und ein Herz | hinnerk | harvest:hortensie:30, craft:fruehlingsstrauss:5
+k~ Heute Abend frage ich sie. Nicht, ob sie mich heiratet. Dafür sind wir beide zu stur. Ich frage, ob sie mit mir das Licht anzündet. Jeden Abend.
+h~ Das ist die schönste Frage, die ich je gehört habe.
+--
+r+ Sieben Stufen hat er für mich mit Kissen belegt. Wegen der Knie. SEINER Knie, sagt er.
+r~ Ja, du alter Seebär. Jeden Abend.
+O
+e~ Zum ersten Mal seit sechzig Jahren streicht wieder ein warmer Lichtstrahl über den Spiegelsee.
+k! Kurz, kurz, lang. Kennst du das noch?
+r~ Kurz, kurz, lang. „Ich bin da.“
+e? Und weit, weit hinter den Hügeln, wo noch nie jemand aus dem Tal gewesen ist, blinkt etwas zurück.
+
+## 26 | Post aus der Ferne | 53 | Der Spiegelsee
+I
+o* HEIKE! Es hat geantwortet! Hinter den Hügeln! Kurz, kurz, lang!
+a* Unmöglich! Auf meiner Karte steht dort nur „Hier weiß ich nicht weiter“!
+J~ Ich … ich weiß, was dort ist.
+h? Jette? Du?
+J? Dort liegt das Apfeltal. Da komme ich her.
+Q Woher die Jette kommt | jette | collect:apfel:30, craft:apfelmus:4
+J+ Bei uns wachsen Äpfel, so weit man schauen kann. Oder wuchsen. Der Bach wurde dünner, die Bäume trugen weniger, und die Leute wurden still.
+J? Ich bin losgegangen, um Hilfe zu suchen. Und dann war es bei dir so schön, dass ich mich nicht mehr getraut habe, davon anzufangen.
+h~ Ach, Jette. Und wir haben immer nur gehört: „Ach, das bisschen.“
+--
+J~ Das Apfelmus schmeckt wie bei meiner Großmutter Mathilde. Sie schreibt gern Briefe. Und wirft sie in den Bach.
+Q Hundert Flaschen | hinnerk | fish:25, clear:5
+k* Augenblick. In den Bach? In Flaschen? Dann ist DAS die Flaschenpost, die uns ständig an die Angel geht!
+o+ Die mit der Socke? Die auf den Namen Bertram hört?
+J* Das ist Omas Socke!
+--
+o! Ich habe alle Zettel aufgehoben! In einer Kiste! Ich wusste, dass das mal wichtig wird! Ich hebe ALLES auf!
+Q Zwischen den Zeilen | flora | craft:kamillentee:5, craft:mondscheintee:3
+l~ Lies sie noch einmal, Heike. Ganz langsam. Sie sind lustig. Aber zwischen den Zeilen sitzt jemand am Ufer und wartet.
+l? „Ich sitze am anderen Ufer und winke.“ Hast du das je für einen Scherz gehalten?
+--
+h~ Sie hat die ganze Zeit gewunken. Und wir haben gelacht und den Zettel in die Kiste gelegt.
+l+ Dann winken wir jetzt zurück. Dafür ist es nie zu spät.
+Q Warum der Bach dünner wurde | aurelius | water:60, level:54
+a! Ich habe den Bach vermessen! Mit einem Zollstock und nassen Socken! Er teilt sich oben am Berg. Ein Arm fließt zu uns, einer hinüber zu ihnen.
+j? Und unserer wurde stärker, als wir die Quelle freigeräumt haben.
+h* Dann haben wir ihnen das Wasser weggenommen? Ohne es zu wissen?
+--
+a+ Nur ein wenig, Verehrteste! Der größte Teil liegt an einem Haufen Geröll. Den kann man wegräumen. Mit genügend Händen und genügend Suppe!
+Q Genügend Hände | knut | craft:gemuesesuppe:8, craft:bauernbrot:8
+K+ Moin. Ich habe gehört, da liegt ein Haufen Steine. Ich habe große Hände. Frieda hat gezählt, wie viele wir sind.
+F! Siebzehn! Und Gurke, falls er zufällig vorbeikommt. Also ungefähr achtzehn!
+--
+K! Der dickste war so groß wie ein Schaf. Ich habe ihm Guten Morgen gesagt. Dann ging es.
+Q Eine Flasche zurück | rosalie | craft:brombeermarmelade:4, craft:goldkonfituere:3
+r~ Ich weiß noch, wie es war, als bei mir auf der Insel die erste Marmelade ankam. Ich habe die ganze Nacht getanzt.
+r+ Leg ihr etwas dazu, Heike. Und schreib. Nur einen Satz. Den richtigen.
+--
+h~ „Liebe Mathilde, wir haben dein Winken gesehen. Wir kommen.“
+O
+e+ Die Flasche schaukelt davon, hinauf in die Hügel, gezogen von einem sehr stolzen Rotkehlchen mit einem Faden im Schnabel.
+p! Das war der weiteste Flug meines Lebens! Und der einzige mit Gepäck!
+e~ In dieser Nacht rauscht der Bach auf der anderen Seite des Berges zum ersten Mal seit Jahren wieder so laut, dass ein ganzes Dorf davon aufwacht.
+
+## 27 | Besuch aus dem Apfeltal | 54 | Das ganze Tal
+I
+e+ Drei Tage später rumpelt ein Karren den Hügel herunter. Darauf sitzt eine winzige alte Frau mit einer sehr großen Mütze.
+J* OMA!
+e~ „Da bist du ja, mein Mädchen“, sagt sie. „Ich habe mir schon gedacht, dass du irgendwo bist, wo es gut riecht.“
+e+ Dann dreht sie sich um. „Und du bist Heike. Du schreibst sehr kurze Briefe. Aber es sind die richtigen.“
+o! Hast du die zweite Socke noch? Die rechte?
+Q Mathilde hat Hunger | berta | craft:zwiebelkuchen:4, craft:gurkensalat:4
+b* Die Ärmste ist den ganzen Berg heruntergekommen, und niemand hat ihr etwas zu essen gegeben! Aus dem Weg!
+--
+e+ Mathilde isst vier Teller, legt die Gabel hin und sagt: „Kindchen, ich ziehe hier ein. Nur bis zum Nachtisch.“
+b+ Dann mache ich den Nachtisch morgen. Und übermorgen auch.
+Q Ein Koffer voller Kerne | frieda | harvest:laternenblume:24, plant:laternenblume:6
+F* Heike! Sie hat einen Koffer voller Samen dabei! Laternenblumen! Die leuchten, wenn jemand freundlich zu ihnen ist!
+F? Ich habe schon mit der Tüte gesprochen. Sie hat geflackert.
+--
+F! Sie blühen! Sie leuchten! Ich lese ihnen jeden Abend etwas vor. Am liebsten mögen sie Kochrezepte.
+Q Fünf leere Bäume | oskar | build:baum_laternenbaum:2, water:50
+O+ Oma Mathilde sagt, bei ihnen drüben stehen so viele leere Bäume. Sie braucht neue. Ich klettere rauf und hole die besten Triebe!
+j+ Und ich baue einen Wagen dafür. Mit Federung. Bäume mögen keine Schlaglöcher.
+--
+O! Zwei behalten wir hier. Damit sich die Täler auch im Dunkeln wiederfinden.
+Q Ein Tanz mit Hindernissen | fridolin | pet:30, craft:zitronenlimonade:5, level:55
+f+ Diese Mathilde spuckt Apfelkerne! ELF Schritte weit! Aus dem Stand!
+r? Elf? Das lasse ich nicht auf mir sitzen.
+--
+f~ Rosalie hat gewonnen. Mathilde auch. Sie haben sich beide zum Sieger erklärt und sind Arm in Arm davongegangen.
+Q Lieder aus zwei Tälern | greta | harvest:klangglocke:20, harvest:mondlilie:16
+G* Heike! Die im Apfeltal haben auch ein Lied! Es hat dieselbe Melodie wie unseres! Nur andere Wörter!
+r~ Dieselbe Melodie? Dann haben unsere Urgroßmütter wohl einmal am selben Feuer gesessen.
+G! Klangglocken! Wir brauchen Klangglocken für den Refrain!
+--
+G+ Jetzt kann ich ZWEI Lieder! Knut sagt, die Tulpen sind völlig aus dem Häuschen!
+Q Der Weg über den Berg | jonas | zone:10, clear:6, order:15
+j! Wir bauen eine Straße. Von Tal zu Tal. Mit Bänken. Und einer Stelle, an der man stehen bleibt und „Ach“ sagt.
+c+ Und mit einem Markt genau in der Mitte!
+--
+j+ Fertig. An der höchsten Stelle steht ein Wegweiser. Auf beiden Armen steht dasselbe Wort: „Freunde“.
+O
+e+ Zum Abschied drückt Mathilde Heike einen Apfelkern in die Hand. „Für dein nächstes Abenteuer. Bis dahin tut es auch ein Kuchen.“
+J~ Ich bringe Oma heim. Und dann komme ich wieder. Wenn ich darf.
+h~ Jette. Dein Zimmer ist doch deins.
+J! Ach, das bisschen Weg. Das laufe ich vor dem Frühstück.
+
+## 28 | Das Fest der hundert Laternen | 55 | Das ganze Tal
+I
+e+ Es wird Winter, ganz leise. Die ersten Flocken setzen sich auf den Leuchtturm und schauen sich um.
+r~ Weißt du, was für ein Tag bald ist, mein Herz? Es ist genau so viele Jahre her, seit du durch das Gartentor gekommen bist, wie es Kirschkernspuck-Schritte bis zur Mühle sind.
+o? Wie viele sind das?
+f+ Kommt darauf an, wer spuckt.
+b! Wir machen ein Fest! Mit hundert Laternen! Für jeden, der im Tal ein Licht angezündet hat!
+Q Hundert Laternen | lotte | harvest:laternenblume:36, collect:leuchtfrucht:12
+o! Ich habe eine Liste! Hundert Leute, hundert Laternen! Die Hühner habe ich mitgezählt! Und den Karpfen Theodor. Er bekommt eine wasserdichte!
+h+ Theodor ist doch gar kein Karpfen.
+o? Was ist er denn dann?
+--
+k? Darüber streiten die Gelehrten, seit es Gelehrte gibt. Er selbst sagt nichts dazu.
+Q Warm bis in die Zehen | rosalie | craft:kuschelsocken:6, craft:alpakadecke:3, craft:wollschal:4
+r+ Wer im Schnee feiern will, braucht warme Füße. Und für Mathilde stricken wir eine einzelne Socke. Links, blau.
+--
+r~ „Bertram“, hat sie gesagt. Mehr nicht. Und dann hat sie mich ganz fest gedrückt.
+Q Das längste Büfett der Welt | berta | craft:hochzeitssuppe:6, craft:kuerbistorte:4, craft:krebssuppe:3
+b! Der Tisch geht von der Mühle bis zum Brunnen! Jonas hat ihn in einem Stück gebaut!
+j+ In zwei. Aber man sieht es nicht.
+--
+b~ Schau dir das an, Heike. So viele Teller. Weißt du noch, wie wir am Anfang zu dritt auf der Treppe gesessen haben? Mit einem halben Kuchen?
+Q Eine Laterne für jeden | flora | craft:sternenlicht:5, craft:honigkerze:6, level:56
+l~ In jede Laterne kommt ein Wunsch. Man flüstert ihn hinein, bevor man die Kerze anzündet. Dann leuchtet er mit.
+p? Ich habe mir gewünscht, dass alles so bleibt, wie es ist. Mit etwas mehr Krümeln.
+--
+l+ Neunundneunzig Laternen brennen, Heike. Eine ist noch dunkel.
+Q Die neunundneunzigste Nacht | aurelius | harvest:aurorarose:24, charme:950
+a* Verehrteste! Heute Nacht tanzt am Himmel das große Nordlicht! Ich habe es ausgerechnet! Es hat rosa Ränder!
+a~ Und wissen Sie, was es anlockt? Schönheit. Machen Sie den Hof so schön, wie Sie nur können.
+--
+a~ Da! Da ist es! Und ich habe vergessen, es zu vermessen. Zum ersten Mal in meinem Leben habe ich nur geschaut.
+Q Die hundertste Laterne | puenktchen | harvest:walderdbeere:50, craft:erdbeermarmelade:6, craft:hochzeitstorte:1
+p! Heike! Die letzte Laterne! Die ist nämlich für dich! Und ich darf es dir endlich sagen! Ich platze seit DREI WOCHEN!
+h* Für mich?
+p~ Alle haben etwas hineingelegt. Ich eine Feder. Fridolin einen Kirschkern. Lotte ihre allerletzte Frage.
+--
+o~ Die Frage ist: „Bleiben wir für immer Freunde?“
+h~ Ja, Lotte. Das ist die leichteste von allen fünfhundertdreizehn.
+O
+e~ Heike zündet die hundertste Laterne an. Und von der Mühle bis zum See, vom Sternenhügel bis hinüber ins Apfeltal wird es hell.
+f~ Als du kamst, Heike, da war hier nur ein altes Dach mit vier Löchern und ein müder Müller.
+b~ Und ein Ofen, in dem ich nur noch für mich allein gebacken habe.
+j~ Und einer, der sich vierzig Jahre nicht getraut hat.
+k~ Und ein Kahn ohne Hafen.
+r~ Und ein Licht, das niemand gesehen hat.
+p~ Und ein ganz kleiner Vogel. Mit einem ganz großen Hunger. Aber der ist geblieben.
+h~ Und eine Heike, die dachte, sie müsste das alles allein schaffen.
+e~ Der Schnee fällt weich auf hundert Lichter. Keines davon geht aus.
+o? Heike? Ist die Geschichte JETZT zu Ende?
+h+ Komm, Lotte. Wir gehen hinein, es gibt Kakao. Und morgen früh müssen die Hühner gefüttert werden.
+o! Also nicht!

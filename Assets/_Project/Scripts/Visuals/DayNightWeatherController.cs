@@ -13,6 +13,8 @@ namespace HeikesMaerchenhof
         private static readonly Color Morning = new Color(1f, 0.86f, 0.82f, 0.16f);
         private static readonly Color Evening = new Color(1f, 0.56f, 0.24f, 0.20f);
         private static readonly Color Night = new Color(0.10f, 0.12f, 0.38f, 0.50f);
+        private static readonly Color Festival = new Color(0.05f, 0.06f, 0.24f, 0.66f);
+        private float show;
         private static readonly Color Rain = new Color(0.45f, 0.55f, 0.68f, 0.16f);
 
         private void Awake()
@@ -44,13 +46,16 @@ namespace HeikesMaerchenhof
             c = Color.Lerp(c, Evening, t.EveningAmount);
             c = Color.Lerp(c, Night, t.NightAmount);
             if (t.Raining) c = Color.Lerp(c, Rain, 0.6f);
+            ParticleEffectsManager fx = ParticleEffectsManager.Instance;
+            show = Mathf.MoveTowards(show, fx != null && fx.DarkUntil > Time.time ? 1f : 0f, Time.deltaTime * 1.4f);
+            c = Color.Lerp(c, Festival, show);
             overlay.color = Color.Lerp(overlay.color, c, 1f - Mathf.Exp(-2f * Time.deltaTime));
             Vector3 p = cam.transform.position;
             overlay.transform.position = new Vector3(p.x, p.y, 0f);
             float h = cam.Cam.orthographicSize * 2.2f;
             Vector3 size = overlay.sprite != null ? overlay.sprite.bounds.size : Vector3.one;
             overlay.transform.localScale = new Vector3(h * cam.Cam.aspect / size.x, h / size.y, 1f);
-            Glows(Mathf.Max(t.NightAmount, t.EveningAmount * 0.45f));
+            Glows(Mathf.Max(show, t.NightAmount, t.EveningAmount * 0.45f));
             if (t.Raining) RainDrops(cam);
         }
 

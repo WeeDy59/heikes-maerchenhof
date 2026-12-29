@@ -187,7 +187,7 @@ def stall(kind):
         x=-.9+k*.3; g.tube([(x,-.69,.93),(x+.15,-.70,.86),(x+.3,-.69,.93)],.006,.006,WHITE,'cloth',n=4)
     g.build()
 WS={'marmelade':(rgb('ffe4dc'),rgb('d8405a'),rgb('6f9e4a')),'baeckerei':(rgb('ffe9bd'),rgb('c9783c'),rgb('8a5a34')),'kaeserei':(rgb('fff6e2'),rgb('e9b440'),rgb('4f86b0')),'binderei':(rgb('eef3da'),rgb('8f73c4'),rgb('6f9e4a')),
-    'teestube':(rgb('e2f1e4'),rgb('4fa58c'),rgb('b8644a')),'strickstube':(rgb('fbe3ee'),rgb('6d86c8'),rgb('b0567c')),'kerzen':(rgb('f4e6cc'),rgb('8a5a6e'),rgb('5d4a86'))}
+    'teestube':(rgb('e2f1e4'),rgb('4fa58c'),rgb('b8644a')),'strickstube':(rgb('fbe3ee'),rgb('6d86c8'),rgb('b0567c')),'kerzen':(rgb('f4e6cc'),rgb('8a5a6e'),rgb('5d4a86')),'fischer':(rgb('d9ecf2'),rgb('3f78a8'),rgb('d8504a')),'gemuese':(rgb('f3ecc8'),rgb('6f9f45'),rgb('d8783a'))}
 def jar(g,x,y,z,s,col,cap=BERRY):
     g.lathe([(s*.40,0),(s*.48,s*.08),(s*.48,s*.68),(s*.36,s*.80),(s*.36,s*.9)],col,'fruit',14,M=T(x,y,z)); g.lathe([(s*.42,s*.86),(s*.42,s*1.0),(s*.3,s*1.05)],cap,'cloth',14,M=T(x,y,z)); g.lathe([(s*.60,s*.80),(s*.42,s*.9)],cap,'cloth',14,M=T(x,y,z),cap=False)
 def bread(g,x,y,z,s,rz=0):
@@ -229,6 +229,18 @@ def workshop(k):
             for a in range(7): t=a*.45; g.tube([(x+.135*math.cos(t)*math.cos(u),y+.135*math.sin(u),z+.135*math.sin(t)*math.cos(u)) for u in np.linspace(-2.6,.2,7)],.008,.008,dark(c,.12),'cloth',n=4)
         for q in(-1,1): g.beam((.62,-1.0,.36),(.62+q*.2,-1.05,.66),.014,WOODL)
         for i in range(8): g.box(1.13+.0,-.75+.0,.0+.05*i,.3,.22,.05,[WHITE,BERRY,rgb('6db1e6')][i%3],'cloth')
+    elif k=='gemuese':
+        g.lathe([(.16,.10),(.20,.14),(.21,.30),(.19,.40),(.205,.42)],IRON,'metal',20,M=T(bx-.12,by,0),cap=False); g.cyl(bx-.12,by,.35,.185,.02,rgb('f0a04a'),'fruit',n=20); [g.ball(bx-.12+.11*math.cos(t),by+.11*math.sin(t),.375,.032,col=c,kind='fruit',n=7) for t,c in((0,LEAFL),(1.6,BERRY),(3.1,rgb('f5832a')),(4.6,LEAF))]
+        for t in range(3): a=t*2.09; g.tube([(bx-.12+.26*math.cos(a),by+.26*math.sin(a),0),(bx-.12+.13*math.cos(a),by+.13*math.sin(a),.16)],.02,.02,IRON,'metal')
+        [g.leaf((bx-.12+rv(g,-.08,.08),by+rv(g,-.08,.08),.02),(rv(g,-.3,.3),rv(g,-.3,.3),1),.14,.06,c,kind='glow') for c in(rgb('ff9a2c'),rgb('ffd04a'),rgb('ff7a2c'))]; g.tube([(bx-.05,by,.36),(bx+.10,by-.02,.66)],.016,.016,WOODL)
+        crate(g,1.25,-.72,0,.42,lambda g,p,s:g.ball(*p,s*.13,col=[BERRY,rgb('f5832a'),LEAFL,rgb('8a3f8f')][g.r.randrange(4)],kind='fruit',n=7)); crate(g,.88,-1.12,0,.34,lambda g,p,s:rosette_(g,p,s))
+    elif k=='fischer':
+        g.beam((bx-.42,by,0),(bx-.42,by,.62),.04,WOODD); g.beam((bx+.42,by,0),(bx+.42,by,.62),.04,WOODD); g.beam((bx-.50,by,.60),(bx+.50,by,.60),.03,WOODL)
+        for i in range(4):
+            x=bx-.30+.20*i; c=[rgb('9fc0cc'),rgb('d99a5a'),rgb('8fb8a8'),rgb('c9963e')][i]; g.tube([(x,by,.59),(x,by,.52)],.006,.006,CREAM,'cloth'); g.ball(x,by-.01,.38,.055,.035,.125,col=c,kind='skin',n=12); [g.leaf((x,by-.01,.27),(q*.7,0,-1),.10,.07,dark(c,.12),up=(0,-1,0),kind='fur',bend=0) for q in(-1,1)]; g.ball(x-.022,by-.045,.44,.014,.010,.015,col=rgb('2c1c1c'),kind='eye',n=7)
+        g.lathe([(.17,0),(.19,.10),(.19,.28),(.17,.36)],WOOD,'wood',18,M=T(1.2,-.75,0)); [g.lathe([(.193,z),(.193,z+.03)],IRON,'metal',18,M=T(1.2,-.75,0)) for z in(.07,.26)]
+        for i in range(7): t=i*.9; g.ball(1.2+.09*math.cos(t),-.75+.09*math.sin(t),.37,.05,.07,.035,col=[rgb('9fc0cc'),rgb('b8d0d8')][i%2],kind='skin',rot=(0,0,t*50),n=8)
+        ring(g,-.02,-.64,1.02,.12); g.tube([(1.06,.0,.95),(1.10,.25,.80),(1.08,.55,.95),(1.10,.80,.78)],.02,.02,rgb('d8c08a'),'cloth')
     else:
         g.box(bx,by,0,.95,.32,.26,WOOD)
         for i in range(5): h=.12+.05*(i*3%4); g.cyl(bx-.36+.18*i,by,.26,.045,h,[WHITE,PINK,LAV,HONEY,rgb('a7dcc0')][i],'skin',n=12); g.ball(bx-.36+.18*i,by,.26+h+.045,.018,.018,.04,col=rgb('ffc040'),kind='glow',n=6)

@@ -74,7 +74,7 @@ namespace HeikesMaerchenhof
                 float speed = Mathf.Max(1.8f, d.magnitude * 1.6f);
                 p += d.normalized * Mathf.Min(d.magnitude, speed * dt);
                 transform.position = new Vector3(p.x, p.y, 0f);
-                body.flipX = d.x < 0f;
+                body.flipX = d.x > 0f;
                 frame = Mathf.Repeat(time, 0.2f) < 0.1f ? 3 : 4;
             }
             else

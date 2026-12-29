@@ -1,0 +1,26 @@
+# 7 | Sonnenfelder
+e* Hinter dem Erdbeer-Hain hört der Wald auf, und plötzlich ist alles gelb.
+p! Heike! Da steht ein ganzer Wald aus Sonnenblumen! Und alle schauen mich an!
+f~ Die Sonnenfelder! Hier haben wir früher das Korn für das ganze Tal geholt. Und danach haben wir im Stroh geschlafen.
+h? Und was ist das für ein Dickicht davor?
+f+ Das sind fünfzig Jahre ohne Fridolin. Nimm die Handschuhe, mein Kind. Darunter liegt der beste Boden weit und breit.
+# 8 | Pilzwald
+l~ Leise jetzt, Heike. Der alte Pilzwald hält gerade Mittagsschlaf.
+h* Hier ist es ja grün wie in einer Flasche! Wie lange war denn keiner mehr hier?
+l+ Lange genug, dass die Farne vergessen haben, wo der Weg war. Aber sie sind nicht böse. Nur gründlich.
+p? Und wem gehören die ganzen Pilze?
+l+ Dem, der sie nett fragt. Und morgen stehen neue da. So ist das hier.
+# 9 | Winterwunderland
+e* Hinter dem Sternenhügel wird die Luft kühl. Dann knirscht es unter Heikes Schuhen.
+o* SCHNEE! Heike! Es ist gar nicht Winter und hier liegt SCHNEE!
+a! Eine Sensation, Verehrteste! Ich vermute eine Wolke, die sich hier verliebt hat und nicht mehr weiterziehen möchte!
+h+ Und unter dem Schnee? Kann da denn etwas wachsen?
+r~ Alles, mein Herz. Schnee ist hier wie eine Bettdecke. Meine Mutter hat gesagt: Was unter ihm schläft, das träumt besonders schön.
+p! Ich brauche einen Schal. Einen sehr kleinen. Sofort.
+# 10 | Apfeltal
+e+ Der Weg über den Berg macht eine letzte Kurve. Und da liegt es: ein ganzes Tal voller Apfelbäume.
+J~ Da unten. Das Haus, das aussieht wie ein Apfel. Da bin ich groß geworden.
+h~ Es ist wunderschön, Jette.
+J+ Oma sagt, die Wiese am Bach ist für dich. Sie ist nur ein bisschen zugewachsen.
+p* EIN BISSCHEN?
+J! Na, dann haben wir ja etwas zu tun. Oma hat schon Kuchen in den Ofen geschoben.

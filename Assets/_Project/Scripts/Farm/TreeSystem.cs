@@ -22,7 +22,7 @@ namespace HeikesMaerchenhof
         {
             TreeData t = GameDatabase.Tree(o.id.Substring(5));
             if (t == null || !IsRipe(o)) return false;
-            float want = t.amount * (o.zone == 2 ? 1.15f : 1f);
+            float want = t.amount * (o.zone == 2 ? 1.15f : o.zone == 10 ? 1.25f : 1f);
             int n = Mathf.FloorToInt(want) + (Random.value < want - Mathf.Floor(want) ? 1 : 0);
             o.start = GameTime.Now;
             o.ready = o.start + t.seconds;

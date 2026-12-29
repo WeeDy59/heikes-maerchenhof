@@ -252,9 +252,13 @@ namespace HeikesMaerchenhof
             Select(null);
 
             if (Tool != FarmTool.Umbauen && CompanionBird.Instance != null && CompanionBird.Instance.Hit(w)) { CompanionBird.Instance.Tapped(); return; }
+            // Wartet an der Stelle etwas zum Einsammeln, geht das vor – auch wenn der Hund gerade dahinter schläft.
+            FarmObject v = FarmGridManager.Instance != null ? FarmGridManager.Instance.Pick(w) : null;
+            bool waits = v != null && v.Waiting;
+            if (!waits && Tool == FarmTool.Hand && PetController.Instance != null && PetController.Instance.TapAt(w)) return;
+            if (!waits && Tool == FarmTool.Hand && HelperCrew.Instance != null && HelperCrew.Instance.TapAt(w)) { AudioManager.Play("tipp"); return; }
             if (Tool != FarmTool.Umbauen && VillagerController.Instance != null && VillagerController.Instance.TapAt(w)) { AudioManager.Play("tipp"); return; }
 
-            FarmObject v = FarmGridManager.Instance != null ? FarmGridManager.Instance.Pick(w) : null;
             if (v != null && !(v.Def.Flat && v.Def.Kind == BuildKind.Decoration && Tool != FarmTool.Umbauen)) { TapObject(v); return; }
 
             string mark = ZoneManager.Instance != null ? ZoneManager.Instance.HitLandmark(w) : null;
@@ -262,6 +266,13 @@ namespace HeikesMaerchenhof
             {
                 if (HeikeController.Instance != null) HeikeController.Instance.WalkTo(ZoneManager.Instance.LandmarkPosition + new Vector2(0f, -0.7f));
                 TapLandmark(mark);
+                return;
+            }
+
+            if (Tool != FarmTool.Umbauen && FishingSystem.IsWater(w))
+            {
+                if (HeikeController.Instance != null) HeikeController.Instance.WalkTo(w);
+                AngelUI.OpenAt(GameManager.Save.currentZone);
                 return;
             }
 
@@ -275,11 +286,19 @@ namespace HeikesMaerchenhof
             if (HeikeController.Instance != null) HeikeController.Instance.WalkTo(w);
         }
 
+        private float nextShow;
+
         private void TapObject(FarmObject v)
         {
             PlacedObject o = v.Data;
             HeikeController h = HeikeController.Instance;
             AudioManager.Play("tipp");
+            if (ForageSystem.IsFind(o))
+            {
+                System.Action pick = () => { if (ForageSystem.Pick(o)) { AudioManager.Play("plopp"); Haptics.Light(); } };
+                if (h != null) h.Enqueue(o, HeikePose.Harvest, pick); else pick();
+                return;
+            }
             if (Tool == FarmTool.Umbauen)
             {
                 if (v.Def.Kind == BuildKind.Obstacle) ConfirmPopup.AskObstacle(o);
@@ -321,7 +340,23 @@ namespace HeikesMaerchenhof
                     }
                     else ObjectInfoUI.Instance.OpenFor(o);
                     return;
-                default: ObjectInfoUI.Instance.OpenFor(o); return;
+                default:
+                    if (o.id == LuckSystem.Id && LuckSystem.Ready)
+                    {
+                        System.Action lucky = () =>
+                        {
+                            if (!LuckSystem.Take(FarmGridManager.WorldOf(o) + new Vector3(0f, 0.7f, 0f))) return;
+                            AudioManager.Play("glitzer");
+                            Haptics.Light();
+                            v.Bounce();
+                            if (ParticleEffectsManager.Instance != null) ParticleEffectsManager.Instance.Hearts(FarmGridManager.WorldOf(o) + new Vector3(0f, 0.6f, 0f));
+                        };
+                        if (h != null) h.Enqueue(o, HeikePose.Pet, lucky); else lucky();
+                        return;
+                    }
+                    if (o.id == "deko_feuerwerkskiste" && Tool == FarmTool.Hand && Time.time > nextShow) { nextShow = Time.time + 6f; NewYearSystem.Show(6); return; }
+                    ObjectInfoUI.Instance.OpenFor(o);
+                    return;
             }
         }
 
@@ -335,6 +370,10 @@ namespace HeikesMaerchenhof
                 case "bootshaus": if (FriendshipSystem.IsKnown("hinnerk")) FriendsUI.Instance.OpenFor("hinnerk"); break;
                 case "sternwarte": if (FriendshipSystem.IsKnown("aurelius")) FriendsUI.Instance.OpenFor("aurelius"); break;
                 case "quelle": EventBus.RaiseToast("Die Quelle plätschert fröhlich vor sich hin.", "icon_wasser"); break;
+                case "sonnenhaus": EventBus.RaiseToast("In der Feldscheune duftet es nach Stroh und warmem Brot.", "item_weizen"); break;
+                case "riesenbaum": EventBus.RaiseToast("Der alte Baum knarrt gemütlich. Drinnen kocht jemand Tee.", "item_waldpilz"); break;
+                case "schneehuette": EventBus.RaiseToast("In der Hütte brennt der Kamin, und auf dem Tisch steht heißer Kakao.", "item_kuschelsocken"); break;
+                case "apfelhaus": EventBus.RaiseToast("Oma Mathilde winkt aus dem Fenster. Sie hat schon wieder Kuchen im Ofen.", "item_apfelmus"); break;
                 default: EventBus.RaiseToast("Die alte Obsthütte duftet nach Äpfeln und Sommer.", "item_apfel"); break;
             }
         }

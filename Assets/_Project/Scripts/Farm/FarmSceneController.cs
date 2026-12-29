@@ -21,6 +21,8 @@ namespace HeikesMaerchenhof
             HeikeController h = HeikeVisualBuilder.Build(transform);
             h.transform.position = new Vector3(s.heikeX, s.heikeY, 0f);
             CompanionBird.Create(transform);
+            Add<HelperCrew>("Helfer");
+            Add<PetController>("Hund und Katze");
             if (!ZoneManager.IsOpen(s.currentZone)) s.currentZone = 1;
             ZoneManager.Instance.Show(s.currentZone);
             FarmCameraController.Instance.CenterOn(h.transform.position + new Vector3(0f, 0.6f, 0f), false);
@@ -28,6 +30,13 @@ namespace HeikesMaerchenhof
             if (!s.letterRead && DedicationLetterUI.Instance != null) DedicationLetterUI.Instance.Show(null);
             else if (WelcomeBackPopup.Instance != null) WelcomeBackPopup.Instance.CheckReturn();
             if (GitHubUpdateChecker.Instance != null) GitHubUpdateChecker.Instance.Check(false);
+        }
+
+        private void Add<T>(string label) where T : Component
+        {
+            var go = new GameObject(label);
+            go.transform.SetParent(transform, false);
+            go.AddComponent<T>();
         }
 
         public void GoTo(int zone)

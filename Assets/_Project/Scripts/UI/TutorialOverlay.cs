@@ -129,7 +129,7 @@ namespace HeikesMaerchenhof
                     Show("harvest_" + g.target, "Tippe auf ein freies Beet, dann auf „Auswählen“, und such dir " + GameDatabase.ItemName(g.target, 2) + " aus.", FarmGridManager.WorldOf(o));
                     return true;
                 case "clear":
-                    o = Find(x => x.id.StartsWith("obst_"));
+                    o = Find(x => x.id.StartsWith("obst_") && !ForageSystem.IsFind(x));
                     if (o == null) return false;
                     Show("clear", "Tippe auf Unkraut, Steine oder Stümpfe, um Platz zu schaffen. Manchmal liegt etwas darunter!", FarmGridManager.WorldOf(o));
                     return true;

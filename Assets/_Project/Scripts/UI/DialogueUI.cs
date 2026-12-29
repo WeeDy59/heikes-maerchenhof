@@ -40,6 +40,8 @@ namespace HeikesMaerchenhof
         {
             if (string.IsNullOrEmpty(mood)) mood = "froehlich";
             string key = who == "heike" ? HeikeVisualBuilder.Portrait(mood) : "portrait_" + who + "_" + mood;
+            if (Art.Has(key)) return key;
+            key = "portrait_" + who + "_froehlich";
             return Art.Has(key) ? key : "portrait_puenktchen_froehlich";
         }
 
@@ -143,6 +145,16 @@ namespace HeikesMaerchenhof
             AudioManager.Play("seite");
             if (index < lines.Count) Show();
             else Finish();
+        }
+
+        /// <summary>Wird das Gespräch von außen geschlossen, bleibt nichts hängen; es beginnt später einfach von vorn.</summary>
+        protected override void OnClosed()
+        {
+            if (lines == null) return;
+            lines = null;
+            done = null;
+            if (HUDController.Instance != null) HUDController.Instance.SetVisible(true);
+            DialogueSystem.Clear();
         }
 
         private void Skip() { if (IsOpen) Finish(); }

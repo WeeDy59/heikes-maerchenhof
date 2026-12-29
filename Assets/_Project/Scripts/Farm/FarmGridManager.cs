@@ -265,6 +265,7 @@ namespace HeikesMaerchenhof
 
         public static bool Clear(PlacedObject o)
         {
+            if (ForageSystem.IsFind(o)) return ForageSystem.Pick(o);
             BuildDef d = BuildCatalog.Get(o.id);
             if (d == null || d.Kind != BuildKind.Obstacle) return false;
             if (!GameManager.Pay(d.Cost)) { EventBus.RaiseToast("Dafür fehlen noch " + (d.Cost - GameManager.Save.taler) + " Hof-Taler.", "icon_taler"); return false; }
@@ -281,7 +282,7 @@ namespace HeikesMaerchenhof
             return true;
         }
 
-        public static int ObstacleCount() { return GameManager.Save.objects.FindAll(o => o.id.StartsWith("obst_")).Count; }
+        public static int ObstacleCount() { return GameManager.Save.objects.FindAll(o => o.id.StartsWith("obst_") && !ForageSystem.IsFind(o)).Count; }
 
         /// <summary>Lässt etwas Unkraut nachwachsen (nur auf freien Feldern).</summary>
         public static int GrowObstacles(int zone, int amount)

@@ -82,6 +82,15 @@
    "text": "Ein Frühlingsgruß, der sich nie vordrängelt."
   },
   {
+   "id": "rhabarber",
+   "name": "Rhabarber",
+   "plural": "Rhabarber",
+   "category": "feld",
+   "price": 12,
+   "level": 5,
+   "text": "Sauer? Er doch nicht. Er guckt nur so, bis der Zucker kommt."
+  },
+  {
    "id": "kamille",
    "name": "Kamille",
    "plural": "Kamille",
@@ -109,6 +118,15 @@
    "text": "Bescheiden, freundlich und zu fast allem zu gebrauchen."
   },
   {
+   "id": "gurke",
+   "name": "Gurke",
+   "plural": "Gurken",
+   "category": "feld",
+   "price": 15,
+   "level": 7,
+   "text": "Kühl, gelassen und durch nichts aus der Ruhe zu bringen."
+  },
+  {
    "id": "tomate",
    "name": "Tomate",
    "plural": "Tomaten",
@@ -116,6 +134,15 @@
    "price": 17,
    "level": 8,
    "text": "Hat den ganzen Tag Sonne getankt, und das schmeckt man."
+  },
+  {
+   "id": "zwiebel",
+   "name": "Zwiebel",
+   "plural": "Zwiebeln",
+   "category": "feld",
+   "price": 16,
+   "level": 8,
+   "text": "Bringt alle zum Weinen und meint es nur gut."
   },
   {
    "id": "mais",
@@ -127,6 +154,15 @@
    "text": "Jeder Kolben trägt eine Goldkette aus Körnern."
   },
   {
+   "id": "johannisbeere",
+   "name": "Johannisbeere",
+   "plural": "Johannisbeeren",
+   "category": "feld",
+   "price": 19,
+   "level": 9,
+   "text": "Hängt in kleinen roten Ketten, als wollte sie auf den Ball."
+  },
+  {
    "id": "lavendel",
    "name": "Lavendel",
    "plural": "Lavendel",
@@ -136,6 +172,15 @@
    "text": "Duftet nach Abendruhe und frisch bezogenen Betten."
   },
   {
+   "id": "margerite",
+   "name": "Margerite",
+   "plural": "Margeriten",
+   "category": "feld",
+   "price": 21,
+   "level": 10,
+   "text": "Er liebt mich, er liebt mich. Das „nicht“ hat sie abgeschafft."
+  },
+  {
    "id": "kuerbis",
    "name": "Kürbis",
    "plural": "Kürbisse",
@@ -143,6 +188,15 @@
    "price": 24,
    "level": 11,
    "text": "Der gemütlichste Bewohner des ganzen Gartens."
+  },
+  {
+   "id": "paprika",
+   "name": "Paprika",
+   "plural": "Paprikaschoten",
+   "category": "feld",
+   "price": 23,
+   "level": 11,
+   "text": "Rot, gelb oder orange? Sie probiert gern alles einmal an."
   },
   {
    "id": "mondbeere",
@@ -163,6 +217,15 @@
    "text": "Einmal schnuppern, und die Welt ist wieder frisch."
   },
   {
+   "id": "rotkohl",
+   "name": "Rotkohl",
+   "plural": "Rotkohlköpfe",
+   "category": "feld",
+   "price": 25,
+   "level": 13,
+   "text": "Heißt rot, ist lila und streitet darüber mit niemandem."
+  },
+  {
    "id": "blaubeere",
    "name": "Blaubeere",
    "plural": "Blaubeeren",
@@ -179,6 +242,15 @@
    "price": 34,
    "level": 15,
    "text": "In jeder Blüte steckt der Rest eines Wunsches."
+  },
+  {
+   "id": "brombeere",
+   "name": "Brombeere",
+   "plural": "Brombeeren",
+   "category": "feld",
+   "price": 27,
+   "level": 15,
+   "text": "Verteidigt ihren Strauch, gibt aber nach, wenn man nett fragt."
   },
   {
    "id": "vergissmeinnicht",
@@ -242,6 +314,15 @@
    "price": 44,
    "level": 21,
    "text": "Schmeckt, als hätte jemand die Morgensonne eingezuckert."
+  },
+  {
+   "id": "hortensie",
+   "name": "Hortensie",
+   "plural": "Hortensien",
+   "category": "feld",
+   "price": 40,
+   "level": 22,
+   "text": "Rosa oder blau, je nachdem, was die Erde ihr erzählt."
   },
   {
    "id": "goldene_erdbeere",
@@ -323,6 +404,33 @@
    "price": 73,
    "level": 42,
    "text": "Sein Duft vertreibt den dichtesten Nebel."
+  },
+  {
+   "id": "aurorarose",
+   "name": "Aurorarose",
+   "plural": "Aurorarosen",
+   "category": "feld",
+   "price": 80,
+   "level": 48,
+   "text": "In ihren Blättern tanzt das Nordlicht, auch bei Tage."
+  },
+  {
+   "id": "laternenblume",
+   "name": "Laternenblume",
+   "plural": "Laternenblumen",
+   "category": "feld",
+   "price": 77,
+   "level": 50,
+   "text": "Sie leuchtet, sobald jemand freundlich zu ihr ist."
+  },
+  {
+   "id": "klangglocke",
+   "name": "Klangglocke",
+   "plural": "Klangglocken",
+   "category": "feld",
+   "price": 87,
+   "level": 52,
+   "text": "Wer sie gießt, bekommt ein kleines Konzert."
   },
   {
    "id": "apfel",
@@ -415,6 +523,15 @@
    "text": "Frisch gepflückt vom Sternkirschbaum."
   },
   {
+   "id": "zitrone",
+   "name": "Zitrone",
+   "plural": "Zitronen",
+   "category": "obst",
+   "price": 32,
+   "level": 21,
+   "text": "Frisch gepflückt vom Zitronenbaum."
+  },
+  {
    "id": "holunderbeere",
    "name": "Holunderbeere",
    "plural": "Holunderbeeren",
@@ -442,6 +559,15 @@
    "text": "Frisch gepflückt vom Goldapfelbaum."
   },
   {
+   "id": "feige",
+   "name": "Feige",
+   "plural": "Feigen",
+   "category": "obst",
+   "price": 39,
+   "level": 29,
+   "text": "Frisch gepflückt vom Feigenbaum."
+  },
+  {
    "id": "silbermandel",
    "name": "Silbermandel",
    "plural": "Silbermandeln",
@@ -449,6 +575,15 @@
    "price": 42,
    "level": 33,
    "text": "Frisch gepflückt vom Silbermandelbaum."
+  },
+  {
+   "id": "leuchtfrucht",
+   "name": "Leuchtfrucht",
+   "plural": "Leuchtfrüchte",
+   "category": "obst",
+   "price": 45,
+   "level": 50,
+   "text": "Frisch gepflückt vom Laternenbaum."
   },
   {
    "id": "ei",
@@ -550,6 +685,15 @@
    "text": "Heimlich gesammelt, stolz überreicht."
   },
   {
+   "id": "gluecksklee",
+   "name": "Glücksklee",
+   "plural": "Glücksklee",
+   "category": "tier",
+   "price": 55,
+   "level": 23,
+   "text": "Vier Blätter, eins für jeden, den man gernhat."
+  },
+  {
    "id": "schwanenfeder",
    "name": "Schwanenfeder",
    "plural": "Schwanenfedern",
@@ -557,6 +701,15 @@
    "price": 57,
    "level": 26,
    "text": "Rein wie der erste Schnee."
+  },
+  {
+   "id": "pfauenfeder",
+   "name": "Pfauenfeder",
+   "plural": "Pfauenfedern",
+   "category": "tier",
+   "price": 59,
+   "level": 28,
+   "text": "Schillert in allen Farben, die ein See sich ausdenken kann."
   },
   {
    "id": "alpakawolle",
@@ -602,6 +755,132 @@
    "price": 120,
    "level": 1,
    "text": "Ein Guss daraus verdoppelt die nächste Ernte."
+  },
+  {
+   "id": "stichling",
+   "name": "Stichling",
+   "plural": "Stichlinge",
+   "category": "fisch",
+   "price": 14,
+   "level": 4,
+   "text": "Winzig, aber mit drei Stacheln und sehr viel Mut."
+  },
+  {
+   "id": "elritze",
+   "name": "Elritze",
+   "plural": "Elritzen",
+   "category": "fisch",
+   "price": 12,
+   "level": 4,
+   "text": "Kommt nie allein. Ihre beste Freundin ist immer dabei."
+  },
+  {
+   "id": "bachforelle",
+   "name": "Bachforelle",
+   "plural": "Bachforellen",
+   "category": "fisch",
+   "price": 26,
+   "level": 5,
+   "text": "Ihre roten Punkte zählt sie jeden Abend nach."
+  },
+  {
+   "id": "flusskrebs",
+   "name": "Bachkrebs",
+   "plural": "Bachkrebse",
+   "category": "fisch",
+   "price": 34,
+   "level": 7,
+   "text": "Geht rückwärts, weil er so gern noch einmal hinschaut."
+  },
+  {
+   "id": "regenbogenforelle",
+   "name": "Regenbogenforelle",
+   "plural": "Regenbogenforellen",
+   "category": "fisch",
+   "price": 42,
+   "level": 10,
+   "text": "Trägt ein Stück Abendrot auf der Seite spazieren."
+  },
+  {
+   "id": "goldfisch",
+   "name": "Goldfisch",
+   "plural": "Goldfische",
+   "category": "fisch",
+   "price": 90,
+   "level": 12,
+   "text": "Hat angeblich ein schlechtes Gedächtnis. Dich vergisst er nie."
+  },
+  {
+   "id": "mondaal",
+   "name": "Mondaal",
+   "plural": "Mondaale",
+   "category": "fisch",
+   "price": 120,
+   "level": 15,
+   "text": "Zeigt sich nur, wenn es dunkel wird. Der Mond ist sein Nachtlicht."
+  },
+  {
+   "id": "rotauge",
+   "name": "Rotauge",
+   "plural": "Rotaugen",
+   "category": "fisch",
+   "price": 46,
+   "level": 26,
+   "text": "Hat nicht geweint. Es schaut immer so gerührt."
+  },
+  {
+   "id": "flussbarsch",
+   "name": "Flussbarsch",
+   "plural": "Flussbarsche",
+   "category": "fisch",
+   "price": 60,
+   "level": 26,
+   "text": "Trägt Streifen, weil sie schlank machen."
+  },
+  {
+   "id": "karpfen",
+   "name": "Karpfen",
+   "plural": "Karpfen",
+   "category": "fisch",
+   "price": 95,
+   "level": 26,
+   "text": "Der gemütlichste Fisch im See. Er seufzt vor dem Schwimmen."
+  },
+  {
+   "id": "hecht",
+   "name": "Hecht",
+   "plural": "Hechte",
+   "category": "fisch",
+   "price": 140,
+   "level": 28,
+   "text": "Schaut streng und meint es überhaupt nicht so."
+  },
+  {
+   "id": "seerosenwels",
+   "name": "Seerosenwels",
+   "plural": "Seerosenwelse",
+   "category": "fisch",
+   "price": 220,
+   "level": 30,
+   "text": "Trägt sonntags eine Blüte. Es ist immer Sonntag."
+  },
+  {
+   "id": "sternenfisch",
+   "name": "Sternenfisch",
+   "plural": "Sternenfische",
+   "category": "fisch",
+   "price": 260,
+   "level": 32,
+   "text": "Als die Sterne im See badeten, blieb einer von ihnen einfach da."
+  },
+  {
+   "id": "regenbogenfisch",
+   "name": "Regenbogenfisch",
+   "plural": "Regenbogenfische",
+   "category": "fisch",
+   "price": 400,
+   "level": 34,
+   "text": "Nach jedem Sommerregen bekommt er eine Farbe dazu."
   },
   {
    "id": "futter_koerner",
@@ -667,6 +946,15 @@
    "text": "Mit Gänseblümchen gestempelt."
   },
   {
+   "id": "fischbrot",
+   "name": "Fischbrot",
+   "plural": "Fischbrot",
+   "category": "futter",
+   "price": 3,
+   "level": 4,
+   "text": "Kleine Brotkugeln für die Angel. Die Fische sprechen von nichts anderem."
+  },
+  {
    "id": "erdbeermarmelade",
    "name": "Erdbeermarmelade",
    "plural": "Erdbeermarmelade",
@@ -710,6 +998,105 @@
    "price": 203,
    "level": 23,
    "text": "Prickelt auf der Zunge wie eine klare Nacht."
+  },
+  {
+   "id": "johannisgelee",
+   "name": "Johannisbeergelee",
+   "plural": "Johannisbeergelees",
+   "category": "leckerei",
+   "price": 98,
+   "level": 9,
+   "text": "Zittert ein bisschen, aber nur vor Freude."
+  },
+  {
+   "id": "brombeermarmelade",
+   "name": "Brombeermarmelade",
+   "plural": "Brombeermarmeladen",
+   "category": "leckerei",
+   "price": 138,
+   "level": 15,
+   "text": "Dunkel wie eine Sommernacht und genauso süß."
+  },
+  {
+   "id": "gemuesesuppe",
+   "name": "Gemüsesuppe",
+   "plural": "Gemüsesuppen",
+   "category": "leckerei",
+   "price": 93,
+   "level": 7,
+   "text": "Wärmt von innen, sogar die Ohren."
+  },
+  {
+   "id": "gurkensalat",
+   "name": "Gurkensalat",
+   "plural": "Gurkensalate",
+   "category": "leckerei",
+   "price": 97,
+   "level": 7,
+   "text": "So frisch, dass man beim Essen eine Brise spürt."
+  },
+  {
+   "id": "zwiebelkuchen",
+   "name": "Zwiebelkuchen",
+   "plural": "Zwiebelkuchen",
+   "category": "leckerei",
+   "price": 127,
+   "level": 8,
+   "text": "Man weint beim Schneiden und strahlt beim Essen."
+  },
+  {
+   "id": "ofengemuese",
+   "name": "Buntes Ofengemüse",
+   "plural": "Buntes Ofengemüse",
+   "category": "leckerei",
+   "price": 160,
+   "level": 11,
+   "text": "Brunos Spezialität. Er wirft es vorher dreimal in die Luft."
+  },
+  {
+   "id": "omas_rotkohl",
+   "name": "Omas Rotkohl",
+   "plural": "Omas Rotkohl",
+   "category": "leckerei",
+   "price": 122,
+   "level": 13,
+   "text": "Muss lange schmoren und wird von jedem Umrühren besser."
+  },
+  {
+   "id": "hochzeitssuppe",
+   "name": "Hochzeitssuppe",
+   "plural": "Hochzeitssuppen",
+   "category": "leckerei",
+   "price": 237,
+   "level": 15,
+   "text": "Nach Käthes Rezept. Mit viel Petersilie und noch mehr Liebe."
+  },
+  {
+   "id": "feigensenf",
+   "name": "Feigensenf",
+   "plural": "Feigensenf",
+   "category": "leckerei",
+   "price": 186,
+   "level": 29,
+   "text": "Süß und scharf zugleich, wie alle guten Geschichten."
+  },
+  {
+   "id": "rhabarberkuchen",
+   "name": "Rhabarberkuchen",
+   "plural": "Rhabarberkuchen",
+   "category": "leckerei",
+   "price": 91,
+   "level": 6,
+   "text": "Außen Zucker, innen ein kleiner Schelm."
+  },
+  {
+   "id": "hochzeitstorte",
+   "name": "Hochzeitstorte",
+   "plural": "Hochzeitstorten",
+   "category": "leckerei",
+   "price": 541,
+   "level": 30,
+   "text": "Mehrere Stockwerke Glück. Bitte in der Nähe nicht niesen!"
   },
   {
    "id": "bauernbrot",
@@ -793,6 +1180,69 @@
    "text": "Drei Kugeln Sommer, bitte!"
   },
   {
+   "id": "fischbroetchen",
+   "name": "Fischbrötchen",
+   "plural": "Fischbrötchen",
+   "category": "leckerei",
+   "price": 87,
+   "level": 8,
+   "text": "Schmeckt nach Hafen, auch wenn hier gar keiner ist."
+  },
+  {
+   "id": "raeucherforelle",
+   "name": "Räucherforelle",
+   "plural": "Räucherforellen",
+   "category": "leckerei",
+   "price": 94,
+   "level": 9,
+   "text": "Golden geräuchert über Apfelholz und guten Wünschen."
+  },
+  {
+   "id": "fischsuppe",
+   "name": "Fischersuppe",
+   "plural": "Fischersuppen",
+   "category": "leckerei",
+   "price": 140,
+   "level": 10,
+   "text": "Ein Teller davon, und selbst der Regen klingt gemütlich."
+  },
+  {
+   "id": "krebssuppe",
+   "name": "Krebssüppchen",
+   "plural": "Krebssüppchen",
+   "category": "leckerei",
+   "price": 177,
+   "level": 11,
+   "text": "Rot wie ein Sonnenuntergang und mindestens so warm."
+  },
+  {
+   "id": "kraeuterfisch",
+   "name": "Kräuterforelle",
+   "plural": "Kräuterforellen",
+   "category": "leckerei",
+   "price": 133,
+   "level": 13,
+   "text": "Liegt auf dem Teller wie auf einer Sommerwiese."
+  },
+  {
+   "id": "hechtkloesschen",
+   "name": "Hechtklößchen",
+   "plural": "Hechtklößchen",
+   "category": "leckerei",
+   "price": 273,
+   "level": 28,
+   "text": "So luftig, dass man sie festhalten sollte."
+  },
+  {
+   "id": "sternenpastete",
+   "name": "Sternenpastete",
+   "plural": "Sternenpasteten",
+   "category": "leckerei",
+   "price": 666,
+   "level": 32,
+   "text": "Beim Anschneiden funkelt es ein kleines bisschen."
+  },
+  {
    "id": "fruehlingsstrauss",
    "name": "Frühlingsstrauß",
    "plural": "Frühlingssträuße",
@@ -854,6 +1304,15 @@
    "price": 119,
    "level": 19,
    "text": "Dampft, duftet und macht gesprächig."
+  },
+  {
+   "id": "zitronenlimonade",
+   "name": "Zitronenlimonade",
+   "plural": "Zitronenlimonaden",
+   "category": "leckerei",
+   "price": 154,
+   "level": 21,
+   "text": "Prickelt wie der erste Ferientag."
   },
   {
    "id": "mondscheintee",

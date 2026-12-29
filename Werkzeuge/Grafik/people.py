@@ -12,6 +12,14 @@ LOOK=dict(
  hinnerk=dict(skin=rgb('edb48c'),hair=rgb('c9cdd2'),style='kurz',iris=rgb('4f86b0'),shirt=rgb('2f4f7e'),pants=rgb('e9e2d0'),boots=rgb('e9b440'),beard=rgb('dfe2e6'),hat='kapitaen',stripes=True,sc=1.04),
  aurelius=dict(skin=rgb('f3cdb0'),hair=rgb('d9d4ea'),style='lang',iris=rgb('6a5fb0'),dress=rgb('4a4a9a'),stars=True,boots=rgb('3a3a6a'),beard=rgb('ece8f6'),hat='zauber',glasses=True,sc=1.05),
  rosalie=dict(skin=rgb('fbd2b8'),hair=rgb('f1ebe6'),style='dutt',iris=rgb('5f8a4a'),dress=rgb('c96a86'),apron=WHITE,boots=rgb('7a4a3a'),lash=True,shawl=rgb('f0dcc0'),glasses=True,sc=.95),
+ knut=dict(skin=rgb('f6c5a0'),hair=rgb('c8622e'),style='kurz',iris=rgb('4f8a5a'),shirt=rgb('5a94c8'),pants=rgb('6a5238'),boots=WOODD,beard=rgb('cf6c34'),straps=rgb('8a5230'),hat='muetze',hatc=rgb('5f8f4a'),wide=1.14,sc=1.08),
+ frieda=dict(skin=SKIN,hair=rgb('8a5230'),style='zoepfe',iris=rgb('5f8a4a'),dress=rgb('7fb65a'),apron=rgb('fff0cc'),boots=rgb('a0603a'),hat='stroh',lash=True,sc=.98),
+ anton=dict(skin=rgb('e8b48c'),hair=rgb('7a7470'),style='kurz',iris=rgb('6e4a30'),shirt=rgb('fbf3e2'),vest=rgb('b5523c'),pants=rgb('7a6a4c'),boots=WOODD,beard=rgb('d8d2c8'),hat='stroh',sc=1.02),
+ mila=dict(skin=rgb('a86c48'),hair=rgb('2e2026'),style='locken',iris=rgb('4a2e20'),dress=rgb('ffb84a'),apron=WHITE,boots=rgb('5aa0a8'),lash=True,sc=.92),
+ oskar=dict(skin=rgb('fcd0b0'),hair=rgb('e8b850'),style='kurz',iris=rgb('4f86b0'),shirt=rgb('e2574a'),pants=rgb('4f6f98'),boots=rgb('8a5a3a'),glasses=True,stripes=True,straps=rgb('3f5a80'),hat='muetze',hatc=rgb('4f6f98'),sc=.90),
+ greta=dict(skin=rgb('ffd9bf'),hair=rgb('b8452c'),style='dutt',iris=rgb('3f8a6a'),dress=rgb('5a86c8'),apron=rgb('ffe08a'),boots=rgb('7a4a3a'),lash=True,wide=1.05,sc=1.0),
+ bruno=dict(skin=rgb('c98c62'),hair=rgb('3a2a26'),style='kranz',iris=rgb('4a3426'),shirt=rgb('3fa08e'),pants=rgb('5c5046'),boots=rgb('6a4a38'),beard=rgb('43302a'),straps=rgb('e0a040'),wide=1.2,sc=1.05),
+ jette=dict(skin=rgb('fbd2b0'),hair=rgb('f2cf72'),style='lang',iris=rgb('4f9ad0'),shirt=rgb('fff6ea'),pants=rgb('5a7fb8'),straps=rgb('5a7fb8'),boots=BERRY,hat='stroh',lash=True,sc=1.0),
  gast1=dict(skin=rgb('ffd9bc'),hair=rgb('c4562e'),style='zoepfe',iris=rgb('4a8a5a'),dress=rgb('7ab86a'),apron=WHITE,boots=WOODD,lash=True),
  gast2=dict(skin=rgb('9a6242'),hair=rgb('2e2026'),style='kurz',iris=rgb('4a2e20'),shirt=rgb('f2a03c'),pants=rgb('5a6a8a'),boots=WOODD),
  gast3=dict(skin=rgb('f3c8a4'),hair=rgb('3a2a2a'),style='dutt',iris=rgb('4a3426'),dress=rgb('b58af0'),apron=None,boots=rgb('5a4a6a'),lash=True),
@@ -84,6 +92,8 @@ def person(L,po,yaw=30):
         h=(hands[0]+hands[1])/2; g.push(T(h[0],h[1]-.05,h[2]-.03)); g.lathe([(.07,-.05),(.095,.04),(.09,.045)],WOODL,'straw',18); g.tube([(-.09,0,.03),(0,0,.13),(.09,0,.03)],.009,.009,WOOD); [berry3(g,(rv(g,-.05,.05),rv(g,-.05,.05),.05+rv(g,0,.02)),.032,BERRY,HONEY) for _ in range(8)]; g.pop()
     if p['tool']=='saat':
         h=hands[1]; [g.ball(h[0]+rv(g,-.05,.05),h[1]-.03-rv(g,0,.10),h[2]-rv(g,.02,.24),.008,.006,.010,col=HONEY,kind='flat',n=5) for _ in range(12)]; h=hands[0]; sack(g,h[0],h[1]-.03,h[2]-.08,.05,mark=False)
+    if p['tool']=='angel':
+        h=hands[1]; a=np.array([h[0],h[1]+.05,h[2]-.05]); b=a+np.array([.02,-.80,.60]); g.tube([a,(a+b)/2+np.array([0,.02,.02]),b],.014,.005,rgb('b8803f'),'wood',n=8); g.tube([a-(b-a)*.06,a+(b-a)*.10],.019,.019,WOODD,'wood',n=8); g.lathe([(.022,-.012),(.022,.012)],HONEY,'metal',12,M=T(*(a+(b-a)*.16+np.array([.02,0,0])))@R(0,90,0))
     g.pop()
     # Kopf
     HM=T(0,0,hip)@R(p['lean'],0,0)@T(0,0,-hip)@T(0,-.005,.765)@R(p['head'][0],p['tilt'],p['head'][1]); g.push(HM); W=BASE@HM
@@ -101,7 +111,7 @@ def person(L,po,yaw=30):
         if st in('lang','dutt','zoepfe'):
             for i,(x,z,rz) in enumerate(((-.095,.085,38),(-.045,.108,20),(.012,.112,-4),(.062,.100,-24),(.105,.072,-42))): g.ball(x,-.108+abs(x)*.42,z,.046,.030,.062,col=light(hc,.06 if i%2 else 0),kind=hk,rot=(18,-rz,0),n=10)
         if st=='kurz':
-            for i,x in enumerate((-.10,-.05,0,.05,.10)): g.ball(x,-.085+abs(x)*.4,.125,.046,.045,.045,col=light(hc,.08*(i%2)),kind=hk,rot=(20,x*300,0),n=10)
+            for i,x in enumerate((-.10,-.05,0,.05,.10)): g.ball(x,-.085+abs(x)*.4,.125 if L.get('hat')!='muetze' else .060,.046,.045,.045,col=light(hc,.08*(i%2)),kind=hk,rot=(20,x*300,0),n=10)
         if st=='dutt': g.ball(0,.05,.195 if L.get('hat')!='baecker' else .12,.068,.066,.060,col=hc,kind=hk,n=12)
         if st=='zoepfe':
             for q in(-1,1):
@@ -137,7 +147,7 @@ def person(L,po,yaw=30):
     h=L.get('hat')
     if h=='stroh':
         hat(g,0,.01,.095,.148,M=T(0,.022,.088)@R(-9,0,0)); g.push(T(.10,-.115,.135)); berry3(g,(0,0,0),.032,BERRY,HONEY); g.pop(); [flower(g,(x,y,.135),.034,WHITE,5,up=(x*4,-1,.6)) for x,y in((.045,-.142),(-.01,-.146))]
-    elif h=='muetze': g.ball(0,.02,.105,.172,.165,.080,col=L['hatc'],kind='cloth',n=14); g.ball(0,-.115,.075,.115,.075,.016,col=dark(L['hatc'],.15),kind='cloth',rot=(12,0,0),n=10); g.ball(0,.02,.183,.018,col=L['hatc'],kind='cloth',n=6)
+    elif h=='muetze': g.ball(0,.02,.105,*((.172,.165,.080) if st=='kranz' else (.196,.190,.108)),col=L['hatc'],kind='cloth',n=14); g.ball(0,-.115 if st=='kranz' else -.135,.075,.115 if st=='kranz' else .130,.075,.016,col=dark(L['hatc'],.15),kind='cloth',rot=(12,0,0),n=10); g.ball(0,.02,.183 if st=='kranz' else .211,.018,col=L['hatc'],kind='cloth',n=6)
     elif h=='baecker': g.lathe([(.145,.075),(.148,.125)],WHITE,'cloth',24,M=T(0,.015,0)); [g.ball(.105*math.cos(t),.015+.10*math.sin(t),.170,.078,.075,.062,col=WHITE,kind='cloth',n=10) for t in np.linspace(0,6.28,8,endpoint=False)]; g.ball(0,.015,.195,.12,.115,.06,col=WHITE,kind='cloth',n=12)
     elif h=='kapitaen': g.lathe([(.158,.070),(.162,.115)],rgb('22385e'),'cloth',24,M=T(0,.015,0)); g.ball(0,.0,.135,.185,.175,.045,col=WHITE,kind='cloth',n=14); g.ball(0,-.135,.075,.105,.065,.012,col=rgb('22283a'),kind='fruit',rot=(14,0,0),n=10); flower(g,(0,-.158,.100),.026,HONEY,6,HONEY,up=(0,-1,.1),kind='metal')
     elif h=='zauber':
@@ -157,6 +167,8 @@ POSE.update({'saeen_0':dict(arms=((35,10),(55,14)),tool='saat',lean=8,head=(12,0
  'ernten_0':dict(arms=((66,8),(66,8)),tool='korb',mouth='lach',lean=2),'ernten_1':dict(arms=((74,8),(74,8)),tool='korb',mouth='lach',lean=-2,blink='froh',z=.02),
  'streicheln_0':dict(arms=((20,14),(78,10)),lean=14,head=(6,0),blink='froh'),'streicheln_1':dict(arms=((20,14),(62,16)),lean=16,head=(8,5),blink='froh'),
  'jubel_0':dict(arms=((168,22),(168,22)),mouth='lach',blink='froh',z=.0,legs=(-8,8)),'jubel_1':dict(arms=((172,34),(172,34)),mouth='lach',blink='froh',z=.16,legs=(-26,22),sway=8)})
+POSE_A={'angeln_0':dict(arms=((40,-8),(58,-6)),tool='angel',head=(6,0)),'angeln_1':dict(arms=((40,-8),(58,-6)),tool='angel',head=(6,0),blink=True),'angeln_2':dict(arms=((66,-8),(96,-6)),tool='angel',lean=-9,mouth='lach',head=(-4,0),brow=(.016,.016)),'angeln_3':dict(arms=((168,22),(96,10)),tool='angel',mouth='lach',blink='froh',head=(-3,0))}
+HILFE=dict(knut=['giessen'],frieda=['saeen'],anton=['ernten'],mila=['ernten','streicheln'],oskar=['ernten'],greta=['saeen','giessen'],bruno=['giessen','ernten'],jette=['saeen','giessen','ernten'])
 def register(job):
     rect=(-.42,-.16,.42,1.22)
     for h in('heike','heike_hut'):
@@ -165,3 +177,10 @@ def register(job):
     for c in LOOK:
         if c.startswith('heike'): continue
         job(f'npc_{c}_0',lambda c=c:person(LOOK[c],{}),ppu=200,spp=36,shadow=False,rect=(-.46,-.16,.46,1.38)); job(f'npc_{c}_1',lambda c=c:person(LOOK[c],dict(blink=True)),ppu=200,spp=36,shadow=False,rect=(-.46,-.16,.46,1.38)); job(f'npc_{c}_2',lambda c=c:person(LOOK[c],dict(arms=((8,12),(160,30)),mouth='lach',blink='froh')),ppu=200,spp=36,shadow=False,rect=(-.46,-.16,.46,1.38))
+
+    for c,ps in HILFE.items():
+        for i,w in enumerate((0,1,3,4)): job(f'npc_{c}_w{i}',lambda c=c,w=w:person(LOOK[c],POSE[f'walk_{w}']),ppu=200,spp=36,shadow=False,rect=(-.46,-.16,.46,1.38))
+        for q in ps:
+            for i in(0,1): job(f'npc_{c}_{q}_{i}',lambda c=c,q=q,i=i:person(LOOK[c],POSE[f'{q}_{i}']),ppu=200,spp=36,shadow=False,rect=(-.46,-.16,.46,1.38))
+    for h in('heike','heike_hut'):
+        for n,po in POSE_A.items(): job(f'{h}_{n}',lambda h=h,po=po:person(LOOK[h],po,yaw=104),ppu=300,spp=40,shadow=False,rect=(-.5,-.16,1.12,1.42))

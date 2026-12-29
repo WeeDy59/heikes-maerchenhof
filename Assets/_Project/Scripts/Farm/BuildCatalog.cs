@@ -57,6 +57,7 @@ namespace HeikesMaerchenhof
             Add(new BuildDef { Id = "obst_unkraut", Name = "Wildes Unkraut", Text = "Zupf, zupf – und schon ist Platz.", Kind = BuildKind.Obstacle, Cost = 4, Buyable = false });
             Add(new BuildDef { Id = "obst_stein", Name = "Moosstein", Text = "Schwer, rund und überraschend freundlich.", Kind = BuildKind.Obstacle, Cost = 10, Buyable = false });
             Add(new BuildDef { Id = "obst_stumpf", Name = "Alter Baumstumpf", Text = "Hier saß bestimmt schon mancher Zwerg.", Kind = BuildKind.Obstacle, Cost = 16, Buyable = false });
+            Add(new BuildDef { Id = ForageSystem.Id, Name = "Fundstelle", Text = "Hier wächst etwas Gutes, ganz ohne dein Zutun.", Kind = BuildKind.Obstacle, Buyable = false });
         }
 
         /// <summary>Bild eines Dings in seinem aktuellen Zustand.</summary>

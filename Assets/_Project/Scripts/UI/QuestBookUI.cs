@@ -12,7 +12,7 @@ namespace HeikesMaerchenhof
         protected override string Title { get { return "Heikes Questbuch"; } }
         protected override Vector2 Size { get { return new Vector2(1660, 930); } }
 
-        private static readonly string[] Tabs = { "Geschichte", "Bitten", "Heute", "Fest", "Erfolge", "Tagebuch" };
+        private static readonly string[] Tabs = { "Geschichte", "Bitten", "Heute", "Fest", "Erfolge", "Tagebuch", "Augenblicke" };
         private int tab;
         private RectTransform tabRoot, content;
         private ScrollRect scroll;
@@ -34,14 +34,14 @@ namespace HeikesMaerchenhof
             for (int i = 0; i < Tabs.Length; i++)
             {
                 int n = i;
-                Image t = UIFactory.Panel(tabRoot, i == tab ? "ui_tab_on" : "ui_tab", -625 + i * 250, 0, 244, 78);
+                Image t = UIFactory.Panel(tabRoot, i == tab ? "ui_tab_on" : "ui_tab", -642 + i * 214, 0, 210, 78);
                 var b = t.gameObject.AddComponent<Button>();
                 b.targetGraphic = t;
                 t.gameObject.AddComponent<CozyButton>();
                 b.onClick.AddListener(() => { tab = n; Refresh(); scroll.verticalNormalizedPosition = 1f; });
-                TextMeshProUGUI l = UIFactory.Text(t.transform, Tabs[i], 0, 0, 210, 50, 30, TextAlignmentOptions.Center, true);
+                TextMeshProUGUI l = UIFactory.Text(t.transform, Tabs[i], 0, 0, 194, 50, 27, TextAlignmentOptions.Center, true);
                 if (i != tab) l.color = UIFactory.Cream;
-                if (Hint(i)) UIFactory.Image("Hinweis", t.transform, "ui_badge", 104, 28, 34, 34);
+                if (Hint(i)) UIFactory.Image("Hinweis", t.transform, "ui_badge", 88, 28, 34, 34);
             }
             UIFactory.Clear(content);
             y = 8;
@@ -52,7 +52,8 @@ namespace HeikesMaerchenhof
                 case 2: Daily(); break;
                 case 3: Season(); break;
                 case 4: Achievements(); break;
-                default: Diary(); break;
+                case 5: Diary(); break;
+                default: Moments(); break;
             }
             UIFactory.SetHeight(content, y + 10);
         }
@@ -223,12 +224,33 @@ namespace HeikesMaerchenhof
                 UIFactory.Text(k, string.Format(a.text, UIFactory.Number(goal)), -330, -24, 560, 42, 25, TextAlignmentOptions.Left).color = UIFactory.InkSoft;
                 for (int i = 0; i < a.steps.Count; i++)
                 {
-                    Image s = UIFactory.Image("Stufe", k, "icon_stern", 0 + i * 46, 0, 42, 42);
+                    Image s = UIFactory.Image("Stufe", k, "icon_stern", (a.steps.Count > 4 ? -16 : 0) + i * 46, 0, 42, 42);
                     if (i >= step) s.color = new Color(0.45f, 0.36f, 0.3f, 0.35f);
                 }
                 UIFactory.Progress(k, 330, 0, 280, 42, "ui_bar_fill_gold").Set(v / (float)goal, UIFactory.Number(Mathf.Min(v, goal)) + " / " + UIFactory.Number(goal));
                 Button b = UIFactory.Button(k, all ? "ui_btn_grey" : "ui_btn_gold", all ? "Meisterlich" : "Abholen", 610, 0, 240, 80, () => { if (AchievementSystem.Claim(a)) { AudioManager.Play("quest"); Refresh(); } }, 29);
                 b.interactable = AchievementSystem.CanClaim(a);
+            }
+        }
+
+        private void Moments()
+        {
+            List<string> seen = GameManager.Save.moments;
+            RectTransform h = Card(110, true);
+            UIFactory.Image("Herz", h, "icon_herz", -670, 0, 84, 84);
+            UIFactory.Text(h, "Kleine Hofgeschichten: " + seen.Count + " von " + GameDatabase.Moments.moments.Count, 0, 16, 1000, 50, 34, TextAlignmentOptions.Center, true);
+            UIFactory.Text(h, "Sie passieren ganz von allein, während du auf dem Hof bist.", 0, -26, 1000, 36, 24).color = UIFactory.InkSoft;
+            for (int i = seen.Count - 1; i >= 0; i--)
+            {
+                MomentData m = GameDatabase.Moments.moments.Find(x => x.id == seen[i]);
+                if (m == null) continue;
+                List<DialogueLine> lines = MomentSystem.Lines(m);
+                DialogueLine first = lines.Find(l => l.speaker != "erzaehler" && l.speaker != "heike") ?? lines[0];
+                RectTransform k = Card(130);
+                UIFactory.Image("Gesicht", k, first.speaker == "erzaehler" ? "ani_" + m.pets[0] + "_1" : "portrait_" + first.speaker + "_froehlich", -672, 2, 110, 110);
+                UIFactory.Text(k, m.title, -80, 24, 1040, 46, 32, TextAlignmentOptions.Left, true);
+                UIFactory.Text(k, lines[0].text, -80, -24, 1040, 40, 24, TextAlignmentOptions.Left).color = UIFactory.InkSoft;
+                UIFactory.Button(k, "ui_btn_gold", "Noch einmal", 600, 0, 250, 76, () => { Close(); DialogueSystem.Play(m.title, lines); }, 28);
             }
         }
 

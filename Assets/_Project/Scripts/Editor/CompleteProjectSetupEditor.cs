@@ -568,6 +568,8 @@ namespace HeikesMaerchenhof.EditorTools
             Window<OrdersUI>(ui);
             Window<QuestBookUI>(ui);
             Window<FriendsUI>(ui);
+            Window<HelferUI>(ui);
+            Window<AngelUI>(ui);
             Window<ZoneMapUI>(ui);
             Window<GiftUI>(ui);
             Window<ProfileUI>(ui);

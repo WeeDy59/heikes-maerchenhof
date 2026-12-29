@@ -47,14 +47,14 @@ namespace HeikesMaerchenhof
                 EventBus.RaiseToast("Für diese Samen fehlen noch ein paar Hof-Taler.", "icon_taler");
                 return false;
             }
-            o.crop = cropId;
+            o.crop = o.lastCrop = cropId;
             o.start = GameTime.Now;
             o.ready = o.start + GrowSeconds(c, o.zone);
             o.watered = o.fertilized = o.doubled = false;
-            GameManager.Save.lastCrop = cropId;
+            if (LevelSystem.Share >= 1f) GameManager.Save.lastCrop = cropId;
             GameManager.Count("plant", Cells(o));
             EventBus.RaiseProgress("plant", cropId, 1);
-            if (TimeManager.Instance != null && TimeManager.Instance.Raining) ApplyWater(o);
+            if (GameTime.Frozen == 0 && TimeManager.Instance != null && TimeManager.Instance.Raining) ApplyWater(o);
             Changed(o);
             return true;
         }
@@ -69,16 +69,17 @@ namespace HeikesMaerchenhof
 
         public static int TankSize { get { return GameManager.Save.repairs.Contains("brunnen") ? 60 : 30; } }
 
-        public static bool Water(PlacedObject o)
+        /// <summary>Gießt ein Beet. Helfer bringen ihre eigene Kanne mit.</summary>
+        public static bool Water(PlacedObject o, bool ownCan = false)
         {
             if (!IsGrowing(o) || o.watered) return false;
             SaveData s = GameManager.Save;
-            if (s.water <= 0)
+            if (!ownCan && s.water <= 0)
             {
                 s.water = TankSize;
                 EventBus.RaiseToast("Du hast frisches Wasser geschöpft.", "icon_wasser");
             }
-            s.water--;
+            if (!ownCan) s.water--;
             ApplyWater(o);
             GameManager.Count("water", 1);
             LevelSystem.AddEp(1);
@@ -130,7 +131,7 @@ namespace HeikesMaerchenhof
         public static int ExpectedYield(PlacedObject o, CropData c, bool roll)
         {
             float n = c.yieldAmount * (o.id == "plot_2x2" ? 3f : o.id == "plot_1x2" ? 1.75f : 1f);
-            if (o.zone == 2 && c.berry) n *= 1.15f;
+            if (o.zone == 2 && c.berry || o.zone == 7 && !c.berry && !c.magic) n *= 1.15f;
             if (c.magic && (o.zone == 3 || o.zone == 6)) n *= 1.15f;
             if (o.doubled) n *= 2f;
             int whole = Mathf.FloorToInt(n + 0.001f);

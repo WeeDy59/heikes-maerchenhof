@@ -121,7 +121,7 @@ namespace HeikesMaerchenhof
                     else
                     {
                         w.Pos += d.normalized * Mathf.Min(d.magnitude, w.Speed * dt);
-                        w.Sprite.flipX = d.x < 0f;
+                        w.Sprite.flipX = d.x > 0f; // Die Tiere sind nach links schauend gemalt
                         frame = Mathf.Repeat(w.Phase, 0.36f) < 0.18f ? 3 : 4;
                     }
                 }

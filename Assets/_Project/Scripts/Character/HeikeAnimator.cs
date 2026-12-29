@@ -10,7 +10,8 @@ namespace HeikesMaerchenhof
         public SpriteRenderer Body;
         public HeikePose Pose { get; private set; }
         public bool Back { get; set; }
-        public bool FlipX { get; set; }
+        /// <summary>Blickrichtung. Von vorn ist Heike nach links schauend gemalt, von hinten nach rechts.</summary>
+        public bool FaceRight { get; set; }
         public float WalkSpeed = 1f;
 
         private float time;
@@ -42,7 +43,7 @@ namespace HeikesMaerchenhof
                     break;
             }
             Body.sprite = Art.Get(HeikeVisualBuilder.Key(key));
-            Body.flipX = FlipX;
+            Body.flipX = Back ? !FaceRight : FaceRight;
             float hop = Pose == HeikePose.Joy ? Mathf.Abs(Mathf.Sin(time * 6f)) * 0.28f : 0f;
             Body.transform.localPosition = new Vector3(0f, hop, 0f);
             Body.sortingOrder = IsoGrid.SortOrder(transform.position.y) + 5;

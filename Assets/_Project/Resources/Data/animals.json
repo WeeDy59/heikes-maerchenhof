@@ -166,6 +166,21 @@
    "petText": "Der Igel rollt sich auf und lächelt."
   },
   {
+   "id": "reh",
+   "name": "Reh",
+   "plural": "Rehe",
+   "stable": "Rehwiese",
+   "level": 23,
+   "cost": 7200,
+   "product": "gluecksklee",
+   "amount": 2,
+   "feed": "futter_klee",
+   "seconds": 5100,
+   "ep": 28,
+   "text": "Scheu, neugierig und mit den längsten Wimpern des Waldes.",
+   "petText": "Das Reh legt dir für einen Moment den Kopf auf die Schulter."
+  },
+  {
    "id": "schwan",
    "name": "Schwan",
    "plural": "Schwäne",
@@ -179,6 +194,21 @@
    "ep": 29,
    "text": "Sie gleiten so leise, dass sogar das Wasser lauscht.",
    "petText": "Der Schwan neigt würdevoll den Kopf."
+  },
+  {
+   "id": "pfau",
+   "name": "Pfau",
+   "plural": "Pfauen",
+   "stable": "Pfauengarten",
+   "level": 28,
+   "cost": 10500,
+   "product": "pfauenfeder",
+   "amount": 2,
+   "feed": "futter_koerner",
+   "seconds": 5700,
+   "ep": 30,
+   "text": "Er weiß, dass er schön ist. Er freut sich aber, wenn es jemand sagt.",
+   "petText": "Der Pfau schlägt ein Rad, nur für dich."
   },
   {
    "id": "alpaka",

@@ -114,6 +114,27 @@
   },
   {
    "giver": "hinnerk",
+   "type": "fish",
+   "title": "Seemannsgarn und Angelschnur",
+   "start": "Meine Angel und ich sind heute beide ein büschen steif, min Deern. Fängst du mir ein paar?",
+   "done": "Donnerwetter! So einen Fang hatte ich zuletzt, als ich noch Haare auf dem Kopf hatte."
+  },
+  {
+   "giver": "lotte",
+   "type": "fish",
+   "title": "Fische zählen",
+   "start": "Ich will wissen, wie viele Fische im Wasser sind! Wir müssen sie nur alle einmal kurz herausholen und zählen.",
+   "done": "Das waren schon ganz viele! Den Rest schätze ich. Ungefähr eine Million."
+  },
+  {
+   "giver": "puenktchen",
+   "type": "fish",
+   "title": "Ein Vogel am Wasser",
+   "start": "Piep! Ich bin ein Rotkehlchen und kein Reiher. Aber neugierig bin ich trotzdem. Angelst du ein bisschen?",
+   "done": "Hui, wie die zappeln! Ich bleibe lieber bei Krümeln."
+  },
+  {
+   "giver": "hinnerk",
    "type": "harvest",
    "title": "Kombüsendienst",
    "start": "In meiner Kombüse herrscht Flaute. Etwas Frisches wäre fein.",
@@ -160,6 +181,10 @@
   {
    "type": "order",
    "text": "Erfülle {0} Bestellungen."
+  },
+  {
+   "type": "fish",
+   "text": "Angle {0} Fische."
   },
   {
    "type": "pet",

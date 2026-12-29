@@ -24,7 +24,8 @@ namespace HeikesMaerchenhof
         private static readonly string[][] Home =
         {
             new[] { "fridolin", "berta", "clara" }, new[] { "jonas", "berta" }, new[] { "flora" }, new[] { "clara", "rosalie", "jonas" },
-            new[] { "hinnerk", "lotte" }, new[] { "aurelius", "lotte" }
+            new[] { "hinnerk", "lotte" }, new[] { "aurelius", "lotte" },
+            new[] { "fridolin", "berta" }, new[] { "flora", "lotte" }, new[] { "rosalie", "aurelius" }, new[] { "jonas", "clara" }
         };
 
         private void Awake() { Instance = this; }
@@ -115,7 +116,7 @@ namespace HeikesMaerchenhof
                 if (walking)
                 {
                     p.Pos += d.normalized * Mathf.Min(d.magnitude, (p.Order != 0 ? 1.5f : 0.6f) * dt);
-                    p.Body.flipX = d.x < 0f;
+                    p.Body.flipX = d.x > 0f;
                 }
                 else if (p.Leaving)
                 {

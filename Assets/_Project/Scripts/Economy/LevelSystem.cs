@@ -24,17 +24,26 @@ namespace HeikesMaerchenhof
             get
             {
                 SaveData s = GameManager.Save;
+                if (s.chapter > 28) return "Die gute Seele des Tals";
                 if (s.chapter > 20) return "Hüterin des Sternensees";
                 if (s.chapter > 10) return "Meisterin des Erdbeertals";
                 return Info(s.level).title;
             }
         }
 
+        /// <summary>Anteil der Erfahrung: Was Helfer erledigen, bringt halb so viel wie eigene Arbeit.</summary>
+        public static float Share = 1f;
+        /// <summary>Ist die Sparbüchse offen, wird Erfahrung nur gesammelt und später auf einmal gutgeschrieben.</summary>
+        public static bool Saving;
+        public static int Saved;
+
         public static void AddEp(int amount) { AddEp(amount, null); }
 
         public static void AddEp(int amount, Vector3? at)
         {
             if (amount <= 0) return;
+            if (Share < 1f) amount = Mathf.Max(1, Mathf.RoundToInt(amount * Share));
+            if (Saving) { Saved += amount; return; }
             SaveData s = GameManager.Save;
             PlacedObject house = s.objects.Find(o => o.id == "haus");
             if (house != null && house.level > 1)
@@ -65,6 +74,8 @@ namespace HeikesMaerchenhof
             foreach (CropData c in GameDatabase.Crops.crops) if (c.level == level && !c.storyOnly) r.Add(new KeyValuePair<string, string>("item_" + c.id, c.name));
             foreach (BuildDef d in BuildCatalog.All)
                 if (d.Level == level && d.Buyable && d.Kind != BuildKind.Obstacle && d.Season.Length == 0) r.Add(new KeyValuePair<string, string>(BuildCatalog.SpriteKey(d), d.Name));
+            foreach (HelperData h in GameDatabase.Helpers.helpers) if (h.level == level) r.Add(new KeyValuePair<string, string>("portrait_" + h.id + "_froehlich", h.name + " hilft dir gern"));
+            foreach (FishData f in GameDatabase.Fish.fish) if (f.level == level && f.id != "theodor") r.Add(new KeyValuePair<string, string>("item_" + f.id, f.name));
             foreach (RecipeData c in GameDatabase.Workshops.recipes) if (c.level == level) r.Add(new KeyValuePair<string, string>("item_" + c.id, c.name));
             return r;
         }

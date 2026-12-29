@@ -12,8 +12,8 @@ namespace HeikesMaerchenhof
         protected override string Title { get { return "Scheune und Markt"; } }
         protected override Vector2 Size { get { return new Vector2(1720, 940); } }
 
-        private static readonly string[] Cats = { "alles", "feld", "obst", "tier", "leckerei", "futter", "besonderes" };
-        private static readonly string[] CatNames = { "Alles", "Feld", "Obst", "Tiere", "Lecker", "Futter", "Besonderes" };
+        private static readonly string[] Cats = { "alles", "feld", "obst", "tier", "fisch", "leckerei", "futter", "besonderes" };
+        private static readonly string[] CatNames = { "Alles", "Feld", "Obst", "Tiere", "Fisch", "Lecker", "Futter", "Besonderes" };
         private static readonly string[] Sorts = { "name", "menge", "wert" };
         private static readonly string[] SortNames = { "Name", "Menge", "Wert" };
 
@@ -42,12 +42,12 @@ namespace HeikesMaerchenhof
             for (int i = 0; i < Cats.Length; i++)
             {
                 int n = i;
-                Image t = UIFactory.Panel(tabs, i == cat ? "ui_tab_on" : "ui_tab", -456 + i * 154, 0, 152, 70);
+                Image t = UIFactory.Panel(tabs, i == cat ? "ui_tab_on" : "ui_tab", -468 + i * 135, 0, 133, 70);
                 var b = t.gameObject.AddComponent<Button>();
                 b.targetGraphic = t;
                 t.gameObject.AddComponent<CozyButton>();
                 b.onClick.AddListener(() => { cat = n; Refresh(); });
-                TextMeshProUGUI l = UIFactory.Text(t.transform, CatNames[i], 0, 0, 132, 46, 26, TextAlignmentOptions.Center, true);
+                TextMeshProUGUI l = UIFactory.Text(t.transform, CatNames[i], 0, 0, 121, 46, 23, TextAlignmentOptions.Center, true);
                 if (i != cat) l.color = UIFactory.Cream;
             }
             UIFactory.Clear(wanted);

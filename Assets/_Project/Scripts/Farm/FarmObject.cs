@@ -62,11 +62,16 @@ namespace HeikesMaerchenhof
             UpdateBubble();
         }
 
+        /// <summary>Schwebt gerade ein Symbol darüber, gibt es hier etwas zu tun.</summary>
+        public bool Waiting { get { return !string.IsNullOrEmpty(bubbleKey); } }
+
         /// <summary>Symbol, das über dem Ding schwebt (leer = keines).</summary>
         protected virtual string BubbleIcon()
         {
             if (Data.id == "kompost" && CompostReady(Data) > 0) return "item_hofmist";
             if (Data.id == "brunnen" && !GameManager.Save.repairs.Contains("brunnen") && GameManager.Save.questIndex >= 4) return "icon_bauen";
+            if (ForageSystem.IsFind(Data)) return "item_" + Data.crop;
+            if (Data.id == LuckSystem.Id && LuckSystem.Ready) return "icon_geschenk";
             if (Data.id == "stand" && GameManager.Save.orders.Count > 0) return "icon_quest";
             return "";
         }

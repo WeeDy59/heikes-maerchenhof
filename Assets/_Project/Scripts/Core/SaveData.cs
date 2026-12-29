@@ -14,7 +14,7 @@ namespace HeikesMaerchenhof
         public string id;
         public int zone = 1, gx, gy, level = 1;
         public bool rotated;
-        public string crop = "";
+        public string crop = "", lastCrop = "";
         public long start, ready;
         public bool watered, fertilized, doubled;
         public long lastPet;
@@ -27,7 +27,10 @@ namespace HeikesMaerchenhof
     [Serializable] public class DailyTaskState { public string text; public GoalData goal; public int progress, taler, ep; public bool claimed; }
     [Serializable] public class OrderState { public int uid; public string customer, look, greeting; public List<ItemStack> wishes = new List<ItemStack>(); public int taler, ep; public string friend = ""; }
     [Serializable] public class FriendState { public string id; public int hearts, episodes; public string lastGiftDay = ""; }
-    [Serializable] public class EventState { public string id = ""; public int year; public List<int> progress = new List<int>(); public List<int> claimed = new List<int>(); public bool letterRead; }
+    [Serializable] public class HelperState { public string id; public long until; public int left, done; public bool paused; }
+    [Serializable] public class PetState { public string id, name = ""; public int cuddles; public bool home; public long lastPet; public string lastFind = ""; }
+    [Serializable] public class FishState { public string id; public int count, best; }
+    [Serializable] public class EventState { public string id = ""; public int year; public List<int> progress = new List<int>(); public List<int> claimed = new List<int>(); public bool letterRead, gift, midnight; }
 
     [Serializable]
     public class SettingsData
@@ -73,5 +76,15 @@ namespace HeikesMaerchenhof
         public string lastTool = "", lastCrop = "walderdbeere";
         public List<string> readLetters = new List<string>();
         public SettingsData settings = new SettingsData();
+        public List<HelperState> helpers = new List<HelperState>();
+        public long helperTick;
+        public string helperCrop = "";
+        public List<PetState> pets = new List<PetState>();
+        public List<FishState> fish = new List<FishState>();
+        public int fishLetters;
+        public List<string> moments = new List<string>();
+        public long nextMoment, nextFind, nextLuck;
+        public List<EventState> seasons = new List<EventState>();
+        public bool fishingKnown;
     }
 }

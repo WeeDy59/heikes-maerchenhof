@@ -11,7 +11,10 @@ namespace HeikesMaerchenhof
         /// <summary>Verschiebung in Sekunden, ausschließlich für automatische Testläufe.</summary>
         public static long TestOffset;
 
-        public static long Now { get { return DateTimeOffset.UtcNow.ToUnixTimeSeconds() + TestOffset; } }
+        /// <summary>Festgehaltener Zeitpunkt, solange die Arbeit der Helfer für die Zeit bei geschlossener App nachgerechnet wird (0 = normale Uhr).</summary>
+        public static long Frozen;
+
+        public static long Now { get { return Frozen > 0 ? Frozen : DateTimeOffset.UtcNow.ToUnixTimeSeconds() + TestOffset; } }
         public static DateTime LocalNow { get { return DateTimeOffset.FromUnixTimeSeconds(Now).LocalDateTime; } }
         public static string Today { get { return LocalNow.ToString("yyyy-MM-dd"); } }
 
@@ -69,7 +72,7 @@ namespace HeikesMaerchenhof
 
             // Alle 30 Minuten entscheidet der Himmel, ob er 3 Minuten lang die Blumen gießen möchte.
             long slot = now / 1800;
-            bool rainy = !sunny && GameManager.Ready && SeasonEventSystem.Current.effect != "schnee" && (slot * 7919 + 13) % 10 < 4 && now % 1800 > 600 && now % 1800 < 780;
+            bool rainy = !sunny && GameManager.Ready && !SeasonEventSystem.Snow && (slot * 7919 + 13) % 10 < 4 && now % 1800 > 600 && now % 1800 < 780;
             if (rainy && !Raining && GameManager.Ready && slot != rainSlot)
             {
                 rainSlot = slot;

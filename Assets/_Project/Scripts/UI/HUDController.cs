@@ -12,7 +12,7 @@ namespace HeikesMaerchenhof
         private TextMeshProUGUI level, title, taler, stars, charm, water, questTitle, questGoals;
         private UIFactory.Bar ep;
         private Image questFace, seedIcon, fertIcon;
-        private RectTransform questCard, badgeQuest, badgeShop, badgeGift, badgeFriends, badgeOrders;
+        private RectTransform questCard, badgeQuest, badgeShop, badgeGift, badgeHelper, badgeFriends, badgeOrders;
         private readonly Button[] tools = new Button[6];
         private RectTransform root, toolRoot;
         private float tick;
@@ -102,6 +102,8 @@ namespace HeikesMaerchenhof
             badgeFriends = Badge(friends.transform);
             Button gift = UIFactory.Round(r, "wood", "icon_geschenk", -74, 596, s, () => GiftUI.Instance.Open());
             badgeGift = Badge(gift.transform);
+            Button helper = UIFactory.Round(r, "wood", "item_helfer", -74, 720, s, () => HelferUI.Instance.Open());
+            badgeHelper = Badge(helper.transform);
             RectTransform tr = Corner("Einstellungen", 1, 1);
             UIFactory.Round(tr, "wood", "icon_einstellungen", -74, -160, 100, () => SettingsUI.Instance.Open());
         }
@@ -156,6 +158,7 @@ namespace HeikesMaerchenhof
             badgeQuest.gameObject.SetActive(QuestManager.AnyClaimable || AchievementSystem.AnyClaimable);
             badgeGift.gameObject.SetActive(DailyRewardSystem.Available);
             badgeFriends.gameObject.SetActive(s.friends.Exists(f => FriendshipSystem.EpisodeReady(f.id)));
+            badgeHelper.gameObject.SetActive(HelperSystem.AnyIdle);
             badgeOrders.gameObject.SetActive(s.orders.Exists(CustomerOrderSystem.CanServe));
             badgeShop.gameObject.SetActive(s.storage.Count > 0);
             RefreshQuest();

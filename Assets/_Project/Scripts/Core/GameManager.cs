@@ -185,10 +185,19 @@ namespace HeikesMaerchenhof
             foreach (PlacedObject o in s.objects)
             {
                 if (o.crop == null) o.crop = "";
+                if (o.lastCrop == null) o.lastCrop = "";
                 if (o.jobs == null) o.jobs = new List<CraftJob>();
             }
+            if (s.helpers == null) s.helpers = new List<HelperState>();
+            if (s.pets == null) s.pets = new List<PetState>();
+            if (s.fish == null) s.fish = new List<FishState>();
+            if (s.helperCrop == null) s.helperCrop = "";
+            s.helpers.RemoveAll(h => h == null || GameDatabase.Helper(h.id) == null);
+            s.pets.RemoveAll(p => p == null || GameDatabase.Pet(p.id) == null);
+            s.fish.RemoveAll(f => f == null || GameDatabase.FishKind(f.id) == null);
             if (s.quest == null) s.quest = new QuestProgress();
             if (s.season == null) s.season = new EventState();
+            if (s.seasons == null) s.seasons = new List<EventState>();
             if (s.settings == null) s.settings = new SettingsData();
             s.level = Mathf.Max(1, s.level);
             s.taler = Mathf.Max(0, s.taler);

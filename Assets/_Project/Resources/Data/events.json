@@ -75,7 +75,11 @@
      "ep": 0,
      "stars": 2
     }
-   ]
+   ],
+   "from": 0,
+   "to": 0,
+   "hello": [],
+   "again": []
   },
   {
    "id": "sommer",
@@ -152,7 +156,11 @@
      "ep": 0,
      "stars": 2
     }
-   ]
+   ],
+   "from": 0,
+   "to": 0,
+   "hello": [],
+   "again": []
   },
   {
    "id": "herbst",
@@ -229,7 +237,11 @@
      "ep": 0,
      "stars": 2
     }
-   ]
+   ],
+   "from": 0,
+   "to": 0,
+   "hello": [],
+   "again": []
   },
   {
    "id": "winter",
@@ -306,6 +318,140 @@
      "taler": 0,
      "ep": 0,
      "stars": 2
+    }
+   ],
+   "from": 0,
+   "to": 0,
+   "hello": [],
+   "again": []
+  },
+  {
+   "id": "neujahr",
+   "name": "Neujahrsfest",
+   "months": [],
+   "text": "Das neue Jahr klopft an, und der Himmel zieht sein Glitzerkleid an.",
+   "letter": "Liebe Heike, ein neues Jahr ist wie ein frisch geharktes Beet: Alles ist möglich. Ich wünsche dir Sonne, Regen zur rechten Zeit und jeden Tag etwas zum Lachen. Dein Fridolin",
+   "effect": "feuerwerk",
+   "decorations": [
+    "feuerwerkskiste",
+    "glueckskleetopf"
+   ],
+   "tasks": [
+    {
+     "id": "neujahr_1",
+     "title": "Klee für alle",
+     "goal": {
+      "type": "harvest",
+      "target": "klee",
+      "amount": 20
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 1
+    },
+    {
+     "id": "neujahr_2",
+     "title": "Süß ins neue Jahr",
+     "goal": {
+      "type": "craft",
+      "target": "erdbeermarmelade",
+      "amount": 4
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 1
+    },
+    {
+     "id": "neujahr_3",
+     "title": "Guter Vorsatz: mehr Wasser",
+     "goal": {
+      "type": "water",
+      "target": "",
+      "amount": 30
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 1
+    },
+    {
+     "id": "neujahr_4",
+     "title": "Alles Gute, ihr Lieben",
+     "goal": {
+      "type": "pet",
+      "target": "",
+      "amount": 12
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 1
+    },
+    {
+     "id": "neujahr_5",
+     "title": "Es darf funkeln",
+     "goal": {
+      "type": "build",
+      "target": "deko_feuerwerkskiste",
+      "amount": 1
+     },
+     "taler": 0,
+     "ep": 0,
+     "stars": 2
+    }
+   ],
+   "from": 1228,
+   "to": 110,
+   "hello": [
+    {
+     "speaker": "erzaehler",
+     "mood": "ueberrascht",
+     "text": "Über der Mühle zischt etwas. Und dann ist der ganze Himmel voller Sterne."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "FEUERWERK! Heike! Das neue Jahr klopft an! Es ist noch ganz frisch! Noch nicht einmal ausgepackt!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Dann auf ein gutes neues Jahr, Pünktchen."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "froehlich",
+     "text": "Ich habe ein Geschenk für dich! Es hat vier Beine und einen Hut und quiekt nicht. Meistens."
+    },
+    {
+     "speaker": "heike",
+     "mood": "ueberrascht",
+     "text": "Ein Glücksschweinchen!"
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "Es bringt Glück! Tipp es ab und zu an. Es versteckt nämlich Geschenke!"
+    }
+   ],
+   "again": [
+    {
+     "speaker": "erzaehler",
+     "mood": "ueberrascht",
+     "text": "Über der Mühle zischt etwas. Und dann ist der ganze Himmel voller Sterne."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "FEUERWERK! Heike! Schon wieder ein neues Jahr! Und wir sind immer noch da!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Und das ist das Allerschönste daran."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "froehlich",
+     "text": "Ich habe Glücksklee gepflückt. Für jeden Monat ein Blatt. Und dann habe ich mich verzählt. Es sind mehr."
     }
    ]
   }

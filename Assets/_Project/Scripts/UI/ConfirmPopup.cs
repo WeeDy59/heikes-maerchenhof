@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -52,9 +53,10 @@ namespace HeikesMaerchenhof
         {
             if (!ZoneManager.TouchesFreeLand(zone, parcel)) { EventBus.RaiseToast("Leg zuerst die Wildnis direkt neben deinem Hof frei.", "wild_1"); return; }
             int c = ZoneManager.ParcelCost(zone);
+            List<string> f = GameDatabase.Zone(zone).finds;
             int lv = ZoneManager.ParcelLevel(zone);
             string block = GameManager.Save.level < lv ? "Ab Level " + lv : !GameManager.CanPay(c) ? "Es fehlen noch " + UIFactory.Number(c - GameManager.Save.taler) + " Hof-Taler." : "";
-            Ask("Wildnis freilegen?", "Hier ist Platz für Beete, Ställe, Blumen und neue Träume. Wer weiß, was sich im Gestrüpp versteckt?", "wild_1", "Freilegen", () => { if (ZoneManager.ClearParcel(zone, parcel)) { AudioManager.Play("quest"); Haptics.Light(); } }, c, block);
+            Ask("Wildnis freilegen?", "Hier ist Platz für Beete, Ställe und neue Träume.\nIm Gestrüpp wachsen zum Beispiel " + GameDatabase.ItemName(f[0], 2) + " und " + GameDatabase.ItemName(f[1], 2) + ".", "wild_1", "Freilegen", () => { if (ZoneManager.ClearParcel(zone, parcel)) { AudioManager.Play("quest"); Haptics.Light(); } }, c, block);
         }
 
         public static void AskObstacle(PlacedObject o)

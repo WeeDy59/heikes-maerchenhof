@@ -12,7 +12,11 @@ namespace HeikesMaerchenhof
         protected override Vector2 Size { get { return new Vector2(1480, 960); } }
 
         // Lage auf der Karte (Anteil an Breite und Höhe, Ursprung unten links)
-        private static readonly Vector2[] Spots = { new Vector2(0.46f, 0.36f), new Vector2(0.17f, 0.30f), new Vector2(0.17f, 0.68f), new Vector2(0.83f, 0.32f), new Vector2(0.80f, 0.70f), new Vector2(0.50f, 0.88f) };
+        private static readonly Vector2[] Spots = 
+        {
+            new Vector2(0.47f, 0.40f), new Vector2(0.15f, 0.36f), new Vector2(0.17f, 0.65f), new Vector2(0.84f, 0.38f), new Vector2(0.82f, 0.68f), new Vector2(0.50f, 0.86f),
+            new Vector2(0.33f, 0.13f), new Vector2(0.82f, 0.13f), new Vector2(0.16f, 0.88f), new Vector2(0.84f, 0.88f)
+        };
         private RectTransform map, pins;
 
         protected override void Awake() { Instance = this; }
@@ -62,6 +66,7 @@ namespace HeikesMaerchenhof
                 AudioManager.Play("quest");
                 Close();
                 if (FarmSceneController.Instance != null) FarmSceneController.Instance.GoTo(z.id);
+                if (z.hello.Count > 0) DialogueSystem.Play(z.name, z.hello);
             }, z.cost, ZoneManager.WhyNotOpen(z.id));
         }
     }

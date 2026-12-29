@@ -46,10 +46,14 @@ Z={ # Gras hell/dunkel, Baumkrone, Himmel-Thema
  3:dict(g=('7cc06a','4f9a5c'),tree='4a9a78',river=None,hill='6aa88a',fields=False),
  4:dict(g=('96d05a','68b04a'),tree='7ab84a',river=5.95,hill='8cc86a',fields=False),
  5:dict(g=('9ad06a','6cb05a'),tree='5aa04a',river=6.75,hill='7ab87a',fields=False),
- 6:dict(g=('9fd08a','6fae86'),tree='7a7ac0',river=None,hill='8a86c4',fields=False)}
+ 6:dict(g=('9fd08a','6fae86'),tree='7a7ac0',river=None,hill='8a86c4',fields=False),
+ 7:dict(g=('c0d24a','93b838'),tree='86ac38',river=None,hill='d0c050',fields=True),
+ 8:dict(g=('7ab858','4c8a4a'),tree='3f8048',river=5.95,hill='4f8c5a',fields=False),
+ 9:dict(g=('f6faff','d2e2f4'),tree='b8d4d8',river=None,hill='e2ecf8',fields=False),
+ 10:dict(g=('a8d850','78b83c'),tree='6cb03e',river=5.95,hill='98cc58',fields=False)}
 def zone(k,dry=False):
     z=Z[k]; reset(); r=np.random.RandomState(k); g=G(k); N=noise(k,.35);N2=noise(k+20,1.6);Nh=noise(k+40,.16)
-    gl,gd=[rgb(c)*np.array([.56,.60,.52]) for c in z['g']]; path=rgb('c99f68') if k not in(6,) else rgb('b9a8b8'); hillc=rgb(z['hill']); rv0=z['river']; lake=k==5
+    gl,gd=[rgb(c)*(np.array([.56,.60,.52]) if k!=9 else np.array([.62,.67,.73])) for c in z['g']]; path=rgb({6:'b9a8b8',9:'8f9cb8',8:'a88a60'}.get(k,'c99f68')); FX=(-12.5,-6.2) if k==1 else (-13.8,13.8); hillc=rgb(z['hill']); rv0=z['river']; lake=k==5
     py_=4.85 if k!=5 else 4.2
     pc=lambda sx:py_+.12*np.sin(sx*.6+k)          # Dorfweg hinter dem Hof
     rc=lambda sx:(rv0 or 0)+.35*np.sin(sx*.42+k*1.3)+.12*np.sin(sx*1.1)
@@ -74,7 +78,7 @@ def zone(k,dry=False):
             d=np.abs(sy-rc(sx)); b=sm(rw*1.22,rw*1.02,d)[...,None]; c=c*(1-b)+rgb('d8bf8c' if lake else 'b99a6a')*b; b=sm(rw*.9,rw*.6,d)[...,None]; c=c*(1-b)+rgb('5f9a8a' if not dry else '8f7450')*b
         m=sm(6.2,8.5,sy)[...,None]*.55; c=c*(1-m)+hillc*m
         if z['fields']:
-            f=(sm(-12.5,-12.2,sx)*sm(-6.2,-6.5,sx)*sm(6.75,6.85,sy)*sm(8.1,8.0,sy))[...,None]; c=c*(1-f)+rgb('e9bf4f')*(.85+.3*((sx*3)%1<.5))[...,None]*f
+            f=(sm(FX[0],FX[0]+.3,sx)*sm(FX[1],FX[1]-.3,sx)*sm(6.75,6.85,sy)*sm(8.1,8.0,sy))[...,None]; c=c*(1-f)+rgb('e9bf4f')*(.85+.3*((sx*3)%1<.5))[...,None]*f
         return c
     nx,ny=420,330; SX,SY=np.meshgrid(np.linspace(RX0-1.5,RX1+1.5,nx),np.linspace(RY0-1.5,8.55 if not lake else 9.6,ny)); X,Y=W2(SX,SY); ZZ=H(SX,SY); V=np.stack([X,Y,ZZ],-1).reshape(-1,3); i=(np.arange(ny-1)[:,None]*nx+np.arange(nx-1)[None]).ravel(); mesh(V,np.stack([i,i+1,i+nx+1,i+nx],1),C(SX,SY).reshape(-1,3),'plaster')
     if rv0 and not dry:
@@ -82,26 +86,31 @@ def zone(k,dry=False):
     # Gras
     n=230000; sx=r.uniform(RX0-.4,RX1+.4,n); sy=r.uniform(RY0-.4,8.55 if not lake else 9.6,n); ph=sm(.40,.16,np.abs(sy-pc(sx))+.2*(N2(sx,sy)-.5)); keep=r.rand(n)>ph*.97
     if rv0: keep&=np.abs(sy-rc(sx))>rw*(1.02+.12*r.rand(n))
-    if z['fields']: keep&=~((sx>-12.4)&(sx<-6.3)&(sy>6.8)&(sy<8.05))
+    if z['fields']: keep&=~((sx>FX[0]+.1)&(sx<FX[1]-.1)&(sy>6.8)&(sy<8.05))
     sx,sy=sx[keep],sy[keep]; X,Y=W2(sx,sy); c=C(sx,sy)*r.uniform(.86,1.16,len(sx))[:,None]; tall=N2(sx*.8+5,sy*.8); h=(.045+.075*tall**2)*(1.0); 
     blades(np.stack([X,Y,H(sx,sy)],1),h,c,k,wd=.026)
     if z['fields']:
-        n=26000; sx=r.uniform(-12.4,-6.3,n); sy=6.8+np.floor(r.rand(n)*11)/11*1.22+r.uniform(0,.05,n); X,Y=W2(sx,sy); blades(np.stack([X,Y,H(sx,sy)],1),r.uniform(.24,.36,n),np.tile(rgb('f0c65a'),(n,1))*r.uniform(.8,1.15,n)[:,None],3,wd=.05,lean=.25)
+        n=26000 if k==1 else 110000; sx=r.uniform(FX[0]+.1,FX[1]-.1,n); sy=6.8+np.floor(r.rand(n)*11)/11*1.22+r.uniform(0,.05,n); X,Y=W2(sx,sy); blades(np.stack([X,Y,H(sx,sy)],1),r.uniform(.24,.36,n),np.tile(rgb('f0c65a'),(n,1))*r.uniform(.8,1.15,n)[:,None],3,wd=.05,lean=.25)
     put=lambda P_,sx,sy,sc=1,dz=0:P_.put(*W2(sx,sy),float(H(np.array(sx),np.array(sy)))+dz,sc,r.uniform(-60,60))
     tc=rgb(z['tree'])
     trees=[Proto(lambda g,s=s:tree(g,1.55,.74,mix(tc*np.array([1.0,1.12,.8]),LEAFL,.2*s),s,n=1500)) for s in range(3)]
     if k==2: trees=[Proto(lambda g,s=s,f=f:tree(g,1.4,.70,[rgb('6aa83a'),rgb('5f9e44'),rgb('86b040')][s],s,fruit=f if s!=1 else None,bloom=None if s!=1 else rgb('ffc3d8'),n=1500)) for s,f in enumerate((TREES['apfelbaum'][2],None,TREES['pfirsichbaum'][2]))]
     if k==3: trees+=[Proto(lambda g:tree(g,1.7,.8,rgb('8f7fd0'),1,n=1500,bloom=rgb('e8dcff')))]
     if k==6: trees=[Proto(lambda g,s=s:tree(g,1.6,.76,c_,s,n=1500,bloom=rgb('f3ecff') if s else None)) for s,c_ in enumerate((rgb('6f7fc8'),rgb('a98fe0'),rgb('5a7aa8')))]
-    firs=Proto(lambda g:fir(g,rgb('2f7a4a') if k!=6 else rgb('3f5f8a'))); bu=[Proto(lambda g,b=b:bush(g,0,0,.42,mix(tc,LEAF,.4),b)) for b in(None,PINK if k!=6 else LAV,WHITE)]; rk=Proto(lambda g:rock(g,0,0,0,.3,STONE))
+    if k==9: trees=[Proto(lambda g,s=s:tree(g,1.5,.72,rgb(['dcebf4','c4dce4','eef6fc'][s]),s,n=1500,bloom=rgb('ffffff'))) for s in range(3)]
+    if k==10: trees=[Proto(lambda g,s=s,f=f,b=b:tree(g,1.45,.74,[rgb('6cb03e'),rgb('78b848'),rgb('86b040')][s],s,fruit=f,bloom=b,n=1600)) for s,(f,b) in enumerate(((TREES['apfelbaum'][2],None),(None,rgb('fff0f4')),(TREES['apfelbaum'][2],None)))]
+    if k==8: trees=[Proto(lambda g,s=s:tree(g,2.1,.95,rgb(['3f8048','5a9450','2f6e50'][s]),s,n=2200)) for s in range(3)]
+    firs=Proto(lambda g:fir(g,{6:rgb('3f5f8a'),9:rgb('d4e6ee'),8:rgb('2a6644')}.get(k,rgb('2f7a4a')))); bu=[Proto(lambda g,b=b:bush(g,0,0,.42,mix(tc,LEAF,.4) if k!=9 else rgb('dce9f4'),b)) for b in(None,PINK if k not in(6,9) else LAV if k==6 else BERRY,WHITE)]; rk=Proto(lambda g:rock(g,0,0,0,.3,STONE))
     fl=[Proto(lambda g,c=c:[flower(g,(0,0,.10),.055,c,5),g.tube([(0,0,0),(0,0,.10)],.007,.006,LEAF,'leaf',n=4)]) for c in((WHITE,PINK,HONEY,LAV) if k!=6 else (LAV,WHITE,rgb('8ab8ff'),PINK))]
     # Baumreihen auf den Huegeln, nach hinten kleiner
     back=8.5 if not lake else 9.5
-    for i in range(135 if k in(3,6) else 105):
+    for i in range(135 if k in(3,6) else 170 if k==8 else 105):
         a=r.uniform(-14.4,14.4); b=r.uniform(6.9 if not lake else 8.5,back)
-        if z['fields'] and -13<a<-5.8 and b<8.45: continue
-        if k==4 and b<6.6: continue
-        s=(.95-.22*(b-6.9)) if not lake else .62; P_=firs if (r.rand()<(.45 if k in(1,3,5) else .18)) else trees[r.randint(len(trees))]; 
+        if k==1 and -13<a<-5.8 and b<8.45: continue
+        if k==7 and b<8.2: continue
+        if k in(4,8,10) and b<6.7: continue
+        if k==10 and min(abs(a-q) for q in(-9.5,-6.4,5.2,8.6))<1.0 and b<8.0: continue
+        s=(.95-.22*(b-6.9)) if not lake else .62; P_=firs if (r.rand()<(.45 if k in(1,3,5) else .62 if k==9 else .30 if k==8 else 0 if k in(7,10) else .18)) else trees[r.randint(len(trees))]; 
         if k==1 and (abs(a-10.5)<.9 and b<7.6 or abs(a-7.6)<.8 and b<8.2): continue
         put(P_,a,b,s*r.uniform(.85,1.15))
     # Rahmen links/rechts/vorne
@@ -129,6 +138,27 @@ def zone(k,dry=False):
     if k==2:
         bl=Proto(lambda g:[berry3(g,(rv(g,-.2,.2),rv(g,-.2,.2),rv(g,.06,.16)),.055,BERRY,HONEY) for _ in range(5)]+[g.leaf((0,0,.02),(rv(g,-1,1),rv(g,-1,1),.8),.22,.13,LEAF) for _ in range(16)]+[flower(g,(rv(g,-.2,.2),rv(g,-.2,.2),.2),.05,WHITE,5) for _ in range(3)])
         for i in range(120): put(bl,r.uniform(-13,13),[r.uniform(5.3,6.6),r.uniform(-8.4,-7.75)][i%4==0],r.uniform(.9,1.4))
+    if k==7:
+        import plants
+        sf=Proto(lambda g:[(g.tube([(x,y,0),(x+.02,y,h)],.02,.016,LEAF,'leaf',n=5),flower(g,(x+.02,y-.03,h),.17,rgb('ffc31e'),13,up=(-.5,-.7,.55)),g.ball(x+.0,y-.05,h+.02,.07,col=rgb('6b4226'),n=8),[g.leaf((x,y,h*u),(rv(g,-1,1),rv(g,-1,1),.2),.24,.13,LEAF) for u in(.3,.5,.7)]) for x,y,h in((-.16,.05,.75),(.12,-.1,.62),(.05,.2,.9))])
+        for i in range(120): put(sf,-13.4+26.8*i/119+r.uniform(-.1,.1),[5.75,6.25,-7.95][i%3]+r.uniform(-.2,.2),r.uniform(.8,1.1))
+        for a,b in((-9.5,7.4),(-5,7.9),(1.8,7.2),(7,7.7),(11,7.2)): place(D['heuballen'],*W2(a,b),float(H(np.array(a),np.array(b))),.9)
+        for a,b,c_ in((-2.2,7.9,rgb('c23b32')),(9.2,8.1,rgb('5f86b8'))):
+            with g.at(*W2(a,b),float(H(np.array(a),np.array(b)))-.02,sc=.60): gable_house(g,0,0,1.7,1.3,.9,.8,CREAM,c_)
+    if k==8:
+        for i in range(70): a=r.uniform(-13.3,13.3);b=[r.uniform(6.75,7.8),r.uniform(-8.3,-7.8),r.uniform(5.25,5.45)][i%3]; x,y=W2(a,b); mush(g,x,y,r.uniform(.10,.42) if b>5.5 else r.uniform(.08,.18),[BERRY,rgb('e0a05a'),rgb('6ad0d8'),rgb('d8c8a0')][i%4],float(H(np.array(a),np.array(b))))
+        fe=Proto(lambda g:[g.leaf((.1*math.cos(i),.1*math.sin(i),0),(math.cos(i*.7),math.sin(i*.7),1.1),rv(g,.5,.85),.14,mix(LEAFD,LEAF,g.r.random()),bend=.8) for i in range(22)])
+        for i in range(70): put(fe,r.uniform(-13.3,13.3),[r.uniform(6.7,7.4),r.uniform(-8.3,-7.9),r.uniform(5.2,5.45)][i%3],r.uniform(.6,1.1))
+    if k==9:
+        for a,b in((-9,5.9),(-3.4,6.1),(6.2,5.8),(11.2,6.0)): place(D['schneemann'],*W2(a,b),float(H(np.array(a),np.array(b))),.95)
+        for a,b in((-6.3,6.3),(1.4,6.4),(8.8,6.4)): place(D['lichterbaum'],*W2(a,b),float(H(np.array(a),np.array(b))),.95)
+        for a,b,c_ in((-11.2,7.4,BERRY),(4.0,7.5,rgb('5f86b8'))):
+            with g.at(*W2(a,b),float(H(np.array(a),np.array(b)))-.02,sc=.62): gable_house(g,0,0,1.7,1.3,.9,.8,rgb('f2e2cc'),rgb('f4f8ff'))
+    if k==10:
+        for a,b,c_ in((-9.5,7.4,BERRY),(-6.4,7.7,rgb('e09a3a')),(5.2,7.5,rgb('5f9e3a')),(8.6,7.3,BERRY)):
+            with g.at(*W2(a,b),float(H(np.array(a),np.array(b)))-.02,sc=.62): gable_house(g,0,0,1.7,1.3,.9,.8,CREAM,c_)
+        ap=Proto(lambda g:[g.ball(rv(g,-.22,.22),rv(g,-.22,.22),.06,.062,col=[BERRY,rgb('ffb84a')][i%2],n=9) for i in range(6)])
+        for i in range(60): put(ap,r.uniform(-13,13),[r.uniform(5.25,5.42),r.uniform(-8.2,-7.8),r.uniform(6.6,7.2)][i%3],r.uniform(.8,1.2))
     if k in(3,6):
         for i in range(44 if k==3 else 12):
             c_=[BERRY,LAV,rgb('6ad0d8'),PINK][i%4]; a=r.uniform(-13.3,13.3);b=[r.uniform(5.4,7.4),r.uniform(-8.2,-7.8)][i%3==0]; x,y=W2(a,b); mush(g,x,y,r.uniform(.10,.30),c_,float(H(np.array(a),np.array(b))))
@@ -145,6 +175,8 @@ def zone(k,dry=False):
     g.build()
     if k==6: sun(2.3,(-.55,-.7,1.5),(.86,.84,1),.80,(.66,.68,1))
     elif k==3: sun(2.7,(-.45,-.85,1.6),(.98,1,.9),.80,(.70,.88,1))
+    elif k==8: sun(2.5,(-.45,-.85,1.6),(1,1,.86),.74,(.72,.88,.92))
+    elif k==9: sun(2.2,(-.55,-.75,1.45),(1,.95,.88),.72,(.74,.84,1))
     else: sun()
 def boat(g,c):
     n=11
@@ -168,7 +200,7 @@ def karte():
     river=lambda sy:3.6+.55*np.sin(sy*1.1+.6)+.10*sy+1.0*sm(.6,2.0,sy)
     lake=lambda x,y:((x-6.6)/2.7)**2+((y-2.3)/1.25)**2+.18*np.sin(x*2+y*3)
     hill=lambda x,y:np.exp(-(((x-.2)/2.5)**2+((y-4.0)/1.35)**2)**1.6)
-    P=[[(-.2,-2.6),(-.1,-.9),(0,.7),(-.1,2.1),(.2,3.1)],[(-.2,-2.6),(-2.6,-3.0),(-5.4,-2.7),(-7.2,-2.4)],[(-.1,-.1),(-2.6,.3),(-4.4,1.3),(-6.2,1.7)],[(-.2,-2.6),(2.1,-2.9),(3.7,-2.7),(5.6,-2.4)],[(0,.7),(1.9,.45),(3.7,.12),(5.4,.05),(7.2,.10),(8.6,.55)]]
+    P=[[(-.2,-2.6),(-.1,-.9),(0,.7),(-.1,2.1),(.2,3.1)],[(-.2,-2.6),(-2.6,-3.0),(-5.4,-2.7),(-7.2,-2.4)],[(-.1,-.1),(-2.6,.3),(-4.4,1.3),(-6.2,1.7)],[(-.2,-2.6),(2.1,-2.9),(3.7,-2.7),(5.6,-2.4)],[(0,.7),(1.9,.45),(3.7,.12),(5.4,.05),(7.2,.10),(8.6,.55)],[(-.2,-2.6),(-2.4,-3.4),(-3.4,-4.6),(-3.6,-5.2)],[(5.6,-2.4),(5.2,-3.6),(6.2,-4.7)],[(-4.4,1.3),(-4.6,3.0),(-6.0,4.4),(-7.2,5.2)],[(.2,3.1),(2.6,4.2),(4.8,4.6),(7.4,5.0)]]
     S=[(np.array(a),np.array(b)) for p in P for a,b in zip(p,p[1:])]
     def pd(x,y):
         d=np.full(np.shape(x),9.)
@@ -180,7 +212,7 @@ def karte():
     def C(x,y):
         t=np.clip(N(x,y)*1.3-.15,0,1)[...,None]; K=np.array([.50,.52,.50]); c=rgb('6fae35')*K*(1-t)+rgb('9ccf45')*K*t
         def tint(c,cx,cy,rx,ry,col): m=np.exp(-(((x-cx)/rx)**2+((y-cy)/ry)**2)**2)[...,None]*.8; return c*(1-m)+rgb(col)*K*(.8+.4*t)*m
-        c=tint(c,-6.4,1.9,3,1.7,'5aa86a'); c=tint(c,.2,3.9,2.8,1.4,'9a92c8'); c=tint(c,-7,-2.7,2.8,1.6,'b0cc4a')
+        c=tint(c,-6.4,1.9,3,1.7,'5aa86a'); c=tint(c,.2,3.9,2.8,1.4,'9a92c8'); c=tint(c,-7,-2.7,2.8,1.6,'b0cc4a'); c=tint(c,-4.0,-5.8,3.2,1.0,'e0c050'); c=tint(c,7.0,-5.6,3.4,1.2,'4f8c4a'); c=tint(c,7.5,6.0,3.6,1.3,'b0dc58'); m=np.exp(-(((x+7.6)/3.6)**2+((y-6.1)/1.35)**2)**2)[...,None]*.95; c=c*(1-m)+rgb('eaf2fc')*np.array([.80,.84,.88])*(.92+.12*t)*m
         w=wat(x,y); b=sm(1.45,1.12,w)[...,None]; c=c*(1-b)+rgb('cfae78')*.8*b; q=(sm(.22,.13,pd(x,y))*(w>1.2))[...,None]; return c*(1-q)+rgb('c99f68')*(.85+.3*N2(x*2,y*2))[...,None]*q
     nx,ny=460,320; SX,SY=np.meshgrid(np.linspace(X0-1,X1+1,nx),np.linspace(Y0-1,Y1+.0,ny)); X,Y=W2(SX,SY); V=np.stack([X,Y,H(SX,SY)],-1).reshape(-1,3); i=(np.arange(ny-1)[:,None]*nx+np.arange(nx-1)[None]).ravel(); mesh(V,np.stack([i,i+1,i+nx+1,i+nx],1),C(SX,SY).reshape(-1,3),'plaster')
     q=[(1.2,-8),(10.8,-8),(10.8,4.0),(1.2,4.0)]; mesh([W2(*p)+(-.07,) for p in q],[(0,1,2,3)],np.tile(rgb('55b6e4'),(4,1)),'water')
@@ -207,11 +239,27 @@ def karte():
     for i in range(14): t=i/14*6.28; a,b=.2+2.1*math.cos(t),3.9+1.05*math.sin(t); put(ff,a,b,.45) if (b>3.4 or abs(a)>1.2) else None
     for i in range(330):
         a,b=r.uniform(X0,X1),r.uniform(Y0,Y1-.1)
-        if not ok(a,b) or (abs(a)<4.6 and -5.0<b<3.0 and r.rand()<.93) or (3<a<10.2 and -4.2<b<4.2) or ((a+7)/2.3)**2+((b+2.7)/1.3)**2<1 or ((a+6.5)/2.6)**2+((b-1.9)/1.5)**2<1 or ((a-.2)/2.7)**2+((b-4)/1.3)**2<1: continue
+        if not ok(a,b) or (abs(a)<4.6 and -5.0<b<3.0 and r.rand()<.93) or (3<a<10.2 and -4.2<b<4.2) or ((a+7)/2.3)**2+((b+2.7)/1.3)**2<1 or ((a+6.5)/2.6)**2+((b-1.9)/1.5)**2<1 or ((a-.2)/2.7)**2+((b-4)/1.3)**2<1 or (-7.2<a<-.6 and b<-4.7) or (3.6<a and b<-4.3) or (a<-3.8 and b>4.6) or (a>3.8 and b>4.5): continue
         put([tr[1],tr[3],fi,tr[1]][i%4],a,b,.5)
     fl=[Proto(lambda g,c=c:flower(g,(0,0,.06),.055,c,5)) for c in(WHITE,PINK,HONEY,LAV)]; [put(fl[i%4],a,b,.8) for i,(a,b) in enumerate(zip(r.uniform(X0,X1,420),r.uniform(Y0,Y1,420))) if ok(a,b)]
     rk=Proto(lambda g:rock(g,0,0,0,.3,STONE)); [rk.put(*W2(river(b)+(1 if i%2 else -1)*.47,b),-.02,r.uniform(.2,.4)) for i,b in enumerate(np.linspace(-6.8,.9,42))]
+    KN(at,put,g,z,r,W2)
     g.build(); sun()
+def KN(at,put,g,z,r,W2):
+    """die vier neuen Gebiete auf der Karte"""
+    for i in range(3):
+        for j in range(9): at(lambda c=['weizen','sonnenblume','weizen'][i]:plants_crop(c),-6.4+j*.62+.31*(i%2),-5.35-i*.42,.52,.02)
+    big=[Proto(lambda g,s=s:tree(g,2.0,.95,rgb(['3f8048','2f6e50','5a9450'][s]),s,n=1300)) for s in range(3)]
+    for i in range(46): t=r.uniform(0,6.28);q=r.uniform(0,1)**.5; put(big[i%3],7.0+2.9*q*math.cos(t),-5.7+.95*q*math.sin(t),.50)
+    for i in range(9): a,b=4.6+i*.62,-4.75+.12*math.sin(i*2); x,y=W2(a,b); mush(g,x,y,r.uniform(.14,.34),[BERRY,rgb('e0a05a'),rgb('6ad0d8')][i%3],z(a,b))
+    sn=[Proto(lambda g:fir(g,rgb('d4e6ee'))),Proto(lambda g:tree(g,1.5,.72,rgb('e2eff8'),1,bloom=WHITE,n=900))]
+    for i in range(34): t=r.uniform(0,6.28);q=r.uniform(.35,1)**.5; put(sn[i%2],-7.6+2.8*q*math.cos(t),6.0+1.0*q*math.sin(t),.50)
+    at(D['schneemann'],-7.9,5.7,.8); at(D['lichterbaum'],-7.0,5.9,.62)
+    aa=[Proto(lambda g,s=s,f=f,b=b:tree(g,1.4,.72,rgb('6cb03e'),s,fruit=f,bloom=b,n=1000)) for s,(f,b) in enumerate(((TREES['apfelbaum'][2],None),(None,rgb('fff0f4'))))]
+    for i in range(3):
+        for j in range(8): put(aa[(i+j)%3==0],4.7+j*.78+.3*(i%2),5.1+i*.75,.44) if not(i==1 and j in(3,4)) else None
+    x,y=W2(7.5,5.75)
+    with g.at(x,y,z(7.5,5.75)-.02,sc=.62): gable_house(g,0,0,1.7,1.3,.9,.8,CREAM,BERRY)
 def plot_(): g=G(3); soil(g,-.5,-.5,.5,.5); g.build()
 def plants_crop(c): import plants; plants.crop(c,3).build()
 def blades_():

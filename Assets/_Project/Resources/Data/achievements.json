@@ -116,7 +116,8 @@
     3,
     12,
     30,
-    50
+    50,
+    80
    ],
    "text": "Lege {0} Flecken Wildnis frei."
   },
@@ -157,6 +158,42 @@
    "text": "Finde {0} Tagebuchseiten."
   },
   {
+   "id": "angeln",
+   "name": "Petri Heil",
+   "goal": "fish",
+   "steps": [
+    10,
+    50,
+    200,
+    600
+   ],
+   "text": "Angle {0} Fische."
+  },
+  {
+   "id": "fischbuch",
+   "name": "Das große Fischbuch",
+   "goal": "fishbook",
+   "steps": [
+    4,
+    7,
+    11,
+    15
+   ],
+   "text": "Entdecke {0} verschiedene Fische."
+  },
+  {
+   "id": "helfer",
+   "name": "Viele fleißige Hände",
+   "goal": "helper",
+   "steps": [
+    25,
+    200,
+    1000,
+    4000
+   ],
+   "text": "Lass deine Helfer {0}-mal mit anpacken."
+  },
+  {
    "id": "freunde",
    "name": "Ein Tal voller Freunde",
    "goal": "friend",
@@ -176,9 +213,22 @@
     12,
     36,
     60,
-    120
+    120,
+    168
    ],
    "text": "Erlebe {0} Aufgaben der Geschichte."
+  },
+  {
+   "id": "augenblicke",
+   "name": "Kleine Augenblicke",
+   "goal": "moment",
+   "steps": [
+    3,
+    10,
+    20,
+    37
+   ],
+   "text": "Erlebe {0} kleine Hofgeschichten."
   }
  ]
 }

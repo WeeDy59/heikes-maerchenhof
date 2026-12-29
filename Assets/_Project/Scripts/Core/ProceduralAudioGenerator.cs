@@ -179,8 +179,14 @@ namespace HeikesMaerchenhof
                 case "tier_eule": b = New(1.1f); Tone(b, 0f, 0.3f, 380f, 350f, 0.7f); Tone(b, 0.42f, 0.6f, 390f, 320f, 0.7f); break;
                 case "tier_pony": case "tier_einhorn": b = New(0.9f); for (int i = 0; i < 8; i++) Tone(b, i * 0.1f, 0.11f, 900f - i * 65f, 820f - i * 65f, 0.5f, 0.7f); if (name == "tier_einhorn") for (int i = 0; i < 4; i++) Pluck(b, i * 0.09f, Note(88 + i * 3), 0.4f, 0.1f, false); break;
                 case "tier_biene": b = New(0.8f); Tone(b, 0f, 0.8f, 210f, 235f, 0.5f, 0.8f); break;
-                case "tier_alpaka": b = New(0.7f); Tone(b, 0f, 0.65f, 300f, 380f, 0.6f, 0.3f); break;
-                case "tier_schwan": b = New(0.6f); Tone(b, 0f, 0.25f, 300f, 360f, 0.6f, 0.8f); Tone(b, 0.3f, 0.25f, 360f, 300f, 0.5f, 0.8f); break;
+                case "tier_hund": b = New(0.6f); for (int i = 0; i < 2; i++) { Tone(b, i * 0.24f, 0.15f, 420f, 250f, 0.8f, 0.9f); Noise(b, i * 0.24f, 0.09f, 0.5f, 0.3f, i + 4); } break;
+                case "tier_katze": b = New(0.9f); Tone(b, 0f, 0.35f, 520f, 780f, 0.6f, 0.5f); Tone(b, 0.3f, 0.55f, 780f, 470f, 0.6f, 0.5f); break;
+                case "platsch": b = New(0.55f); Tone(b, 0f, 0.10f, 520f, 190f, 0.9f); Noise(b, 0.02f, 0.45f, 1.1f, 0.35f, 6); for (int i = 0; i < 5; i++) Tone(b, 0.12f + i * 0.06f, 0.06f, 800f + i * 137 % 500, 1300f, 0.3f); break;
+                case "rakete": b = New(0.8f); Tone(b, 0f, 0.7f, 500f, 1700f, 0.22f); Noise(b, 0f, 0.7f, 0.25f, 0.5f, 11); break;
+                case "feuerwerk": b = New(1.4f); Tone(b, 0f, 0.28f, 110f, 46f, 0.9f, 0.3f); Noise(b, 0f, 0.35f, 0.8f, 0.12f, 12); for (int i = 0; i < 14; i++) Noise(b, 0.25f + i * 0.07f, 0.03f, 0.35f, 0.8f, 20 + i); break;
+                case "kurbel": b = New(0.3f); for (int i = 0; i < 6; i++) Tone(b, i * 0.045f, 0.03f, 900f, 760f, 0.7f, 0.5f); break;
+                case "tier_alpaka": case "tier_reh": b = New(0.7f); Tone(b, 0f, 0.65f, 300f, 380f, 0.6f, 0.3f); break;
+                case "tier_schwan": case "tier_pfau": b = New(0.6f); Tone(b, 0f, 0.25f, 300f, 360f, 0.6f, 0.8f); Tone(b, 0.3f, 0.25f, 360f, 300f, 0.5f, 0.8f); break;
                 default: b = New(0.3f); for (int i = 0; i < 3; i++) Tone(b, i * 0.08f, 0.06f, 1500f, 1900f, 0.4f, 0.2f); break;
             }
             return Normalize(b, name == "text" ? 0.15f : 0.55f);

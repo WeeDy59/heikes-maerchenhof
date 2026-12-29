@@ -22,6 +22,20 @@
    "text": "Der Duft weckt das ganze Tal, sogar Fridolin."
   },
   {
+   "id": "ws_fischer",
+   "name": "Fischerstube",
+   "level": 8,
+   "cost": 1200,
+   "text": "Hier duftet es nach Rauch, Dill und Seemannsgeschichten."
+  },
+  {
+   "id": "ws_gemuese",
+   "name": "Gemüseküche",
+   "level": 6,
+   "cost": 760,
+   "text": "Hier köchelt, brutzelt und duftet der halbe Garten."
+  },
+  {
    "id": "ws_kaeserei",
    "name": "Hof-Käserei",
    "level": 7,
@@ -172,6 +186,21 @@
    ]
   },
   {
+   "id": "fischbrot",
+   "workshop": "muehle",
+   "name": "Fischbrot",
+   "level": 4,
+   "seconds": 120,
+   "amount": 4,
+   "ep": 3,
+   "ingredients": [
+    {
+     "item": "weizen",
+     "amount": 2
+    }
+   ]
+  },
+  {
    "id": "erdbeermarmelade",
    "workshop": "ws_marmelade",
    "name": "Erdbeermarmelade",
@@ -254,6 +283,239 @@
     },
     {
      "item": "mondbeere",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "johannisgelee",
+   "workshop": "ws_marmelade",
+   "name": "Johannisbeergelee",
+   "level": 9,
+   "seconds": 900,
+   "amount": 1,
+   "ep": 13,
+   "ingredients": [
+    {
+     "item": "johannisbeere",
+     "amount": 3
+    }
+   ]
+  },
+  {
+   "id": "brombeermarmelade",
+   "workshop": "ws_marmelade",
+   "name": "Brombeermarmelade",
+   "level": 15,
+   "seconds": 1500,
+   "amount": 1,
+   "ep": 16,
+   "ingredients": [
+    {
+     "item": "brombeere",
+     "amount": 3
+    }
+   ]
+  },
+  {
+   "id": "gemuesesuppe",
+   "workshop": "ws_gemuese",
+   "name": "Gemüsesuppe",
+   "level": 7,
+   "seconds": 600,
+   "amount": 1,
+   "ep": 11,
+   "ingredients": [
+    {
+     "item": "karotte",
+     "amount": 2
+    },
+    {
+     "item": "kartoffel",
+     "amount": 2
+    },
+    {
+     "item": "radieschen",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "gurkensalat",
+   "workshop": "ws_gemuese",
+   "name": "Gurkensalat",
+   "level": 7,
+   "seconds": 720,
+   "amount": 1,
+   "ep": 11,
+   "ingredients": [
+    {
+     "item": "gurke",
+     "amount": 3
+    },
+    {
+     "item": "kamille",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "zwiebelkuchen",
+   "workshop": "ws_gemuese",
+   "name": "Zwiebelkuchen",
+   "level": 8,
+   "seconds": 1080,
+   "amount": 1,
+   "ep": 14,
+   "ingredients": [
+    {
+     "item": "zwiebel",
+     "amount": 3
+    },
+    {
+     "item": "weizen",
+     "amount": 2
+    },
+    {
+     "item": "ei",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "ofengemuese",
+   "workshop": "ws_gemuese",
+   "name": "Buntes Ofengemüse",
+   "level": 11,
+   "seconds": 1500,
+   "amount": 1,
+   "ep": 16,
+   "ingredients": [
+    {
+     "item": "paprika",
+     "amount": 2
+    },
+    {
+     "item": "tomate",
+     "amount": 2
+    },
+    {
+     "item": "zwiebel",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "omas_rotkohl",
+   "workshop": "ws_gemuese",
+   "name": "Omas Rotkohl",
+   "level": 13,
+   "seconds": 1800,
+   "amount": 1,
+   "ep": 18,
+   "ingredients": [
+    {
+     "item": "rotkohl",
+     "amount": 2
+    },
+    {
+     "item": "apfel",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "hochzeitssuppe",
+   "workshop": "ws_gemuese",
+   "name": "Hochzeitssuppe",
+   "level": 15,
+   "seconds": 2100,
+   "amount": 1,
+   "ep": 19,
+   "ingredients": [
+    {
+     "item": "karotte",
+     "amount": 2
+    },
+    {
+     "item": "kartoffel",
+     "amount": 1
+    },
+    {
+     "item": "ei",
+     "amount": 2
+    },
+    {
+     "item": "butter",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "feigensenf",
+   "workshop": "ws_gemuese",
+   "name": "Feigensenf",
+   "level": 29,
+   "seconds": 2700,
+   "amount": 1,
+   "ep": 22,
+   "ingredients": [
+    {
+     "item": "feige",
+     "amount": 2
+    },
+    {
+     "item": "honig",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "rhabarberkuchen",
+   "workshop": "ws_baeckerei",
+   "name": "Rhabarberkuchen",
+   "level": 6,
+   "seconds": 960,
+   "amount": 1,
+   "ep": 13,
+   "ingredients": [
+    {
+     "item": "rhabarber",
+     "amount": 2
+    },
+    {
+     "item": "weizen",
+     "amount": 2
+    },
+    {
+     "item": "ei",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "hochzeitstorte",
+   "workshop": "ws_baeckerei",
+   "name": "Hochzeitstorte",
+   "level": 30,
+   "seconds": 5400,
+   "amount": 1,
+   "ep": 31,
+   "ingredients": [
+    {
+     "item": "ei",
+     "amount": 3
+    },
+    {
+     "item": "butter",
+     "amount": 2
+    },
+    {
+     "item": "erdbeermarmelade",
+     "amount": 2
+    },
+    {
+     "item": "rose",
      "amount": 2
     }
    ]
@@ -446,6 +708,159 @@
    ]
   },
   {
+   "id": "fischbroetchen",
+   "workshop": "ws_fischer",
+   "name": "Fischbrötchen",
+   "level": 8,
+   "seconds": 720,
+   "amount": 1,
+   "ep": 11,
+   "ingredients": [
+    {
+     "item": "bachforelle",
+     "amount": 1
+    },
+    {
+     "item": "weizen",
+     "amount": 3
+    },
+    {
+     "item": "salat",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "raeucherforelle",
+   "workshop": "ws_fischer",
+   "name": "Räucherforelle",
+   "level": 9,
+   "seconds": 1200,
+   "amount": 1,
+   "ep": 14,
+   "ingredients": [
+    {
+     "item": "bachforelle",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "fischsuppe",
+   "workshop": "ws_fischer",
+   "name": "Fischersuppe",
+   "level": 10,
+   "seconds": 1200,
+   "amount": 1,
+   "ep": 14,
+   "ingredients": [
+    {
+     "item": "stichling",
+     "amount": 2
+    },
+    {
+     "item": "elritze",
+     "amount": 2
+    },
+    {
+     "item": "kartoffel",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "krebssuppe",
+   "workshop": "ws_fischer",
+   "name": "Krebssüppchen",
+   "level": 11,
+   "seconds": 1500,
+   "amount": 1,
+   "ep": 16,
+   "ingredients": [
+    {
+     "item": "flusskrebs",
+     "amount": 2
+    },
+    {
+     "item": "karotte",
+     "amount": 2
+    },
+    {
+     "item": "milch",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "kraeuterfisch",
+   "workshop": "ws_fischer",
+   "name": "Kräuterforelle",
+   "level": 13,
+   "seconds": 1800,
+   "amount": 1,
+   "ep": 18,
+   "ingredients": [
+    {
+     "item": "regenbogenforelle",
+     "amount": 1
+    },
+    {
+     "item": "pfefferminze",
+     "amount": 1
+    },
+    {
+     "item": "kamille",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "hechtkloesschen",
+   "workshop": "ws_fischer",
+   "name": "Hechtklößchen",
+   "level": 28,
+   "seconds": 2700,
+   "amount": 1,
+   "ep": 22,
+   "ingredients": [
+    {
+     "item": "hecht",
+     "amount": 1
+    },
+    {
+     "item": "ei",
+     "amount": 1
+    },
+    {
+     "item": "weizen",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "sternenpastete",
+   "workshop": "ws_fischer",
+   "name": "Sternenpastete",
+   "level": 32,
+   "seconds": 4500,
+   "amount": 1,
+   "ep": 28,
+   "ingredients": [
+    {
+     "item": "sternenfisch",
+     "amount": 1
+    },
+    {
+     "item": "traumweizen",
+     "amount": 2
+    },
+    {
+     "item": "butter",
+     "amount": 1
+    }
+   ]
+  },
+  {
    "id": "fruehlingsstrauss",
    "workshop": "ws_binderei",
    "name": "Frühlingsstrauß",
@@ -566,6 +981,25 @@
     },
     {
      "item": "orange",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "zitronenlimonade",
+   "workshop": "ws_teestube",
+   "name": "Zitronenlimonade",
+   "level": 21,
+   "seconds": 1200,
+   "amount": 1,
+   "ep": 14,
+   "ingredients": [
+    {
+     "item": "zitrone",
+     "amount": 2
+    },
+    {
+     "item": "honig",
      "amount": 1
     }
    ]

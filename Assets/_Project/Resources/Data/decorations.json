@@ -27,19 +27,6 @@
    "text": "Hier spaziert man gern barfuß."
   },
   {
-   "id": "steinweg",
-   "name": "Steinweg",
-   "level": 3,
-   "cost": 12,
-   "stars": 0,
-   "charm": 1,
-   "size": 1,
-   "season": "",
-   "rotatable": false,
-   "path": true,
-   "text": "Stein für Stein zum Lieblingsplatz."
-  },
-  {
    "id": "blumenbeet",
    "name": "Blumenbeet",
    "level": 1,
@@ -77,6 +64,32 @@
    "rotatable": false,
    "path": false,
    "text": "Zeigt nach „Hier“, „Dort“ und „Kuchen“."
+  },
+  {
+   "id": "steinweg",
+   "name": "Steinweg",
+   "level": 3,
+   "cost": 12,
+   "stars": 0,
+   "charm": 1,
+   "size": 1,
+   "season": "",
+   "rotatable": false,
+   "path": true,
+   "text": "Stein für Stein zum Lieblingsplatz."
+  },
+  {
+   "id": "hundehuette",
+   "name": "Hundehütte",
+   "level": 3,
+   "cost": 180,
+   "stars": 0,
+   "charm": 10,
+   "size": 1,
+   "season": "",
+   "rotatable": false,
+   "path": false,
+   "text": "Mit rotem Dach und weichem Stroh. Hier wird von Knochen geträumt."
   },
   {
    "id": "gartenzwerg",
@@ -118,6 +131,19 @@
    "text": "Aus der alten Kanne wächst jetzt neues Glück."
   },
   {
+   "id": "waescheleine",
+   "name": "Wäscheleine",
+   "level": 4,
+   "cost": 110,
+   "stars": 0,
+   "charm": 6,
+   "size": 1,
+   "season": "",
+   "rotatable": false,
+   "path": false,
+   "text": "Hier trocknen Socken, Schürzen und die Wolken von gestern."
+  },
+  {
    "id": "vogelscheuche",
    "name": "Vogelscheuche",
    "level": 5,
@@ -142,6 +168,45 @@
    "rotatable": false,
    "path": false,
    "text": "Leuchtet abends warm und freundlich."
+  },
+  {
+   "id": "briefkasten",
+   "name": "Roter Briefkasten",
+   "level": 5,
+   "cost": 130,
+   "stars": 0,
+   "charm": 7,
+   "size": 1,
+   "season": "",
+   "rotatable": false,
+   "path": false,
+   "text": "Nimmt nur gute Nachrichten an."
+  },
+  {
+   "id": "gluecksschwein",
+   "name": "Glücksschweinchen",
+   "level": 5,
+   "cost": 2500,
+   "stars": 0,
+   "charm": 40,
+   "size": 1,
+   "season": "",
+   "rotatable": false,
+   "path": false,
+   "text": "Tipp es ab und zu an. Es versteckt für sein Leben gern Geschenke."
+  },
+  {
+   "id": "katzenkorb",
+   "name": "Katzenkörbchen",
+   "level": 6,
+   "cost": 240,
+   "stars": 0,
+   "charm": 12,
+   "size": 1,
+   "season": "",
+   "rotatable": false,
+   "path": false,
+   "text": "Mittagsschlaf, Nachmittagsschlaf, Abendschlaf: alles in einem Korb."
   },
   {
    "id": "rosenzaun",
@@ -183,6 +248,19 @@
    "text": "Dreht sich schon, wenn man nur daran denkt."
   },
   {
+   "id": "vogelbad",
+   "name": "Vogelbad",
+   "level": 7,
+   "cost": 210,
+   "stars": 0,
+   "charm": 10,
+   "size": 1,
+   "season": "",
+   "rotatable": false,
+   "path": false,
+   "text": "Pünktchens Badezimmer. Bitte vorher anklopfen."
+  },
+  {
    "id": "blumenkarren",
    "name": "Blumenkarren",
    "level": 8,
@@ -194,6 +272,19 @@
    "rotatable": false,
    "path": false,
    "text": "Er wollte Heu holen und kam mit Blüten zurück."
+  },
+  {
+   "id": "lagerfeuer",
+   "name": "Lagerfeuer",
+   "level": 8,
+   "cost": 260,
+   "stars": 0,
+   "charm": 12,
+   "size": 1,
+   "season": "",
+   "rotatable": false,
+   "path": false,
+   "text": "Knistert leise und kennt alle alten Geschichten."
   },
   {
    "id": "maerchenpilz",
@@ -222,6 +313,19 @@
    "text": "Mit Erdbeeren, Saft und einer verdächtigen Ameise."
   },
   {
+   "id": "kraeuterspirale",
+   "name": "Kräuterspirale",
+   "level": 10,
+   "cost": 380,
+   "stars": 0,
+   "charm": 15,
+   "size": 1,
+   "season": "",
+   "rotatable": false,
+   "path": false,
+   "text": "Ein kleiner Spaziergang für die Nase."
+  },
+  {
    "id": "rosenbogen",
    "name": "Rosenbogen",
    "level": 11,
@@ -246,6 +350,19 @@
    "rotatable": false,
    "path": false,
    "text": "Der Treffpunkt für alles, was flattert."
+  },
+  {
+   "id": "buchsbaum_herz",
+   "name": "Herzbäumchen",
+   "level": 12,
+   "cost": 480,
+   "stars": 0,
+   "charm": 18,
+   "size": 1,
+   "season": "",
+   "rotatable": false,
+   "path": false,
+   "text": "Wird jeden Sonntag mit der Nagelschere frisiert."
   },
   {
    "id": "sonnenuhr",
@@ -274,6 +391,19 @@
    "text": "Mit Seerosen und einem Frosch, der gern singt."
   },
   {
+   "id": "buchsbaum_hase",
+   "name": "Buchsbaum-Hase",
+   "level": 14,
+   "cost": 640,
+   "stars": 0,
+   "charm": 22,
+   "size": 1,
+   "season": "",
+   "rotatable": false,
+   "path": false,
+   "text": "Er rührt sich nicht. Aber die Karotten werden weniger."
+  },
+  {
    "id": "erdbeer_statue",
    "name": "Erdbeer-Statue",
    "level": 15,
@@ -285,6 +415,19 @@
    "rotatable": false,
    "path": false,
    "text": "Zu Ehren der wichtigsten Frucht der Welt."
+  },
+  {
+   "id": "haengematte",
+   "name": "Hängematte",
+   "level": 15,
+   "cost": 920,
+   "stars": 0,
+   "charm": 29,
+   "size": 2,
+   "season": "",
+   "rotatable": false,
+   "path": false,
+   "text": "Wer sich hineinlegt, hat für heute frei."
   },
   {
    "id": "eulenstatue",
@@ -313,6 +456,19 @@
    "text": "Nimm eins, lies es, bring ein Lächeln zurück."
   },
   {
+   "id": "strandkorb",
+   "name": "Strandkorb",
+   "level": 17,
+   "cost": 1200,
+   "stars": 0,
+   "charm": 35,
+   "size": 1,
+   "season": "",
+   "rotatable": false,
+   "path": false,
+   "text": "Das Meer ist weit. Der Strandkorb findet das nicht schlimm."
+  },
+  {
    "id": "schaukel",
    "name": "Blumenschaukel",
    "level": 18,
@@ -337,6 +493,19 @@
    "rotatable": false,
    "path": false,
    "text": "Sein Wasser klingt wie ein leises Lied."
+  },
+  {
+   "id": "kaffeetafel",
+   "name": "Kaffeetafel",
+   "level": 19,
+   "cost": 1800,
+   "stars": 0,
+   "charm": 44,
+   "size": 1,
+   "season": "",
+   "rotatable": false,
+   "path": false,
+   "text": "Für drei gedeckt. Es passen aber immer alle dazu."
   },
   {
    "id": "erdbeer_pavillon",
@@ -365,6 +534,32 @@
    "text": "In ihr wohnt ein sehr kleiner, sehr netter Stern."
   },
   {
+   "id": "gewaechshaus",
+   "name": "Gewächshaus",
+   "level": 23,
+   "cost": 3600,
+   "stars": 0,
+   "charm": 74,
+   "size": 2,
+   "season": "",
+   "rotatable": false,
+   "path": false,
+   "text": "Hier drin ist immer ein kleines bisschen Mai."
+  },
+  {
+   "id": "erdbeer_ballon",
+   "name": "Erdbeer-Ballon",
+   "level": 24,
+   "cost": 0,
+   "stars": 18,
+   "charm": 110,
+   "size": 1,
+   "season": "",
+   "rotatable": false,
+   "path": false,
+   "text": "Startklar für die ganz großen Träume."
+  },
+  {
    "id": "teich_boot",
    "name": "Blumenboot",
    "level": 26,
@@ -376,6 +571,19 @@
    "rotatable": false,
    "path": false,
    "text": "Zur See gefahren ist es nie. Es träumt aber davon."
+  },
+  {
+   "id": "baumhaus",
+   "name": "Baumhaus",
+   "level": 27,
+   "cost": 4800,
+   "stars": 0,
+   "charm": 88,
+   "size": 2,
+   "season": "",
+   "rotatable": false,
+   "path": false,
+   "text": "Zutritt nur mit Losung. Die Losung lautet „Keks“."
   },
   {
    "id": "wunschbaum",
@@ -404,17 +612,56 @@
    "text": "Hier spielt der Wind an lauen Abenden Geige."
   },
   {
-   "id": "erdbeer_ballon",
-   "name": "Erdbeer-Ballon",
-   "level": 24,
-   "cost": 0,
-   "stars": 18,
-   "charm": 110,
+   "id": "teleskop",
+   "name": "Kleines Teleskop",
+   "level": 34,
+   "cost": 4200,
+   "stars": 0,
+   "charm": 82,
    "size": 1,
    "season": "",
    "rotatable": false,
    "path": false,
-   "text": "Startklar für die ganz großen Träume."
+   "text": "Aurelius sagt, der Mond winkt manchmal zurück."
+  },
+  {
+   "id": "leuchtturm",
+   "name": "Leuchtturm",
+   "level": 38,
+   "cost": 9000,
+   "stars": 0,
+   "charm": 140,
+   "size": 1,
+   "season": "",
+   "rotatable": false,
+   "path": false,
+   "text": "Sein Licht sagt jeden Abend: „Ich bin da.“"
+  },
+  {
+   "id": "glockenbaum",
+   "name": "Glockenbaum",
+   "level": 44,
+   "cost": 9800,
+   "stars": 0,
+   "charm": 145,
+   "size": 1,
+   "season": "",
+   "rotatable": false,
+   "path": false,
+   "text": "Bei Wind spielt er ein Lied, das jeder von irgendwoher kennt."
+  },
+  {
+   "id": "karussell",
+   "name": "Sternenkarussell",
+   "level": 46,
+   "cost": 13500,
+   "stars": 0,
+   "charm": 190,
+   "size": 2,
+   "season": "",
+   "rotatable": false,
+   "path": false,
+   "text": "Dreht sich mit Musik. Das gelbe Pferdchen ist immer besetzt."
   },
   {
    "id": "osternest",
@@ -480,6 +727,32 @@
    "rotatable": false,
    "path": false,
    "text": "Hundert Lichter gegen eine einzige Dunkelheit."
+  },
+  {
+   "id": "feuerwerkskiste",
+   "name": "Feuerwerkskiste",
+   "level": 1,
+   "cost": 180,
+   "stars": 0,
+   "charm": 14,
+   "size": 1,
+   "season": "neujahr",
+   "rotatable": false,
+   "path": false,
+   "text": "Einmal antippen, und der Himmel lacht. Ganz ohne Streichhölzer."
+  },
+  {
+   "id": "glueckskleetopf",
+   "name": "Glücksklee im Topf",
+   "level": 1,
+   "cost": 120,
+   "stars": 0,
+   "charm": 11,
+   "size": 1,
+   "season": "neujahr",
+   "rotatable": false,
+   "path": false,
+   "text": "Vier Blätter: eins für dich, drei zum Verschenken."
   }
  ]
 }

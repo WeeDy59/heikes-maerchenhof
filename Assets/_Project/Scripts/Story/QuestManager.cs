@@ -65,6 +65,8 @@ namespace HeikesMaerchenhof
                 case "sell": return "Waren verkaufen";
                 case "order": return "Bestellungen am Verkaufsstand erfüllen";
                 case "pet": return "Tiere streicheln";
+                case "fish": return any ? "Fische angeln" : "Angeln: " + one;
+                case "helper": return "Helfer mit anpacken lassen";
                 case "feed": return any ? "Tiere füttern" : "Füttern: " + GameDatabase.Animal(t).stable;
                 case "collect": return any ? "Früchte oder Tierprodukte sammeln" : "Sammeln: " + one;
                 case "craft": return any ? "In Mühle oder Werkstuben herstellen" : "Herstellen: " + one;
@@ -91,6 +93,8 @@ namespace HeikesMaerchenhof
                 case "sell": return "icon_taler";
                 case "order": return "bld_stand";
                 case "pet": return "icon_herz";
+                case "fish": return t.Length > 0 ? "item_" + t : "item_bachforelle";
+                case "helper": return "item_helfer";
                 case "feed": return "icon_futter";
                 case "zone": return "icon_karte";
                 case "repair": return "icon_bauen";
@@ -109,6 +113,7 @@ namespace HeikesMaerchenhof
                 switch (g.type)
                 {
                     case "order": return Has("stand");
+                    case "fish": return FishingSystem.Unlocked;
                     case "pet": case "feed": return GameManager.Save.objects.Exists(o => o.id.StartsWith("stall_"));
                     case "craft": return Has("muehle");
                     case "collect": return GameManager.Save.objects.Exists(o => o.id.StartsWith("stall_") || o.id.StartsWith("baum_"));
@@ -128,6 +133,7 @@ namespace HeikesMaerchenhof
             if (d == null || d.level > GameManager.Save.level) return false;
             CropData c = GameDatabase.Crop(item);
             if (c != null) return !c.storyOnly;
+            if (d.category == "fisch") return FishingSystem.Known(item);
             foreach (TreeData t in GameDatabase.Trees.trees) if (t.fruit == item) return Has("baum_" + t.id);
             foreach (AnimalData a in GameDatabase.Animals.animals) if (a.product == item) return Has("stall_" + a.id) && Has("muehle");
             RecipeData r = GameDatabase.Recipe(item);
@@ -266,7 +272,7 @@ namespace HeikesMaerchenhof
             {
                 case "harvest":
                 {
-                    var c = GameDatabase.Crops.crops.FindAll(x => x.level <= lv && x.level >= lv / 4 && !x.storyOnly);
+                    var c = GameDatabase.Crops.crops.FindAll(x => x.level <= lv && x.level >= Mathf.Min(lv, 80) / 4 && !x.storyOnly);
                     CropData pick = c[Random.Range(0, c.Count)];
                     g.target = pick.id;
                     g.amount = Mathf.Max(4, Mathf.RoundToInt((pick.seconds < 600 ? 14 : pick.seconds < 3600 ? 10 : 6) * grow * size));
@@ -291,6 +297,7 @@ namespace HeikesMaerchenhof
                 }
                 case "water": g.amount = Mathf.RoundToInt(10 * grow * size); return g;
                 case "feed": g.amount = Mathf.RoundToInt(3 * size) + 1; return g;
+                case "fish": g.amount = Mathf.RoundToInt(4 * size); return g;
                 case "pet": g.amount = Mathf.RoundToInt(5 * size); return g;
                 case "sell": g.amount = Mathf.RoundToInt(16 * grow * size); return g;
                 case "order": g.amount = Mathf.RoundToInt(3 * size); return g;

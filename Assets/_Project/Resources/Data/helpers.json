@@ -1,0 +1,264 @@
+{
+ "helpers": [
+  {
+   "id": "knut",
+   "name": "Knut",
+   "level": 3,
+   "wage": 1.0,
+   "text": "Ein Bär von einem Mann, der mit jeder Blume leise spricht.",
+   "skills": [
+    "giessen"
+   ],
+   "hello": [
+    {
+     "speaker": "knut",
+     "mood": "froehlich",
+     "text": "Moin. Ich bin Knut. Große Hände, große Kanne, viel Geduld."
+    },
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "Und du möchtest wirklich all meine Pflanzen gießen?"
+    },
+    {
+     "speaker": "knut",
+     "mood": "stolz",
+     "text": "Alle. Ich sag jeder einzeln Guten Morgen. Sonst schmeckt das Wasser nicht."
+    }
+   ],
+   "sayings": [
+    "Guten Morgen, Tulpe. Guten Morgen, Karotte. Oh, guten Morgen, Heike!",
+    "Die da hinten hatte Durst. Hat sie mir selbst gesagt.",
+    "Langsam gießen. Pflanzen verschlucken sich sonst."
+   ]
+  },
+  {
+   "id": "frieda",
+   "name": "Frieda",
+   "level": 4,
+   "wage": 1.0,
+   "text": "Sät so schnurgerade, dass die Regenwürmer staunen.",
+   "skills": [
+    "saeen"
+   ],
+   "hello": [
+    {
+     "speaker": "frieda",
+     "mood": "froehlich",
+     "text": "Hallo Heike! Ich bin die Frieda. In meiner Schürze ist Platz für dreihundert Samenkörner."
+    },
+    {
+     "speaker": "heike",
+     "mood": "ueberrascht",
+     "text": "Dreihundert? Hast du sie gezählt?"
+    },
+    {
+     "speaker": "frieda",
+     "mood": "stolz",
+     "text": "Zweimal. Beim zweiten Mal waren es dreihundertzwei. Zwei hatten sich versteckt."
+    }
+   ],
+   "sayings": [
+    "Immer schön zwei Fingerbreit Abstand. Auch Samen brauchen ihre Ruhe.",
+    "Ich habe ein Korn verloren. Wenn hier morgen etwas wächst, war ich das.",
+    "Riechst du das? So duftet Erde, die sich freut."
+   ]
+  },
+  {
+   "id": "anton",
+   "name": "Anton",
+   "level": 5,
+   "wage": 1.0,
+   "text": "Erntet seit fünfzig Sommern und freut sich noch über jede Beere.",
+   "skills": [
+    "ernten"
+   ],
+   "hello": [
+    {
+     "speaker": "anton",
+     "mood": "froehlich",
+     "text": "Grüß dich, Mädchen. Der Anton bin ich. Man sagt, hier gibt es was zu ernten."
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Und ob! Schaffst du das denn mit deinem Rücken?"
+    },
+    {
+     "speaker": "anton",
+     "mood": "stolz",
+     "text": "Mein Rücken beschwert sich nur, wenn er nichts zu tun hat. Her mit dem Korb!"
+    }
+   ],
+   "sayings": [
+    "Reif ist, was von selbst in die Hand fällt. Der Rest braucht noch ein Märchen.",
+    "Eine für den Korb, eine für … nein, nein, alle für den Korb.",
+    "Früher war alles schwerer. Vor allem die Kürbisse."
+   ]
+  },
+  {
+   "id": "mila",
+   "name": "Mila",
+   "level": 7,
+   "wage": 1.2,
+   "text": "Alle Tiere laufen ihr nach. Sogar die Schnecken geben sich Mühe.",
+   "skills": [
+    "tiere"
+   ],
+   "hello": [
+    {
+     "speaker": "mila",
+     "mood": "froehlich",
+     "text": "Hallo! Ich bin Mila. Deine Hühner haben mir schon alles über dich erzählt."
+    },
+    {
+     "speaker": "heike",
+     "mood": "ueberrascht",
+     "text": "Ach herrje. Was denn?"
+    },
+    {
+     "speaker": "mila",
+     "mood": "neugierig",
+     "text": "Dass du sehr gut kraulst. Beim Frühstück könntest du allerdings schneller sein. Ich übernehme das gern!"
+    }
+   ],
+   "sayings": [
+    "Pst, das Schaf erzählt gerade von seinem Traum.",
+    "Alle satt, alle gekrault, alle gezählt. Eines hat zweimal gerufen.",
+    "Ich habe Stroh im Haar? Das ist Absicht. Falls jemand Hunger bekommt."
+   ]
+  },
+  {
+   "id": "oskar",
+   "name": "Oskar",
+   "level": 9,
+   "wage": 1.2,
+   "text": "Klettert schneller als jedes Eichhörnchen und ist sehr stolz darauf.",
+   "skills": [
+    "obst"
+   ],
+   "hello": [
+    {
+     "speaker": "oskar",
+     "mood": "froehlich",
+     "text": "Hallo Heike! Ich bin Oskar, und ich klettere auf jeden Baum im Tal. Auf manche sogar zweimal."
+    },
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "Und kommst du auch wieder herunter?"
+    },
+    {
+     "speaker": "oskar",
+     "mood": "stolz",
+     "text": "Bisher schon! Und immer mit vollen Taschen. Die Früchte teile ich ehrlich, versprochen."
+    }
+   ],
+   "sayings": [
+    "Von da oben sieht man bis zum Mittagessen!",
+    "Ein Apfel ist mir auf den Kopf gefallen. Mir fiel dabei leider gar nichts ein.",
+    "Rate mal, wie viele Kerne in meiner Hosentasche sind!"
+   ]
+  },
+  {
+   "id": "greta",
+   "name": "Greta",
+   "level": 12,
+   "wage": 1.15,
+   "text": "Singt beim Säen und pfeift beim Gießen. Meistens dasselbe Lied.",
+   "skills": [
+    "saeen",
+    "giessen"
+   ],
+   "hello": [
+    {
+     "speaker": "greta",
+     "mood": "froehlich",
+     "text": "Da bin ich! Greta. Ich säe, ich gieße, und dazu wird gesungen."
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Wie schön! Kennst du viele Lieder?"
+    },
+    {
+     "speaker": "greta",
+     "mood": "neugierig",
+     "text": "Eins. Aber das kann ich richtig gut."
+    }
+   ],
+   "sayings": [
+    "La la la, wachs für mich! Weiter geht der Text nicht.",
+    "Der Refrain ist für die Radieschen. Die mögen es rhythmisch.",
+    "Wer singt, wird beim Gießen nur halb so nass."
+   ]
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno",
+   "level": 16,
+   "wage": 1.15,
+   "text": "War früher Zirkuskoch. Jongliert heimlich mit Tomaten.",
+   "skills": [
+    "giessen",
+    "ernten"
+   ],
+   "hello": [
+    {
+     "speaker": "bruno",
+     "mood": "froehlich",
+     "text": "Seid gegrüßt! Bruno, ehemals Zirkus Sternenzelt. Ich gieße, ich ernte, und ich lasse fast nie etwas fallen."
+    },
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "Fast nie?"
+    },
+    {
+     "speaker": "bruno",
+     "mood": "stolz",
+     "text": "Einmal eine Torte. Seitdem mögen mich die Ponys."
+    }
+   ],
+   "sayings": [
+    "Und jetzt: drei Tomaten gleichzeitig! Ohne Netz! Nein, keine Sorge.",
+    "Applaus ist nicht nötig. Na gut, ein kleiner.",
+    "Im Zirkus hatte ich einen Löwen. Er hieß Gurke."
+   ]
+  },
+  {
+   "id": "jette",
+   "name": "Jette",
+   "level": 20,
+   "wage": 1.3,
+   "text": "Kann einfach alles und sagt trotzdem immer: „Ach, das bisschen.“",
+   "skills": [
+    "saeen",
+    "giessen",
+    "ernten"
+   ],
+   "hello": [
+    {
+     "speaker": "jette",
+     "mood": "froehlich",
+     "text": "Hallo Heike, ich bin die Jette. Säen, gießen, ernten: Ich nehm einfach alles."
+    },
+    {
+     "speaker": "heike",
+     "mood": "ueberrascht",
+     "text": "Alles auf einmal? Wie schaffst du das nur?"
+    },
+    {
+     "speaker": "jette",
+     "mood": "froehlich",
+     "text": "Ach, das bisschen. Hauptsache, du setzt dich mal in den Schatten und trinkst einen Tee."
+    }
+   ],
+   "sayings": [
+    "Setz dich ruhig, ich hab das hier.",
+    "Ach, das bisschen! Das mach ich doch vor dem Frühstück.",
+    "Schön hast du es hier. Wirklich. Das wollte ich nur einmal sagen."
+   ]
+  }
+ ]
+}

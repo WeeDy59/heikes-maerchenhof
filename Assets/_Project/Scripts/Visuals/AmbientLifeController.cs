@@ -88,6 +88,7 @@ namespace HeikesMaerchenhof
             }
             Smoke(dt);
             Season(dt);
+            if (SeasonEventSystem.NewYear) NewYearSystem.Ambient(dt);
             Birds(dt, t);
         }
 
@@ -106,17 +107,18 @@ namespace HeikesMaerchenhof
 
         private void Season(float dt)
         {
-            Shader.SetGlobalFloat(SnowId, SeasonEventSystem.Current.effect == "schnee" ? 1f : 0f);
+            Shader.SetGlobalFloat(SnowId, SeasonEventSystem.Snow ? 1f : 0f);
             season -= dt;
             if (season > 0f || ParticleEffectsManager.Instance == null || FarmCameraController.Instance == null) return;
             string effect = SeasonEventSystem.Current.effect;
-            season = effect == "schnee" ? 0.09f : 0.8f;
+            bool snow = SeasonEventSystem.Snow;
+            season = snow ? 0.09f : 0.8f;
             Camera c = FarmCameraController.Instance.Cam;
             float h = c.orthographicSize;
-            if (effect == "schnee") { Snow(c, h); return; }
+            if (snow) { Snow(c, h); return; }
             Vector2 at = (Vector2)c.transform.position + new Vector2(Random.Range(-1.1f, 1.1f) * h * c.aspect, h * 1.05f);
-            string key = effect == "schnee" ? "fx_schnee" : effect == "laub" ? "fx_blatt" : effect == "blueten" ? "fx_bluete_rosa" : "fx_bluete_weiss";
-            ParticleEffectsManager.Instance.Emit(key, at, new Vector2(Random.Range(-0.3f, 0.2f), -Random.Range(0.6f, 1.1f)), 0f, h * 2.2f, Random.Range(0.6f, 1.1f), 0f, effect == "schnee" ? 0f : Random.Range(-60f, 60f), 0.3f, 22000, 0.9f);
+            string key = effect == "laub" ? "fx_blatt" : effect == "blueten" ? "fx_bluete_rosa" : "fx_bluete_weiss";
+            ParticleEffectsManager.Instance.Emit(key, at, new Vector2(Random.Range(-0.3f, 0.2f), -Random.Range(0.6f, 1.1f)), 0f, h * 2.2f, Random.Range(0.6f, 1.1f), 0f, Random.Range(-60f, 60f), 0.3f, 22000, 0.9f);
         }
 
         /// <summary>Winterzauber: weiche Schneebällchen und kleine Schneesterne. Beim ersten Blick schneit es schon überall.</summary>

@@ -121,6 +121,18 @@
    "text": "Bei jeder Sternschnuppe wächst ihm eine Kirsche mehr."
   },
   {
+   "id": "zitronenbaum",
+   "name": "Zitronenbaum",
+   "level": 21,
+   "cost": 3900,
+   "fruit": "zitrone",
+   "amount": 4,
+   "seconds": 5700,
+   "growSeconds": 1800,
+   "ep": 27,
+   "text": "Lächelt sauer und duftet süß."
+  },
+  {
    "id": "zauberholunder",
    "name": "Zauberholunder",
    "level": 22,
@@ -157,6 +169,18 @@
    "text": "Ein Apfel wie ein kleiner Sonnenaufgang."
   },
   {
+   "id": "feigenbaum",
+   "name": "Feigenbaum",
+   "level": 29,
+   "cost": 7400,
+   "fruit": "feige",
+   "amount": 4,
+   "seconds": 8100,
+   "growSeconds": 1800,
+   "ep": 32,
+   "text": "Kam aus dem Süden, wollte nur kurz bleiben und fand es schön."
+  },
+  {
    "id": "silbermandel",
    "name": "Silbermandelbaum",
    "level": 33,
@@ -167,6 +191,18 @@
    "growSeconds": 1800,
    "ep": 34,
    "text": "Seine Blätter klingen im Wind wie winzige Glöckchen."
+  },
+  {
+   "id": "laternenbaum",
+   "name": "Laternenbaum",
+   "level": 50,
+   "cost": 11000,
+   "fruit": "leuchtfrucht",
+   "amount": 4,
+   "seconds": 10200,
+   "growSeconds": 1800,
+   "ep": 37,
+   "text": "Ein Geschenk aus dem Apfeltal. Damit sich Freunde auch im Dunkeln finden."
   }
  ]
 }

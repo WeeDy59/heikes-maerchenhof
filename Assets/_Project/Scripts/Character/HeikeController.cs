@@ -16,6 +16,7 @@ namespace HeikesMaerchenhof
             public float Duration;
             public Action Do;
             public int Uid;
+            public float Face;
         }
 
         private readonly List<Job> jobs = new List<Job>();
@@ -44,7 +45,7 @@ namespace HeikesMaerchenhof
         {
             if (current != null && current.Uid == o.uid && current.Pose == pose) return;
             foreach (Job j in jobs) if (j.Uid == o.uid && j.Pose == pose) return;
-            jobs.Add(new Job { Target = StandSpot(o), Pose = pose, Duration = 0.42f, Do = action, Uid = o.uid });
+            jobs.Add(new Job { Target = StandSpot(o, transform.position), Pose = pose, Duration = 0.42f, Do = action, Uid = o.uid, Face = FarmGridManager.WorldOf(o).x });
         }
 
         /// <summary>Heike geht zu der angetippten Stelle. Hat sie noch zu tun, macht sie das vorher fertig.</summary>
@@ -55,12 +56,11 @@ namespace HeikesMaerchenhof
             target.y = Mathf.Clamp(target.y, -7.3f, IsoGrid.Top(zone) + 0.65f);
             if (Busy) { later = target; return; }
             joy = 0f;
-            path.Clear();
-            FindPath(transform.position, target);
+            Route(transform.position, target, path);
         }
 
         /// <summary>Heike geht zu einem Haus, Stall oder Beet, ohne dort schon etwas zu tun.</summary>
-        public void Approach(PlacedObject o) { WalkTo(StandSpot(o)); }
+        public void Approach(PlacedObject o) { WalkTo(StandSpot(o, transform.position)); }
 
         public void ClearJobs() { jobs.Clear(); path.Clear(); current = null; busy = 0f; later = null; }
 
@@ -71,11 +71,11 @@ namespace HeikesMaerchenhof
         }
 
         /// <summary>Platz direkt neben dem Ding: bei Beeten daneben, bei Gebäuden davor.</summary>
-        private Vector2 StandSpot(PlacedObject o)
+        public static Vector2 StandSpot(PlacedObject o, Vector2 from)
         {
             BuildDef d = BuildCatalog.Get(o.id);
             Vector2 c = FarmGridManager.WorldOf(o);
-            if (d.Flat) return c + new Vector2(transform.position.x < c.x ? -0.34f : 0.34f, 0.02f);
+            if (d.Flat) return c + new Vector2(from.x < c.x ? -0.34f : 0.34f, 0.02f);
             int w, h;
             BuildCatalog.Size(d, o.rotated, out w, out h);
             float best = float.MaxValue;
@@ -87,7 +87,7 @@ namespace HeikesMaerchenhof
                     bool edge = x == -1 || y == -1 || x == w || y == h;
                     if (!edge || !Walkable(o.gx + x, o.gy + y)) continue;
                     Vector2 p = IsoGrid.ToWorld(o.gx + x, o.gy + y);
-                    float score = (p - (Vector2)transform.position).sqrMagnitude + (p.y > c.y ? 6f : 0f);
+                    float score = (p - from).sqrMagnitude + (p.y > c.y ? 6f : 0f);
                     if (score < best) { best = score; spot = p; }
                 }
             }
@@ -128,8 +128,7 @@ namespace HeikesMaerchenhof
             {
                 current = jobs[0];
                 jobs.RemoveAt(0);
-                path.Clear();
-                FindPath(transform.position, current.Target);
+                Route(transform.position, current.Target, path);
             }
             if (path.Count > 0)
             {
@@ -146,7 +145,7 @@ namespace HeikesMaerchenhof
                     p += d.normalized * step;
                     transform.position = new Vector3(p.x, p.y, 0f);
                     animator.Back = d.y > Mathf.Abs(d.x) * 0.35f;
-                    if (Mathf.Abs(d.x) > 0.02f) animator.FlipX = animator.Back ? d.x < 0f : d.x < 0f;
+                    if (Mathf.Abs(d.x) > 0.02f) animator.FaceRight = d.x > 0f;
                 }
                 animator.WalkSpeed = Mathf.Min(2.2f, hurry);
                 animator.Set(HeikePose.Walk);
@@ -162,6 +161,7 @@ namespace HeikesMaerchenhof
             if (current != null)
             {
                 animator.Back = false;
+                if (Mathf.Abs(current.Face - transform.position.x) > 0.05f) animator.FaceRight = current.Face > transform.position.x;
                 animator.Set(current.Pose);
                 busy = current.Duration;
                 return;
@@ -187,8 +187,10 @@ namespace HeikesMaerchenhof
             return wild && IsoGrid.InField(zone, gx, gy) && FarmGridManager.At(zone, gx, gy) == null;
         }
 
-        private void FindPath(Vector2 from, Vector2 to)
+        /// <summary>Weg über freies Land; auch Helfer, Hund und Katze laufen so um Häuser und Zäune herum.</summary>
+        public static void Route(Vector2 from, Vector2 to, List<Vector2> path)
         {
+            path.Clear();
             int sx, sy, tx, ty;
             IsoGrid.ToCell(from, out sx, out sy);
             IsoGrid.ToCell(to, out tx, out ty);
@@ -196,10 +198,10 @@ namespace HeikesMaerchenhof
             if (Index(sx, sy) < 0 || Index(tx, ty) < 0) { path.Add(to); return; }
             // Zum Dorfweg und zurück darf Heike sich notfalls durchs Gebüsch schlagen, sonst bleibt sie auf freiem Land.
             bool shortcut = Road(tx, ty) || !Walkable(sx, sy);
-            if (!Search(sx, sy, tx, ty, to, false, !shortcut)) Search(sx, sy, tx, ty, to, true, true);
+            if (!Search(sx, sy, tx, ty, to, false, !shortcut, path)) Search(sx, sy, tx, ty, to, true, true, path);
         }
 
-        private bool Search(int sx, int sy, int tx, int ty, Vector2 to, bool wild, bool settle)
+        private static bool Search(int sx, int sy, int tx, int ty, Vector2 to, bool wild, bool settle, List<Vector2> path)
         {
             var came = new int[Cells * Cells];
             for (int i = 0; i < came.Length; i++) came[i] = -1;

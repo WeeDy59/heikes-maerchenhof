@@ -2,7 +2,7 @@
 import numpy as np,sys
 from PIL import Image,ImageFilter
 R='/tmp/claude-0/s/238908589760/scratchpad/r3/'
-TH={1:('6fb9ec','dff2fb','8fbfa0'),2:('7cc0ee','fdf0d8','a3c48c'),3:('8fb8e0','e9e2f8','86a8b8'),4:('78c0f0','e8f6f4','98c4a4'),5:('62b0ea','e6f5fc','7fa9c4'),6:('5a5aa8','f3b8cc','7a78b4')}
+TH={1:('6fb9ec','dff2fb','8fbfa0'),2:('7cc0ee','fdf0d8','a3c48c'),3:('8fb8e0','e9e2f8','86a8b8'),4:('78c0f0','e8f6f4','98c4a4'),5:('62b0ea','e6f5fc','7fa9c4'),6:('5a5aa8','f3b8cc','7a78b4'),7:('6cb6ee','fff0c8','d8c070'),8:('7ab4c8','dcecd0','5f9078'),9:('8cc0ee','f4f8ff','b8cce4'),10:('6cbcf0','e8f6e8','98c880')}
 h=lambda c:np.array([int(c[i:i+2],16) for i in(0,2,4)],float)
 def fb(w,hh,seed,sx,sy):
     r=np.random.RandomState(seed);o=np.zeros((hh,w));a=.5
@@ -24,7 +24,7 @@ def grade(I,sat=1.10,con=1.05):
 def paper(hh,w,s=2.2):
     r=np.random.RandomState(1); n=np.asarray(Image.fromarray((r.rand(hh,w)*255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.1)),float); return ((n-n.mean())/n.std()*s)[...,None]
 def zone(k,src=None,dst=None):
-    n=k; k=int(str(k)[0]); A=np.asarray(Image.open(src or R+f'raw/zone_{n}.png').convert('RGBA'),float); hh,w=A.shape[:2]; a=A[...,3:]/255; I=sky(w,hh,hh*.125 if k!=5 else hh*.10,k); I=A[...,:3]*a+I*(1-a)
+    n=k; k=int(str(k).split('_')[0]); A=np.asarray(Image.open(src or R+f'raw/zone_{n}.png').convert('RGBA'),float); hh,w=A.shape[:2]; a=A[...,3:]/255; I=sky(w,hh,hh*.125 if k!=5 else hh*.10,k); I=A[...,:3]*a+I*(1-a)
     # Dunst nach hinten
     y=np.clip(1-np.arange(hh)/(hh*.24),0,1)[:,None,None]**1.3*.28; I=I*(1-y*a)+h(TH[k][1])*y*a
     I=grade(I)+paper(hh,w); Image.fromarray(np.clip(I,0,255).astype(np.uint8)).save(dst or R+f'fin_zone_{n}.png')

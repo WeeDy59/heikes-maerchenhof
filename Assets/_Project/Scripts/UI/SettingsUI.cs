@@ -57,12 +57,12 @@ namespace HeikesMaerchenhof
             UIFactory.Switch(Row("Akku schonen", "30 statt 60 Bilder pro Sekunde"), 540, 0, s.batterySaver, v => { s.batterySaver = v; Changed(); });
 
             RectTransform f = Row("Jahreszeit", "Welches Fest feiert dein Tal gerade?", 190);
-            string[] ids = { "auto", "fruehling", "sommer", "herbst", "winter" };
-            string[] names = { "Wie draußen", "Frühling", "Sommer", "Herbst", "Winter" };
-            for (int i = 0; i < 5; i++)
+            string[] ids = { "auto", "fruehling", "sommer", "herbst", "winter", "neujahr" };
+            string[] names = { "Wie draußen", "Frühling", "Sommer", "Herbst", "Winter", "Neujahr" };
+            for (int i = 0; i < ids.Length; i++)
             {
                 int n = i;
-                UIFactory.Button(f, s.season == ids[i] ? "ui_btn_green" : "ui_btn_wood", names[i], -520 + i * 260, -42, 246, 74, () => { s.season = ids[n]; Changed(); Refresh(); }, 28);
+                UIFactory.Button(f, s.season == ids[i] ? "ui_btn_green" : "ui_btn_wood", names[i], -555 + i * 222, -42, 212, 74, () => { s.season = ids[n]; Changed(); Refresh(); }, 27);
             }
 
             RectTransform b = Row("Hof sichern oder umziehen", "Mit diesem Code nimmst du deinen Hof auf ein neues Handy mit.", 300);

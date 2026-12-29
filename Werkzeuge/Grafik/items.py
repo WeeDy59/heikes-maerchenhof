@@ -269,8 +269,100 @@ def _(g):
     g.pop(); star3(g,(.32,-.3,.80),.09,HONEY)
 @it('spieluhr')
 def _(g): g.box(0,0,0,.62,.46,.28,C('c9824a')); g.box(0,.0,.28,.66,.50,.04,WOODL); g.box(0,.27,.30,.66,.04,.44,C('c9824a'),rx=-12); g.cyl(0,0,.32,.17,.03,HONEY,'metal'); g.lathe([(.10,.35),(.06,.45),(.03,.52)],BERRY,'cloth',16); g.ball(0,0,.57,.05,col=SKIN,kind='skin',n=10); g.ball(0,.01,.59,.055,col=C('8a5230'),kind='hair',n=10); [g.tube([(q*.03,0,.51),(q*.09,0,.60),(q*.03,0,.68)],.013,.011,SKIN,'skin') for q in(-1,1)]; heart3(g,(0,-.24,.14),.08,HONEY); g.tube([(.31,0,.14),(.40,0,.14),(.40,0,.22)],.016,.016,HONEY,'metal')
+# --- Fische und Fischerstube
+def fisch(g,col,belly,fin,H=.17,L=.40,z=.40,fn=None,schwanz=1.0,rueck=1.0,lid=False,barteln=False,kind='skin',kopf=None,blasen=True):
+    """Seitenansicht: Kopf links, Schwanz rechts"""
+    g.push(T(0,0,z)@R(0,-12,0)); M=g.m[-1].copy(); I_=np.linalg.inv(M)
+    def cf(v):
+        u=(I_@np.append(v,1)); t=np.clip((u[2]+H*.18)/(H*.34),0,1); c=mix(belly,col,t)
+        if fn is not None:
+            q=fn(u); c=c if q is None else mix(c,q[0],q[1])
+        if kopf is not None and u[0]<-L*.62: c=mix(c,kopf,.8)
+        return c
+    blob([(-.06*L/.4,0,0,L*.72,H*.56,H),(-L*.52,0,-.008,L*.42,H*.50,H*.78),(L*.42,0,.005,L*.48,H*.34,H*.52),(L*.80,0,.01,L*.20,H*.16,H*.30)],col,kind,.016,M=M,colfn=cf)
+    S_=[.22,.50,.76,.95,1.05,1.08,1.02,.86,.50]
+    for q in(1,-1): g.leaf((L*.82,0,.01),(1,0,q*.75),.24*schwanz,.17*schwanz,fin,up=(0,-1,0),bend=0,kind='fur',shape=S_); 
+    for i in range(6): x=-L*.36+L*.13*i; g.leaf((x,0,H*.72),(.45,0,1),(.17-.012*abs(i-1.5))*rueck,.085,mix(fin,col,.10*(i%2)),up=(0,-1,0),bend=0,kind='fur',shape=[.8,1,.9,.5,.1])
+    for i in range(3): g.leaf((-L*.10+.05*i,0,-H*.80),(.6,0,-1),.12,.07,fin,up=(0,-1,0),bend=0,kind='fur')
+    g.leaf((-L*.18,-H*.50,-H*.10),(.9,-.5,-.45),.17,.12,mix(fin,WHITE,.12),up=(0,-1,.3),bend=.1,kind='fur',shape=S_)
+    e=H*.26; ex=-L*.62; ey=-H*.43; ez=H*.20
+    g.ball(ex,ey,ez,e,e*.6,e*1.05,col=WHITE,kind='skin',n=12); g.ball(ex-.006,ey-e*.42,ez,e*.66,e*.36,e*.74,col=EYE,kind='eye',n=10); g.ball(ex+e*.12,ey-e*.76,ez+e*.32,e*.24,e*.12,e*.26,col=(1,1,1),kind='glow',n=7)
+    if lid: g.ball(ex,ey-.004,ez+e*.42,e*1.12,e*.70,e*.66,col=dark(col,.12),kind='skin',n=10)
+    g.tube([(-L*.90,-H*.20,-H*.16),(-L*.80,-H*.36,-H*.26),(-L*.68,-H*.44,-H*.24)],.008,.007,dark(col,.55),'flat',n=5); g.ball(-L*.52,-H*.50,-H*.12,H*.17,H*.06,H*.12,col=C('fb9c90'),kind='skin',n=8)
+    if barteln: [g.tube([(-L*.86,-.03*q,-H*.25),(-L*1.02,-.08*q,-H*.55),(-L*.98,-.10*q,-H*.95)],.010,.004,dark(col,.3),'skin') for q in(-1,1,2)]
+    g.pop()
+    for x,r in((-.40,.030),(-.46,.022),(-.37,.018)) if blasen else (): g.ball(x,-.02,z+.30+(-.40-x)*1.6,r,col=C('dff4ff'),kind='eye',n=9)
+def tupf(c,f=34,t=.55,a=.85,zmin=-.02): return lambda u:(c,a) if math.sin(u[0]*f+1.3)*math.sin(u[2]*f*1.1+u[0]*9)>t and u[2]>zmin and u[0]>-.22 else None
+def streif(c,f=26,t=.35,a=.85,zmin=-.06): return lambda u:(c,a) if math.sin(u[0]*f)>t and u[2]>zmin and -.24<u[0]<.30 else None
+FI=dict(
+ stichling=lambda g:(fisch(g,C('6fa0b8'),C('ffb09a'),C('8fc4d4'),H=.135,L=.34,fn=streif(C('4f7f98'),30,.5,.6)),[g.leaf((-.10+.07*i,-.02,.51-.012*i),(.25,0,1),.10,.035,C('4f7f98'),up=(0,-1,0),bend=0,kind='fur',shape=[1,.6,.05]) for i in range(3)]),
+ elritze=lambda g:(fisch(g,C('b7a35a'),C('fff2d0'),C('e8c860'),H=.10,L=.28,z=.54,fn=lambda u:(C('5f6a3a'),.8) if abs(u[2]-.01)<.018 and u[0]>-.16 else None),fisch(g,C('9fae62'),C('ffe6c8'),C('e8c860'),H=.10,L=.28,z=.24,fn=lambda u:(C('4f6a3a'),.8) if abs(u[2]-.01)<.018 and u[0]>-.16 else None)),
+ bachforelle=lambda g:fisch(g,C('a08848'),C('ffe9b0'),C('d9974a'),H=.15,L=.42,fn=tupf(C('d8402e'),42,.50)),
+ regenbogenforelle=lambda g:fisch(g,C('7fae9e'),C('f4f4ee'),C('6f9a90'),H=.155,L=.42,fn=lambda u:(C('f27a94'),.85) if abs(u[2]-.012)<.034 and u[0]>-.24 else (C('3f5a58'),.7) if math.sin(u[0]*62)*math.sin(u[2]*70)>.62 and u[2]>.03 else None),
+ goldfisch=lambda g:fisch(g,C('ffa020'),C('ffd860'),C('ffbf50'),H=.19,L=.31,schwanz=1.35,rueck=1.2),
+ mondaal=lambda g:(lambda P:(g.tube(P,.085,.028,C('5a5a9e'),'skin',n=18),g.tube([(x+.0,y+.03,z+.055) for x,y,z in P[1:]],.045,.020,C('8f8fe0'),'fur',n=10),g.ball(*P[0],.105,.088,.092,col=C('5a5a9e'),kind='skin',n=14),[g.ball(x,y-.085+.02*i/6,z,.013,col=C('ffeaa0'),kind='glow',n=6) for i,(x,y,z) in enumerate(P[1:])],[(g.ball(P[0][0]-.045+.075*k,P[0][1]-.080,P[0][2]+.03,.028,.018,.031,col=WHITE,kind='skin',n=10),g.ball(P[0][0]-.047+.075*k,P[0][1]-.096,P[0][2]+.03,.019,.010,.023,col=EYE,kind='eye',n=9),g.ball(P[0][0]-.041+.075*k,P[0][1]-.106,P[0][2]+.04,.007,.004,.008,col=(1,1,1),kind='glow',n=6)) for k in(0,1)],smile(g,P[0][0]-.01,P[0][1]-.086,P[0][2]-.030,.026),g.push(T(.30,.05,.74)),g.lathe([(.10,-.02),(.10,.02)],C('ffe48a'),'glow',24,M=R(90,0,0)),g.pop()))([(-.36,-.04,.52),(-.25,-.02,.44),(-.13,0,.32),(.0,0,.27),(.13,0,.33),(.24,0,.42),(.35,0,.38),(.44,0,.27)]),
+ rotauge=lambda g:fisch(g,C('9fc0cc'),C('f4fafa'),C('f0604a'),H=.17,L=.38,kopf=C('86aab8')),
+ flussbarsch=lambda g:fisch(g,C('9db45a'),C('fff0c0'),C('f07a3a'),H=.18,L=.39,fn=streif(C('4a6a3a'),27,.25),rueck=1.25),
+ karpfen=lambda g:fisch(g,C('c9963e'),C('ffe4a0'),C('b06a34'),H=.215,L=.42,z=.42,fn=lambda u:(C('8f6424'),.45) if math.sin(u[0]*44)*math.sin(u[2]*44+(int(u[0]*7)%2))>.35 and u[0]>-.18 else None,barteln=True,lid=True),
+ hecht=lambda g:(fisch(g,C('6f9a4a'),C('f2f2c0'),C('c98f3e'),H=.115,L=.47,fn=tupf(C('e8e89a'),36,.45,.8,-.05),lid=True),g.ball(-.415,-.012,.312,.125,.052,.046,col=C('82a85a'),kind='skin',rot=(0,-12,0),n=12)),
+ seerosenwels=lambda g:(fisch(g,C('6a7a86'),C('dfe6dc'),C('54646e'),H=.18,L=.44,z=.38,fn=tupf(C('4a5862'),24,.5,.6),barteln=True,schwanz=.9,rueck=.6),flower(g,(.02,-.02,.60),.15,C('ffc0d8'),10,HONEY,layers=2),g.leaf((.05,-.02,.585),(1,-.3,.1),.20,.16,LEAF,bend=.05)),
+ sternenfisch=lambda g:(fisch(g,C('4a4fae'),C('a8b4f8'),C('8f7af0'),H=.17,L=.38,schwanz=1.3,rueck=1.2,fn=lambda u:(C('fff0a0'),.95) if math.sin(u[0]*50+.4)*math.sin(u[2]*52)>.84 else None),star3(g,(.06,-.14,.42),.075,HONEY,'glow'),star3(g,(.34,-.05,.74),.075,HONEY,'glow'),star3(g,(-.12,-.05,.76),.045,HONEY,'glow')),
+ regenbogenfisch=lambda g:fisch(g,C('ff8fb8'),C('fff0f6'),C('b58af0'),H=.185,L=.38,schwanz=1.5,rueck=1.5,fn=lambda u:([C('ff6f91'),C('ffb04a'),C('ffe45a'),C('7fd66a'),C('5ab8f5'),C('a07af0')][int(np.clip((u[0]+.24)/.52*6,0,5))],.92) if u[0]>-.20 and u[2]>-.07 else None),
+ theodor=lambda g:(fisch(g,C('7f8a5e'),C('f0ecc8'),C('8f6a3e'),H=.225,L=.45,z=.40,lid=True,barteln=True,fn=tupf(C('5f6a44'),22,.55,.6)),g.push(T(-.20,-.0,.62)@R(0,-22,0)),g.lathe([(.115,0),(.118,.05)],C('22385e'),'cloth',22),g.ball(0,0,.085,.150,.140,.042,col=WHITE,kind='cloth',n=14),g.ball(-.05,-.10,.012,.09,.055,.012,col=C('22283a'),kind='fruit',n=10),g.pop()))
+I.update(FI)
+@it('flusskrebs')
+def _(g):
+    c=C('d8492e'); l=C('f07a50'); g.push(T(0,0,.02))
+    blob([(0,-.05,.13,.15,.19,.10),(0,.16,.12,.12,.13,.08)],c,'skin',.018,M=g.m[-1].copy())
+    for i in range(3): g.ball(0,.24+.07*i,.10-.01*i,.10-.012*i,.05,.055,col=mix(c,l,.4*(i%2)),kind='skin',n=10)
+    for k in(-1,0,1): g.leaf((0,.42,.07),(k*.8,1,.15),.15,.11,l,bend=.1,kind='fur')
+    for q in(-1,1):
+        g.tube([(q*.12,-.14,.12),(q*.25,-.20,.17),(q*.27,-.32,.22)],.030,.026,c,'skin'); g.ball(q*.27,-.42,.24,.085,.105,.055,col=l,kind='skin',rot=(0,0,q*-12),n=12); g.leaf((q*.24,-.48,.25),(q*-.1,-1,.25),.15,.07,c,kind='fur',bend=-.2); g.leaf((q*.31,-.48,.25),(q*.25,-1,.2),.13,.05,c,kind='fur',bend=-.2)
+        for k in range(3): g.tube([(q*.13,-.05+.09*k,.10),(q*.24,-.06+.10*k,.13),(q*.29,-.05+.12*k,.01)],.016,.009,c,'skin')
+        g.tube([(q*.045,-.18,.19),(q*.05,-.21,.26)],.014,.012,c,'skin'); g.ball(q*.05,-.22,.285,.040,.032,.044,col=WHITE,kind='skin',n=10); g.ball(q*.05,-.247,.285,.026,.014,.031,col=EYE,kind='eye',n=9); g.ball(q*.05+.008,-.26,.298,.009,.005,.010,col=(1,1,1),kind='glow',n=6); g.tube([(q*.03,-.22,.17),(q*.12,-.36,.36),(q*.20,-.34,.52)],.007,.003,c,'flat',n=5)
+    smile(g,0,-.238,.135,.035); g.pop()
+@it('fischbrot')
+def _(g):
+    g.lathe([(.27,0),(.34,.10),(.35,.22),(.33,.23)],C('5a94c8'),'metal',26,M=T(0,0,0)); g.lathe([(.345,.16),(.352,.19),(.345,.21)],WHITE,'metal',26); 
+    for i in range(26): t=i*2.4;r=.055*math.sqrt(i); g.ball(r*math.cos(t),r*math.sin(t),.24+.05*(1-r/.3)+rv(g,0,.02),.055,.055,.050,col=[C('e8b86a'),C('d99a4a'),C('f2cf8a')][i%3],kind='cloth',n=8)
+    g.tube([(.12,-.02,.30),(.18,-.04,.44),(.26,-.05,.46),(.27,-.06,.39)],.012,.010,C('d9dfe6'),'metal')
+@it('flaschenpost')
+def _(g):
+    g.push(T(0,0,.40)@R(0,38,0)); g.lathe([(.14,-.34),(.165,-.30),(.165,.02),(.12,.13),(.058,.20),(.058,.32)],C('a6e0cf'),'glass',26); g.lathe([(.05,.29),(.052,.40)],C('b8803f'),'wood',14); g.lathe([(.070,.285),(.070,.315)],C('8fd0bc'),'glass',18)
+    g.pop(); [g.ball(x,y,.05,.05,.05,.025,col=C('dff4ff'),kind='eye',n=8) for x,y in((-.3,-.2),(.34,-.05))]; g.push(T(.10,-.26,.13)@R(0,90,0)@R(0,0,0)); g.lathe([(.085,-.24),(.085,.24)],C('fff0c8'),'cloth',18); g.lathe([(.05,-.243),(.05,.243)],C('d9b98a'),'cloth',14); g.lathe([(.092,-.04),(.092,.04)],BERRY,'cloth',18); g.pop(); heart3(g,(.10,-.355,.14),.055,BERRY)
+def teller(g,c=C('f2f6fa'),r=.46): g.lathe([(r*.86,0),(r,.035),(r*.92,.05),(r*.70,.030)],c,'fruit',30); g.tube([(r*.97*math.cos(t),r*.97*math.sin(t),.044) for t in np.linspace(0,6.283,25)],.010,.010,C('5a94c8'),'fruit',n=5)
+def zitrone(g,x,y,z,r=.09): g.lathe([(r,0),(r,.02)],C('ffd84a'),'fruit',18,M=T(x,y,z)@R(68,0,15)); g.lathe([(r*.82,.021),(r*.82,.024)],C('fff2a0'),'fruit',18,M=T(x,y,z)@R(68,0,15))
+def dill(g,x,y,z,n=3): [g.leaf((x,y,z),(math.cos(t),math.sin(t)-.4,.7),.15,.05,LEAF) for t in np.linspace(0,5,n)]
+@it('fischbroetchen')
+def _(g): 
+    g.ball(0,0,.10,.36,.24,.11,col=C('e0a858'),kind='skin',n=16); [g.leaf((x,-.16,.18),(rv(g,-.3,.3),-1,.05),.15,.17,C('8fd04f'),bend=.2) for x in(-.24,-.12,0,.12,.24)]
+    g.ball(0,-.04,.215,.36,.20,.055,col=C('e9eef2'),col2=C('9fc0cc'),kind='fruit',n=14); [g.lathe([(.07,0),(.07,.02)],C('fbe0f0'),'fruit',14,M=T(x,-.18,.245)@R(20,0,0)) for x in(-.16,.02,.19)]; g.leaf((.34,-.02,.21),(1,-.1,.3),.17,.14,C('9fc0cc'),up=(0,-1,.3),kind='fur',shape=[.3,.8,1,1,.7])
+    g.ball(0,.02,.33,.35,.23,.12,col=C('e8b060'),kind='skin',n=16); [g.ball(rv(g,-.24,.24),rv(g,-.12,.08),.445-rv(g,0,.015),.013,.018,.008,col=C('fff0c8'),kind='flat',n=5) for _ in range(12)]
+@it('raeucherforelle')
+def _(g): g.box(0,.02,0,1.0,.46,.05,WOODL); g.push(T(0,-.04,-.10)); fisch(g,C('c98a3a'),C('f6d48a'),C('a5622a'),H=.12,L=.36,z=.28,blasen=False,fn=tupf(C('8a4a22'),40,.5,.7)); g.pop(); zitrone(g,.30,-.20,.09,.085); dill(g,-.30,-.20,.05,4)
+def schuessel(g,c,s,fn):
+    g.lathe([(.001,0),(.16,0),(.20,.03),(.38,.20),(.41,.30),(.385,.30),(.36,.22)],c,'fruit',30,cap=False); g.lathe([(.413,.24),(.418,.27)],WHITE,'fruit',30,cap=False); g.cyl(0,0,.27,.37,.02,s,'fruit',n=28); fn(g)
+I['krebssuppe']=lambda g:schuessel(g,C('5a94c8'),C('f08a4a'),lambda g:([g.ball(x,y,.31,.10,.07,.055,col=C('e2553a'),kind='skin',rot=(0,0,r),n=10) for x,y,r in((-.12,-.05,20),(.10,.05,-30))],[g.leaf((.02,-.14,.30),(k,-.5,.6),.17,.08,C('e2553a'),kind='fur') for k in(-.5,.5)],[g.lathe([(.055,0),(.055,.02)],C('f59a2c'),'fruit',12,M=T(x,y,.30)) for x,y in((.2,-.12),(-.2,.14),(.03,.2))],dill(g,-.03,-.02,.33,4)))
+I['fischsuppe']=lambda g:schuessel(g,C('d8a45a'),C('fff0cc'),lambda g:([g.box(x,y,.28,.12,.10,.07,C('fff8f0'),'skin',rz=r) for x,y,r in((-.14,.02,20),(.10,.10,-30),(.06,-.15,50))],[g.lathe([(.055,0),(.055,.02)],C('f59a2c'),'fruit',12,M=T(x,y,.30)) for x,y in((.22,-.05),(-.16,-.17),(-.05,.2))],[g.ball(rv(g,-.25,.25),rv(g,-.25,.25),.30,.022,col=C('8fd04f'),kind='fruit',n=6) for _ in range(9)],dill(g,0,0,.31,5)))
+@it('kraeuterfisch')
+def _(g): teller(g); g.push(T(.02,-.03,-.10)); fisch(g,C('9fb8a8'),C('fff2e0'),C('8aa090'),H=.12,L=.34,z=.27,blasen=False,fn=lambda u:(C('f29aa8'),.7) if abs(u[2]-.01)<.03 and u[0]>-.2 else None); g.pop(); dill(g,-.24,-.24,.05,5); dill(g,.26,-.22,.05,5); zitrone(g,.02,-.30,.09,.08); [g.ball(rv(g,-.15,.2),-.17,.20+rv(g,-.04,.05),.014,col=LEAF,kind='leaf',n=5) for _ in range(12)]
+@it('hechtkloesschen')
+def _(g): teller(g); g.cyl(0,0,.04,.36,.03,C('ffe9a8'),'fruit',n=26); [g.ball(x,y,.12+z,.115,.10,.095,col=C('fff6e4'),kind='cloth',n=12) for x,y,z in((-.17,.08,0),(.15,.12,0),(-.02,-.15,0),(.0,.03,.13),(.24,-.10,0),(-.25,-.12,0))]; dill(g,0,0,.33,5); dill(g,.2,-.2,.12,3)
+@it('sternenpastete')
+def _(g):
+    teller(g,C('dfe0f6')); g.lathe([(.32,.03),(.36,.16),(.34,.22)],C('d99a50'),'straw',26); g.ball(0,0,.20,.34,.34,.11,col=C('eab468'),kind='skin',n=18); [g.ball(.35*math.cos(t),.35*math.sin(t),.205,.045,col=C('e0a452'),kind='skin',n=8) for t in np.linspace(0,6.283,18,endpoint=False)]
+    star3(g,(0,-.08,.35),.13,C('ffe08a')); [star3(g,(x,y,.30),.06,C('ffe08a')) for x,y in((-.2,-.05),(.2,-.03))]
+@it('pose')
+def _(g): g.ball(0,0,.26,.12,.12,.13,col=BERRY,kind='fruit',n=16); g.lathe([(.119,.20),(.112,.17),(.085,.14),(.03,.125)],WHITE,'fruit',20); g.lathe([(.022,.36),(.015,.60)],WHITE,'fruit',12); g.ball(0,0,.61,.030,col=BERRY,kind='fruit',n=10); g.lathe([(.122,.235),(.122,.262)],WHITE,'fruit',22)
+@it('steg')
+def _(g):
+    g.push(R(0,0,45))
+    for i in range(9): g.box(-.92+i*.225,rv(g,-.015,.015),.20,.205,1.0,.06,WOODL)
+    for x in(-.85,-.1,.80):
+        for q in(-1,1): g.cyl(x,q*.44,-.22,.055,.56 if x<.5 else .66,WOODD,n=10)
+    g.lathe([(.10,0),(.13,.18),(.135,.19)],C('8fb0c4'),'metal',18,M=T(-.55,-.24,.26)); [g.leaf((-.55+rv(g,-.05,.05),-.24+rv(g,-.05,.05),.42),(rv(g,-.4,.4),rv(g,-.4,.4),1),.13,.09,c,kind='fur') for c in(C('9fc0cc'),C('f0a04a'))]; g.pop()
 def register(job):
     def mk(n):
         def f(): g=G(sum(map(ord,n))); g.push(R(0,0,45)); I[n](g); g.pop(); g.build()
         return f
-    for n in I: job('item_'+n,mk(n),ppu=190,spp=40,shadow=False,pad=.02)
+    for n in I: job('item_'+n,mk(n),ppu=300 if n=='steg' else 190,spp=40,shadow=False,pad=.02)

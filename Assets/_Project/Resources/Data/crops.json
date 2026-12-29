@@ -127,6 +127,20 @@
    "text": "Ein Frühlingsgruß, der sich nie vordrängelt."
   },
   {
+   "id": "rhabarber",
+   "name": "Rhabarber",
+   "plural": "Rhabarber",
+   "level": 5,
+   "seconds": 840,
+   "seedCost": 7,
+   "ep": 8,
+   "yieldAmount": 4,
+   "berry": false,
+   "magic": false,
+   "storyOnly": false,
+   "text": "Sauer? Er doch nicht. Er guckt nur so, bis der Zucker kommt."
+  },
+  {
    "id": "kamille",
    "name": "Kamille",
    "plural": "Kamille",
@@ -169,6 +183,20 @@
    "text": "Bescheiden, freundlich und zu fast allem zu gebrauchen."
   },
   {
+   "id": "gurke",
+   "name": "Gurke",
+   "plural": "Gurken",
+   "level": 7,
+   "seconds": 1320,
+   "seedCost": 9,
+   "ep": 9,
+   "yieldAmount": 4,
+   "berry": false,
+   "magic": false,
+   "storyOnly": false,
+   "text": "Kühl, gelassen und durch nichts aus der Ruhe zu bringen."
+  },
+  {
    "id": "tomate",
    "name": "Tomate",
    "plural": "Tomaten",
@@ -181,6 +209,20 @@
    "magic": false,
    "storyOnly": false,
    "text": "Hat den ganzen Tag Sonne getankt, und das schmeckt man."
+  },
+  {
+   "id": "zwiebel",
+   "name": "Zwiebel",
+   "plural": "Zwiebeln",
+   "level": 8,
+   "seconds": 1650,
+   "seedCost": 10,
+   "ep": 10,
+   "yieldAmount": 4,
+   "berry": false,
+   "magic": false,
+   "storyOnly": false,
+   "text": "Bringt alle zum Weinen und meint es nur gut."
   },
   {
    "id": "mais",
@@ -197,6 +239,20 @@
    "text": "Jeder Kolben trägt eine Goldkette aus Körnern."
   },
   {
+   "id": "johannisbeere",
+   "name": "Johannisbeere",
+   "plural": "Johannisbeeren",
+   "level": 9,
+   "seconds": 2100,
+   "seedCost": 11,
+   "ep": 12,
+   "yieldAmount": 4,
+   "berry": true,
+   "magic": false,
+   "storyOnly": false,
+   "text": "Hängt in kleinen roten Ketten, als wollte sie auf den Ball."
+  },
+  {
    "id": "lavendel",
    "name": "Lavendel",
    "plural": "Lavendel",
@@ -211,6 +267,20 @@
    "text": "Duftet nach Abendruhe und frisch bezogenen Betten."
   },
   {
+   "id": "margerite",
+   "name": "Margerite",
+   "plural": "Margeriten",
+   "level": 10,
+   "seconds": 2700,
+   "seedCost": 13,
+   "ep": 13,
+   "yieldAmount": 4,
+   "berry": false,
+   "magic": false,
+   "storyOnly": false,
+   "text": "Er liebt mich, er liebt mich. Das „nicht“ hat sie abgeschafft."
+  },
+  {
    "id": "kuerbis",
    "name": "Kürbis",
    "plural": "Kürbisse",
@@ -223,6 +293,20 @@
    "magic": false,
    "storyOnly": false,
    "text": "Der gemütlichste Bewohner des ganzen Gartens."
+  },
+  {
+   "id": "paprika",
+   "name": "Paprika",
+   "plural": "Paprikaschoten",
+   "level": 11,
+   "seconds": 3300,
+   "seedCost": 14,
+   "ep": 15,
+   "yieldAmount": 4,
+   "berry": false,
+   "magic": false,
+   "storyOnly": false,
+   "text": "Rot, gelb oder orange? Sie probiert gern alles einmal an."
   },
   {
    "id": "mondbeere",
@@ -253,6 +337,20 @@
    "text": "Einmal schnuppern, und die Welt ist wieder frisch."
   },
   {
+   "id": "rotkohl",
+   "name": "Rotkohl",
+   "plural": "Rotkohlköpfe",
+   "level": 13,
+   "seconds": 3900,
+   "seedCost": 15,
+   "ep": 16,
+   "yieldAmount": 4,
+   "berry": false,
+   "magic": false,
+   "storyOnly": false,
+   "text": "Heißt rot, ist lila und streitet darüber mit niemandem."
+  },
+  {
    "id": "blaubeere",
    "name": "Blaubeere",
    "plural": "Blaubeeren",
@@ -279,6 +377,20 @@
    "magic": true,
    "storyOnly": false,
    "text": "In jeder Blüte steckt der Rest eines Wunsches."
+  },
+  {
+   "id": "brombeere",
+   "name": "Brombeere",
+   "plural": "Brombeeren",
+   "level": 15,
+   "seconds": 4500,
+   "seedCost": 16,
+   "ep": 17,
+   "yieldAmount": 4,
+   "berry": true,
+   "magic": false,
+   "storyOnly": false,
+   "text": "Verteidigt ihren Strauch, gibt aber nach, wenn man nett fragt."
   },
   {
    "id": "vergissmeinnicht",
@@ -377,6 +489,20 @@
    "magic": false,
    "storyOnly": false,
    "text": "Schmeckt, als hätte jemand die Morgensonne eingezuckert."
+  },
+  {
+   "id": "hortensie",
+   "name": "Hortensie",
+   "plural": "Hortensien",
+   "level": 22,
+   "seconds": 9000,
+   "seedCost": 24,
+   "ep": 25,
+   "yieldAmount": 4,
+   "berry": false,
+   "magic": false,
+   "storyOnly": false,
+   "text": "Rosa oder blau, je nachdem, was die Erde ihr erzählt."
   },
   {
    "id": "goldene_erdbeere",
@@ -503,6 +629,48 @@
    "magic": true,
    "storyOnly": false,
    "text": "Sein Duft vertreibt den dichtesten Nebel."
+  },
+  {
+   "id": "aurorarose",
+   "name": "Aurorarose",
+   "plural": "Aurorarosen",
+   "level": 48,
+   "seconds": 25200,
+   "seedCost": 48,
+   "ep": 45,
+   "yieldAmount": 4,
+   "berry": false,
+   "magic": true,
+   "storyOnly": false,
+   "text": "In ihren Blättern tanzt das Nordlicht, auch bei Tage."
+  },
+  {
+   "id": "laternenblume",
+   "name": "Laternenblume",
+   "plural": "Laternenblumen",
+   "level": 50,
+   "seconds": 23400,
+   "seedCost": 46,
+   "ep": 43,
+   "yieldAmount": 4,
+   "berry": false,
+   "magic": true,
+   "storyOnly": false,
+   "text": "Sie leuchtet, sobald jemand freundlich zu ihr ist."
+  },
+  {
+   "id": "klangglocke",
+   "name": "Klangglocke",
+   "plural": "Klangglocken",
+   "level": 52,
+   "seconds": 28800,
+   "seedCost": 52,
+   "ep": 49,
+   "yieldAmount": 4,
+   "berry": false,
+   "magic": true,
+   "storyOnly": false,
+   "text": "Wer sie gießt, bekommt ein kleines Konzert."
   }
  ]
 }

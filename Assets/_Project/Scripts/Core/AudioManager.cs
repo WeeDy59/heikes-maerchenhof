@@ -15,7 +15,7 @@ namespace HeikesMaerchenhof
         private static readonly string[] SoundNames =
         {
             "plopp", "wasser", "saat", "tipp", "auf", "zu", "taler", "glitzer", "bauen", "level", "quest", "seite", "piep", "text",
-            "tier_huhn", "tier_kuh", "tier_ente", "tier_ziege", "tier_schaf", "tier_schwein", "tier_eule", "tier_pony", "tier_einhorn", "tier_biene", "tier_alpaka", "tier_schwan"
+            "tier_huhn", "tier_kuh", "tier_ente", "tier_ziege", "tier_schaf", "tier_schwein", "tier_eule", "tier_pony", "tier_einhorn", "tier_biene", "tier_alpaka", "tier_schwan", "tier_reh", "tier_pfau", "tier_hund", "tier_katze", "platsch", "kurbel", "rakete", "feuerwerk"
         };
         private Task<Dictionary<string, float[]>> soundTask;
         private AudioSource nature, natureB;

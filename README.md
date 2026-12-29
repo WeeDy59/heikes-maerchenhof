@@ -2,7 +2,9 @@
 
 Ein gemütliches Hofspiel fürs Handy, mit viel Liebe gemacht. Kein echtes Geld, keine Werbung, keine Zeitnot, komplett auf Deutsch.
 
-Heike erbt ein kleines, windschiefes Häuschen im Erdbeertal. Drumherum: Wildnis, ein kaputter Brunnen und ein sehr gesprächiger Vogel. Alles Weitere baut sie selbst auf: Beete, Bäume, Ställe, Werkstuben und ein ganzes Tal voller Freunde. Die Geschichte hat zwei Bücher mit zusammen 20 Kapiteln.
+Heike erbt ein kleines, windschiefes Häuschen im Erdbeertal. Drumherum: Wildnis, ein kaputter Brunnen und ein sehr gesprächiger Vogel. Alles Weitere baut sie selbst auf: Beete, Bäume, Ställe, Werkstuben und ein ganzes Tal voller Freunde. Die Geschichte hat drei Bücher mit zusammen 28 Kapiteln, dazu viele kleine Hofgeschichten zwischendurch.
+
+**Neu in 1.1.0:** acht Helfer, die gegen Stundenlohn mitarbeiten (auch bei geschlossenem Spiel), Hund und Katze, Angeln, vier neue zugewachsene Gebiete, nachwachsende Fundstellen in der Wildnis, acht neue Kapitel, ein Neujahrsfest (28. Dezember bis 10. Januar) mit Feuerwerk, Geschenk und einem Glücksschweinchen, das alle paar Stunden etwas Schönes versteckt, und viele neue Pflanzen, Tiere, Rezepte und Dekorationen.
 
 ---
 

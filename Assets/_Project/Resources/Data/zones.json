@@ -8,7 +8,16 @@
    "text": "Hier hat alles angefangen.",
    "bonus": "",
    "parcelCost": 60,
-   "parcelLevel": 2
+   "parcelLevel": 2,
+   "needs": 0,
+   "chapter": 0,
+   "finds": [
+    "klee",
+    "walderdbeere",
+    "kamille",
+    "himbeere"
+   ],
+   "hello": []
   },
   {
    "id": 2,
@@ -18,7 +27,17 @@
    "text": "Alte Bäume, süße Beeren und leises Blätterrauschen.",
    "bonus": "Beeren und Obstbäume tragen hier 15 % mehr.",
    "parcelCost": 300,
-   "parcelLevel": 6
+   "parcelLevel": 6,
+   "needs": 1,
+   "chapter": 0,
+   "finds": [
+    "himbeere",
+    "johannisbeere",
+    "brombeere",
+    "haselnuss",
+    "holunderbeere"
+   ],
+   "hello": []
   },
   {
    "id": 3,
@@ -28,7 +47,17 @@
    "text": "Wo Pilze leuchten und Eulen Geschichten erzählen.",
    "bonus": "Magische Pflanzen wachsen hier 20 % schneller und tragen 15 % mehr.",
    "parcelCost": 800,
-   "parcelLevel": 12
+   "parcelLevel": 12,
+   "needs": 2,
+   "chapter": 0,
+   "finds": [
+    "mondbeere",
+    "sternenblume",
+    "blaubeere",
+    "waldpilz",
+    "honigklee"
+   ],
+   "hello": []
   },
   {
    "id": 4,
@@ -38,7 +67,17 @@
    "text": "Rosalies verwunschener Garten zum Verweilen.",
    "bonus": "Dekorationen zaubern hier doppelt so viel Hof-Charme.",
    "parcelCost": 1700,
-   "parcelLevel": 18
+   "parcelLevel": 18,
+   "needs": 3,
+   "chapter": 0,
+   "finds": [
+    "pfefferminze",
+    "margerite",
+    "lavendel",
+    "vergissmeinnicht",
+    "lindenbluete"
+   ],
+   "hello": []
   },
   {
    "id": 5,
@@ -48,7 +87,17 @@
    "text": "So still, dass sich die Wolken darin kämmen.",
    "bonus": "Tiere schenken dir hier 20 % mehr.",
    "parcelCost": 3200,
-   "parcelLevel": 26
+   "parcelLevel": 26,
+   "needs": 4,
+   "chapter": 0,
+   "finds": [
+    "entenfeder",
+    "schwanenfeder",
+    "pfefferminze",
+    "holunderbeere",
+    "vergissmeinnicht"
+   ],
+   "hello": []
   },
   {
    "id": 6,
@@ -58,7 +107,212 @@
    "text": "Näher kommt man den Sternen zu Fuß nicht.",
    "bonus": "Magische Pflanzen wachsen hier 20 % schneller und tragen 15 % mehr.",
    "parcelCost": 5200,
-   "parcelLevel": 34
+   "parcelLevel": 34,
+   "needs": 5,
+   "chapter": 0,
+   "finds": [
+    "sternenblume",
+    "sternkirsche",
+    "silbermandel",
+    "mondlilie",
+    "regenbogenstaub"
+   ],
+   "hello": []
+  },
+  {
+   "id": 7,
+   "name": "Die Sonnenfelder",
+   "level": 10,
+   "cost": 2200,
+   "text": "Goldenes Korn bis zum Horizont, und mittendrin ganz viel Unkraut.",
+   "bonus": "Feldpflanzen ohne Magie, auch Getreide und Gemüse, tragen hier 15 % mehr. Nur Beeren mögen es lieber schattig.",
+   "parcelCost": 450,
+   "parcelLevel": 10,
+   "needs": 2,
+   "chapter": 0,
+   "finds": [
+    "weizen",
+    "hafer",
+    "sonnenblume",
+    "mais",
+    "klee"
+   ],
+   "hello": [
+    {
+     "speaker": "erzaehler",
+     "mood": "ueberrascht",
+     "text": "Hinter dem Erdbeer-Hain hört der Wald auf, und plötzlich ist alles gelb."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "Heike! Da steht ein ganzer Wald aus Sonnenblumen! Und alle schauen mich an!"
+    },
+    {
+     "speaker": "fridolin",
+     "mood": "geruehrt",
+     "text": "Die Sonnenfelder! Hier haben wir früher das Korn für das ganze Tal geholt. Und danach haben wir im Stroh geschlafen."
+    },
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "Und was ist das für ein Dickicht davor?"
+    },
+    {
+     "speaker": "fridolin",
+     "mood": "froehlich",
+     "text": "Das sind fünfzig Jahre ohne Fridolin. Nimm die Handschuhe, mein Kind. Darunter liegt der beste Boden weit und breit."
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Der alte Pilzwald",
+   "level": 22,
+   "cost": 13000,
+   "text": "So dicht, dass sogar die Sonne anklopfen muss.",
+   "bonus": "An den Fundstellen im Wald sammelst du doppelt so viel.",
+   "parcelCost": 2200,
+   "parcelLevel": 22,
+   "needs": 4,
+   "chapter": 7,
+   "finds": [
+    "waldpilz",
+    "haselnuss",
+    "brombeere",
+    "walnuss",
+    "trueffel",
+    "blaubeere"
+   ],
+   "hello": [
+    {
+     "speaker": "flora",
+     "mood": "geruehrt",
+     "text": "Leise jetzt, Heike. Der alte Pilzwald hält gerade Mittagsschlaf."
+    },
+    {
+     "speaker": "heike",
+     "mood": "ueberrascht",
+     "text": "Hier ist es ja grün wie in einer Flasche! Wie lange war denn keiner mehr hier?"
+    },
+    {
+     "speaker": "flora",
+     "mood": "froehlich",
+     "text": "Lange genug, dass die Farne vergessen haben, wo der Weg war. Aber sie sind nicht böse. Nur gründlich."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "neugierig",
+     "text": "Und wem gehören die ganzen Pilze?"
+    },
+    {
+     "speaker": "flora",
+     "mood": "froehlich",
+     "text": "Dem, der sie nett fragt. Und morgen stehen neue da. So ist das hier."
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Das Winterwunderland",
+   "level": 46,
+   "cost": 60000,
+   "text": "Hier liegt das ganze Jahr Schnee, und keiner weiß, warum.",
+   "bonus": "In der klaren Luft arbeiten Werkstätten 20 % schneller.",
+   "parcelCost": 7500,
+   "parcelLevel": 46,
+   "needs": 6,
+   "chapter": 20,
+   "finds": [
+    "haselnuss",
+    "kristallmohn",
+    "silbermandel",
+    "sternenfeder",
+    "gluecksklee"
+   ],
+   "hello": [
+    {
+     "speaker": "erzaehler",
+     "mood": "ueberrascht",
+     "text": "Hinter dem Sternenhügel wird die Luft kühl. Dann knirscht es unter Heikes Schuhen."
+    },
+    {
+     "speaker": "lotte",
+     "mood": "ueberrascht",
+     "text": "SCHNEE! Heike! Es ist gar nicht Winter und hier liegt SCHNEE!"
+    },
+    {
+     "speaker": "aurelius",
+     "mood": "stolz",
+     "text": "Eine Sensation, Verehrteste! Ich vermute eine Wolke, die sich hier verliebt hat und nicht mehr weiterziehen möchte!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Und unter dem Schnee? Kann da denn etwas wachsen?"
+    },
+    {
+     "speaker": "rosalie",
+     "mood": "geruehrt",
+     "text": "Alles, mein Herz. Schnee ist hier wie eine Bettdecke. Meine Mutter hat gesagt: Was unter ihm schläft, das träumt besonders schön."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "Ich brauche einen Schal. Einen sehr kleinen. Sofort."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Das Apfeltal",
+   "level": 54,
+   "cost": 90000,
+   "text": "Hinter dem Berg, wo Jettes Oma Mathilde wohnt.",
+   "bonus": "Obstbäume tragen hier 25 % mehr.",
+   "parcelCost": 11000,
+   "parcelLevel": 54,
+   "needs": 6,
+   "chapter": 27,
+   "finds": [
+    "apfel",
+    "birne",
+    "holunderbeere",
+    "goldapfel",
+    "gluecksklee"
+   ],
+   "hello": [
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Der Weg über den Berg macht eine letzte Kurve. Und da liegt es: ein ganzes Tal voller Apfelbäume."
+    },
+    {
+     "speaker": "jette",
+     "mood": "froehlich",
+     "text": "Da unten. Das Haus, das aussieht wie ein Apfel. Da bin ich groß geworden."
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Es ist wunderschön, Jette."
+    },
+    {
+     "speaker": "jette",
+     "mood": "froehlich",
+     "text": "Oma sagt, die Wiese am Bach ist für dich. Sie ist nur ein bisschen zugewachsen."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "ueberrascht",
+     "text": "EIN BISSCHEN?"
+    },
+    {
+     "speaker": "jette",
+     "mood": "stolz",
+     "text": "Na, dann haben wir ja etwas zu tun. Oma hat schon Kuchen in den Ofen geschoben."
+    }
+   ]
   }
  ],
  "repairs": [

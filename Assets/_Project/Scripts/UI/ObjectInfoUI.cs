@@ -35,6 +35,7 @@ namespace HeikesMaerchenhof
             UIFactory.Text(body, d.Id == "haus" && target.level > 1 ? GameDatabase.Buildings.upgrades.Find(u => u.stage == target.level).text : d.Text, 210, 210, 640, 90, 28).color = UIFactory.InkSoft;
             if (d.Kind == BuildKind.Stable) Stable();
             else if (d.Kind == BuildKind.Tree) Tree();
+            else if (d.Id == LuckSystem.Id) UIFactory.Text(body, LuckSystem.Ready ? "Da steckt gerade ein Geschenk drin!" : "Das nächste Geschenk ist in " + GameTime.Format(LuckSystem.Wait) + " da.\nSchenkt deinem Hof " + d.Charm * (target.zone == 4 ? 2 : 1) + " Charme.", 210, 70, 640, 110, 30);
             else if (d.Charm > 0) UIFactory.Text(body, "Schenkt deinem Hof " + d.Charm * (target.zone == 4 ? 2 : 1) + " Charme.", 210, 70, 600, 60, 32);
             else if (d.Id == "kompost") UIFactory.Text(body, "Alle 15 Minuten entsteht hier eine Portion Hof-Mist, bis zu sechs auf Vorrat.", 210, 70, 600, 90, 28);
             Actions(d);

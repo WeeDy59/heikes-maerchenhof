@@ -180,6 +180,51 @@ def eule(f):
     for k in range(5): flower(g,(rv(g,-.08,.08),-.125,rv(g,.12,.28)),.018,HONEY,5,HONEY,up=(0,-1,.1),cup=0,kind='metal')
     g.build()
 def schwan(f): ente(f,True)
+def _schnauze(g,w,n=EYE): g.ball(0,-w,-.012,.020,.014,.015,col=n,kind='eye',n=8)
+def hund(f):
+    C=rgb('d99a55');W=rgb('fff3df')
+    def erf(g,q,f):
+        with g.at(q*.098,.01,.055,14,q*(168 if f!=1 else 158),0): g.ball(0,0,.055,.046,.026,.088,col=rgb('a8683a'),kind='fur',n=12)
+    def ex(g,w,p):
+        if w=='head':
+            _schnauze(g,.190); smile(g,0,-.158,-.062,.030); [cheek(g,q*.088,-.090,-.040,.020) for q in(-1,1)]; g.ball(0,-.146,-.090,.017,.010,.026,col=rgb('f07a80'),kind='skin',n=8)
+        elif not p['eat']: g.tube([(.088*math.cos(t),-.17+.078*math.sin(t),.365+.012*math.sin(t)) for t in np.linspace(0,6.3,13)],.016,.016,BERRY,'cloth'); g.ball(.0,-.262,.335,.024,col=HONEY,kind='metal',n=9)
+    def tail(g,p): s=.05 if p['walk']>0 else -.05 if p['walk']<0 else .02; g.tube([(0,.26,.30),(s*.5,.34,.38),(s,.36,.48),(s*1.6,.32,.54)],.034,.020,C,'fur',n=12); g.ball(s*1.6,.315,.55,.026,col=W,kind='fur',n=8)
+    if f==5: return liegt(C,W,'hund')
+    quad(f,21,C,[(0,.06,.265,.105,.20,.10),(0,-.12,.285,.095,.09,.105)],[(0,0,.01,.112,.104,.104),(0,-.10,-.035,.062,.075,.050)],([(-.068,-.13),(.068,-.13),(-.068,.19),(.068,.19)],.22,.033,C),W,(0,-.23,.47),(0,-.33,.17),None,
+         colfn=lambda v:W if v[1]<-.10 and v[2]<.31 and abs(v[0])<.07 else C,headfn=lambda v:W if (v[1]<-.075 and v[2]<.018) or (abs(v[0])<.024 and v[1]<-.03) else C,ears=erf,extra=ex,tail=tail,eyex=.052,eyey=.088,eyez=.030,eyer=.031,neck=[(0,-.13,.33),.080,.066],voxel=.015,hs=1.34,eatpitch=40)
+def spitz(col,inn):
+    def e(g,q,f):
+        with g.at(q*.062,.010,.056,-8,q*(20 if f!=1 else 30),0): g.lathe([(.050,0),(.043,.025),(.024,.068),(.004,.104)],col,'fur',14,M=Sc(1,.46,1)); g.lathe([(.034,.012),(.028,.030),(.014,.062),(.002,.084)],inn,'skin',12,M=T(0,-.013,0)@Sc(1,.40,1))
+    return e
+def katze(f):
+    C=rgb('f2a354');D=rgb('c96f2c');W=rgb('fff6e8')
+    st=lambda v:D if math.sin(v[1]*46+math.sin(v[0]*9))>.55 and v[2]>.19 else (W if v[2]<.165 and abs(v[0])<.05 else C)
+    def ex(g,w,p):
+        if w=='head':
+            g.ball(0,-.128,-.012,.013,.010,.010,col=rgb('f07a80'),kind='skin',n=7); smile(g,-.016,-.122,-.036,.016,r=.0045); smile(g,.016,-.122,-.036,.016,r=.0045); [cheek(g,q*.078,-.082,-.030,.017) for q in(-1,1)]
+            for q in(-1,1):
+                for k in(-1,0,1): g.tube([(q*.055,-.108,-.022+k*.010),(q*.150,-.100,-.016+k*.026)],.0028,.0012,WHITE,'flat',n=4)
+            for k in(-1,0,1): g.ball(k*.030,-.062,.090,.009,.030,.012,col=D,kind='fur',n=7)
+        elif not p['eat']: g.tube([(.068*math.cos(t),-.145+.060*math.sin(t),.300+.008*math.sin(t)) for t in np.linspace(0,6.3,13)],.012,.012,rgb('4f9ad0'),'cloth'); g.ball(0,-.218,.280,.019,col=HONEY,kind='metal',n=9)
+    def tail(g,p): s=.05 if p['walk']>0 else -.05 if p['walk']<0 else .03; g.tube([(0,.21,.24),(s*.4,.30,.30),(s,.32,.42),(s*2,.29,.53),(s*3.2,.26,.58)],.024,.018,C,'fur',n=12); g.ball(s*3.2,.258,.585,.022,col=D,kind='fur',n=8)
+    if f==5: return liegt(C,D,'katze')
+    quad(f,22,C,[(0,.05,.215,.080,.175,.082),(0,-.10,.225,.074,.075,.084)],[(0,0,0,.112,.094,.092),(0,-.075,-.030,.050,.045,.034)],([(-.052,-.11),(.052,-.11),(-.052,.15),(.052,.15)],.17,.025,C),W,(0,-.18,.385),(0,-.26,.14),None,
+         colfn=st,headfn=lambda v:W if v[1]<-.070 and v[2]<-.004 else C,ears=spitz(C,PINK),extra=ex,tail=tail,eyex=.049,eyey=.080,eyez=.018,eyer=.029,neck=[(0,-.10,.26),.060,.052],voxel=.013,hs=1.34,eatpitch=36,lash=True)
+def liegt(C,D,w):
+    """zusammengerollt schlafend"""
+    g=G(23); k=1.1 if w=='hund' else .92; W=rgb('fff3df'); g.push(R(0,0,20)@Sc(k))
+    M=g.m[-1].copy(); I_=np.linalg.inv(M)
+    blob([(0,.05,.105,.215,.175,.105),(.10,.08,.10,.12,.13,.10),(-.15,-.03,.075,.09,.10,.07)],C,'fur',.013,M=M,colfn=(lambda v:D if w=='katze' and math.sin((I_@np.append(v,1))[0]*42)>.6 and v[2]>.10 else C))
+    g.tube([(.18,.10,.07),(.24,-.04,.06),(.16,-.15,.05),(.03,-.19,.045)],.032 if w=='hund' else .026,.022,C,'fur',n=12); g.ball(.02,-.192,.045,.026,col=W if w=='hund' else D,kind='fur',n=8)
+    H=hm(-.085,-.115,.125,10,-6,-12)@Sc(1.12); MM=M@H
+    blob([(0,0,0,.112,.100,.095),(0,-.095,-.030,.058,.068 if w=='hund' else .042,.045 if w=='hund' else .034)],C,'fur',.012,M=MM,colfn=lambda v,Mi=np.linalg.inv(MM):W if (Mi@np.append(v,1))[1]<-.075 and (Mi@np.append(v,1))[2]<.01 else C); g.push(H)
+    for q in(-1,1):
+        eye(g,q*.050,-.086,.024,.030,True); cheek(g,q*.080,-.084,-.030,.018)
+        if w=='hund':
+            with g.at(q*.098,.01,.050,14,q*166,0): g.ball(0,0,.055,.046,.026,.085,col=rgb('a8683a'),kind='fur',n=12)
+        else: spitz(C,PINK)(g,q,0)
+    _schnauze(g,.172 if w=='hund' else .134,EYE if w=='hund' else rgb('f07a80')); smile(g,0,-.150 if w=='hund' else -.118,-.052 if w=='hund' else -.040,.022); g.pop(); g.pop(); g.build()
 ANI=dict(huhn=huhn,kaninchen=kaninchen,ente=ente,ziege=ziege,schaf=schaf,schwein=schwein,kuh=kuh,biene=biene,pony=pony,eule=eule,igel=igel,alpaka=alpaka,schwan=schwan,einhorn=einhorn)
 def puenktchen(f):
     """f: 0 sitzt, 1 blinzelt, 2 Schnabel auf, 3 fliegt hoch, 4 fliegt tief"""
@@ -202,4 +247,6 @@ def puenktchen(f):
 def register(job):
     for a in ANI:
         for f in range(5): job(f'ani_{a}_{f}',lambda a=a,f=f:ANI[a](f),ppu=190,spp=32)
+    for a,fn in(('hund',hund),('katze',katze)):
+        for f in range(6): job(f'ani_{a}_{f}',lambda fn=fn,f=f:fn(f),ppu=200,spp=36)
     for f in range(5): job(f'puenktchen_{f}',lambda f=f:puenktchen(f),ppu=220,spp=32,shadow=f<3)

@@ -2,7 +2,7 @@ using System.Collections.Generic;
 
 namespace HeikesMaerchenhof
 {
-    /// <summary>Vier Feste im Jahr – automatisch nach Kalender oder in den Einstellungen frei wählbar.</summary>
+    /// <summary>Die Feste im Jahr – automatisch nach Kalender oder in den Einstellungen frei wählbar.</summary>
     public static class SeasonEventSystem
     {
         public static SeasonEventData Current
@@ -14,12 +14,19 @@ namespace HeikesMaerchenhof
                 SeasonEventData e = all.Find(x => x.id == pick);
                 if (e != null) return e;
                 int month = GameTime.LocalNow.Month;
+                int today = month * 100 + GameTime.LocalNow.Day;
+                e = all.Find(x => x.from > 0 && (x.from <= x.to ? today >= x.from && today <= x.to : today >= x.from || today <= x.to));
+                if (e != null) return e;
                 return all.Find(x => x.months.Contains(month)) ?? all[0];
             }
         }
 
         public static string CurrentId { get { return Current.id; } }
 
+        public static bool Snow { get { return Current.effect == "schnee" || Current.effect == "feuerwerk"; } }
+        public static bool NewYear { get { return CurrentId == "neujahr"; } }
+
+        /// <summary>Jedes Fest merkt sich seinen eigenen Stand, auch wenn zwischendurch ein anderes gefeiert wird.</summary>
         public static EventState State
         {
             get
@@ -27,9 +34,22 @@ namespace HeikesMaerchenhof
                 SaveData s = GameManager.Save;
                 SeasonEventData e = Current;
                 int year = GameTime.LocalNow.Month == 12 ? GameTime.LocalNow.Year + 1 : GameTime.LocalNow.Year;
-                if (s.season.id != e.id || s.season.year != year) s.season = new EventState { id = e.id, year = year };
-                while (s.season.progress.Count < e.tasks.Count) s.season.progress.Add(0);
-                return s.season;
+                if (!string.IsNullOrEmpty(s.season.id))
+                {
+                    // Stand aus einer älteren Spielversion übernehmen
+                    if (!s.seasons.Exists(x => x.id == s.season.id && x.year == s.season.year)) s.seasons.Add(s.season);
+                    s.season = new EventState();
+                }
+                EventState st = s.seasons.Find(x => x.id == e.id && x.year == year);
+                if (st == null)
+                {
+                    st = new EventState { id = e.id, year = year };
+                    s.seasons.RemoveAll(x => x.year < year - 1);
+                    s.seasons.Add(st);
+                    foreach (EventTask t in e.tasks) if (t.goal.type == "clear") FarmGridManager.EnsureObstacles(t.goal.amount);
+                }
+                while (st.progress.Count < e.tasks.Count) st.progress.Add(0);
+                return st;
             }
         }
 

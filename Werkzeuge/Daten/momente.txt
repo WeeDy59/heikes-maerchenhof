@@ -1,0 +1,196 @@
+# Der kleinste Regen | 2 | walderdbeere 4
+p? Heike, wenn du gießt: Ist das für die Ameisen dann ein Sturm oder ein Freibad?
+h+ Ich hoffe, ein Freibad.
+p! Dann melde ich mich als Bademeister. Jemand muss ja „Nicht vom Beckenrand springen!“ piepen.
+# Der vergessene Handschuh | 3 | hofmist 2
+f? Heike, hast du meinen linken Handschuh gesehen? Ich suche ihn seit dem Frühstück.
+h+ Fridolin, du hast ihn doch an.
+f! Ach! Dann suche ich wohl den rechten. Gut, dass wir darüber gesprochen haben.
+f+ Hier, nimm das. Lag im rechten Handschuh. Den habe ich eben in meiner Hosentasche gefunden.
+# Frau Direktor | 3 | ei 2
+p! Das dicke Huhn da hinten heißt ab heute „Frau Direktor“. Es hat mich heute Morgen zurechtgewiesen.
+h? Was hast du denn angestellt?
+p? Ich habe in ihrer Pause gesungen. Offenbar steht das in der Hausordnung.
+# Krümels große Wache | 4 | hofmist 3 | hund
+e+ {hund} bewacht seit dem Morgen das Gartentor. Mit größtem Ernst und nur drei Nickerchen.
+h+ Na, mein Guter? War jemand da?
+e+ Ein Schmetterling. Er wurde beschnuppert und durfte passieren.
+h~ Gut gemacht. Ohne dich wären wir hier verloren.
+# Brot mit Nichts | 5 | bauernbrot 1
+b? Kindchen, weißt du, was das beste Brot der Welt ist?
+h? Das mit Erdbeermarmelade?
+b+ Das erste Stück, noch warm, im Stehen, bevor es jemand merkt. Mit nichts drauf. Hier, schnell, ehe Jonas kommt!
+# Der Zaun, der umfiel | 5 | weizen 6
+j+ Dein Zaun stand schief.
+h+ Oh, danke, dass du ihn gerichtet hast!
+j? Hab ich nicht. Ich hab mich danebengestellt und den Kopf schief gehalten. Dann war er gerade.
+j! Manchmal reicht das.
+# Mimi und der Karton | 6 | feenduenger 1 | katze
+e+ Clara hat eine Kiste mit feinster Seide geliefert. {katze} hat die Seide herausgeräumt und wohnt jetzt in der Kiste.
+h+ Aber da drüben steht doch dein schönes Körbchen!
+e+ {katze} schaut zum Körbchen. Dann zur Kiste. Dann schläft {katze} ein. Damit ist alles gesagt.
+# Knut und die Schnecke | 6 | salat 5 | knut
+K* Moin, Heike. Ich konnte Beet drei nicht gießen. Da überquert gerade eine Schnecke die Straße.
+h+ Und du wartest, bis sie drüben ist?
+K+ Seit einer Stunde. Sie hat schon die Hälfte. Ich möchte nicht hetzen.
+# Preisverhandlung | 6 | sonnenblume 4
+c! Heike! Ich habe heute einen Eimer Luft verkauft! Frische Bergluft!
+h* Clara! Wer kauft denn so etwas?
+c~ Der kleine Matz. Er wollte seiner Oma etwas mitbringen und hatte nur einen Knopf dabei. Da habe ich eben gesagt: „Macht genau einen Knopf.“
+# Bienenpost | 8 | honig 2
+p? Die Bienen haben mir einen Tanz gezeigt. Er heißt: „Geradeaus, dann links, dann Blüte“.
+h? Und? Bist du hingeflogen?
+p! Ja! Aber ich habe links und rechts verwechselt und saß plötzlich in Fridolins Suppe.
+p+ Lecker war es trotzdem.
+# Friedas Knopf | 8 | karotte 6 | frieda
+F? Heike, ich glaube, ich habe gestern einen Knopf mit ausgesät.
+h+ Dann wächst dort vielleicht eine Strickjacke!
+F* Ja, das wäre was! Eine blaue bitte, in meiner Größe. Ich gieße mal besonders lieb.
+# Die Leiter | 9 | apfel 4
+j? Ich habe eine Leiter gebaut. Dreizehn Sprossen.
+h? Bringt das nicht Unglück?
+j+ Eine ist nur angemalt. Aber welche, das verrate ich nicht. Sonst wird es langweilig.
+# Das schlafende Dorf | 9 | milch 3
+b~ Weißt du, was ich am liebsten mag, Heike? Vier Uhr morgens.
+h* Freiwillig?
+b~ Alles schläft. Nur der Ofen und ich sind wach. Und dann geht das erste Licht an. Und jemand sagt: „Mmh.“
+b+ Für dieses „Mmh“ stehe ich auf.
+# Oskars Rekord | 10 | walnuss 3 | oskar
+O! Heike! Ich bin auf den höchsten Baum geklettert! In einer Minute!
+h+ Toll! Und wie lange hast du für den Rückweg gebraucht?
+O? Drei Stunden. Da oben saß ein Eichhörnchen und wollte reden.
+# Der erste Fisch | 6 | fischbrot 6 | angel
+f+ Man erzählt sich, du angelst jetzt! Weißt du, was das Geheimnis ist?
+h? Geduld?
+f! Ein belegtes Brot! Für dich, nicht für den Fisch. Hungrige Angler gucken so grimmig, das verscheucht alles.
+# Moosgeflüster | 10 | kamille 6
+l~ Leg dich einmal ins Moos, Heike. Nur kurz. Die Welt läuft nicht weg. Sie dreht sich höchstens.
+h~ Es ist so weich. Was flüstert es denn?
+l+ Es sagt: „Endlich mal jemand, der liegen bleibt.“
+# Antons Uhr | 11 | tomate 6 | anton
+A? Mädchen, meine Taschenuhr ist stehen geblieben. Vor elf Jahren.
+h? Willst du sie nicht reparieren lassen?
+A+ Ach was. Zweimal am Tag stimmt sie genau. Und die übrige Zeit frage ich die Sonne, die freut sich.
+# Der Brief an niemanden | 12 | tulpe 6
+p? Heike, was schreibst du da?
+h+ Eine Liste mit schönen Dingen von heute. Tau auf dem Salat. Ein Huhn, das geniest hat. Und du.
+p~ Ich stehe auf der Liste? Obwohl ich von deinem Brot gegessen habe?
+h~ Deswegen ja.
+# Warum? | 13 | klee 8 | lotte
+o? Warum sind Eier eigentlich eiförmig?
+f+ Damit sie in den Eierbecher passen, Lottchen.
+o? Und warum haben Hühner dann keinen Becher?
+f~ Heike? Kannst du mal kurz übernehmen?
+# Gretas Strophe | 14 | himbeere 6 | greta
+G* Heike! Mir ist eine zweite Strophe eingefallen!
+h+ Lass hören!
+G! „La la la, wachs für mich, UND FÜR DICH!“
+h+ Sehr persönlich. Ich mag sie.
+# Das Einmaleins der Schafe | 14 | schafwolle 2 | mila
+M? Wenn man Schafe zählt, schläft man ein. Aber was zählen eigentlich die Schafe?
+h+ Vielleicht uns?
+M* Oh nein. Dann schlafen sie bestimmt immer bei Jonas ein. Der bewegt sich so wenig.
+# Ein Regenschirm für Blumen | 15 | sternenblume 3
+a! Ich habe einen Schirm für Pflanzen erfunden! Er schützt sie vor dem Regen!
+h? Aber Aurelius, die Pflanzen brauchen doch den Regen.
+a* Ach! Das erklärt, warum sie mich so vorwurfsvoll angesehen haben.
+a+ Nun, dann ist es eben ein Schirm für mich.
+# Brunos Suppe | 16 | kartoffel 8 | bruno
+B? Heike, probier mal. Fehlt da was?
+h+ Mmh. Vielleicht ein bisschen Salz?
+B* Salz! Ich habe zwei Stunden überlegt! Ich hatte schon eine Trompete danebengelegt, falls es an der Stimmung liegt!
+# Der Flick auf der Hose | 16 | flauschwolle 3
+r~ Meine Großmutter sagte immer, man soll nichts wegwerfen, was noch warm hält.
+h+ Meinst du die Decke oder Fridolins Hut?
+r+ Beides. Und manche Menschen auch.
+# Nachts am Brunnen | 17 | mondbeere 4
+e~ Es ist spät. Im Brunnen liegt der Mond und ruht sich aus.
+h~ Schau, Pünktchen. Jetzt haben wir zwei.
+p~ Einen für dich, einen für mich. Meiner ist der, der wackelt. Den mag ich lieber.
+# Ein Platz für Opa | 18 | kirsche 6 | lotte
+o? Heike? Wird Opa irgendwann zu alt zum Spielen?
+h+ Hast du ihn das mal gefragt?
+o! Ja! Er hat gesagt: „Man hört nicht auf zu spielen, weil man alt wird. Man wird alt, wenn man aufhört.“ Und dann hat er mich gefangen!
+# Der leise Kunde | 19 | rose 4
+c~ Heute kam ein alter Herr an den Stand. Er hat nichts gekauft. Er wollte nur, dass jemand „Schönen Tag noch“ zu ihm sagt.
+h~ Und was hast du gemacht?
+c+ Ich habe es dreimal gesagt. Und ihm deinen Honig geschenkt. Morgen kommt er zum Kaffee.
+# Jettes freier Tag | 21 | wassermelone 3 | jette
+h! Jette, heute machst du frei. Keine Widerrede!
+J? Frei? Was macht man denn da?
+h+ Nichts. Sitzen. In die Wolken gucken.
+J* Ich habe es versucht. Dabei ist mir aus Versehen der ganze Schuppen aufgeräumt passiert.
+# Sternschnuppe gesucht | 22 | sternkirsche 3
+a? Verehrteste, ich vermisse eine Sternschnuppe. Sie müsste gegen Mitternacht hier gelandet sein.
+p* Ist sie klein, rund und schmeckt nach Käse?
+a! Pünktchen. Das war mein Abendbrot.
+# Das Boot im Trockenen | 28 | karpfen 1 | hinnerk
+k+ Min Deern, weißt du, warum mein Boot heute an Land liegt?
+h? Muss es repariert werden?
+k~ Nö. Es hat Geburtstag. Da darf es sich aussuchen, wo es sein will. Es wollte mal die Blumen sehen.
+# Zwei Pfoten, vier Pfoten | 12 | hofmist 4 | hund katze
+e* {hund} und {katze} liegen Rücken an Rücken in der Sonne. Man hört leises Schnarchen und leises Schnurren.
+p! Ich habe heute Morgen verhandelt. {hund} bekommt die linke Hälfte vom Hof und {katze} die rechte.
+h+ Und wer bekommt die Mitte?
+p! Na, ich! Ich bin der mit den Flügeln.
+# Der Wunsch der Mühle | 24 | traumweizen 3
+f~ Hörst du das Knarren, Heike? Das ist nicht kaputt. So lacht die Mühle.
+h~ Und worüber lacht sie?
+f+ Über mich natürlich. Seit fünfzig Jahren erzähle ich ihr denselben Witz. Sie ist sehr höflich.
+# Rosalies Fußspuren | 46 | goldapfel 2 | rosalie
+r~ Siehst du die Delle im Türrahmen? Da habe ich als Kind gemessen, wie groß ich bin.
+h* Daneben ist ja noch ein Strich! Ganz unten!
+r~ Der ist von dir. Du warst drei. Du bist auf Zehenspitzen gestanden und hast behauptet, du wärst ein Baum.
+# Berta schreibt eine Einkaufsliste | 50 | butter 3
+b+ Seit ich verheiratet bin, schreibe ich Einkaufszettel. Jonas malt immer kleine Bretter an den Rand.
+h~ Bretter?
+b~ Er sagt, das sind Herzen. Er übt noch.
+# Kein besonderer Tag | 30 | erdbeerkuchen 1
+p? Heike? Was feiern wir heute?
+h? Nichts. Heute ist ein ganz normaler Tag.
+p! Den hatten wir noch nie! Ein ganz normaler Tag, und wir sind alle da und satt und die Sonne scheint!
+h~ Du hast recht. Hol die anderen. Es gibt Kuchen.
+# Der Wettlauf | 26 | pfirsich 3 | oskar anton
+O! Anton! Wer zuerst am Zaun ist!
+A+ Lauf nur, Bub. Ich komme nach.
+O! Gewonnen! Hihi! Aber warum isst du denn schon?
+A! Weil am Zaun keine Pfirsiche wachsen. Hier schon.
+# Die lange Leitung | 36 | mondlilie 2
+l~ Ich habe dem Bach heute ein Geheimnis anvertraut.
+h? Oh! Und wenn er es weitererzählt?
+l+ Das soll er ja. Es war ein Lob für die Frösche. Ich war zu schüchtern, es ihnen selbst zu sagen.
+# Das Bett im Kornfeld | 11 | weizen 6 | gebiet7
+f+ Psst, Heike. Leg dich mal hin. Hier, mitten ins Stroh.
+h? Und dann?
+f~ Nichts und dann. Dann liegst du im Stroh und schaust in die Wolken. Das ist schon alles. Das ist sogar eine ganze Menge.
+# Die Sonnenblume, die nicht wollte | 13 | sonnenblume 5 | gebiet7
+p? Heike, die eine da schaut immer in die andere Richtung! Alle gucken zur Sonne, nur sie nicht!
+h+ Wo schaut sie denn hin?
+p* Zu uns! Sie guckt zum Hof! Den ganzen Tag!
+h~ Dann winken wir ihr eben morgens zu.
+# Ein Hut für den Pilz | 23 | waldpilz 2 | gebiet8
+o! Ich habe allen Pilzen Namen gegeben! Der da heißt Herr Hut!
+h? Und der daneben?
+o? Auch Herr Hut. Die sind verwandt.
+# Der Wald hört zu | 25 | haselnuss 4 | gebiet8
+l~ Sag mal etwas, Heike. Irgendetwas Schönes. Und dann warte.
+h? Ähm. Danke für die Pilze?
+e+ Weit hinten im Wald knackt es leise. Dann fällt Heike eine Haselnuss genau in die Schürzentasche.
+l+ Bitte, sagt er.
+# Die Schneeballschlacht | 45 | kuschelsocken 1 | gebiet9
+r! Achtung, mein Herz!
+e* Ein Schneeball fliegt haarscharf an Heikes Ohr vorbei und trifft Fridolins Hut.
+f* Rosalie! Wir sind doch keine zwanzig mehr!
+r+ Nein. Heute kann ich viel besser zielen.
+# Spuren im Schnee | 46 | gluecksklee 1 | gebiet9
+o? Da sind Spuren! Große! Und daneben ganz, ganz kleine!
+h+ Die großen sind von mir. Und die kleinen ...
+p! Von MIR! Ich bin heute zu Fuß gegangen. Damit man sieht, dass ich dabei war.
+# Kuchen über den Berg | 54 | apfel 8 | gebiet10 jette
+J! Oma hat Kuchen geschickt! Vier Stück! Ich bin nur ein kleines bisschen gerannt.
+h? Jette, das sind drei.
+J* Oh. Dann war das vorhin gar kein Apfel.
+# Zwei Bänke | 55 | goldapfel 2 | gebiet10 jette
+j~ Ich habe oben am Weg eine Bank gebaut. Mit Blick auf euer Tal.
+J+ Und Oma hat danebengestellt, was sie hatte. Einen Küchenstuhl. Mit Blick auf ihres.
+h~ Da werden bald viele Leute sitzen und „Ach“ sagen.

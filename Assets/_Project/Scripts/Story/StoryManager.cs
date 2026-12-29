@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace HeikesMaerchenhof
 {
-    /// <summary>Erzählt „Das Geheimnis des Erdbeertals“: 20 Kapitel, 120 Aufgaben, dazu Tagebuchseiten und Freundschaften.</summary>
+    /// <summary>Erzählt „Das Geheimnis des Erdbeertals“: 28 Kapitel, 168 Aufgaben, dazu Tagebuchseiten und Freundschaften.</summary>
     public class StoryManager : MonoBehaviour
     {
         public static StoryManager Instance { get; private set; }
@@ -28,9 +28,10 @@ namespace HeikesMaerchenhof
             if (tick > 0f || !GameManager.Ready) return;
             tick = 0.6f;
             DecorationSystem.Tick();
+            ForageSystem.Tick();
             QuestManager.Tick();
             CustomerOrderSystem.Tick();
-            if (!UIWindow.AnyOpen && !DialogueSystem.Busy && GameManager.Save.letterRead) Advance();
+            if (!UIWindow.AnyOpen && !DialogueSystem.Busy && GameManager.Save.letterRead && !Advance() && !NewYearSystem.Tick() && !PetSystem.Tick()) MomentSystem.Tick();
         }
 
         /// <summary>Ein Schritt in der Geschichte, sofern einer ansteht.</summary>
@@ -88,7 +89,9 @@ namespace HeikesMaerchenhof
                 GameManager.Earn(c.rewardTaler, c.rewardStars);
                 string extra = "";
                 if (c.number == 10) extra = "\nDu bist jetzt die Meisterin des Erdbeertals!";
-                if (c.number == 20) extra = "\nDu bist jetzt die Hüterin des Sternensees! Dein Hof lebt für immer weiter.";
+                if (c.number == 20) extra = "\nDu bist jetzt die Hüterin des Sternensees!";
+                if (c.number == 24) extra = "\nDer Zirkus Sternenzelt kommt jetzt jeden Sommer wieder.";
+                if (c.number == 28) extra = "\nHundert Lichter brennen, und eines davon ist deins. Dein Hof lebt für immer weiter.";
                 if (RewardPresenter != null) RewardPresenter("Kapitel " + c.number + " geschafft!", "„" + c.title + "“" + extra, c.rewardTaler, c.rewardStars, 0);
                 EventBus.RaiseQuests();
                 GameManager.SaveSoon();
@@ -116,6 +119,55 @@ namespace HeikesMaerchenhof
                 EventBus.RaiseToast("Du hast eine Seite aus Rosalies Tagebuch gefunden: „" + pages[s.diaryPages - 1].title + "“", "item_tagebuch");
                 GameManager.Earn(0, s.diaryPages % 4 == 0 ? 2 : 0);
             }
+        }
+    }
+
+    /// <summary>Hofgeschichten: kleine Augenblicke, die zwischendurch von selbst passieren, wenn gerade nichts anderes ansteht.</summary>
+    public static class MomentSystem
+    {
+        private const int First = 480, Between = 1200;
+
+        public static bool Seen(string id) { return GameManager.Save.moments.Contains(id); }
+
+        public static bool CanHappen(MomentData m)
+        {
+            SaveData s = GameManager.Save;
+            if (Seen(m.id) || s.level < m.level || s.chapter < m.chapter) return false;
+            if (m.fishing && s.fish.Count == 0 || m.zone > 0 && !ZoneManager.IsOpen(m.zone)) return false;
+            return m.helpers.TrueForAll(HelperSystem.IsHired) && m.pets.TrueForAll(p => PetSystem.State(p) != null);
+        }
+
+        /// <summary>Etwa alle zwanzig Minuten eine Geschichte, nie zwei hintereinander.</summary>
+        public static bool Tick()
+        {
+            SaveData s = GameManager.Save;
+            if (s.level < 2) return false;
+            if (s.nextMoment == 0) s.nextMoment = GameTime.Now + First;
+            if (GameTime.Now < s.nextMoment) return false;
+            MomentData m = GameDatabase.Moments.moments.Find(CanHappen);
+            if (m == null) return false;
+            s.nextMoment = GameTime.Now + Between;
+            DialogueSystem.Play(m.title, Lines(m), () =>
+            {
+                if (Seen(m.id)) return;
+                s.moments.Add(m.id);
+                InventoryManager.Add(m.item, m.count);
+                GameManager.Earn(m.taler);
+                GameManager.Count("moment", 1);
+                LevelSystem.AddEp(8 + m.level * 3);
+                EventBus.RaiseToast("Eine kleine Aufmerksamkeit: " + m.count + "x " + GameDatabase.ItemName(m.item, m.count) + " und " + UIFactory.Number(m.taler) + " Hof-Taler", "item_" + m.item);
+                GameManager.SaveSoon();
+            });
+            return true;
+        }
+
+        /// <summary>Setzt die Namen ein, die Hund und Katze auf diesem Hof tragen.</summary>
+        public static List<DialogueLine> Lines(MomentData m)
+        {
+            var list = new List<DialogueLine>();
+            foreach (DialogueLine l in m.lines)
+                list.Add(new DialogueLine { speaker = l.speaker, mood = l.mood, text = l.text.Replace("{hund}", PetSystem.Name("hund")).Replace("{katze}", PetSystem.Name("katze")) });
+            return list;
         }
     }
 
