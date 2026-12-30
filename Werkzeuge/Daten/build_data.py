@@ -349,16 +349,16 @@ leuchtturm|Leuchtturm|38|9000|140|1|||Sein Licht sagt jeden Abend: „Ich bin da
 glockenbaum|Glockenbaum|44|9800|145|1|||Bei Wind spielt er ein Lied, das jeder von irgendwoher kennt.
 karussell|Sternenkarussell|46|13500|190|2|||Dreht sich mit Musik. Das gelbe Pferdchen ist immer besetzt.'''
 D+='''
-postfahrrad|Luise, das Postrad|57|14000|200|1||r|Gelb, quietschvergnügt und nach dem Parken viel schneller.
-anker|Hinnerks Anker|58|15000|210|1||r|Vierzig Jahre lang blank geputzt. Hält Boote und Brüder zusammen.
-sandburg|Sandburg|60|16000|220|1||r|Mit sieben Türmen und einem Zimmer für jeden.
+postfahrrad|Luise, das Postrad|57|14000|200|1|||Gelb, quietschvergnügt und nach dem Parken viel schneller.
+anker|Hinnerks Anker|58|15000|210|1|||Vierzig Jahre lang blank geputzt. Hält Boote und Brüder zusammen.
+sandburg|Sandburg|60|16000|220|1|||Mit sieben Türmen und einem Zimmer für jeden.
 wetterhahn|Wetterhahn|62|17000|230|1|||Dreht sich in jede Richtung und bleibt trotzdem, wo er wohnt.
 muschelbrunnen|Muschelbrunnen|64|24000|330|2|||Wer daran lauscht, hört das Meer und manchmal Fiete.
-riesenbuch|Das große Buch|68|21000|270|1||r|Aufgeschlagen auf der Seite, die gerade die schönste ist.
+riesenbuch|Das große Buch|68|21000|270|1|||Aufgeschlagen auf der Seite, die gerade die schönste ist.
 feenhaus|Feenhäuschen|72|23000|290|1|||Hier wohnt Linnea. Bitte leise anklopfen.
 spieluhr|Spieluhr|76|25000|310|1|||Sie kennt zwei Lieder. Das zweite ist noch nicht fertig.
-regenbogen|Regenbogen|80|34000|430|2||r|Gut erzogen. Und ja, man kann darauf rutschen.
-riesenrad|Riesenrad|86|42000|520|2||r|Von ganz oben sieht man, wie groß alles geworden ist.
+regenbogen|Regenbogen|80|34000|430|2|||Gut erzogen. Und ja, man kann darauf rutschen.
+riesenrad|Riesenrad|86|42000|520|2|||Von ganz oben sieht man, wie groß alles geworden ist.
 heikestatue|Das Denkmal|96|50000|640|1|||Für die, die mit einem einzigen Beet angefangen hat.
 maibaum|Maibaum|1|1|60|1|tag||Zwei Grad schief. Genau richtig.
 muttertagsherz|Muttertagsherz|1|1|90|1|tag||Für die beste Mama der Welt.

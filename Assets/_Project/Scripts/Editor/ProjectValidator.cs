@@ -65,13 +65,17 @@ namespace HeikesMaerchenhof.EditorTools
             }
             foreach (ZoneData z in GameDatabase.Zones.zones) Need("zone_" + z.id);
             for (int i = 0; i < 6; i++) { Need("wild_" + i); Need("wild_schnee_" + i); Need("wild_fee_" + i); }
-            foreach (string k in new[] { "bld_sonnenhaus", "bld_riesenbaum", "bld_schneehuette", "bld_apfelhaus", "bld_fischerhaus", "bld_fischerhaus_alt", "bld_feenbaum", "bld_feenbaum_alt", "karte", "karte2" }) Need(k);
+            foreach (string k in new[] { "bld_sonnenhaus", "bld_riesenbaum", "bld_schneehuette", "bld_apfelhaus", "bld_fischerhaus", "bld_fischerhaus_alt", "bld_feenbaum", "bld_feenbaum_alt", "karte", "karte2", "menu", "menu_winter" }) Need(k);
             foreach (string who in new[] { "heike", "heike_hut", "fridolin", "berta", "flora", "jonas", "clara", "lotte", "hinnerk", "aurelius", "rosalie", "mathilde", "pauline", "enno", "fiete", "linnea", "puenktchen" })
                 foreach (string mood in new[] { "froehlich", "neugierig", "geruehrt", "stolz", "ueberrascht" }) Need("portrait_" + who + "_" + mood);
             foreach (HelperData h in GameDatabase.Helpers.helpers)
             {
                 foreach (string mood in new[] { "froehlich", "neugierig", "stolz" }) Need("portrait_" + h.id + "_" + mood);
-                foreach (string pose in new[] { "0", "w0", "w3", "saeen_0", "giessen_1", "ernten_0", "streicheln_1" }) Need("npc_" + h.id + "_" + pose);
+                foreach (string pose in new[] { "0", "1", "2", "w0", "w1", "w2", "w3" }) Need("npc_" + h.id + "_" + pose);
+                // Jeder Helfer braucht nur die Bilder zu dem, was er auch kann (siehe HelperCrew.Pose).
+                foreach (string skill in h.skills)
+                    foreach (string work in skill == "saeen" || skill == "giessen" ? new[] { skill } : skill == "tiere" ? new[] { "streicheln", "ernten" } : new[] { "ernten" })
+                        for (int f = 0; f < 2; f++) Need("npc_" + h.id + "_" + work + "_" + f);
             }
             foreach (PetData p in GameDatabase.Pets.pets) for (int f = 0; f < 6; f++) Need("ani_" + p.id + "_" + f);
             foreach (FishData f in GameDatabase.Fish.fish) Need("item_" + f.id);

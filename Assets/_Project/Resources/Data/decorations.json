@@ -672,7 +672,7 @@
    "charm": 200,
    "size": 1,
    "season": "",
-   "rotatable": true,
+   "rotatable": false,
    "path": false,
    "text": "Gelb, quietschvergnügt und nach dem Parken viel schneller."
   },
@@ -685,7 +685,7 @@
    "charm": 210,
    "size": 1,
    "season": "",
-   "rotatable": true,
+   "rotatable": false,
    "path": false,
    "text": "Vierzig Jahre lang blank geputzt. Hält Boote und Brüder zusammen."
   },
@@ -698,7 +698,7 @@
    "charm": 220,
    "size": 1,
    "season": "",
-   "rotatable": true,
+   "rotatable": false,
    "path": false,
    "text": "Mit sieben Türmen und einem Zimmer für jeden."
   },
@@ -737,7 +737,7 @@
    "charm": 270,
    "size": 1,
    "season": "",
-   "rotatable": true,
+   "rotatable": false,
    "path": false,
    "text": "Aufgeschlagen auf der Seite, die gerade die schönste ist."
   },
@@ -776,7 +776,7 @@
    "charm": 430,
    "size": 2,
    "season": "",
-   "rotatable": true,
+   "rotatable": false,
    "path": false,
    "text": "Gut erzogen. Und ja, man kann darauf rutschen."
   },
@@ -789,7 +789,7 @@
    "charm": 520,
    "size": 2,
    "season": "",
-   "rotatable": true,
+   "rotatable": false,
    "path": false,
    "text": "Von ganz oben sieht man, wie groß alles geworden ist."
   },
