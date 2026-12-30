@@ -184,7 +184,7 @@ f* Rosalie! Wir sind doch keine zwanzig mehr!
 r+ Nein. Heute kann ich viel besser zielen.
 # Spuren im Schnee | 46 | gluecksklee 1 | gebiet9
 o? Da sind Spuren! Große! Und daneben ganz, ganz kleine!
-h+ Die großen sind von mir. Und die kleinen ...
+h+ Die großen sind von mir. Und die kleinen …
 p! Von MIR! Ich bin heute zu Fuß gegangen. Damit man sieht, dass ich dabei war.
 # Kuchen über den Berg | 54 | apfel 8 | gebiet10 jette
 J! Oma hat Kuchen geschickt! Vier Stück! Ich bin nur ein kleines bisschen gerannt.

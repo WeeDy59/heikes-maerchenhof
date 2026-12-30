@@ -208,6 +208,9 @@ namespace HeikesMaerchenhof
         public static bool CanOpen(int day) { return Active && day <= GameTime.LocalNow.Day && !IsOpen(day); }
         public static bool Waiting { get { return Active && GameDatabase.Calendar.advent.Exists(d => CanOpen(d.day)); } }
 
+        /// <summary>Sind alle Türchen offen? Dann wartet morgen keines mehr.</summary>
+        public static bool AllOpen { get { return Year().adventDoors.Count >= GameDatabase.Calendar.advent.Count; } }
+
         /// <summary>Im Advent steht der Kalender einmal am Tag von selbst bereit.</summary>
         public static bool Tick()
         {

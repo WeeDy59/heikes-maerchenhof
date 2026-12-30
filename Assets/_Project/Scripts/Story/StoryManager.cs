@@ -12,7 +12,9 @@ namespace HeikesMaerchenhof
         /// <summary>Zeigt Belohnungen nach Aufgaben oder Kapiteln an (Titel, Text, Taler, Sternentaler, Erfahrung).</summary>
         public static Action<string, string, int, int, int> RewardPresenter;
 
-        private float tick = 1f;
+        /// <summary>So viele Sekunden bleibt es nach einer Überraschung ruhig, damit Feuerwerk, Geschenk und Gäste nicht übereinander purzeln.</summary>
+        private const float Breather = 15f;
+        private float tick = 1f, quiet;
 
         private void Awake()
         {
@@ -31,7 +33,9 @@ namespace HeikesMaerchenhof
             ForageSystem.Tick();
             QuestManager.Tick();
             CustomerOrderSystem.Tick();
-            if (!UIWindow.AnyOpen && !DialogueSystem.Busy && GameManager.Save.letterRead && !Advance() && !NewYearSystem.Tick() && !CalendarSystem.Tick() && !PostSystem.Tick() && !PetSystem.Tick()) MomentSystem.Tick();
+            if (UIWindow.AnyOpen || DialogueSystem.Busy || !GameManager.Save.letterRead || Advance()) return;
+            if (quiet > 0f) quiet -= tick;
+            else if (NewYearSystem.Tick() || CalendarSystem.Tick() || PostSystem.Tick() || PetSystem.Tick() || MomentSystem.Tick()) quiet = Breather;
         }
 
         /// <summary>Ein Schritt in der Geschichte, sofern einer ansteht.</summary>

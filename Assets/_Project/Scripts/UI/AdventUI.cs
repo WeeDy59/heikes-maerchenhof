@@ -53,7 +53,7 @@ namespace HeikesMaerchenhof
                 b.onClick.AddListener(() => Tap(d));
                 if (open && d == last) CozyTween.Pop(c.transform, 0.7f, 0.5f);
             }
-            note.text = last != null ? last.text : AdventSystem.Waiting ? "Tipp auf ein Türchen mit Schleife. Verpasste Türchen darfst du bis nach Weihnachten nachholen." : "Morgen geht das nächste Türchen auf. Pünktchen zappelt schon.";
+            note.text = last != null ? last.text : AdventSystem.Waiting ? "Tipp auf ein Türchen mit Schleife. Verpasste Türchen darfst du bis nach Weihnachten nachholen." : AdventSystem.AllOpen ? "Alle Türchen sind offen. Das ganze Tal wünscht dir frohe Weihnachten!" : "Morgen geht das nächste Türchen auf. Pünktchen zappelt schon.";
         }
 
         private void Tap(DoorData d)

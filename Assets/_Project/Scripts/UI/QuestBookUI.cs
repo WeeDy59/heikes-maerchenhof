@@ -198,7 +198,7 @@ namespace HeikesMaerchenhof
                 RectTransform a = Card(130, AdventSystem.Waiting);
                 UIFactory.Image("Kranz", a, "deco_adventskranz", -670, 0, 104, 104);
                 UIFactory.Text(a, "Der Adventskalender", -170, 24, 860, 48, 33, TextAlignmentOptions.Left, true);
-                UIFactory.Text(a, AdventSystem.Waiting ? "Ein Türchen wartet auf dich!" : "Morgen geht das nächste Türchen auf.", -170, -24, 860, 42, 26, TextAlignmentOptions.Left).color = UIFactory.InkSoft;
+                UIFactory.Text(a, AdventSystem.Waiting ? "Ein Türchen wartet auf dich!" : AdventSystem.AllOpen ? "Alle Türchen sind offen. Frohe Weihnachten!" : "Morgen geht das nächste Türchen auf.", -170, -24, 860, 42, 26, TextAlignmentOptions.Left).color = UIFactory.InkSoft;
                 UIFactory.Button(a, "ui_btn_gold", "Ansehen", 600, 0, 240, 80, () => { Close(); AdventUI.Instance.Open(); }, 30);
             }
             for (int i = 0; i < e.tasks.Count; i++)
