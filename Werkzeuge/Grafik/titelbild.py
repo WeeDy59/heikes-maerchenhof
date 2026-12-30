@@ -103,7 +103,8 @@ def szene(winter, W_, H_, spp):
     at = lambda fn, a, d, sc=1, rz=0: place(fn, *L2(a, d), z(a, d) - .02, sc, rz)
 
     # ---- Häuschen, Mühle, Scheune
-    at(buildings.farmhouse, *HAUS, 1.42); at(lambda: buildings.mill(), 10.4, 15.5, 1.75); at(land.blades_, 10.4, 15.5, 1.75); at(buildings.barn, -7.6, 15.8, 1.35)
+    at(buildings.farmhouse, *HAUS, 1.42); at(buildings.barn, -7.6, 15.8, 1.35)
+    if W_ >= H_: at(lambda: buildings.mill(), 10.4, 15.5, 1.75); at(land.blades_, 10.4, 15.5, 1.75)  # im Hochformat wäre nur ein Flügel zu sehen
     at(buildings.well, 6.3, 5.0, 1.0)
 
     # ---- Heike mit Hund, Katze und Pünktchen
@@ -172,7 +173,8 @@ def szene(winter, W_, H_, spp):
         lampe(1.6, -5.2, 2.2, 55, .8, (1, .80, .62))  # warmes Licht auf Heike und die Tiere
     else:
         sun(4.1, (-1.35, -.55, .95), (1, .78, .50), .66, (.80, .76, .98))
-    cam_persp((*(np.array(L2(.6, -11.5))), 3.25), (*(np.array(L2(.6, 6))), 1.10), 58)
+    if H_ > W_: cam_persp((*(np.array(L2(3.0, -11.5))), 3.25), (*(np.array(L2(2.3, 6))), .55), 42)  # Hochformat für die Webseite auf dem Handy
+    else: cam_persp((*(np.array(L2(.6, -11.5))), 3.25), (*(np.array(L2(.6, 6))), 1.10), 58)
     s.render.resolution_x = W_; s.render.resolution_y = H_; s.render.resolution_percentage = 100; s.cycles.samples = spp
     s.render.filepath = os.path.join(kit.OUT, 'titel_' + ('winter' if winter else 'sommer') + '.png'); bpy.ops.render.render(write_still=True)
 
