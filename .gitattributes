@@ -22,3 +22,9 @@
 
 # GitHub Pages kann keine LFS-Dateien ausliefern, deshalb liegt die Installationsseite normal im Repository
 docs/** -filter -diff -merge
+
+# Browserspiel: liegt normal im Repository, damit es direkt ausgeliefert werden kann
+Browserspiel/** -filter
+*.bin binary
+*.webp binary
+*.woff2 binary
