@@ -389,6 +389,41 @@
    ]
   },
   {
+   "id": "m46",
+   "title": "Die sprechende Vogelscheuche",
+   "level": 8,
+   "chapter": 1,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "hafer",
+   "count": 6,
+   "taler": 115,
+   "lines": [
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "Pünktchen, warum steht die Vogelscheuche heute woanders?"
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "froehlich",
+     "text": "Sie wollte auch mal was sehen!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "Und hat sie das gesagt?"
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "Sie hat nicht Nein gesagt!"
+    }
+   ]
+  },
+  {
    "id": "m12",
    "title": "Die Leiter",
    "level": 9,
@@ -651,6 +686,39 @@
    ]
   },
   {
+   "id": "m47",
+   "title": "Der Apfel der Versöhnung",
+   "level": 12,
+   "chapter": 1,
+   "helpers": [],
+   "pets": [
+    "hund",
+    "katze"
+   ],
+   "fishing": false,
+   "zone": 0,
+   "item": "apfel",
+   "count": 3,
+   "taler": 165,
+   "lines": [
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "{hund} und {katze} haben sich gestritten. Um einen Sonnenfleck."
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Rückt doch einfach ein bisschen zusammen."
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "geruehrt",
+     "text": "Eine Stunde später liegen beide darin. Der Fleck ist längst weitergewandert, aber das ist ihnen nicht aufgefallen."
+    }
+   ]
+  },
+  {
    "id": "m19",
    "title": "Warum?",
    "level": 13,
@@ -825,6 +893,41 @@
    ]
   },
   {
+   "id": "m48",
+   "title": "Regen auf dem Dach",
+   "level": 15,
+   "chapter": 1,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "pfefferminze",
+   "count": 6,
+   "taler": 200,
+   "lines": [
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Hörst du den Regen, Pünktchen? Ich mag das Geräusch."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "neugierig",
+     "text": "Es klingt wie ganz viele kleine Leute, die applaudieren."
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Und wem applaudieren sie?"
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "geruehrt",
+     "text": "Uns. Weil wir heute alles geschafft haben. Und das, was wir nicht geschafft haben, auch."
+    }
+   ]
+  },
+  {
    "id": "m23",
    "title": "Brunos Suppe",
    "level": 16,
@@ -887,6 +990,36 @@
    ]
   },
   {
+   "id": "m49",
+   "title": "Fridolin sucht seine Brille",
+   "level": 16,
+   "chapter": 2,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "walnuss",
+   "count": 3,
+   "taler": 210,
+   "lines": [
+    {
+     "speaker": "fridolin",
+     "mood": "neugierig",
+     "text": "Heike, hast du meine Brille gesehen?"
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Auf deiner Stirn, Fridolin."
+    },
+    {
+     "speaker": "fridolin",
+     "mood": "froehlich",
+     "text": "Ah! Dann suche ich jetzt nur noch, was ich lesen wollte."
+    }
+   ]
+  },
+  {
    "id": "m25",
    "title": "Nachts am Brunnen",
    "level": 17,
@@ -913,6 +1046,41 @@
      "speaker": "puenktchen",
      "mood": "geruehrt",
      "text": "Einen für dich, einen für mich. Meiner ist der, der wackelt. Den mag ich lieber."
+    }
+   ]
+  },
+  {
+   "id": "m50",
+   "title": "Das Gurkenglas",
+   "level": 17,
+   "chapter": 4,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "gurkensalat",
+   "count": 1,
+   "taler": 225,
+   "lines": [
+    {
+     "speaker": "berta",
+     "mood": "neugierig",
+     "text": "Kindchen, kriegst du das Glas auf? Ich drehe schon den ganzen Morgen."
+    },
+    {
+     "speaker": "jonas",
+     "mood": "froehlich",
+     "text": "Darf ich?"
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Es macht plopp. Jonas geht wieder. Berta schaut ihm nach und dreht das Glas heimlich wieder zu."
+    },
+    {
+     "speaker": "berta",
+     "mood": "froehlich",
+     "text": "Man muss den Männern auch mal was gönnen."
     }
    ]
   },
@@ -973,6 +1141,73 @@
      "speaker": "clara",
      "mood": "froehlich",
      "text": "Ich habe es dreimal gesagt. Und ihm deinen Honig geschenkt. Morgen kommt er zum Kaffee."
+    }
+   ]
+  },
+  {
+   "id": "m51",
+   "title": "Knut erschrickt",
+   "level": 19,
+   "chapter": 1,
+   "helpers": [
+    "knut"
+   ],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "kartoffel",
+   "count": 8,
+   "taler": 250,
+   "lines": [
+    {
+     "speaker": "knut",
+     "mood": "neugierig",
+     "text": "Huch!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "Was ist denn, Knut?"
+    },
+    {
+     "speaker": "knut",
+     "mood": "froehlich",
+     "text": "Ein Marienkäfer. Er ist auf mir gelandet. Jetzt darf ich mich nicht bewegen."
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Knut steht so bis zum Abendbrot. Der Marienkäfer ist längst weg. Aber sicher ist sicher."
+    }
+   ]
+  },
+  {
+   "id": "m52",
+   "title": "Der Brief an die Sonne",
+   "level": 20,
+   "chapter": 12,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "sonnenblume",
+   "count": 6,
+   "taler": 260,
+   "lines": [
+    {
+     "speaker": "lotte",
+     "mood": "stolz",
+     "text": "Ich habe der Sonne einen Brief geschrieben! Ich habe ihn auf die Wiese gelegt, mit der Schrift nach oben!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "Und was steht darin?"
+    },
+    {
+     "speaker": "lotte",
+     "mood": "geruehrt",
+     "text": "„Danke. Du musst nicht jeden Tag kommen. Aber es wäre schön.“"
     }
    ]
   },
@@ -1104,6 +1339,38 @@
    ]
   },
   {
+   "id": "m53",
+   "title": "Anton und die Zeit",
+   "level": 24,
+   "chapter": 1,
+   "helpers": [
+    "anton"
+   ],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "pflaume",
+   "count": 4,
+   "taler": 310,
+   "lines": [
+    {
+     "speaker": "anton",
+     "mood": "froehlich",
+     "text": "Weißt du, Mädchen, ich hab nie Eile gehabt. Und war trotzdem immer fertig."
+    },
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "Wie macht man das?"
+    },
+    {
+     "speaker": "anton",
+     "mood": "stolz",
+     "text": "Man hört einfach auf, wenn es dunkel wird."
+    }
+   ]
+  },
+  {
    "id": "m41",
    "title": "Der Wald hört zu",
    "level": 25,
@@ -1177,6 +1444,36 @@
    ]
   },
   {
+   "id": "m54",
+   "title": "Drei Hüte",
+   "level": 27,
+   "chapter": 13,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 5,
+   "item": "alpakawolle",
+   "count": 1,
+   "taler": 340,
+   "lines": [
+    {
+     "speaker": "hinnerk",
+     "mood": "neugierig",
+     "text": "Min Deern, welcher Hut ist seriöser? Der hier? Oder der?"
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Der mit der Blume."
+    },
+    {
+     "speaker": "hinnerk",
+     "mood": "ueberrascht",
+     "text": "Da war doch gar keine … ROSALIE!"
+    }
+   ]
+  },
+  {
    "id": "m30",
    "title": "Das Boot im Trockenen",
    "level": 28,
@@ -1203,6 +1500,43 @@
      "speaker": "hinnerk",
      "mood": "geruehrt",
      "text": "Nö. Es hat Geburtstag. Da darf es sich aussuchen, wo es sein will. Es wollte mal die Blumen sehen."
+    }
+   ]
+  },
+  {
+   "id": "m55",
+   "title": "Brunos Kochstunde",
+   "level": 29,
+   "chapter": 1,
+   "helpers": [
+    "bruno"
+   ],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "ofengemuese",
+   "count": 1,
+   "taler": 370,
+   "lines": [
+    {
+     "speaker": "bruno",
+     "mood": "stolz",
+     "text": "Und jetzt werfen wir die Paprika hoch! Und fangen sie mit dem Topf!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "ueberrascht",
+     "text": "Ich habe sie! Ich habe sie wirklich!"
+    },
+    {
+     "speaker": "bruno",
+     "mood": "froehlich",
+     "text": "Bravo! Und nun das Ei."
+    },
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "… Bruno?"
     }
    ]
   },
@@ -1242,6 +1576,100 @@
    ]
   },
   {
+   "id": "m56",
+   "title": "Greta hat Schluckauf",
+   "level": 31,
+   "chapter": 1,
+   "helpers": [
+    "greta"
+   ],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "himbeere",
+   "count": 8,
+   "taler": 390,
+   "lines": [
+    {
+     "speaker": "greta",
+     "mood": "neugierig",
+     "text": "La la — hicks — la!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Oh je. Halt mal die Luft an!"
+    },
+    {
+     "speaker": "greta",
+     "mood": "stolz",
+     "text": "Nein, warte! Das passt genau in den — hicks — Refrain!"
+    }
+   ]
+  },
+  {
+   "id": "m57",
+   "title": "Der Mann, der nur schauen wollte",
+   "level": 33,
+   "chapter": 1,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "rose",
+   "count": 6,
+   "taler": 420,
+   "lines": [
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Am Zaun steht ein Wanderer. Er schaut schon eine ganze Weile."
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Möchten Sie hereinkommen?"
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "geruehrt",
+     "text": "„Nein, danke“, sagt er. „Ich wollte nur mal sehen, ob es so etwas noch gibt.“ Dann lächelt er und geht weiter. Ein kleines bisschen aufrechter."
+    }
+   ]
+  },
+  {
+   "id": "m58",
+   "title": "Oskar oben",
+   "level": 35,
+   "chapter": 1,
+   "helpers": [
+    "oskar"
+   ],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "birne",
+   "count": 6,
+   "taler": 440,
+   "lines": [
+    {
+     "speaker": "oskar",
+     "mood": "stolz",
+     "text": "Heike! Ich bin so hoch, ich sehe das Mittagessen von MORGEN!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Und was gibt es?"
+    },
+    {
+     "speaker": "oskar",
+     "mood": "neugierig",
+     "text": "Suppe! Aber sie ist noch weit weg!"
+    }
+   ]
+  },
+  {
    "id": "m37",
    "title": "Die lange Leitung",
    "level": 36,
@@ -1268,6 +1696,143 @@
      "speaker": "flora",
      "mood": "froehlich",
      "text": "Das soll er ja. Es war ein Lob für die Frösche. Ich war zu schüchtern, es ihnen selbst zu sagen."
+    }
+   ]
+  },
+  {
+   "id": "m59",
+   "title": "Das verkehrte Rezept",
+   "level": 37,
+   "chapter": 4,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "mondtorte",
+   "count": 1,
+   "taler": 460,
+   "lines": [
+    {
+     "speaker": "berta",
+     "mood": "ueberrascht",
+     "text": "Ich habe Salz und Zucker verwechselt! Die ganze Torte!"
+    },
+    {
+     "speaker": "jonas",
+     "mood": "geruehrt",
+     "text": "Schmeckt."
+    },
+    {
+     "speaker": "berta",
+     "mood": "neugierig",
+     "text": "Du isst das schon das dritte Stück!"
+    },
+    {
+     "speaker": "jonas",
+     "mood": "geruehrt",
+     "text": "Schmeckt nach dir."
+    },
+    {
+     "speaker": "berta",
+     "mood": "geruehrt",
+     "text": "… Ach, du. Gib mir auch eins. Igitt. Ist das schrecklich. Noch eins."
+    }
+   ]
+  },
+  {
+   "id": "m60",
+   "title": "Rosalie probiert den Aufzug",
+   "level": 39,
+   "chapter": 16,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 6,
+   "item": "pfirsich",
+   "count": 4,
+   "taler": 490,
+   "lines": [
+    {
+     "speaker": "aurelius",
+     "mood": "stolz",
+     "text": "Mein Sternenaufzug! Zwei Seile, ein Korb und die Gesetze der Physik!"
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Der Korb steigt. Der Korb hält. Der Korb schaukelt."
+    },
+    {
+     "speaker": "aurelius",
+     "mood": "neugierig",
+     "text": "Er sollte dort oben eigentlich nicht stehen bleiben."
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Dann reiche ich dir den Tee mit der Heugabel hoch."
+    }
+   ]
+  },
+  {
+   "id": "m61",
+   "title": "Mila und das Echo",
+   "level": 41,
+   "chapter": 1,
+   "helpers": [
+    "mila"
+   ],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "glueckshufeisen",
+   "count": 1,
+   "taler": 510,
+   "lines": [
+    {
+     "speaker": "mila",
+     "mood": "neugierig",
+     "text": "Die Ponys glauben, hinter dem Hügel wohnen andere Ponys. Weil es immer zurückwiehert."
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Und hast du es ihnen erklärt?"
+    },
+    {
+     "speaker": "mila",
+     "mood": "froehlich",
+     "text": "Nein. Sie freuen sich doch so, dass immer jemand antwortet."
+    }
+   ]
+  },
+  {
+   "id": "m62",
+   "title": "Die Medaille",
+   "level": 43,
+   "chapter": 1,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "gold_erdbeere",
+   "count": 4,
+   "taler": 540,
+   "lines": [
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "Achtung! Preisverleihung! Heike bekommt die Goldene Kartoffel für den besten Donnerstag!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "ueberrascht",
+     "text": "Oh! Danke! Aber heute ist doch gar nicht …"
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "NICHT die Rede unterbrechen!"
     }
    ]
   },
@@ -1367,6 +1932,73 @@
    ]
   },
   {
+   "id": "m63",
+   "title": "Friedas Reihe",
+   "level": 47,
+   "chapter": 1,
+   "helpers": [
+    "frieda"
+   ],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "karotte",
+   "count": 12,
+   "taler": 580,
+   "lines": [
+    {
+     "speaker": "frieda",
+     "mood": "neugierig",
+     "text": "Heike! Da ist eine Karotte außerhalb der Reihe!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Vielleicht wollte sie mal raus."
+    },
+    {
+     "speaker": "frieda",
+     "mood": "froehlich",
+     "text": "… Ich habe ihr einen kleinen Zaun gemacht. Jetzt ist sie eine eigene Reihe."
+    }
+   ]
+  },
+  {
+   "id": "m64",
+   "title": "Ein Stuhl zu viel",
+   "level": 49,
+   "chapter": 4,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "honigkuchen",
+   "count": 2,
+   "taler": 610,
+   "lines": [
+    {
+     "speaker": "berta",
+     "mood": "neugierig",
+     "text": "Ich habe einen Teller zu viel hingestellt. Wer fehlt denn?"
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Keiner. Alle sind da."
+    },
+    {
+     "speaker": "berta",
+     "mood": "froehlich",
+     "text": "Dann lasse ich ihn stehen. Irgendwer kommt immer."
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "geruehrt",
+     "text": "Es klopft."
+    }
+   ]
+  },
+  {
    "id": "m34",
    "title": "Berta schreibt eine Einkaufsliste",
    "level": 50,
@@ -1393,6 +2025,61 @@
      "speaker": "berta",
      "mood": "geruehrt",
      "text": "Er sagt, das sind Herzen. Er übt noch."
+    }
+   ]
+  },
+  {
+   "id": "m65",
+   "title": "Hinnerk lernt stricken",
+   "level": 51,
+   "chapter": 20,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "wollschal",
+   "count": 1,
+   "taler": 630,
+   "lines": [
+    {
+     "speaker": "hinnerk",
+     "mood": "stolz",
+     "text": "Zwei rechts, zwei links! Das ist wie Knoten, nur weicher!"
+    },
+    {
+     "speaker": "rosalie",
+     "mood": "froehlich",
+     "text": "Was wird es denn?"
+    },
+    {
+     "speaker": "hinnerk",
+     "mood": "neugierig",
+     "text": "Es sollte ein Topflappen werden. Jetzt hat es Ärmel."
+    }
+   ]
+  },
+  {
+   "id": "m66",
+   "title": "Der letzte Regen im April",
+   "level": 53,
+   "chapter": 1,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "hortensie",
+   "count": 8,
+   "taler": 660,
+   "lines": [
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Wie frisch es riecht. Als hätte jemand die Welt gewaschen."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "froehlich",
+     "text": "Und zum Trocknen hingehängt! Da drüben hängt der Regenbogen noch auf der Leine!"
     }
    ]
   },
@@ -1457,6 +2144,431 @@
      "speaker": "heike",
      "mood": "geruehrt",
      "text": "Da werden bald viele Leute sitzen und „Ach“ sagen."
+    }
+   ]
+  },
+  {
+   "id": "m67",
+   "title": "Pauline und die Abkürzung",
+   "level": 59,
+   "chapter": 30,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "lavendel",
+   "count": 10,
+   "taler": 730,
+   "lines": [
+    {
+     "speaker": "pauline",
+     "mood": "stolz",
+     "text": "Abkürzung!"
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "ueberrascht",
+     "text": "Man hört eine Klingel, ein Rascheln und dann sehr viele Blätter."
+    },
+    {
+     "speaker": "pauline",
+     "mood": "froehlich",
+     "text": "Guten Morgen, Heike! Die Hecke ist übrigens jetzt auch eine Tür!"
+    }
+   ]
+  },
+  {
+   "id": "m68",
+   "title": "Mathilde zählt Falten",
+   "level": 61,
+   "chapter": 30,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "herzapfel",
+   "count": 3,
+   "taler": 750,
+   "lines": [
+    {
+     "speaker": "mathilde",
+     "mood": "neugierig",
+     "text": "Schau mal, die hier. Die ist vom Lachen. Und die auch. Und die ist von Jette."
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Von Jette?"
+    },
+    {
+     "speaker": "mathilde",
+     "mood": "stolz",
+     "text": "Von dem Tag, als sie den Ziegenbock ins Rathaus gelassen hat! Die ist auch vom Lachen. Aber erst seit später."
+    }
+   ]
+  },
+  {
+   "id": "m69",
+   "title": "Sand im Schuh",
+   "level": 64,
+   "chapter": 1,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 11,
+   "item": "muschel",
+   "count": 2,
+   "taler": 790,
+   "lines": [
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Ich habe schon wieder Sand im Schuh. Seit Tagen."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "neugierig",
+     "text": "Schüttel ihn doch aus!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Lieber nicht. Dann ist das Meer ja weg."
+    }
+   ]
+  },
+  {
+   "id": "m70",
+   "title": "Fiete lacht",
+   "level": 66,
+   "chapter": 33,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 11,
+   "item": "makrele",
+   "count": 2,
+   "taler": 810,
+   "lines": [
+    {
+     "speaker": "enno",
+     "mood": "stolz",
+     "text": "Opa hat heute dreimal gelacht!"
+    },
+    {
+     "speaker": "fiete",
+     "mood": "neugierig",
+     "text": "Zweimal."
+    },
+    {
+     "speaker": "enno",
+     "mood": "stolz",
+     "text": "Und dann noch einmal, als er gesagt hat, zweimal!"
+    }
+   ]
+  },
+  {
+   "id": "m71",
+   "title": "Ebbe und Flut",
+   "level": 67,
+   "chapter": 32,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 11,
+   "item": "strandrose",
+   "count": 8,
+   "taler": 820,
+   "lines": [
+    {
+     "speaker": "enno",
+     "mood": "neugierig",
+     "text": "Wo geht das Meer eigentlich hin, wenn es weg ist?"
+    },
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "Hm. Vielleicht besucht es jemanden."
+    },
+    {
+     "speaker": "enno",
+     "mood": "geruehrt",
+     "text": "Dann ist es aber gut, dass es immer wieder nach Hause kommt."
+    }
+   ]
+  },
+  {
+   "id": "m72",
+   "title": "Robbe mit Meinung",
+   "level": 69,
+   "chapter": 33,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 11,
+   "item": "hering",
+   "count": 3,
+   "taler": 850,
+   "lines": [
+    {
+     "speaker": "fiete",
+     "mood": "neugierig",
+     "text": "Frau Petersen liegt auf meinem Platz."
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Sag ihr doch, sie soll rücken."
+    },
+    {
+     "speaker": "fiete",
+     "mood": "geruehrt",
+     "text": "Hab ich. Jetzt lieg ich auf ihrem."
+    }
+   ]
+  },
+  {
+   "id": "m73",
+   "title": "Clara und die Möwe",
+   "level": 70,
+   "chapter": 4,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "olive",
+   "count": 4,
+   "taler": 860,
+   "lines": [
+    {
+     "speaker": "clara",
+     "mood": "neugierig",
+     "text": "Diese Möwe kommt jeden Tag und bezahlt mit einem Knopf. Heute hat sie ZWEI gebracht."
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Vielleicht möchte sie etwas Größeres."
+    },
+    {
+     "speaker": "clara",
+     "mood": "geruehrt",
+     "text": "Nein. Ich glaube, der zweite war Trinkgeld."
+    }
+   ]
+  },
+  {
+   "id": "m74",
+   "title": "Pinguinpost",
+   "level": 75,
+   "chapter": 30,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "schneekristall",
+   "count": 1,
+   "taler": 920,
+   "lines": [
+    {
+     "speaker": "pauline",
+     "mood": "stolz",
+     "text": "Ich habe einen neuen Kollegen! Er ist klein, er ist pünktlich, und er trägt schon Uniform!"
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Hinter Pauline watschelt ein Pinguin mit einer sehr kleinen Tasche."
+    },
+    {
+     "speaker": "pauline",
+     "mood": "neugierig",
+     "text": "Er kann nur leider nicht Fahrrad fahren. Er sitzt im Korb und winkt."
+    }
+   ]
+  },
+  {
+   "id": "m75",
+   "title": "Der Traum der Schnecke",
+   "level": 79,
+   "chapter": 40,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 12,
+   "item": "traumbeere",
+   "count": 2,
+   "taler": 970,
+   "lines": [
+    {
+     "speaker": "linnea",
+     "mood": "froehlich",
+     "text": "Frau Schnecke hat geträumt, sie wäre schnell!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "Und? Wie war es?"
+    },
+    {
+     "speaker": "linnea",
+     "mood": "geruehrt",
+     "text": "Sie sagt, sie hat fast nichts gesehen. Sie ist froh, dass sie wieder wach ist."
+    }
+   ]
+  },
+  {
+   "id": "m76",
+   "title": "Zu laut geniest",
+   "level": 81,
+   "chapter": 40,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 12,
+   "item": "zuckerwatte",
+   "count": 3,
+   "taler": 990,
+   "lines": [
+    {
+     "speaker": "heike",
+     "mood": "ueberrascht",
+     "text": "Hatschi!"
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "ueberrascht",
+     "text": "Dreihundert Schmetterlinge fliegen auf, vier Pilze fallen um, und Onkel Falter landet in der Teekanne."
+    },
+    {
+     "speaker": "linnea",
+     "mood": "stolz",
+     "text": "GESUNDHEIT! Das war die größte Neuigkeit seit einer Woche!"
+    }
+   ]
+  },
+  {
+   "id": "m77",
+   "title": "Jonas' kleinste Tür",
+   "level": 83,
+   "chapter": 2,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 12,
+   "item": "walnuss",
+   "count": 6,
+   "taler": 1020,
+   "lines": [
+    {
+     "speaker": "jonas",
+     "mood": "geruehrt",
+     "text": "Hab eine Tür gebaut. Für einen Käfer. Er hat dreimal geklingelt, um zu gucken, ob sie funktioniert."
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Und?"
+    },
+    {
+     "speaker": "jonas",
+     "mood": "stolz",
+     "text": "Er wohnt da jetzt."
+    }
+   ]
+  },
+  {
+   "id": "m78",
+   "title": "Lotte liest vor",
+   "level": 85,
+   "chapter": 12,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 12,
+   "item": "mondscheintee",
+   "count": 1,
+   "taler": 1040,
+   "lines": [
+    {
+     "speaker": "lotte",
+     "mood": "geruehrt",
+     "text": "„… und dann sagte der Bär …“ Heike, sie sind eingeschlafen. Alle! Habe ich etwas falsch gemacht?"
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Nein, Lotte. Das ist jetzt wieder gewöhnliches Schlafen. Das ist das gute."
+    },
+    {
+     "speaker": "lotte",
+     "mood": "froehlich",
+     "text": "Dann lese ich ganz leise weiter. Für den Bären."
+    }
+   ]
+  },
+  {
+   "id": "m79",
+   "title": "Warum immer morgens",
+   "level": 88,
+   "chapter": 1,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "morgensternkuchen",
+   "count": 1,
+   "taler": 1080,
+   "lines": [
+    {
+     "speaker": "puenktchen",
+     "mood": "neugierig",
+     "text": "Heike, warum gehst du eigentlich jeden Morgen zuerst zu den Hühnern?"
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Weil sie Hunger haben."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "geruehrt",
+     "text": "Und dann?"
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Und dann ist schon wieder Tag. Und das ist doch schön."
+    }
+   ]
+  },
+  {
+   "id": "m80",
+   "title": "Ein sehr alter Zaun",
+   "level": 91,
+   "chapter": 2,
+   "helpers": [],
+   "pets": [],
+   "fishing": false,
+   "zone": 0,
+   "item": "herzapfel",
+   "count": 6,
+   "taler": 1110,
+   "lines": [
+    {
+     "speaker": "fridolin",
+     "mood": "geruehrt",
+     "text": "Schau, Heike. Der Pfosten da am Tor. Auf dem hat Pünktchen gesessen, als du gekommen bist."
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Er ist ein bisschen schief geworden."
+    },
+    {
+     "speaker": "fridolin",
+     "mood": "froehlich",
+     "text": "Ich hab dem Jonas verboten, ihn gerade zu machen. Manche Sachen müssen genau so bleiben."
     }
    ]
   }

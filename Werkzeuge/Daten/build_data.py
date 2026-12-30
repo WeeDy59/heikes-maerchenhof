@@ -62,6 +62,14 @@ hortensie|Hortensie|Hortensien|22|9000||Rosa oder blau, je nachdem, was die Erde
 aurorarose|Aurorarose|Aurorarosen|48|25200|m|In ihren Blättern tanzt das Nordlicht, auch bei Tage.
 laternenblume|Laternenblume|Laternenblumen|50|23400|m|Sie leuchtet, sobald jemand freundlich zu ihr ist.
 klangglocke|Klangglocke|Klangglocken|52|28800|m|Wer sie gießt, bekommt ein kleines Konzert.'''
+C+='''
+artischocke|Artischocke|Artischocken|58|18000||Blatt für Blatt ein kleines Geduldspiel, und ganz innen sitzt das Herz.
+strandrose|Strandrose|Strandrosen|61|19800||Blüht im Sand, trotzt dem Wind und duftet nach Ferien.
+perlenblume|Perlenblume|Perlenblumen|66|27000|m|In jeder Blüte liegt eine Perle aus Licht. Sie mag Geschichten vom Meer.
+zuckererbse|Zuckererbse|Zuckererbsen|69|21600||Wächst in schnurgeraden Reihen. Frieda ist völlig begeistert.
+traumbeere|Traumbeere|Traumbeeren|76|28800|bm|Wer davon nascht, findet mit geschlossenen Augen ins Feental.
+regenbogenrose|Regenbogenrose|Regenbogenrosen|84|32400|m|Sie wächst dort, wo jemand gleichzeitig lacht und weint.
+morgenstern|Morgenstern|Morgensterne|90|34200|m|Öffnet sich genau in der Minute zwischen Nacht und Tag.'''
 C='\n'.join(sorted(C.split('\n'),key=lambda l:int(l.split('|')[3])))
 crops=[]
 for l in C.split('\n'):
@@ -90,6 +98,10 @@ T+='''
 zitronenbaum|Zitronenbaum|zitrone|Zitrone|Zitronen|21|95|3900|Lächelt sauer und duftet süß.
 feigenbaum|Feigenbaum|feige|Feige|Feigen|29|135|7400|Kam aus dem Süden, wollte nur kurz bleiben und fand es schön.
 laternenbaum|Laternenbaum|leuchtfrucht|Leuchtfrucht|Leuchtfrüchte|50|170|11000|Ein Geschenk aus dem Apfeltal. Damit sich Freunde auch im Dunkeln finden.'''
+T+='''
+herzapfelbaum|Herzapfelbaum|herzapfel|Herzapfel|Herzäpfel|57|180|13000|Aus Mathildes Apfelkern gewachsen. Trägt nur, wo viel gelacht wird.
+olivenbaum|Olivenbaum|olive|Olive|Oliven|64|190|15500|Kam mit einem Schiff und wartete hinter dem Schuppen, bis jemand fragte.
+zuckerwattebaum|Zuckerwattebaum|zuckerwatte|Zuckerwatte|Zuckerwatte|78|210|21000|Bei Wind sollte man den Mund offen lassen.'''
 T='\n'.join(sorted(T.split('\n'),key=lambda l:int(l.split('|')[5])))
 trees=[]
 for l in T.split('\n'):
@@ -114,6 +126,9 @@ einhorn|Einhornhain|Einhorn|Einhörner|regenbogenstaub|Regenbogenstaub|Regenboge
 A+='''
 reh|Rehwiese|Reh|Rehe|gluecksklee|Glücksklee|Glücksklee|futter_klee|23|85|7200|Scheu, neugierig und mit den längsten Wimpern des Waldes.|Vier Blätter, eins für jeden, den man gernhat.|Das Reh legt dir für einen Moment den Kopf auf die Schulter.
 pfau|Pfauengarten|Pfau|Pfauen|pfauenfeder|Pfauenfeder|Pfauenfedern|futter_koerner|28|95|10500|Er weiß, dass er schön ist. Er freut sich aber, wenn es jemand sagt.|Schillert in allen Farben, die ein See sich ausdenken kann.|Der Pfau schlägt ein Rad, nur für dich.'''
+A+='''
+robbe|Robbenbucht|Robbe|Robben|muschel|Muschel|Muscheln|fischbrot|63|170|22000|Sie liegt gern in der Sonne und hat zu allem eine Meinung.|Wer sie ans Ohr hält, nimmt das Meer mit nach Hause.|Die Robbe legt dir ganz ernst eine Flosse auf den Fuß.
+pinguin|Pinguin-Iglu|Pinguin|Pinguine|schneekristall|Schneekristall|Schneekristalle|fischbrot|71|190|28000|Kleine Herren im Frack, die an einer Kreuzung nicht aufgepasst haben.|Schmilzt nicht. Er hat beschlossen zu bleiben.|Der Pinguin verbeugt sich und sagt: „Mööp.“'''
 A='\n'.join(sorted(A.split('\n'),key=lambda l:int(l.split('|')[8])))
 animals=[]
 for l in A.split('\n'):
@@ -139,6 +154,12 @@ hecht|Hecht|Hechte|see||28|12|4|50|125|140|Schaut streng und meint es überhaupt
 seerosenwels|Seerosenwels|Seerosenwelse|see||30|6|5|80|190|220|Trägt sonntags eine Blüte. Es ist immer Sonntag.
 sternenfisch|Sternenfisch|Sternenfische|see|nacht|32|7|5|20|50|260|Als die Sterne im See badeten, blieb einer von ihnen einfach da.
 regenbogenfisch|Regenbogenfisch|Regenbogenfische|see|tag|34|4|5|20|60|400|Nach jedem Sommerregen bekommt er eine Farbe dazu.
+hering|Hering|Heringe|meer||62|30|1|18|35|110|Schwimmt nie allein. Er hat dreitausend Cousins.
+scholle|Scholle|Schollen|meer||62|22|2|25|60|150|Liegt flach und tut so, als wäre sie ein Teppich.
+makrele|Makrele|Makrelen|meer||62|20|3|25|55|190|Trägt Wellen auf dem Rücken, damit sie ihr Zuhause nicht vergisst.
+krabbe|Strandkrabbe|Strandkrabben|meer||64|13|3|6|15|230|Läuft seitwärts, weil es dort auch schön ist.
+seepferdchen|Seepferdchen|Seepferdchen|meer|tag|66|7|5|8|22|380|Das kleinste Pony der Welt. Mila möchte ihm einen Sattel nähen.
+mondfisch|Mondfisch|Mondfische|meer|nacht|68|6|6|90|260|460|Rund, freundlich und ein bisschen verschlafen. Der Mond ist sein Onkel.
 theodor|Der alte Theodor|Der alte Theodor|see||36|1|7|180|240|0|So alt wie der See selbst. Die Mütze stand schon immer ihm am besten.'''
 fish=[]
 for l in FI.split('\n'):
@@ -192,7 +213,7 @@ gurkensalat|ws_gemuese|Gurkensalat|7|12|gurke 3,kamille 1|1|So frisch, dass man 
 zwiebelkuchen|ws_gemuese|Zwiebelkuchen|8|18|zwiebel 3,weizen 2,ei 1|1|Man weint beim Schneiden und strahlt beim Essen.
 ofengemuese|ws_gemuese|Buntes Ofengemüse|11|25|paprika 2,tomate 2,zwiebel 1|1|Brunos Spezialität. Er wirft es vorher dreimal in die Luft.
 omas_rotkohl|ws_gemuese|Omas Rotkohl|13|30|rotkohl 2,apfel 1|1|Muss lange schmoren und wird von jedem Umrühren besser.
-hochzeitssuppe|ws_gemuese|Hochzeitssuppe|15|35|karotte 2,kartoffel 1,ei 2,butter 1|1|Nach Käthes Rezept. Mit viel Petersilie und noch mehr Liebe.
+hochzeitssuppe|ws_gemuese|Hochzeitssuppe|15|35|karotte 2,kartoffel 1,ei 2,butter 1|1|Nach Elsbeths Rezept. Mit viel Petersilie und noch mehr Liebe.
 feigensenf|ws_gemuese|Feigensenf|29|45|feige 2,honig 1|1|Süß und scharf zugleich, wie alle guten Geschichten.
 rhabarberkuchen|ws_baeckerei|Rhabarberkuchen|6|16|rhabarber 2,weizen 2,ei 1|1|Außen Zucker, innen ein kleiner Schelm.
 hochzeitstorte|ws_baeckerei|Hochzeitstorte|30|90|ei 3,butter 2,erdbeermarmelade 2,rose 2|1|Mehrere Stockwerke Glück. Bitte in der Nähe nicht niesen!
@@ -230,7 +251,20 @@ honigkerze|ws_kerzen|Honigkerze|22|15|honig 2|1|Brennt mit goldener, ruhiger Fla
 rosenseife|ws_kerzen|Rosenseife|23|30|rose 2,ziegenmilch 1|1|Duftet wie ein Spaziergang durch den Ziergarten.
 lavendelkerze|ws_kerzen|Lavendelkerze|24|25|lavendel 2,honig 1|1|Für Abende, die ein wenig länger dauern dürfen.
 sternenlicht|ws_kerzen|Sternenlicht im Glas|34|60|sternenfeder 1,silbermandel 1,honig 1|1|Ein eingefangenes Funkeln. Es ist freiwillig geblieben.'''
-PL=dict(gemuesesuppe='Gemüsesuppen',gurkensalat='Gurkensalate',zwiebelkuchen='Zwiebelkuchen',johannisgelee='Johannisbeergelees',brombeermarmelade='Brombeermarmeladen',hochzeitssuppe='Hochzeitssuppen',hochzeitstorte='Hochzeitstorten',zitronenlimonade='Zitronenlimonaden',raeucherforelle='Räucherforellen',fischsuppe='Fischersuppen',kraeuterfisch='Kräuterforellen',sternenpastete='Sternenpasteten',krebssuppe='Krebssüppchen',bauernbrot='Bauernbrote',honigkuchen='Honigkuchen',kuerbistorte='Kürbistorten',mondtorte='Mondtorten',fruehlingsstrauss='Frühlingssträuße',sternenkranz='Sternenkränze',rosenkranz='Rosenkränze',wollschal='Wollschals',alpakadecke='Alpakadecken',wolkenpulli='Wolkenpullis',honigkerze='Honigkerzen',lavendelkerze='Lavendelkerzen',rosenseife='Rosenseifen',erdbeerkuchen='Erdbeerkuchen',sternenlicht='Sternenlichter')
+R+='''
+gefuellte_artischocke|ws_gemuese|Gefüllte Artischocke|58|50|artischocke 2,ziegenkaese 1|1|Außen Blätter, innen Käse, und in der Mitte ein Herz.
+herzapfelkuchen|ws_baeckerei|Herzapfelkuchen|59|55|herzapfel 2,butter 1,weizen 2|1|Hält sich eine Woche, wenn man ihn gut versteckt.
+strandrosentee|ws_teestube|Strandrosentee|61|40|strandrose 2,honig 1|1|Rosa wie der Abendhimmel über dem Meer.
+olivenbrot|ws_baeckerei|Olivenbrot|64|45|weizen 3,olive 2|1|Geknetet mit vier Händen und einem alten Streit.
+fischpfanne|ws_fischer|Fietes Fischpfanne|66|60|makrele 1,olive 1,tomate 2|1|Fiete sagt: „Schmeckt.“ Mehr Lob gibt es nicht.
+muschelkette|ws_binderei|Muschelkette|66|55|muschel 2,perlenblume 1|1|Ein kleines Stück Meer zum Umhängen.
+erbsensuppe|ws_gemuese|Erbsensuppe|70|45|zuckererbse 3,karotte 2|1|Genau abgezählt, damit jeder gleich viele Erbsen bekommt.
+traumbeergelee|ws_marmelade|Traumbeergelee|76|60|traumbeere 3|1|Ein Löffel davon, und die Nacht wird weich.
+schneelicht|ws_kerzen|Schneelicht|71|65|schneekristall 1,honig 1|1|Ein Licht aus Schnee, das nicht schmilzt.
+zuckerwatteeis|ws_kaeserei|Zuckerwatteeis|78|60|zuckerwatte 2,milch 1|1|Eine Wolke in der Waffel.
+maerchenmantel|ws_strickstube|Märchenmantel|86|120|wolkenwolle 2,alpakawolle 1,traumbeere 2|1|Er passt immer genau der, für die er gemacht wurde.
+morgensternkuchen|ws_baeckerei|Morgensternkuchen|92|90|morgenstern 2,butter 1,ei 1|1|Er leuchtet so hell, dass man beim Essen keine Lampe braucht.'''
+PL=dict(gefuellte_artischocke='Gefüllte Artischocken',herzapfelkuchen='Herzapfelkuchen',strandrosentee='Strandrosentee',olivenbrot='Olivenbrote',fischpfanne='Fischpfannen',muschelkette='Muschelketten',erbsensuppe='Erbsensuppen',traumbeergelee='Traumbeergelees',schneelicht='Schneelichter',maerchenmantel='Märchenmäntel',morgensternkuchen='Morgensternkuchen',gemuesesuppe='Gemüsesuppen',gurkensalat='Gurkensalate',zwiebelkuchen='Zwiebelkuchen',johannisgelee='Johannisbeergelees',brombeermarmelade='Brombeermarmeladen',hochzeitssuppe='Hochzeitssuppen',hochzeitstorte='Hochzeitstorten',zitronenlimonade='Zitronenlimonaden',raeucherforelle='Räucherforellen',fischsuppe='Fischersuppen',kraeuterfisch='Kräuterforellen',sternenpastete='Sternenpasteten',krebssuppe='Krebssüppchen',bauernbrot='Bauernbrote',honigkuchen='Honigkuchen',kuerbistorte='Kürbistorten',mondtorte='Mondtorten',fruehlingsstrauss='Frühlingssträuße',sternenkranz='Sternenkränze',rosenkranz='Rosenkränze',wollschal='Wollschals',alpakadecke='Alpakadecken',wolkenpulli='Wolkenpullis',honigkerze='Honigkerzen',lavendelkerze='Lavendelkerzen',rosenseife='Rosenseifen',erdbeerkuchen='Erdbeerkuchen',sternenlicht='Sternenlichter')
 recipes=[]
 RL=R.split('\n'); RL.sort(key=lambda l:0 if l.startswith(('futter_','butter|')) else 1)
 for l in RL:
@@ -314,6 +348,23 @@ teleskop|Kleines Teleskop|34|4200|82|1|||Aurelius sagt, der Mond winkt manchmal 
 leuchtturm|Leuchtturm|38|9000|140|1|||Sein Licht sagt jeden Abend: „Ich bin da.“
 glockenbaum|Glockenbaum|44|9800|145|1|||Bei Wind spielt er ein Lied, das jeder von irgendwoher kennt.
 karussell|Sternenkarussell|46|13500|190|2|||Dreht sich mit Musik. Das gelbe Pferdchen ist immer besetzt.'''
+D+='''
+postfahrrad|Luise, das Postrad|57|14000|200|1||r|Gelb, quietschvergnügt und nach dem Parken viel schneller.
+anker|Hinnerks Anker|58|15000|210|1||r|Vierzig Jahre lang blank geputzt. Hält Boote und Brüder zusammen.
+sandburg|Sandburg|60|16000|220|1||r|Mit sieben Türmen und einem Zimmer für jeden.
+wetterhahn|Wetterhahn|62|17000|230|1|||Dreht sich in jede Richtung und bleibt trotzdem, wo er wohnt.
+muschelbrunnen|Muschelbrunnen|64|24000|330|2|||Wer daran lauscht, hört das Meer und manchmal Fiete.
+riesenbuch|Das große Buch|68|21000|270|1||r|Aufgeschlagen auf der Seite, die gerade die schönste ist.
+feenhaus|Feenhäuschen|72|23000|290|1|||Hier wohnt Linnea. Bitte leise anklopfen.
+spieluhr|Spieluhr|76|25000|310|1|||Sie kennt zwei Lieder. Das zweite ist noch nicht fertig.
+regenbogen|Regenbogen|80|34000|430|2||r|Gut erzogen. Und ja, man kann darauf rutschen.
+riesenrad|Riesenrad|86|42000|520|2||r|Von ganz oben sieht man, wie groß alles geworden ist.
+heikestatue|Das Denkmal|96|50000|640|1|||Für die, die mit einem einzigen Beet angefangen hat.
+maibaum|Maibaum|1|1|60|1|tag||Zwei Grad schief. Genau richtig.
+muttertagsherz|Muttertagsherz|1|1|90|1|tag||Für die beste Mama der Welt.
+geburtstagstorte|Geburtstagstorte|1|1|80|1|tag||Diese hier wird nie alle.
+nikolausstiefel|Nikolausstiefel|1|1|60|1|tag||Ordentlich geputzt. Meistens.
+adventskranz|Adventskranz|1|1|80|1|tag||Vier Kerzen, tausend Plätzchenkrümel.'''
 _d=D.split('\n'); D='\n'.join(sorted([l for l in _d if not l.split('|')[6]],key=lambda l:int(l.split('|')[2]))+[l for l in _d if l.split('|')[6]])
 decos=[]
 for l in D.split('\n'):
@@ -322,11 +373,13 @@ for l in D.split('\n'):
     decos.append(dict(id=i,name=n,level=int(lv),cost=int(c),stars=int(st),charm=int(ch),size=int(sz),season=se,rotatable='r' in fl,path='p' in fl,text=t))
 dump('decorations',dict(decorations=decos)); DE={d['id']:d for d in decos}
 # ---------------------------------------------------------------- Level
-TITLES={1:'Neue Hofbesitzerin',3:'Fleißiges Gartenkind',5:'Freundin der Hühner',8:'Honigsammlerin',10:'Hofherrin mit Herz',12:'Lichtungswandlerin',15:'Sternengärtnerin',18:'Hüterin des Bachgartens',21:'Goldfinderin',24:'Festkönigin',26:'Seerosenfreundin',30:'Briefhüterin',34:'Sternenguckerin',38:'Liedersammlerin',42:'Nebelbezwingerin',46:'Seele des Erdbeertals',50:'Märchenbäuerin',60:'Gärtnerin der Träume',75:'Legende des Tals',90:'Herz des Sternensees',100:'Königin aller Erdbeeren'}
+TITLES={1:'Neue Hofbesitzerin',3:'Fleißiges Gartenkind',5:'Freundin der Hühner',8:'Honigsammlerin',10:'Hofherrin mit Herz',12:'Lichtungswandlerin',15:'Sternengärtnerin',18:'Hüterin des Bachgartens',21:'Goldfinderin',24:'Festkönigin',26:'Seerosenfreundin',30:'Briefhüterin',34:'Sternenguckerin',38:'Liedersammlerin',42:'Nebelbezwingerin',46:'Seele des Erdbeertals',50:'Märchenbäuerin',60:'Gärtnerin der Träume',75:'Legende des Tals',57:'Freundin der Gezeiten',66:'Glöcknerin am Meer',78:'Weckerin der Feen',84:'Märchenerzählerin',90:'Herz des Sternensees',96:'Die mit dem Buch ohne Ende',100:'Königin aller Erdbeeren'}
 def need(n): return rd((22+15*n+4.4*n**1.9)/1)
+# Ab Level 10 braucht jedes Level mehr Zeit, damit neue Dinge ueber Monate verteilt freigeschaltet werden
+def slow(n): return 1+max(0,min(n,25)-10)*.1+max(0,min(n,95)-25)*.24
 levels=[]; tt=''
 for n in range(1,101):
-    tt=TITLES.get(n,tt); levels.append(dict(level=n,ep=need(n) if n<=50 else rd(need(50)*(1+.035*(n-50))),taler=nice(15*n+3*n**1.35),stars=3 if n%10==0 else 2 if n%5==0 else 1,title=tt))
+    tt=TITLES.get(n,tt); w_=need(n) if n<=50 else rd(need(50)*(1+.035*(n-50))); levels.append(dict(level=n,ep=rd(w_*slow(n)),worth=w_,taler=nice(15*n+3*n**1.35),stars=3 if n%10==0 else 2 if n%5==0 else 1,title=tt))
 dump('levels',dict(levels=levels))
 # ---------------------------------------------------------------- Zonen
 zones=[dict(id=1,name='Heikes Hauptwiese',level=1,cost=0,text='Hier hat alles angefangen.',bonus='',parcelCost=60,parcelLevel=2),
@@ -338,21 +391,25 @@ dict(id=6,name='Der Sternenhügel',level=34,cost=32000,text='Näher kommt man de
 dict(id=7,name='Die Sonnenfelder',level=10,cost=2200,text='Goldenes Korn bis zum Horizont, und mittendrin ganz viel Unkraut.',bonus='Feldpflanzen ohne Magie, auch Getreide und Gemüse, tragen hier 15 % mehr. Nur Beeren mögen es lieber schattig.',parcelCost=450,parcelLevel=10),
 dict(id=8,name='Der alte Pilzwald',level=22,cost=13000,text='So dicht, dass sogar die Sonne anklopfen muss.',bonus='An den Fundstellen im Wald sammelst du doppelt so viel.',parcelCost=2200,parcelLevel=22),
 dict(id=9,name='Das Winterwunderland',level=46,cost=60000,text='Hier liegt das ganze Jahr Schnee, und keiner weiß, warum.',bonus='In der klaren Luft arbeiten Werkstätten 20 % schneller.',parcelCost=7500,parcelLevel=46),
-dict(id=10,name='Das Apfeltal',level=54,cost=90000,text='Hinter dem Berg, wo Jettes Oma Mathilde wohnt.',bonus='Obstbäume tragen hier 25 % mehr.',parcelCost=11000,parcelLevel=54)]
-NEEDS={2:1,3:2,4:3,5:4,6:5,7:2,8:4,9:6,10:6}
-FINDS={1:'klee walderdbeere kamille himbeere',2:'himbeere johannisbeere brombeere haselnuss holunderbeere',3:'mondbeere sternenblume blaubeere waldpilz honigklee',4:'pfefferminze margerite lavendel vergissmeinnicht lindenbluete',5:'entenfeder schwanenfeder pfefferminze holunderbeere vergissmeinnicht',6:'sternenblume sternkirsche silbermandel mondlilie regenbogenstaub',7:'weizen hafer sonnenblume mais klee',8:'waldpilz haselnuss brombeere walnuss trueffel blaubeere',9:'haselnuss kristallmohn silbermandel sternenfeder gluecksklee',10:'apfel birne holunderbeere goldapfel gluecksklee'}
-for z in zones: z['needs']=NEEDS.get(z['id'],0); z['chapter']={8:7,9:20,10:27}.get(z['id'],0); z['finds']=FINDS[z['id']].split(); z['hello']=[]
+dict(id=10,name='Das Apfeltal',level=54,cost=90000,text='Hinter dem Berg, wo Jettes Oma Mathilde wohnt.',bonus='Obstbäume tragen hier 25 % mehr.',parcelCost=11000,parcelLevel=54),
+dict(id=11,name='Die Muschelbucht',level=62,cost=130000,text='Wo der Bach endlich ankommt und das Land aufhört.',bonus='Im Meer beißen besondere Fische, und Tiere schenken dir hier 20 % mehr.',parcelCost=15000,parcelLevel=62),
+dict(id=12,name='Das Feental',level=78,cost=190000,text='Man findet es nur mit geschlossenen Augen.',bonus='Magische Pflanzen wachsen hier 25 % schneller und tragen 25 % mehr.',parcelCost=20000,parcelLevel=78)]
+NEEDS={2:1,3:2,4:3,5:4,6:5,7:2,8:4,9:6,10:6,11:8,12:8}
+FINDS={1:'klee walderdbeere kamille himbeere',2:'himbeere johannisbeere brombeere haselnuss holunderbeere',3:'mondbeere sternenblume blaubeere waldpilz honigklee',4:'pfefferminze margerite lavendel vergissmeinnicht lindenbluete',5:'entenfeder schwanenfeder pfefferminze holunderbeere vergissmeinnicht',6:'sternenblume sternkirsche silbermandel mondlilie regenbogenstaub',7:'weizen hafer sonnenblume mais klee',8:'waldpilz haselnuss brombeere walnuss trueffel blaubeere',9:'haselnuss kristallmohn silbermandel sternenfeder gluecksklee',10:'apfel birne holunderbeere goldapfel gluecksklee',11:'strandrose hering schwanenfeder lavendel margerite muschel',12:'traumbeere feenorchidee mondbeere regenbogenstaub wolkenwolle zuckerwatte'}
+for z in zones: z['needs']=NEEDS.get(z['id'],0); z['chapter']={8:7,9:20,10:27,11:31,12:39}.get(z['id'],0); z['finds']=FINDS[z['id']].split(); z['hello']=[]
 rep=[dict(id='brunnen',name='Der alte Brunnen',zone=1,cost=25,level=1,items=[],text='Ein neues Seil, eine neue Kurbel, und das Wasser singt wieder.'),
 dict(id='bruecke',name='Die Holzbrücke',zone=1,cost=450,level=6,items=[],text='Sie führt über den Bach hinüber in den Erdbeer-Hain.'),
 dict(id='quelle',name='Die versiegte Quelle',zone=4,cost=5000,level=18,items=[],text='Hinter Laub und Steinen wartet das Wasser schon ungeduldig.'),
 dict(id='bootshaus',name='Das Bootshaus',zone=5,cost=12000,level=28,items=[],text='Neue Bretter, neue Taue, und die „Seerose“ schwimmt wieder.'),
-dict(id='sternwarte',name='Die Sternwarte',zone=6,cost=24000,level=34,items=[],text='Eine neue Linse, damit der Himmel wieder näher rückt.')]
+dict(id='sternwarte',name='Die Sternwarte',zone=6,cost=24000,level=34,items=[],text='Eine neue Linse, damit der Himmel wieder näher rückt.'),
+dict(id='fischerhaus',name='Fietes Fischerhaus',zone=11,cost=60000,level=62,items=[],text='Links ein neues Dach, rechts ein neues Dach und in der Mitte zwei Brüder.'),
+dict(id='feenbaum',name='Der Feenbaum',zone=12,cost=85000,level=78,items=[],text='Neue Treppen, sehr kleine Türen und ganz oben ein sehr großes Buch.')]
 ZO={z['id']:z for z in zones}; RP={r['id']:r for r in rep}
 dump('items',dict(items=items))
 # ---------------------------------------------------------------- Geschichte
-SP=dict(h='heike',p='puenktchen',f='fridolin',b='berta',l='flora',j='jonas',c='clara',o='lotte',k='hinnerk',a='aurelius',r='rosalie',e='erzaehler',K='knut',F='frieda',A='anton',M='mila',O='oskar',G='greta',B='bruno',J='jette'); MO={'+':'froehlich','?':'neugierig','~':'geruehrt','!':'stolz','*':'ueberrascht'}
+SP=dict(h='heike',p='puenktchen',f='fridolin',b='berta',l='flora',j='jonas',c='clara',o='lotte',k='hinnerk',a='aurelius',r='rosalie',e='erzaehler',K='knut',F='frieda',A='anton',M='mila',O='oskar',G='greta',B='bruno',J='jette',m='mathilde',u='pauline',n='enno',i='fiete',t='linnea'); MO={'+':'froehlich','?':'neugierig','~':'geruehrt','!':'stolz','*':'ueberrascht'}
 def line(s,ctx):
-    m=re.match(r'^([hpfbljcokareKFAMOGBJ])([+?~!*]) (.+)$',s)
+    m=re.match(r'^([hpfbljcokareKFAMOGBJmunit])([+?~!*]) (.+)$',s)
     if not m: raise SystemExit(f'Zeile kaputt [{ctx}]: {s!r}')
     md=MO[m[2]]
     if m[1].isupper(): md=dict(geruehrt='froehlich',ueberrascht='neugierig').get(md,md)  # Helfer haben drei Gesichter
@@ -363,7 +420,7 @@ def goals(s):
         q=g.strip().split(':'); out.append(dict(type=q[0],target=q[1] if len(q)==3 else '',amount=int(q[-1])))
     return out
 chapters=[]; cur=None; q=None; mode=None
-for bk in(1,2,3):
+for bk in(1,2,3,4,5):
     for no,ln in enumerate(open(f'book{bk}.txt',encoding='utf-8').read().split('\n'),1):
         ctx=f'book{bk}:{no}'; ln=ln.rstrip()
         if not ln: continue
@@ -381,18 +438,18 @@ for c in chapters:
         if c['number']==15:
             for g in q['goals']:
                 if g['type']=='level': g['amount']=36
-        q['taler']=nice(20+16*L**1.32); q['ep']=max(12,rd(need(L)*.20)); q['stars']=0
+        q['taler']=nice(20+16*L**1.32); q['ep']=max(12,rd(need(L)*.20*(1+(slow(L)-1)*.5))); q['stars']=0
     c['quests'][-1]['stars']=2; c['rewardStars']=3+c['number']//4; c['rewardTaler']=nice(60+45*L**1.3)
 dump('story_chapters',dict(chapters=chapters))
 # ---------------------------------------------------------------- Freundschaft, Tagebuch
-NAMES=dict(fridolin='Opa Fridolin',berta='Bäckerin Berta',flora='Kräuterfee Flora',jonas='Schreiner Jonas',clara='Markthändlerin Clara',lotte='Lotte',hinnerk='Kapitän Hinnerk',aurelius='Aurelius',rosalie='Großtante Rosalie')
-MEET=dict(fridolin=1,jonas=1,berta=3,clara=3,flora=6,lotte=11,hinnerk=12,aurelius=15,rosalie=19)
-WHERE=dict(fridolin='Plaudert gern über früher und spielt auf dem Kamm.',berta='Backt mit Herz und schimpft mit verbranntem Kuchen.',flora='Spricht leise, weil das Moos so gut zuhört.',jonas='Sagt wenig und baut dafür umso mehr.',clara='Handelt mit allem, am liebsten mit guter Laune.',lotte='Stellt fünfhundertzwölf Fragen am Tag.',hinnerk='Ein alter Seebär mit weichem Kern.',aurelius='Zählt Sterne und verlegt gelegentlich welche.',rosalie='Hat dir das schönste Geschenk der Welt gemacht.')
+NAMES=dict(fridolin='Opa Fridolin',berta='Bäckerin Berta',flora='Kräuterfee Flora',jonas='Schreiner Jonas',clara='Markthändlerin Clara',lotte='Lotte',hinnerk='Kapitän Hinnerk',aurelius='Aurelius',rosalie='Großtante Rosalie',mathilde='Oma Mathilde',pauline='Postbotin Pauline',enno='Enno',fiete='Fiete',linnea='Linnea')
+MEET=dict(fridolin=1,jonas=1,berta=3,clara=3,flora=6,lotte=11,hinnerk=12,aurelius=15,rosalie=19,mathilde=29,pauline=29,enno=31,fiete=32,linnea=39)
+WHERE=dict(fridolin='Plaudert gern über früher und spielt auf dem Kamm.',berta='Backt mit Herz und schimpft mit verbranntem Kuchen.',flora='Spricht leise, weil das Moos so gut zuhört.',jonas='Sagt wenig und baut dafür umso mehr.',clara='Handelt mit allem, am liebsten mit guter Laune.',lotte='Stellt fünfhundertzwölf Fragen am Tag.',hinnerk='Ein alter Seebär mit weichem Kern.',aurelius='Zählt Sterne und verlegt gelegentlich welche.',rosalie='Hat dir das schönste Geschenk der Welt gemacht.',mathilde='Spuckt Apfelkerne weiter als jede andere.',pauline='Siebzehn Hügel, zwei Fahrräder und nie ein Brief zu spät.',enno='Zählt Wellen, am liebsten bis elf.',fiete='Sagt erst einmal Nö. Und meint oft Ja.',linnea='Passt in eine Teetasse und hat Platz für alle Geschichten.')
 friends=[]
 for ln in open('friends.txt',encoding='utf-8').read().split('\n'):
     if not ln.strip(): continue
     if ln[0]=='@': i,g=[x.strip() for x in ln[1:].split('|')]; fr=dict(id=i,name=NAMES[i],chapter=MEET[i],text=WHERE[i],gifts=[x.strip() for x in g.split(',')],episodes=[]); friends.append(fr)
-    elif re.match(r'^\d ',ln): fr['episodes'].append(dict(title=ln[2:],lines=[]))
+    elif re.match(r'^\d ',ln): _t=[x.strip() for x in ln[2:].split('|')]; fr['episodes'].append(dict(title=_t[0],chapter=int(_t[1]) if len(_t)>1 else 0,lines=[]))
     else: fr['episodes'][-1]['lines'].append(line(ln,'friends'))
 diary=[dict(title=a,text=b) for a,b in (l.split('|') for l in open('diary.txt',encoding='utf-8').read().strip().split('\n'))]
 dump('friends',dict(friends=friends)); dump('diary',dict(pages=diary))
@@ -418,6 +475,43 @@ for ln in open('gebiete.txt',encoding='utf-8').read().split('\n'):
 dump('zones',dict(zones=zones,repairs=rep))
 moments.sort(key=lambda m:m['level'])
 dump('moments',dict(moments=moments))
+# ---------------------------------------------------------------- Post, Maerchen, besondere Tage, Advent
+def stack(t): i,n=t.split(); return dict(id=i,count=int(n))
+def blocks(f):
+    out=[]
+    for ln in open(f,encoding='utf-8').read().split('\n'):
+        if ln.startswith('@ '): out.append(([x.strip() for x in ln[2:].split('|')],[]))
+        elif ln.strip(): out[-1][1].append(ln)
+    return out
+letters=[]
+for (von,wer,kap,it),t in blocks('post.txt'): letters.append(dict(id='p%02d'%(len(letters)+1),sender=von,portrait=wer,chapter=max(int(kap),MEET.get(wer,0)+1 if wer in MEET else 0),text='\n'.join(t),gift=stack(it)))
+letters.sort(key=lambda l:l['chapter'])
+teile={}; k_=None
+for ln in open('postteile.txt',encoding='utf-8').read().split('\n'):
+    if ln in('A','M','Z'): k_=teile.setdefault(ln,[])
+    elif ln.strip(): k_.append(ln)
+dump('letters',dict(letters=letters,hello=teile['A'],middle=teile['M'],bye=teile['Z']))
+tales=[]
+for (ti,wer,bild),t in blocks('maerchen.txt'): tales.append(dict(id='s%02d'%(len(tales)+1),title=ti,teller=wer,picture=bild,pages=t))
+dump('tales',dict(tales=tales))
+days=[]
+for (i,n,regel,dauer,deko,gab,eff,tx),t in blocks('tage.txt'):
+    d=dict(id=i,name=n,text=tx,date=0,easter=-999,month=0,weekday=0,nth=0,length=int(dauer),decoration=deko,gifts=[stack(x) for x in gab.split(',')],effect=eff,lines=[line(x,'tage') for x in t])
+    if regel.startswith('ostern'): d['easter']=int(regel[6:])
+    elif '.' in regel: m_,_,n_=regel.split('.'); d['month']=int(m_); d['nth']=int(n_)
+    else: d['date']=int(regel)
+    d['chapter']=max([0]+[MEET.get(l['speaker'],0)+(1 if l['speaker'] in MEET else 0) for l in d['lines'] if l['speaker'] not in('heike','puenktchen','erzaehler')])
+    days.append(d)
+advent=[dict(day=k+1,gift=stack(a),text=b) for k,(a,b) in enumerate(l.split('|') for l in open('advent.txt',encoding='utf-8').read().strip().split('\n'))]
+BD='''e* An diesem Morgen ist der Hof verdächtig still. Alle Fensterläden sind zu, und hinter der Scheune kichert jemand.
+p! ÜBERRASCHUNG!
+e+ Aus jedem Busch springt jemand hervor. Sogar aus dem Regenfass. Das war Fridolin, und er bereut es ein wenig.
+b+ Alles Gute zum Geburtstag, Kindchen! Drei Stockwerke! Und die Kerzen habe ich nicht gezählt. Eine Dame zählt man nicht.
+j~ Alles Gute, Heike. Schön, dass es dich gibt.
+p~ Ich habe das ganze Jahr überlegt, was ich dir schenke. Und dann ist mir eingefallen: Du hast mir ja schon alles geschenkt. Ein Nest. Und dich.
+h~ Ach, ihr Lieben. Mehr als das hier habe ich mir nie gewünscht.
+e~ Und dann singt das ganze Tal. Fridolin zu tief, Clara zu laut und Pünktchen am allerschönsten.'''
+dump('calendar',dict(days=days,advent=advent,birthday=[line(x,'geburtstag') for x in BD.split('\n')]))
 # ---------------------------------------------------------------- Feste
 def ev(id,name,months,text,letter,tasks,dec,effect): return dict(id=id,name=name,months=months,text=text,letter=letter,effect=effect,decorations=dec,tasks=[dict(id=f'{id}_{k+1}',title=t,goal=goals(g)[0],taler=0,ep=0,stars=s) for k,(t,g,s) in enumerate(tasks)])
 events=[ev('fruehling','Frühlingsblüte',[3,4,5],'Das Tal reibt sich die Augen und zieht sein schönstes Kleid an.','Liebe Heike, die ersten Blüten sind da! Komm, wir schmücken das Tal, bis sogar die Schnecken staunen. Deine Clara',[('Blütenmeer','harvest:tulpe:20',1),('Frühjahrsputz','clear:6',1),('Durstige Knospen','water:40',1),('Osterüberraschung','collect:ei:16',1),('Ein Nest im Gras','build:deko_osternest:2',2)],['osternest'],'blueten'),
@@ -451,11 +545,13 @@ deko|Künstlerin des Gartens|build:deko|5,20,60,150|Stelle {0} Dekorationen auf.
 charme|Verzauberter Hof|charme|50,250,800,2000|Erreiche {0} Hof-Charme.
 tagebuch|Rosalies Spuren|diary|3,8,16,24|Finde {0} Tagebuchseiten.
 angeln|Petri Heil|fish|10,50,200,600|Angle {0} Fische.
-fischbuch|Das große Fischbuch|fishbook|4,7,11,15|Entdecke {0} verschiedene Fische.
+fischbuch|Das große Fischbuch|fishbook|4,7,11,15,21|Entdecke {0} verschiedene Fische.
 helfer|Viele fleißige Hände|helper|25,200,1000,4000|Lass deine Helfer {0}-mal mit anpacken.
-freunde|Ein Tal voller Freunde|friend|2,8,20,36|Erlebe {0} Freundschaftsgeschichten.
-geschichte|Das Geheimnis des Erdbeertals|quest|12,36,60,120,168|Erlebe {0} Aufgaben der Geschichte.
-augenblicke|Kleine Augenblicke|moment|3,10,20,37|Erlebe {0} kleine Hofgeschichten.'''
+freunde|Ein Tal voller Freunde|friend|2,8,20,36,70,112|Erlebe {0} Freundschaftsgeschichten.
+geschichte|Das Geheimnis des Erdbeertals|quest|12,36,60,120,168,228,288|Erlebe {0} Aufgaben der Geschichte.
+post|Die volle Briefkiste|post|3,15,40,80|Bekomme {0} Briefe.
+maerchen|Es war einmal|tale|2,8,16,24|Lies {0} Märchen.
+augenblicke|Kleine Augenblicke|moment|3,10,20,37,60,80|Erlebe {0} kleine Hofgeschichten.'''
 dump('achievements',dict(achievements=[dict(id=i,name=n,goal=g,steps=[int(x) for x in s.split(',')],text=t) for i,n,g,s,t in (l.split('|') for l in ACH.split('\n'))]))
 # ---------------------------------------------------------------- Helfer
 # id|Name|Level|Lohnfaktor|Koennen|Text
@@ -565,6 +661,17 @@ aurelius|craft|Eine wissenschaftliche Angelegenheit|Für meine heutige Beobachtu
 aurelius|harvest|Seltene Studien|Dürfte ich um ein paar Exemplare bitten? Ich möchte sie vermessen. Und dann vermutlich essen.|Erstaunlich! Sie sind genau so groß wie ihre Schatten!
 rosalie|harvest|Rosalies Körbchen|Meine Knie sind heute ein wenig müde, mein Herz. Pflückst du für mich mit?|Danke, mein Schatz. Du machst das alles so viel schöner, als ich es je konnte.
 rosalie|craft|Wie früher|Ich hätte solche Lust auf etwas, das nach zu Hause schmeckt.|Genau so. Ein bisschen schief und voller Liebe.'''
+SQ+='''
+mathilde|collect|Mathildes Obstkorb|Kindchen, mein Korb ist leer, und mit leerem Korb laufe ich schief.|So. Jetzt laufe ich wieder gerade. Na ja. Fast.
+mathilde|craft|Für den Berg|Ich muss heute noch über den Berg. Mit nichts im Magen? Das kannst du mir nicht antun!|Ich nehme die Hälfte für unterwegs. Und die andere Hälfte jetzt.
+pauline|order|Eilige Zustellung|Heike! Alle fragen, wann deine Lieferungen kommen! Und ich bin nur eine! Mit zwei Luisen!|Zugestellt! Und ich habe nur EINE Hecke mitgenommen!
+pauline|sell|Paketwetter|Bei schönem Wetter verschicken alle Pakete. Hilfst du mir, die Körbe voll zu machen?|Luise quietscht schon vor Freude! Oder wegen der Kette. Danke!
+enno|fish|Weiter als elf|Ich will heute mehr Fische fangen als elf! Aber ab elf brauche ich Hilfe beim Zählen!|Das waren ja VIEL mehr! Ich habe zweimal bis elf gezählt und dann noch ein bisschen!
+enno|collect|Schätze suchen|Ich sammle Schätze! Schätze sind Sachen, die man mag. Bringst du mir welche?|Boah! Die kommen in den Stiefel! Kalle passt darauf auf!
+fiete|fish|Fisch|Brauch Fisch.|Guter Fisch.
+fiete|craft|Nix Besonderes|Hätt gern was Warmes. Muss nix Besonderes sein. … Kann aber.|Hm. War was Besonderes. Sag's keinem.
+linnea|harvest|Ein Blütenbett|Mein Bett ist verwelkt! Das passiert, wenn man in Blumen schläft. Hilfst du mir, ein neues zu machen?|Es ist so weich! Und wenn ich mich umdrehe, duftet es!
+linnea|water|Der leise Regen|Wenn du gießt, setze ich mich manchmal heimlich unter ein Blatt. Das klingt so schön. Gießt du heute ein bisschen mehr?|Das war das schönste Konzert der Woche! Ich bin nur ein kleines bisschen nass.'''
 sq=[dict(giver=a,type=b,title=c,start=d,done=e) for a,b,c,d,e in (l.split('|') for l in SQ.split('\n'))]
 DQ='''harvest|Ernte {0} {1}.
 water|Gieße {0}-mal deine Pflanzen.
@@ -639,8 +746,21 @@ for i,c in enumerate(chapters):
 for m in moments:
     if m['item'] not in IT: err.append('Moment '+m['title']+': '+m['item'])
     elif avail(m['item'])>m['level']+6: err.append(f"Moment {m['title']} L{m['level']}: {m['item']} erst L{avail(m['item'])}")
+for l in letters:
+    if l['gift']['id'] not in IT: err.append('Brief '+l['id']+' '+l['gift']['id'])
+    if len(l['text'])>330: err.append('Brief lang '+l['id']+f" {len(l['text'])}")
+for t in tales:
+    if t['picture'] not in IT: err.append('Maerchen '+t['title'])
+    err+=[f"Maerchen {t['title']} Absatz {len(p)}" for p in t['pages'] if len(p)>330]
+for d in days:
+    for g in d['gifts']:
+        if g['id'] not in IT: err.append('Tag '+d['id']+' '+g['id'])
+    if d['decoration'] and d['decoration'] not in DE: err.append('Tag '+d['id']+' '+d['decoration'])
+if len(advent)!=24: err.append('Advent')
+for a in advent:
+    if a['gift']['id'] not in IT and a['gift']['id'] not in('taler','stars'): err.append('Advent '+a['gift']['id'])
 for f in friends:
-    if len(f['episodes'])!=4: err.append(f['id']+' Episoden')
+    if len(f['episodes'])!=8: err.append(f['id']+' Episoden')
     for g in f['gifts']:
         if g not in IT: err.append(f"{f['id']} Geschenk {g}")
 for e in events:

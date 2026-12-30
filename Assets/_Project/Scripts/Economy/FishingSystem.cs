@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace HeikesMaerchenhof
 {
-    /// <summary>Angeln am Bach und am Spiegelsee: wer wann beißt, wie groß er ist und was die Flaschenpost erzählt.</summary>
+    /// <summary>Angeln am Bach, am Spiegelsee und am Meer: wer wann beißt, wie groß er ist und was die Flaschenpost erzählt.</summary>
     public static class FishingSystem
     {
         public const string Bait = "fischbrot";
@@ -24,12 +24,12 @@ namespace HeikesMaerchenhof
         public static int BaitCost { get { return 40 + GameManager.Save.level * 3; } }
         public static bool Night { get { return TimeManager.Instance != null && (TimeManager.Instance.Phase == DayPhase.Nacht || TimeManager.Instance.Phase == DayPhase.Abend); } }
 
-        /// <summary>Angelplatz eines Gebiets: bach, see oder leer.</summary>
+        /// <summary>Angelplatz eines Gebiets: bach, see, meer oder leer.</summary>
         public static string SpotOf(int zone)
         {
             if (zone == 1 || zone == 8 || zone == 10) return "bach";
             if (zone == 4) return GameManager.Save.repairs.Contains("quelle") ? "bach" : "";
-            return zone == 5 ? "see" : "";
+            return zone == 5 ? "see" : zone == 11 ? "meer" : "";
         }
 
         /// <summary>Liegt die angetippte Stelle im Wasser?</summary>
@@ -37,6 +37,7 @@ namespace HeikesMaerchenhof
         {
             int zone = GameManager.Save.currentZone;
             if (Mathf.Abs(w.x) > 13f) return false;
+            if (zone == 11) return w.y > 5.8f && w.y < 10.3f;
             return zone == 5 ? w.y > 5.2f && w.y < 7.9f : (zone == 1 || zone == 4 || zone == 8 || zone == 10) && w.y > 5.2f && w.y < 6.6f;
         }
 

@@ -1,0 +1,686 @@
+{
+ "letters": [
+  {
+   "id": "p01",
+   "sender": "Tante Trude",
+   "portrait": "",
+   "chapter": 2,
+   "text": "Liebe Heike! Man hört, auf dem alten Hof brennt wieder Licht. Ich habe mich so gefreut, dass ich dir gleich etwas eingepackt habe. Es ist nur Weizen. Aber mit Schleife!",
+   "gift": {
+    "id": "weizen",
+    "count": 8
+   }
+  },
+  {
+   "id": "p02",
+   "sender": "Frau Direktor (diktiert)",
+   "portrait": "",
+   "chapter": 2,
+   "text": "Sehr geehrte Heike. Gack. Das Stroh ist annehmbar. Das Futter könnte früher kommen. Gack gack. Anbei drei Eier. Die sind geliehen. Gezeichnet: Frau Direktor. Aufgeschrieben von Pünktchen, der dabei sehr höflich war.",
+   "gift": {
+    "id": "ei",
+    "count": 3
+   }
+  },
+  {
+   "id": "p03",
+   "sender": "Opa Fridolin",
+   "portrait": "fridolin",
+   "chapter": 2,
+   "text": "Liebe Heike, ich wollte dir nur schnell schreiben, dass die Mühle klappert. Das hörst du zwar selbst. Aber ich finde, gute Nachrichten kann man auch zweimal sagen. Dein Fridolin",
+   "gift": {
+    "id": "walderdbeere",
+    "count": 10
+   }
+  },
+  {
+   "id": "p04",
+   "sender": "Die kleine Ida",
+   "portrait": "",
+   "chapter": 2,
+   "text": "Hallo Heike! Ich bin sechs und habe bei dir eine Karotte gekauft. Sie war so schön, dass ich sie nicht essen konnte. Sie heißt jetzt Prinzessin Knack. Deine Ida. PS: Sie wird ein bisschen weich. Ist das normal?",
+   "gift": {
+    "id": "sonnenblume",
+    "count": 4
+   }
+  },
+  {
+   "id": "p06",
+   "sender": "Der junge Matz",
+   "portrait": "",
+   "chapter": 3,
+   "text": "Hallo Heike, ich habe gesehen, wie du deinen Hühnern etwas vorgesungen hast. Es war ein bisschen schief, aber sie haben alle zugehört. Ich singe jetzt meiner Schildkröte vor. Sie ist noch nicht sicher.",
+   "gift": {
+    "id": "fischbrot",
+    "count": 6
+   }
+  },
+  {
+   "id": "p07",
+   "sender": "Frau Sommerwind",
+   "portrait": "",
+   "chapter": 3,
+   "text": "Liebe Heike, seit dein Marktstand wieder steht, gehe ich jeden Morgen spazieren. Mein Arzt ist begeistert. Mein Dackel auch. Nur mein Sofa fragt, wo ich bleibe.",
+   "gift": {
+    "id": "tulpe",
+    "count": 6
+   }
+  },
+  {
+   "id": "p08",
+   "sender": "Schreiner Jonas",
+   "portrait": "jonas",
+   "chapter": 3,
+   "text": "Heike. Zaun hält. Gruß, Jonas",
+   "gift": {
+    "id": "walnuss",
+    "count": 2
+   }
+  },
+  {
+   "id": "p05",
+   "sender": "Bäckerin Berta",
+   "portrait": "berta",
+   "chapter": 4,
+   "text": "Kindchen, ich wohne zwar nur über den Bach, aber ein Brief macht das Herz so schön rund. Iss was Ordentliches. Und schlaf aus. Und iss was Ordentliches. Deine Berta",
+   "gift": {
+    "id": "butter",
+    "count": 2
+   }
+  },
+  {
+   "id": "p09",
+   "sender": "Markthändlerin Clara",
+   "portrait": "clara",
+   "chapter": 4,
+   "text": "Heike! Sonderangebot, nur heute, nur für dich: eine Umarmung, vollkommen kostenlos, Abholung jederzeit! Nimmst du zwei, gibt es die dritte dazu. Deine Clara",
+   "gift": {
+    "id": "erdbeermarmelade",
+    "count": 2
+   }
+  },
+  {
+   "id": "p10",
+   "sender": "Onkel Balduin",
+   "portrait": "",
+   "chapter": 4,
+   "text": "Werte Heike, ich wollte Ihnen einen langen Brief schreiben, bin dann aber eingeschlafen. Als ich aufwachte, war mir so wohl zumute, dass ich Ihnen einfach davon berichten möchte. Hochachtungsvoll, Balduin",
+   "gift": {
+    "id": "apfel",
+    "count": 6
+   }
+  },
+  {
+   "id": "p15",
+   "sender": "Pünktchen",
+   "portrait": "puenktchen",
+   "chapter": 4,
+   "text": "Piep! Das ist mein ERSTER BRIEF! Ich habe ihn selbst geschrieben! Ich wohne über deiner Haustür! Du kannst mir antworten, indem du nach oben guckst! Dein Pünktchen",
+   "gift": {
+    "id": "hofmist",
+    "count": 2
+   }
+  },
+  {
+   "id": "p12",
+   "sender": "Herr Brombeer",
+   "portrait": "",
+   "chapter": 5,
+   "text": "Liebe Heike! Ich heiße Brombeer, mag aber nur Himbeeren. Das ist mir ein Leben lang peinlich gewesen. Bei Ihnen am Stand habe ich es zum ersten Mal jemandem erzählt. Seitdem schlafe ich besser.",
+   "gift": {
+    "id": "brombeere",
+    "count": 5
+   }
+  },
+  {
+   "id": "p13",
+   "sender": "Oma Käthe",
+   "portrait": "",
+   "chapter": 5,
+   "text": "Mein liebes Mädchen, ich stricke gern, sehe aber nicht mehr so gut. Es sollte ein Topflappen werden. Jetzt ist es ein Schal. Ich finde, er steht dir trotzdem.",
+   "gift": {
+    "id": "wollschal",
+    "count": 1
+   }
+  },
+  {
+   "id": "p14",
+   "sender": "Frau Lindenblatt",
+   "portrait": "",
+   "chapter": 6,
+   "text": "Liebe Heike, eine deiner Bienen war heute bei mir zu Besuch. Sie hat sich umgesehen, genickt und ist wieder gegangen. Ich habe danach sofort Blumen gepflanzt. Man will ja einen guten Eindruck machen.",
+   "gift": {
+    "id": "honig",
+    "count": 2
+   }
+  },
+  {
+   "id": "p16",
+   "sender": "Herr Haferkorn",
+   "portrait": "",
+   "chapter": 6,
+   "text": "Sehr verehrte Heike, ich habe gestern Ihr Bauernbrot gegessen und dabei an meine Mutter gedacht. Heute habe ich sie besucht. Sie lässt grüßen und möchte das Rezept.",
+   "gift": {
+    "id": "hafer",
+    "count": 12
+   }
+  },
+  {
+   "id": "p11",
+   "sender": "Kräuterfee Flora",
+   "portrait": "flora",
+   "chapter": 7,
+   "text": "Liebe Heike. Lies diesen Brief ganz leise. … Schön, nicht wahr? Mehr wollte ich nicht. Deine Flora",
+   "gift": {
+    "id": "kamille",
+    "count": 8
+   }
+  },
+  {
+   "id": "p17",
+   "sender": "Die kleine Mia",
+   "portrait": "",
+   "chapter": 7,
+   "text": "Liebe Heike! Kannst du bitte machen, dass immer Samstag ist? Du kannst doch auch machen, dass Sachen wachsen. Ein Samstag ist ja nur ganz klein am Anfang. Deine Mia",
+   "gift": {
+    "id": "himbeere",
+    "count": 6
+   }
+  },
+  {
+   "id": "p18",
+   "sender": "Frau Silberbach",
+   "portrait": "",
+   "chapter": 7,
+   "text": "Liebe Heike, ich wohne allein und koche immer für zwei, weil ich es nicht anders kann. Letzte Woche habe ich einfach bei der Nachbarin geklingelt. Jetzt kochen wir für drei. Danke für den Mut. Den habe ich mir bei Ihnen abgeschaut.",
+   "gift": {
+    "id": "pfefferminztee",
+    "count": 1
+   }
+  },
+  {
+   "id": "p19",
+   "sender": "Tante Trude",
+   "portrait": "",
+   "chapter": 8,
+   "text": "Liebe Heike! Mein Briefkasten hat schon wieder jemanden gebissen. Es war diesmal eine Rechnung, also ist es nicht schlimm. Ich wünsche dir einen Tag ohne Rechnungen! Deine Trude",
+   "gift": {
+    "id": "rose",
+    "count": 5
+   }
+  },
+  {
+   "id": "p20",
+   "sender": "Mimi und Krümel",
+   "portrait": "",
+   "chapter": 8,
+   "text": "Wuff. Miau. (Pünktchen hat übersetzt: Es ist schön bei dir. Der Napf ist gut. Der Ofen ist gut. Du bist am besten.)",
+   "gift": {
+    "id": "feenduenger",
+    "count": 1
+   }
+  },
+  {
+   "id": "p21",
+   "sender": "Ein Fremder",
+   "portrait": "",
+   "chapter": 9,
+   "text": "Guten Tag. Ich bin vor einer Woche an Ihrem Hof vorbeigewandert. Sie haben gewinkt, obwohl wir uns nicht kannten. Ich bin seitdem dreihundert Kilometer gelaufen und winke jetzt auch. Es klappt fast immer.",
+   "gift": {
+    "id": "pflaume",
+    "count": 4
+   }
+  },
+  {
+   "id": "p22",
+   "sender": "Fräulein Morgenrot",
+   "portrait": "",
+   "chapter": 9,
+   "text": "Liebe Heike, ich habe Ihr Lavendelsäckchen unter mein Kissen gelegt und zum ersten Mal seit Langem durchgeschlafen. Ich habe das Frühstück verpasst, das Mittagessen und einen Zahnarzttermin. Tausend Dank!",
+   "gift": {
+    "id": "lavendelsaeckchen",
+    "count": 1
+   }
+  },
+  {
+   "id": "p23",
+   "sender": "Opa Fridolin",
+   "portrait": "fridolin",
+   "chapter": 10,
+   "text": "Liebe Heike, eine der Mäuse hat Nachwuchs. Es sind sieben. Wir haben sie Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag und Heike genannt. Dein Fridolin",
+   "gift": {
+    "id": "mais",
+    "count": 8
+   }
+  },
+  {
+   "id": "p25",
+   "sender": "Bäckerin Berta",
+   "portrait": "berta",
+   "chapter": 11,
+   "text": "Kindchen, ich habe heute ein neues Rezept erfunden. Es ist leider ungenießbar. Aber es sieht wunderhübsch aus. Falls du einen Türstopper brauchst, sag Bescheid. Hier hast du dafür etwas, das schmeckt.",
+   "gift": {
+    "id": "kuerbistorte",
+    "count": 1
+   }
+  },
+  {
+   "id": "p24",
+   "sender": "Lotte",
+   "portrait": "lotte",
+   "chapter": 12,
+   "text": "Liebe Heike! Ich schreibe dir, obwohl ich gerade neben dir sitze! Du guckst gerade zu mir und fragst, was ich da schreibe! Ich sage: NICHTS! Deine Lotte",
+   "gift": {
+    "id": "apfel",
+    "count": 5
+   }
+  },
+  {
+   "id": "p26",
+   "sender": "Kapitän Hinnerk",
+   "portrait": "hinnerk",
+   "chapter": 13,
+   "text": "Moin Heike. Heute war der See so ruhig, dass ich mich selber rudern gehört hab. Da hab ich an dich gedacht. Hinnerk. PS: Der Fisch hat sich verflogen. Kannst du haben.",
+   "gift": {
+    "id": "karpfen",
+    "count": 1
+   }
+  },
+  {
+   "id": "p27",
+   "sender": "Frau Honigmann",
+   "portrait": "",
+   "chapter": 13,
+   "text": "Liebe Heike, meine Enkel wollten wissen, wo das Glück wohnt. Ich habe gesagt: Den Hügel hinauf, durch das Gartentor, und dann hört man schon die Hühner. Sie packen gerade ihre Rucksäcke.",
+   "gift": {
+    "id": "honigkuchen",
+    "count": 2
+   }
+  },
+  {
+   "id": "p30",
+   "sender": "Der Vorstand der Hühner",
+   "portrait": "",
+   "chapter": 14,
+   "text": "Betrifft: Lob. Die Versammlung hat beschlossen, dass Sie in Ordnung sind. Sieben Stimmen dafür, keine dagegen. Eine Henne hat geschlafen. Weiter so. Gez. Frau Direktor",
+   "gift": {
+    "id": "ei",
+    "count": 8
+   }
+  },
+  {
+   "id": "p34",
+   "sender": "Mama von Lotte",
+   "portrait": "",
+   "chapter": 14,
+   "text": "Liebe Heike, meine Tochter schreibt mir jeden Tag neun Seiten. Auf achteinhalb davon kommen Sie vor. Danke, dass Sie so gut auf sie aufpassen. Und auf meinen Papa. Der war schon lange nicht mehr so fröhlich.",
+   "gift": {
+    "id": "sahneeis",
+    "count": 2
+   }
+  },
+  {
+   "id": "p31",
+   "sender": "Herr Wiesengrund",
+   "portrait": "",
+   "chapter": 15,
+   "text": "Liebe Heike, ich bin ein alter Brummbär. Das sagt zumindest meine Frau. Gestern habe ich bei Ihnen Tee getrunken und aus Versehen gelächelt. Meine Frau hat es gesehen. Jetzt muss ich es öfter machen.",
+   "gift": {
+    "id": "kamillentee",
+    "count": 2
+   }
+  },
+  {
+   "id": "p29",
+   "sender": "Aurelius",
+   "portrait": "aurelius",
+   "chapter": 16,
+   "text": "Verehrteste Heike! Laut meinen Berechnungen erreicht Sie dieses Schreiben entweder heute, morgen oder vorgestern. Falls vorgestern: Bitte richten Sie mir aus, ich möge den Regenschirm mitnehmen. Hochachtungsvoll, Aurelius",
+   "gift": {
+    "id": "sternenlicht",
+    "count": 1
+   }
+  },
+  {
+   "id": "p56",
+   "sender": "Eine müde Mama",
+   "portrait": "",
+   "chapter": 16,
+   "text": "Liebe Heike, die Kinder schlafen endlich. Ich sitze in der Küche mit einem Löffel und Ihrer Marmelade. Ich wollte nur jemandem sagen, wie schön still es gerade ist. Gute Nacht.",
+   "gift": {
+    "id": "mondbeere",
+    "count": 8
+   }
+  },
+  {
+   "id": "p32",
+   "sender": "Markthändlerin Clara",
+   "portrait": "clara",
+   "chapter": 17,
+   "text": "Heike, ich habe heute einen ganzen Tag nichts verkauft. Es kamen alle nur zum Reden. Es war der beste Markttag des Jahres. Erzähl es bitte keinem, das schadet dem Geschäft. Deine Clara",
+   "gift": {
+    "id": "fruehlingsstrauss",
+    "count": 1
+   }
+  },
+  {
+   "id": "p37",
+   "sender": "Frau Lindenblatt",
+   "portrait": "",
+   "chapter": 18,
+   "text": "Liebe Heike, seit ich Blumen habe, bleiben die Leute an meinem Zaun stehen. Gestern standen da vier. Ich habe Stühle hinausgestellt. Jetzt habe ich, glaube ich, aus Versehen ein Café.",
+   "gift": {
+    "id": "hortensie",
+    "count": 5
+   }
+  },
+  {
+   "id": "p55",
+   "sender": "Frau Sommerwind",
+   "portrait": "",
+   "chapter": 19,
+   "text": "Liebe Heike, ich muss Ihnen von meinem Dackel berichten. Er hat Freundschaft geschlossen. Mit einer Ente. Sie gehen jetzt jeden Abend zusammen um den Teich. Er links, sie rechts, und niemand sagt etwas. Ich habe selten so etwas Vornehmes gesehen.",
+   "gift": {
+    "id": "rosenseife",
+    "count": 1
+   }
+  },
+  {
+   "id": "p28",
+   "sender": "Großtante Rosalie",
+   "portrait": "rosalie",
+   "chapter": 20,
+   "text": "Mein liebes Herz, siebzehn Jahre lang habe ich Briefe geschrieben und nicht gewusst, ob sie ankommen. Jetzt schreibe ich dir einen und trage ihn einfach über den Flur. Das ist der größte Luxus der Welt. Deine Rosalie",
+   "gift": {
+    "id": "walderdbeere",
+    "count": 25
+   }
+  },
+  {
+   "id": "p57",
+   "sender": "Herr Eichhorn",
+   "portrait": "",
+   "chapter": 20,
+   "text": "Liebe Heike, ich heiße Eichhorn, und ja, ich habe im Herbst Nüsse vergraben. Nun weiß ich nicht mehr, wo. Falls auf Ihrem Hof ein Haselstrauch wächst, den Sie nicht gepflanzt haben: Bitte sehr. Gern geschehen.",
+   "gift": {
+    "id": "haselnuss",
+    "count": 8
+   }
+  },
+  {
+   "id": "p38",
+   "sender": "Der Bürgermeister vom Nachbartal",
+   "portrait": "",
+   "chapter": 21,
+   "text": "Sehr geehrte Frau Heike, in unserem Tal wurde bisher viel gebrummt. Wir haben nun einen Ausschuss gegründet, der herausfinden soll, wie Sie das machen. Er hat gestern zum ersten Mal zusammen gegessen. Der Ausschuss will nicht mehr nach Hause.",
+   "gift": {
+    "id": "goldapfel",
+    "count": 3
+   }
+  },
+  {
+   "id": "p40",
+   "sender": "Der Kaktus Manfred",
+   "portrait": "",
+   "chapter": 22,
+   "text": "(Diesen Brief hat ganz offensichtlich Clara geschrieben.) Liebe Heike, mir geht es gut. Ich stehe in der Sonne. Bitte sag Clara, dass sie heute mal eine Pause machen soll. Auf mich hört sie nicht. Stachelige Grüße, Manfred",
+   "gift": {
+    "id": "regenbogentulpe",
+    "count": 4
+   }
+  },
+  {
+   "id": "p33",
+   "sender": "Schreiner Jonas",
+   "portrait": "jonas",
+   "chapter": 23,
+   "text": "Heike. Bank fertig. Steht an der Linde. Setz dich mal. Gruß, Jonas. Und Berta. Sie sagt, ich soll mehr schreiben. Hiermit.",
+   "gift": {
+    "id": "haselnuss",
+    "count": 6
+   }
+  },
+  {
+   "id": "p54",
+   "sender": "Bäckerin Berta",
+   "portrait": "berta",
+   "chapter": 24,
+   "text": "Kindchen! Jonas hat gestern DREI Sätze hintereinander gesagt. Beim Abendbrot! Ohne Vorwarnung! Ich habe vor Schreck den Löffel fallen lassen. Hier hast du Suppe, es ist noch etwas übrig vom Feiern. Deine Berta",
+   "gift": {
+    "id": "hochzeitssuppe",
+    "count": 1
+   }
+  },
+  {
+   "id": "p35",
+   "sender": "Zirkus Sternenzelt",
+   "portrait": "",
+   "chapter": 25,
+   "text": "Verehrtes Publikum, verehrte Heike! Wir sind heute in einem Dorf aufgetreten, in dem es regnete. Durch die siebenundvierzig Sterne kam kein einziger Tropfen. Der Löwe schläft nur noch unter eurem Lieblingsstern. Es grüßt: die Direktorin",
+   "gift": {
+    "id": "orange",
+    "count": 6
+   }
+  },
+  {
+   "id": "p36",
+   "sender": "Gurke, Löwe",
+   "portrait": "",
+   "chapter": 25,
+   "text": "(Auf diesem Brief ist nur ein sehr großer Pfotenabdruck. Er riecht nach Gurke. Irgendwie versteht man trotzdem alles.)",
+   "gift": {
+    "id": "gurke",
+    "count": 12
+   }
+  },
+  {
+   "id": "p58",
+   "sender": "Kapitän Hinnerk",
+   "portrait": "hinnerk",
+   "chapter": 27,
+   "text": "Moin, min Deern. Rosalie sagt, ich soll dir mal schreiben, wie es mir geht. Gut geht es mir. Sie sagt, das reicht nicht. Also: sehr gut. Und vorhin haben wir das Licht angezündet, und sie hat meine Hand genommen. Wegen der Stufen. Hinnerk",
+   "gift": {
+    "id": "apfelpunsch",
+    "count": 2
+   }
+  },
+  {
+   "id": "p39",
+   "sender": "Jettes Oma Mathilde",
+   "portrait": "mathilde",
+   "chapter": 30,
+   "text": "Kindchen! Ich schreibe dir jetzt mit der Post und nicht mehr mit dem Bach. Das geht schneller, ist aber lange nicht so lustig. Deine Mathilde. PS: Zieh dich warm an.",
+   "gift": {
+    "id": "goldapfel",
+    "count": 4
+   }
+  },
+  {
+   "id": "p41",
+   "sender": "Opa Emil",
+   "portrait": "",
+   "chapter": 30,
+   "text": "Liebe Heike, vom Balkon aus sehe ich jeden Morgen meine Nichte vorbeisausen. Sie winkt mit beiden Händen. Bitte sagen Sie ihr, eine Hand gehört an den Lenker. Ansonsten macht sie das wunderbar. Ihr alter Postbote",
+   "gift": {
+    "id": "erdbeerkuchen",
+    "count": 1
+   }
+  },
+  {
+   "id": "p59",
+   "sender": "Großtante Rosalie",
+   "portrait": "rosalie",
+   "chapter": 30,
+   "text": "Mein Herz, du gießt alle. Die Rosen, die Karotten und uns auch. Heute gießt dich mal jemand. Setz dich hin. Trink das. Und erst aufstehen, wenn die Tasse leer ist. Deine Rosalie",
+   "gift": {
+    "id": "mondscheintee",
+    "count": 1
+   }
+  },
+  {
+   "id": "p42",
+   "sender": "Pauline",
+   "portrait": "pauline",
+   "chapter": 31,
+   "text": "Hallo Heike! Dieser Brief ist von mir selbst. Ich habe ihn mir gegeben, ihn durch das ganze Tal gefahren und dir dann gebracht. Ich wollte mal wissen, wie sich das anfühlt. Herrlich! Deine Pauline",
+   "gift": {
+    "id": "bauernbrot",
+    "count": 3
+   }
+  },
+  {
+   "id": "p43",
+   "sender": "Enno",
+   "portrait": "enno",
+   "chapter": 33,
+   "text": "Liebe Heike! Heute war das Meer da. Gestern auch. Kalle hat gewunken, aber nur mit einer Schere, weil in der anderen war ein Keks. Dein Enno",
+   "gift": {
+    "id": "muschel",
+    "count": 3
+   }
+  },
+  {
+   "id": "p44",
+   "sender": "Fiete",
+   "portrait": "fiete",
+   "chapter": 34,
+   "text": "Heike. Fisch anbei. Fiete.",
+   "gift": {
+    "id": "makrele",
+    "count": 3
+   }
+  },
+  {
+   "id": "p45",
+   "sender": "Fiete, noch mal",
+   "portrait": "fiete",
+   "chapter": 36,
+   "text": "Heike. Enno sagt, der Brief war zu kurz. Also: Heike. Fisch war anbei. Hoffe, er hat geschmeckt. Hier regnet es. Links nicht mehr. Fiete.",
+   "gift": {
+    "id": "olivenbrot",
+    "count": 1
+   }
+  },
+  {
+   "id": "p46",
+   "sender": "Der Kapitän der „Fernweh“",
+   "portrait": "",
+   "chapter": 36,
+   "text": "Liebe Frau Heike, wir liegen vor einer Insel, auf der die Leute noch nie eine Erdbeere gesehen haben. Ich habe ihnen Ihre Marmelade gegeben. Sie haben uns daraufhin die Insel angeboten. Wir haben höflich abgelehnt und das Glas nachgefüllt.",
+   "gift": {
+    "id": "zitrone",
+    "count": 8
+   }
+  },
+  {
+   "id": "p47",
+   "sender": "Bertram, der Pinguin",
+   "portrait": "",
+   "chapter": 37,
+   "text": "Mööp. Mööp mööp. Mööp! (Mathilde hat übersetzt: Mir ist warm am Kopf und kalt an den Füßen. So muss das sein.)",
+   "gift": {
+    "id": "schneekristall",
+    "count": 2
+   }
+  },
+  {
+   "id": "p48",
+   "sender": "Frau Petersen",
+   "portrait": "",
+   "chapter": 38,
+   "text": "(Der Brief ist etwas feucht. Es liegen vier Heringe darin, ordentlich nach Größe sortiert. Sonst nichts. Es ist vermutlich ein Lob.)",
+   "gift": {
+    "id": "hering",
+    "count": 4
+   }
+  },
+  {
+   "id": "p49",
+   "sender": "Linnea",
+   "portrait": "linnea",
+   "chapter": 40,
+   "text": "Liebe Heike! Dieser Brief ist so klein, weil ich so klein bin. Falls du ihn nicht lesen kannst: Da steht „Hab dich lieb“. Falls du ihn lesen kannst: Da steht es immer noch. Deine Linnea",
+   "gift": {
+    "id": "traumbeere",
+    "count": 4
+   }
+  },
+  {
+   "id": "p50",
+   "sender": "Kräuterfee Flora",
+   "portrait": "flora",
+   "chapter": 42,
+   "text": "Liebe Heike. Ich war eine Woche im Feental und eine Woche bei euch. An beiden Orten hat jemand gefragt: „Wann kommst du wieder?“ Weißt du, wie reich man da ist? Deine Flora",
+   "gift": {
+    "id": "feenorchidee",
+    "count": 4
+   }
+  },
+  {
+   "id": "p51",
+   "sender": "Lottes Papa",
+   "portrait": "",
+   "chapter": 45,
+   "text": "Liebe Heike, ich habe gestern zum ersten Mal allein gemahlen. Es kam Mehl heraus! Mein Vater stand daneben und hat so getan, als wäre ihm Staub ins Auge gekommen. In einer Mühle ist das eine gute Ausrede.",
+   "gift": {
+    "id": "traumweizen",
+    "count": 10
+   }
+  },
+  {
+   "id": "p52",
+   "sender": "Die Klasse vom Feenbaum",
+   "portrait": "",
+   "chapter": 45,
+   "text": "LIEBE HEIKE! Wir haben heute gelernt, wie man einen Brief schreibt. Man braucht Papier, einen Stift und jemanden, den man mag. Papier war aus. Deshalb ist das hier ein Blatt. Deine Klasse",
+   "gift": {
+    "id": "zuckerwatte",
+    "count": 6
+   }
+  },
+  {
+   "id": "p53",
+   "sender": "Großmutter Morgentau",
+   "portrait": "",
+   "chapter": 48,
+   "text": "Mein Kind. Ich habe dreihundert Jahre lang Geschichten gesammelt. Die meisten handeln von Drachen, Königen und Schätzen. Die, um die mich hier alle bitten, handelt von einer Gießkanne. Bleib so.",
+   "gift": {
+    "id": "regenbogenrose",
+    "count": 4
+   }
+  }
+ ],
+ "hello": [
+  "Liebe Heike!",
+  "Hallo Heike!",
+  "Liebe, gute Heike,",
+  "Guten Tag, liebe Heike!",
+  "Meine liebe Heike,",
+  "Grüß dich, Heike!"
+ ],
+ "middle": [
+  "heute bin ich ganz früh aufgestanden, nur um zu sehen, wie bei dir die Lichter angehen. Dann habe ich mich wieder hingelegt. Es war sehr schön.",
+  "ich habe dein letztes Glas Marmelade versteckt, damit es niemand findet. Jetzt finde ich es selbst nicht mehr. Aber es ist ein gutes Gefühl, dass es da ist.",
+  "meine Kinder haben Bauernhof gespielt. Alle wollten Heike sein. Am Ende war der Hund die Heike. Er hat es großartig gemacht.",
+  "bei uns hat es den ganzen Tag geregnet. Wir haben Gummistiefel angezogen und so getan, als wäre es Absicht.",
+  "ich habe neulich ein Huhn getroffen, das mich an deine Frau Direktor erinnert hat. Ich habe sofort gerade gestanden.",
+  "gestern hat mich jemand gefragt, warum ich so gute Laune habe. Ich habe gesagt: Ich war gestern bei Heike. Da haben alle genickt.",
+  "ich habe einen Kuchen gebacken, und er ist mir gelungen! Er ist MIR gelungen! Ich musste es einfach jemandem schreiben.",
+  "mein Nachbar und ich haben uns gestritten, wem der Apfelbaum am Zaun gehört. Dann haben wir gemerkt, dass wir beide am liebsten Apfelkuchen essen. Seitdem ist Ruhe.",
+  "ich habe eine Wolke gesehen, die genauso aussah wie deine Gießkanne. Kurz danach hat es geregnet. Zufall ist das nicht.",
+  "ich räume gerade den Dachboden auf und habe dabei meine alten Rollschuhe gefunden. Wenn du also etwas an deinem Hof vorbeisausen siehst: Bitte das Tor aufmachen!",
+  "heute ist eigentlich gar nichts passiert. Es war warm, es gab Suppe, und die Katze lag auf meinen Füßen. Ich dachte, das sollte mal jemand aufschreiben.",
+  "ich bin jetzt achtundsiebzig und habe gestern zum ersten Mal in meinem Leben einen Purzelbaum gemacht. Runter ging es gut.",
+  "ich habe versucht, so freundlich zu gucken wie du. Drei Leute haben mich gefragt, ob mir etwas wehtut. Ich übe weiter.",
+  "unsere Uhr ist stehen geblieben. Wir haben es erst nach vier Tagen gemerkt. Es waren vier sehr schöne Tage."
+ ],
+ "bye": [
+  "Hab es fein und vergiss die Pausen nicht!",
+  "Ich lege dir eine Kleinigkeit bei. Einfach so.",
+  "Drück bitte alle Tiere von mir. Vorsichtig, auch den Igel.",
+  "Bis bald am Gartenzaun!",
+  "Anbei etwas zum Freuen.",
+  "Bleib, wie du bist. Es wäre schade um jede Änderung.",
+  "Das wollte ich dir nur mal sagen."
+ ]
+}

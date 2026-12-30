@@ -1,0 +1,1414 @@
+{
+ "days": [
+  {
+   "id": "koenige",
+   "name": "Heilige Drei Könige",
+   "text": "Drei Könige und ein Vogel stehen vor der Tür.",
+   "date": 106,
+   "easter": -999,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 1,
+   "decoration": "",
+   "gifts": [
+    {
+     "id": "goldapfel",
+     "count": 3
+    },
+    {
+     "id": "honigkerze",
+     "count": 1
+    }
+   ],
+   "effect": "funkeln",
+   "lines": [
+    {
+     "speaker": "erzaehler",
+     "mood": "ueberrascht",
+     "text": "Es klopft. Vor der Tür stehen drei Könige. Einer trägt Fridolins Mütze, einer hat Mehl im Bart, und einer ist auffallend klein und rot."
+    },
+    {
+     "speaker": "fridolin",
+     "mood": "stolz",
+     "text": "Wir sind die drei Weisen!"
+    },
+    {
+     "speaker": "berta",
+     "mood": "froehlich",
+     "text": "Zwei Weise und ein Vogel."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "Wir bringen Gold, Kerzen und HUNGER!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Dann kommt mal herein, ihr Weisen. Der Kakao ist schon warm."
+    }
+   ],
+   "chapter": 4
+  },
+  {
+   "id": "knuddeltag",
+   "name": "Weltknuddeltag",
+   "text": "An diesem Tag wird geknuddelt. Alle. Ohne Ausnahme.",
+   "date": 121,
+   "easter": -999,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 1,
+   "decoration": "",
+   "gifts": [
+    {
+     "id": "flauschwolle",
+     "count": 4
+    },
+    {
+     "id": "kuschelsocken",
+     "count": 1
+    }
+   ],
+   "effect": "herzen",
+   "lines": [
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "Heike! Heute ist Weltknuddeltag! Das ist ECHT! Das habe ich mir nicht ausgedacht!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Und was macht man da?"
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "froehlich",
+     "text": "Man knuddelt! Erst die Hühner, dann die Schafe, dann den Müller. Den Igel nur mit Handschuhen."
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Und wer knuddelt dich?"
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "geruehrt",
+     "text": "… Das hatte ich gehofft, dass du fragst."
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "lichtmess",
+   "name": "Lichtmess",
+   "text": "Die Tage werden wieder länger.",
+   "date": 202,
+   "easter": -999,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 1,
+   "decoration": "",
+   "gifts": [
+    {
+     "id": "honigkerze",
+     "count": 2
+    },
+    {
+     "id": "lavendelkerze",
+     "count": 1
+    }
+   ],
+   "effect": "funkeln",
+   "lines": [
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "Riecht ihr das? Es ist noch kalt, aber irgendetwas ist anders."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "Der Tag ist heute einen ganzen Hahnenschrei länger als gestern! Ich habe es nachgemessen!"
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "geruehrt",
+     "text": "Auf Heikes Fensterbank steht ein Körbchen mit Kerzen. Daran hängt ein Zettel: „Falls der Winter noch ein bisschen trödelt.“"
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "fasching",
+   "name": "Rosenmontag",
+   "text": "Heute darf jeder sein, was er möchte.",
+   "date": 0,
+   "easter": -48,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 1,
+   "decoration": "",
+   "gifts": [
+    {
+     "id": "orange",
+     "count": 5
+    },
+    {
+     "id": "sahneeis",
+     "count": 1
+    }
+   ],
+   "effect": "konfetti",
+   "lines": [
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "Rate, als was ich verkleidet bin!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "Du hast eine Karotte auf dem Schnabel. Bist du … ein Schneemann?"
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "ueberrascht",
+     "text": "Ich bin ein TUKAN!"
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Hinter ihm watschelt Frau Direktor vorbei. Sie trägt eine sehr kleine Krawatte und geht als sie selbst."
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Helau, ihr zwei. Oder Alaaf. Hauptsache, es gibt Krapfen."
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "valentin",
+   "name": "Valentinstag",
+   "text": "Ein Tag für alle, die man lieb hat.",
+   "date": 214,
+   "easter": -999,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 1,
+   "decoration": "",
+   "gifts": [
+    {
+     "id": "rose",
+     "count": 8
+    },
+    {
+     "id": "erdbeerkuchen",
+     "count": 1
+    }
+   ],
+   "effect": "herzen",
+   "lines": [
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Am Gartentor hängt ein Strauß Rosen. Ohne Namen. Nur mit einem kleinen Zettel."
+    },
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "„Für die, die immer an alle denkt.“ Von wem ist der denn?"
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "neugierig",
+     "text": "Ich weiß nichts. Ich habe nur beim Binden geholfen. Und beim Schreiben. Und beim Aufhängen."
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Ach, Pünktchen."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "geruehrt",
+     "text": "Fast das ganze Tal hat unterschrieben. Aber dann war kein Platz mehr, und wir haben die Namen wieder abgeschnitten."
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "glueckstag",
+   "name": "Tag des Glücks und Frühlingsanfang",
+   "text": "Der Frühling klopft an.",
+   "date": 320,
+   "easter": -999,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 2,
+   "decoration": "",
+   "gifts": [
+    {
+     "id": "tulpe",
+     "count": 12
+    },
+    {
+     "id": "gluecksklee",
+     "count": 2
+    }
+   ],
+   "effect": "blueten",
+   "lines": [
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "Er ist DA! Der Frühling! Er steht hinter der Scheune und zieht sich noch die Schuhe an!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "ueberrascht",
+     "text": "Tatsächlich, die ersten Knospen! Und die Luft ist ganz weich."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "neugierig",
+     "text": "Und Tag des Glücks ist auch noch! Beides auf einmal! Wo ist denn das Glück, Heike?"
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Das sitzt gerade auf meiner Schulter und fragt mir Löcher in den Bauch."
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "april",
+   "name": "Der erste April",
+   "text": "Heute sollte man Pünktchen lieber nicht alles glauben.",
+   "date": 401,
+   "easter": -999,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 1,
+   "decoration": "",
+   "gifts": [
+    {
+     "id": "hofmist",
+     "count": 5
+    },
+    {
+     "id": "sahneeis",
+     "count": 1
+    }
+   ],
+   "effect": "konfetti",
+   "lines": [
+    {
+     "speaker": "puenktchen",
+     "mood": "ueberrascht",
+     "text": "HEIKE! Schnell! Auf dem Dach sitzt ein ELEFANT!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "ueberrascht",
+     "text": "Was? Wo?!"
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "APRIL, APRIL! Es ist nur eine Giraffe!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "… Pünktchen."
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Heike schaut vorsichtshalber trotzdem nach. Auf dem Dach steht ein Eisbecher. Mit Schirmchen."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "froehlich",
+     "text": "Der ist echt. Ich bin ja kein Unmensch."
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "ostern",
+   "name": "Ostern",
+   "text": "Frau Direktor hat einen großen Auftritt.",
+   "date": 0,
+   "easter": 0,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 2,
+   "decoration": "osternest",
+   "gifts": [
+    {
+     "id": "ei",
+     "count": 12
+    },
+    {
+     "id": "honigkuchen",
+     "count": 1
+    }
+   ],
+   "effect": "blueten",
+   "lines": [
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Am Ostermorgen ist der ganze Hof voller bunter Eier. In den Gummistiefeln, im Brunnen und eines in Heikes Kaffeetasse."
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Frohe Ostern! War der Osterhase hier?"
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "Der Osterhase? Pah! Das war Frau Direktor! Sie hat die ganze Nacht Anweisungen gegeben!"
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "ueberrascht",
+     "text": "Frau Direktor steht auf dem Zaun, völlig unbeteiligt, mit einem Fleck blauer Farbe am Schnabel."
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Danke, Frau Direktor. Das ist das schönste Osterfest seit Langem."
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "erdtag",
+   "name": "Tag der Erde",
+   "text": "Ein Dankeschön an alles, was wächst.",
+   "date": 422,
+   "easter": -999,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 1,
+   "decoration": "",
+   "gifts": [
+    {
+     "id": "feenduenger",
+     "count": 1
+    },
+    {
+     "id": "sonnenblume",
+     "count": 8
+    }
+   ],
+   "effect": "blueten",
+   "lines": [
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Weißt du, Pünktchen, manchmal lege ich einfach die Hand auf die Erde. Dann ist es, als ob sie atmet."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "neugierig",
+     "text": "Und was sagt sie?"
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Sie sagt: „Danke für das Wasser.“ Und: „Nimm bitte den Fuß da weg, da wächst was.“"
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "maifest",
+   "name": "Tanz in den Mai",
+   "text": "Das Tal stellt den Maibaum auf.",
+   "date": 501,
+   "easter": -999,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 2,
+   "decoration": "maibaum",
+   "gifts": [
+    {
+     "id": "fruehlingsstrauss",
+     "count": 1
+    },
+    {
+     "id": "zitrone",
+     "count": 4
+    }
+   ],
+   "effect": "blueten",
+   "lines": [
+    {
+     "speaker": "fridolin",
+     "mood": "stolz",
+     "text": "Der Maibaum steht! Kerzengerade!"
+    },
+    {
+     "speaker": "jonas",
+     "mood": "neugierig",
+     "text": "Zwei Grad links."
+    },
+    {
+     "speaker": "fridolin",
+     "mood": "stolz",
+     "text": "KERZENGERADE, hab ich gesagt!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Er ist wunderschön, mit all den Bändern. Und wer tanzt zuerst?"
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "ICH! Ich habe als Einziger keine Füße, auf die man treten kann! Also, doch. Aber sehr kleine!"
+    },
+    {
+     "speaker": "fridolin",
+     "mood": "geruehrt",
+     "text": "Der ist für deinen Hof, Heike. Such ihm ein hübsches Plätzchen. Ruhig ein bisschen schief."
+    }
+   ],
+   "chapter": 2
+  },
+  {
+   "id": "muttertag",
+   "name": "Muttertag",
+   "text": "Für die beste Mama der Welt.",
+   "date": 0,
+   "easter": -999,
+   "month": 5,
+   "weekday": 0,
+   "nth": 2,
+   "length": 2,
+   "decoration": "muttertagsherz",
+   "gifts": [
+    {
+     "id": "rose",
+     "count": 12
+    },
+    {
+     "id": "erdbeerkuchen",
+     "count": 1
+    },
+    {
+     "id": "honig",
+     "count": 2
+    }
+   ],
+   "effect": "herzen",
+   "lines": [
+    {
+     "speaker": "erzaehler",
+     "mood": "geruehrt",
+     "text": "An diesem Morgen ist der Hof ganz leise. Kein Gackern, kein Klappern. Sogar Pünktchen geht auf Zehenspitzen."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "geruehrt",
+     "text": "Pssst. Heike. Mach mal die Tür auf. Aber langsam."
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "geruehrt",
+     "text": "Vor der Haustür liegt ein großes Herz aus lauter Blumen. Und davor stehen alle: der Müller, die Bäckerin, die Hühner, das ganze Tal."
+    },
+    {
+     "speaker": "rosalie",
+     "mood": "geruehrt",
+     "text": "Weißt du, mein Herz, es gibt Menschen, die gießen ihr Leben lang andere. Und fragen nie, wer sie selbst gießt."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "geruehrt",
+     "text": "Heute sind wir dran. Danke für jedes Frühstück. Danke für jedes „Zieh dich warm an“. Und dafür, dass du immer das Licht anlässt."
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Jetzt habt ihr mich. Jetzt weine ich in den Kaffee."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "froehlich",
+     "text": "Und hinter diesem Herz steckt noch jemand. Jemand, der dich ganz besonders lieb hat. Du weißt schon, wer."
+    }
+   ],
+   "chapter": 20
+  },
+  {
+   "id": "bienentag",
+   "name": "Weltbienentag",
+   "text": "Heute summt es besonders stolz.",
+   "date": 520,
+   "easter": -999,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 1,
+   "decoration": "",
+   "gifts": [
+    {
+     "id": "honig",
+     "count": 4
+    },
+    {
+     "id": "honigklee",
+     "count": 6
+    }
+   ],
+   "effect": "blueten",
+   "lines": [
+    {
+     "speaker": "puenktchen",
+     "mood": "neugierig",
+     "text": "Heike, warum tragen die Bienen heute alle Krönchen?"
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Weil Weltbienentag ist. Ohne sie gäbe es keine Kirschen, keine Äpfel und keine Erdbeeren."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "ueberrascht",
+     "text": "KEINE ERDBEEREN?! Achtung, alle Mann salutieren! Da kommt eine!"
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "pfingsten",
+   "name": "Pfingsten",
+   "text": "Ein langes, sonniges Wochenende.",
+   "date": 0,
+   "easter": 49,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 2,
+   "decoration": "",
+   "gifts": [
+    {
+     "id": "pfirsich",
+     "count": 4
+    },
+    {
+     "id": "pfingstrose",
+     "count": 4
+    }
+   ],
+   "effect": "blueten",
+   "lines": [
+    {
+     "speaker": "berta",
+     "mood": "froehlich",
+     "text": "Kindchen, es ist Pfingsten. Da wird nicht gearbeitet. Da wird draußen gefrühstückt!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "Und wer gießt?"
+    },
+    {
+     "speaker": "berta",
+     "mood": "stolz",
+     "text": "Der Himmel! Schau, er übt schon. Und jetzt setz dich hin, es gibt Pfirsiche."
+    }
+   ],
+   "chapter": 4
+  },
+  {
+   "id": "kindertag",
+   "name": "Kindertag",
+   "text": "Heute sind alle Kind. Auch die Großen.",
+   "date": 601,
+   "easter": -999,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 1,
+   "decoration": "",
+   "gifts": [
+    {
+     "id": "sahneeis",
+     "count": 2
+    },
+    {
+     "id": "zuckerwatte",
+     "count": 2
+    }
+   ],
+   "effect": "konfetti",
+   "lines": [
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "Heute ist Kindertag! Alle müssen heute mindestens einmal hüpfen!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "Auch die Erwachsenen?"
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "VOR ALLEM die Erwachsenen! Fridolin hat schon! Man hat es bis zur Mühle gehört!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Na gut. Eins, zwei, drei … Hui!"
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "johannis",
+   "name": "Johannisnacht",
+   "text": "Die kürzeste Nacht des Jahres gehört den Glühwürmchen.",
+   "date": 624,
+   "easter": -999,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 2,
+   "decoration": "",
+   "gifts": [
+    {
+     "id": "sternenblume",
+     "count": 6
+    },
+    {
+     "id": "mondbeere",
+     "count": 8
+    }
+   ],
+   "effect": "funkeln",
+   "lines": [
+    {
+     "speaker": "erzaehler",
+     "mood": "geruehrt",
+     "text": "In dieser Nacht wird es fast gar nicht dunkel. Über der Wiese tanzen Hunderte von Glühwürmchen."
+    },
+    {
+     "speaker": "flora",
+     "mood": "geruehrt",
+     "text": "Heute darf man sich etwas wünschen, ohne es zu sagen. Die Glühwürmchen schreiben es in die Luft, und keiner kann es lesen."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "neugierig",
+     "text": "Ich kann ein bisschen Glühwürmisch. Da steht … „Kuchen“."
+    },
+    {
+     "speaker": "flora",
+     "mood": "froehlich",
+     "text": "Das ist deiner, Pünktchen."
+    }
+   ],
+   "chapter": 7
+  },
+  {
+   "id": "freundschaft",
+   "name": "Tag der Freundschaft",
+   "text": "Einfach, weil es euch gibt.",
+   "date": 730,
+   "easter": -999,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 1,
+   "decoration": "",
+   "gifts": [
+    {
+     "id": "erdbeermarmelade",
+     "count": 2
+    },
+    {
+     "id": "zitronenlimonade",
+     "count": 1
+    }
+   ],
+   "effect": "herzen",
+   "lines": [
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Auf Heikes Gartentisch steht eine Kanne Limonade mit siebzehn Strohhalmen."
+    },
+    {
+     "speaker": "fridolin",
+     "mood": "froehlich",
+     "text": "Einer für jeden! Damit wir nicht so weit auseinandersitzen müssen!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Und worauf trinken wir?"
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "Darauf, dass wir einander gefunden haben! Und darauf, dass noch welche übrig ist!"
+    }
+   ],
+   "chapter": 2
+  },
+  {
+   "id": "katzentag",
+   "name": "Weltkatzentag",
+   "text": "Die Katzen haben beschlossen, dass heute ihr Tag ist.",
+   "date": 808,
+   "easter": -999,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 1,
+   "decoration": "",
+   "gifts": [
+    {
+     "id": "hering",
+     "count": 2
+    },
+    {
+     "id": "milch",
+     "count": 6
+    }
+   ],
+   "effect": "herzen",
+   "lines": [
+    {
+     "speaker": "puenktchen",
+     "mood": "neugierig",
+     "text": "Heike, warum liegen heute überall Katzen? Auf dem Zaun, im Korb, in der Schubkarre?"
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Weil heute Weltkatzentag ist."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "neugierig",
+     "text": "Und was machen die da?"
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Dasselbe wie immer. Aber heute feierlich."
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "kinderfest",
+   "name": "Drachenfest",
+   "text": "Der Herbstwind möchte spielen.",
+   "date": 920,
+   "easter": -999,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 2,
+   "decoration": "",
+   "gifts": [
+    {
+     "id": "apfel",
+     "count": 10
+    },
+    {
+     "id": "apfelmus",
+     "count": 1
+    }
+   ],
+   "effect": "laub",
+   "lines": [
+    {
+     "speaker": "puenktchen",
+     "mood": "ueberrascht",
+     "text": "Heike! Da oben ist einer, der sieht aus wie ich! Aber mit Schnur!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Das ist ein Drachen, Pünktchen. Den haben die Kinder gebastelt. Nach deinem Vorbild."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "geruehrt",
+     "text": "Nach MEINEM? … Er hat einen sehr schönen Schwanz. Ich werde ihm ein bisschen das Fliegen erklären."
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "erntedank",
+   "name": "Erntedank",
+   "text": "Volle Körbe und ein großes Danke.",
+   "date": 0,
+   "easter": -999,
+   "month": 10,
+   "weekday": 0,
+   "nth": 1,
+   "length": 2,
+   "decoration": "",
+   "gifts": [
+    {
+     "id": "kuerbis",
+     "count": 8
+    },
+    {
+     "id": "bauernbrot",
+     "count": 2
+    },
+    {
+     "id": "weizen",
+     "count": 20
+    }
+   ],
+   "effect": "laub",
+   "lines": [
+    {
+     "speaker": "erzaehler",
+     "mood": "geruehrt",
+     "text": "Auf dem Hof steht ein langer Tisch. Darauf liegt von allem etwas: Brot, Äpfel, Kürbisse und eine sehr kleine Karotte mit Schleife."
+    },
+    {
+     "speaker": "fridolin",
+     "mood": "geruehrt",
+     "text": "Früher haben wir an diesem Tag Danke gesagt. Der Sonne, dem Regen und dem, der die Arbeit gemacht hat."
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Dann sage ich Danke, dass ihr alle da seid."
+    },
+    {
+     "speaker": "fridolin",
+     "mood": "froehlich",
+     "text": "Und wir sagen Danke, dass du alles gegossen hast. So. Und jetzt wird gegessen, sonst wird die Suppe rührselig."
+    }
+   ],
+   "chapter": 2
+  },
+  {
+   "id": "halloween",
+   "name": "Halloween",
+   "text": "Es spukt! Ein kleines bisschen!",
+   "date": 1031,
+   "easter": -999,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 1,
+   "decoration": "kuerbislaterne",
+   "gifts": [
+    {
+     "id": "gluehkuerbis",
+     "count": 4
+    },
+    {
+     "id": "zuckerwatte",
+     "count": 2
+    }
+   ],
+   "effect": "funkeln",
+   "lines": [
+    {
+     "speaker": "erzaehler",
+     "mood": "neugierig",
+     "text": "Es ist dunkel. Es raschelt. Und dann schwebt ein weißes Bettlaken über den Hof."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "BUUUH! Ich bin ein GESPENST!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "ueberrascht",
+     "text": "Huch! Ein Gespenst! Und es hat rote Füße!"
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "neugierig",
+     "text": "… Du hast dich erschreckt, oder? Ein bisschen?"
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Ganz fürchterlich. Hier, Süßes. Damit du nicht noch mehr spukst."
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "martin",
+   "name": "Sankt Martin",
+   "text": "Laternen ziehen durch das Tal.",
+   "date": 1111,
+   "easter": -999,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 1,
+   "decoration": "",
+   "gifts": [
+    {
+     "id": "laternenblume",
+     "count": 2
+    },
+    {
+     "id": "honigkuchen",
+     "count": 2
+    }
+   ],
+   "effect": "funkeln",
+   "lines": [
+    {
+     "speaker": "erzaehler",
+     "mood": "geruehrt",
+     "text": "Eine lange Reihe kleiner Lichter schlängelt sich durch das Tal. Vorneweg geht Knut und singt so tief, dass die Laternen wackeln."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "Ich habe meine Laterne selbst gebastelt! Sie ist ein Wurm!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Sie ist wunderschön. Weißt du, warum wir das feiern? Weil einer einmal seinen Mantel geteilt hat."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "geruehrt",
+     "text": "Dann bekommst du die Hälfte von meinem Honigkuchen. Die mit dem Zuckerguss."
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "nikolaus",
+   "name": "Nikolaus",
+   "text": "Hast du deine Stiefel geputzt?",
+   "date": 1206,
+   "easter": -999,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 2,
+   "decoration": "nikolausstiefel",
+   "gifts": [
+    {
+     "id": "walnuss",
+     "count": 8
+    },
+    {
+     "id": "apfel",
+     "count": 8
+    },
+    {
+     "id": "honigkuchen",
+     "count": 2
+    }
+   ],
+   "effect": "funkeln",
+   "lines": [
+    {
+     "speaker": "erzaehler",
+     "mood": "froehlich",
+     "text": "Vor Heikes Tür stehen fünf Paar Stiefel, vier winzige Schuhe und ein einzelner Hühnerstrumpf."
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Na, wer hat denn hier heute Nacht geputzt?"
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "ALLE! Und schau! Nüsse! Äpfel! Und in Frau Direktors Strumpf ist ein Brief, da steht drauf: „Sehr brav. Meistens.“"
+    },
+    {
+     "speaker": "heike",
+     "mood": "neugierig",
+     "text": "Und wer war der Nikolaus?"
+    },
+    {
+     "speaker": "erzaehler",
+     "mood": "geruehrt",
+     "text": "Hinter der Scheune verschwindet ein großer, stiller Mann mit Sägespänen am roten Mantel."
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "heiligabend",
+   "name": "Heiligabend",
+   "text": "Ein Licht in jedem Fenster.",
+   "date": 1224,
+   "easter": -999,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 1,
+   "decoration": "",
+   "gifts": [
+    {
+     "id": "hochzeitssuppe",
+     "count": 1
+    },
+    {
+     "id": "honigkerze",
+     "count": 3
+    },
+    {
+     "id": "alpakadecke",
+     "count": 1
+    }
+   ],
+   "effect": "schnee",
+   "lines": [
+    {
+     "speaker": "erzaehler",
+     "mood": "geruehrt",
+     "text": "Der Schnee fällt so leise, als wollte er niemanden stören. In jedem Fenster im Tal brennt ein Licht."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "geruehrt",
+     "text": "Heike? Letztes Jahr um diese Zeit habe ich dieses Dach noch ganz allein angeschaut."
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Und jetzt?"
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "geruehrt",
+     "text": "Jetzt sitzen darunter so viele, dass ich kaum einen Platz auf der Lampe finde."
+    },
+    {
+     "speaker": "rosalie",
+     "mood": "geruehrt",
+     "text": "Komm herein, mein Herz. Die Suppe ist heiß, der Tisch ist lang, und es fehlt keiner mehr."
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Frohe Weihnachten, ihr Lieben. Schön, dass es euch gibt."
+    }
+   ],
+   "chapter": 20
+  },
+  {
+   "id": "weihnachten",
+   "name": "Weihnachten",
+   "text": "Ausschlafen, Kekse und noch mal ausschlafen.",
+   "date": 1225,
+   "easter": -999,
+   "month": 0,
+   "weekday": 0,
+   "nth": 0,
+   "length": 2,
+   "decoration": "",
+   "gifts": [
+    {
+     "id": "goldkonfituere",
+     "count": 1
+    },
+    {
+     "id": "kuschelsocken",
+     "count": 2
+    },
+    {
+     "id": "orange",
+     "count": 6
+    }
+   ],
+   "effect": "schnee",
+   "lines": [
+    {
+     "speaker": "puenktchen",
+     "mood": "stolz",
+     "text": "Wach auf! Wach auf! Da liegt was unter dem Baum! Ich habe NICHT hineingeschaut! Es ist Marmelade!"
+    },
+    {
+     "speaker": "heike",
+     "mood": "froehlich",
+     "text": "Frohe Weihnachten, Pünktchen. Schau mal, für dich ist auch etwas dabei."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "ueberrascht",
+     "text": "Ein SCHAL! In GENAU meiner Größe! Den ziehe ich nie wieder aus! Außer im Sommer! Vielleicht!"
+    }
+   ],
+   "chapter": 0
+  }
+ ],
+ "advent": [
+  {
+   "day": 1,
+   "gift": {
+    "id": "erdbeermarmelade",
+    "count": 1
+   },
+   "text": "Pünktchen hat das erste Türchen schon dreimal aufgemacht. Aber nur zum Üben."
+  },
+  {
+   "day": 2,
+   "gift": {
+    "id": "walnuss",
+    "count": 4
+   },
+   "text": "Zwei Nüsse von Jonas. Und zwei, die er dazugelegt hat, als keiner guckte."
+  },
+  {
+   "day": 3,
+   "gift": {
+    "id": "honigkerze",
+    "count": 1
+   },
+   "text": "Mach sie heute Abend an. Nur fünf Minuten. Nur für dich."
+  },
+  {
+   "day": 4,
+   "gift": {
+    "id": "apfel",
+    "count": 6
+   },
+   "text": "Rot geputzt am Ärmel von Fridolin."
+  },
+  {
+   "day": 5,
+   "gift": {
+    "id": "feenduenger",
+    "count": 1
+   },
+   "text": "Ein bisschen Glitzer für graue Tage."
+  },
+  {
+   "day": 6,
+   "gift": {
+    "id": "kuschelsocken",
+    "count": 1
+   },
+   "text": "Damit die Zehen auch etwas vom Advent haben."
+  },
+  {
+   "day": 7,
+   "gift": {
+    "id": "haselnuss",
+    "count": 5
+   },
+   "text": "Das Eichhörnchen weiß Bescheid. Es hat gezwinkert."
+  },
+  {
+   "day": 8,
+   "gift": {
+    "id": "stars",
+    "count": 1
+   },
+   "text": "Ein Stern ist vom Himmel gepurzelt, genau hier hinein."
+  },
+  {
+   "day": 9,
+   "gift": {
+    "id": "honigkuchen",
+    "count": 2
+   },
+   "text": "Einer für dich. Einer für jemanden, der ihn heute braucht."
+  },
+  {
+   "day": 10,
+   "gift": {
+    "id": "milch",
+    "count": 5
+   },
+   "text": "Mit Zimt und Honig warm machen. Nicht widersprechen. Deine Berta"
+  },
+  {
+   "day": 11,
+   "gift": {
+    "id": "schafwolle",
+    "count": 3
+   },
+   "text": "Warm wie eine Umarmung, nur ohne Arme."
+  },
+  {
+   "day": 12,
+   "gift": {
+    "id": "taler",
+    "count": 1
+   },
+   "text": "Klimper, klimper! Clara hat ihre Hosentaschen ausgeleert."
+  },
+  {
+   "day": 13,
+   "gift": {
+    "id": "kamillentee",
+    "count": 1
+   },
+   "text": "Setz dich hin. Der Rest kann bis morgen warten."
+  },
+  {
+   "day": 14,
+   "gift": {
+    "id": "orange",
+    "count": 4
+   },
+   "text": "Die Sonne hat eine Ansichtskarte geschickt."
+  },
+  {
+   "day": 15,
+   "gift": {
+    "id": "ei",
+    "count": 6
+   },
+   "text": "Frau Direktor wünscht einen geordneten dritten Advent."
+  },
+  {
+   "day": 16,
+   "gift": {
+    "id": "zaubergiesskanne",
+    "count": 1
+   },
+   "text": "Einmal Regen bitte, aber mit Funkeln."
+  },
+  {
+   "day": 17,
+   "gift": {
+    "id": "lavendelsaeckchen",
+    "count": 1
+   },
+   "text": "Unters Kissen legen und von Sommer träumen."
+  },
+  {
+   "day": 18,
+   "gift": {
+    "id": "himbeere",
+    "count": 10
+   },
+   "text": "Im Dezember! Flora sagt nicht, woher."
+  },
+  {
+   "day": 19,
+   "gift": {
+    "id": "bauernbrot",
+    "count": 2
+   },
+   "text": "Noch warm. Die Kruste singt."
+  },
+  {
+   "day": 20,
+   "gift": {
+    "id": "stars",
+    "count": 2
+   },
+   "text": "Zwei Sterne, die sich an der Hand halten."
+  },
+  {
+   "day": 21,
+   "gift": {
+    "id": "wollschal",
+    "count": 1
+   },
+   "text": "Lang genug für zwei. Und für einen Vogel."
+  },
+  {
+   "day": 22,
+   "gift": {
+    "id": "sahneeis",
+    "count": 1
+   },
+   "text": "Eis im Winter? Lotte findet: gerade dann!"
+  },
+  {
+   "day": 23,
+   "gift": {
+    "id": "taler",
+    "count": 2
+   },
+   "text": "Der ganze Markt hat zusammengelegt."
+  },
+  {
+   "day": 24,
+   "gift": {
+    "id": "stars",
+    "count": 5
+   },
+   "text": "Es ist so weit. Schau aus dem Fenster. Irgendwo da draußen denkt gerade jemand an dich."
+  }
+ ],
+ "birthday": [
+  {
+   "speaker": "erzaehler",
+   "mood": "ueberrascht",
+   "text": "An diesem Morgen ist der Hof verdächtig still. Alle Fensterläden sind zu, und hinter der Scheune kichert jemand."
+  },
+  {
+   "speaker": "puenktchen",
+   "mood": "stolz",
+   "text": "ÜBERRASCHUNG!"
+  },
+  {
+   "speaker": "erzaehler",
+   "mood": "froehlich",
+   "text": "Aus jedem Busch springt jemand hervor. Sogar aus dem Regenfass. Das war Fridolin, und er bereut es ein wenig."
+  },
+  {
+   "speaker": "berta",
+   "mood": "froehlich",
+   "text": "Alles Gute zum Geburtstag, Kindchen! Drei Stockwerke! Und die Kerzen habe ich nicht gezählt. Eine Dame zählt man nicht."
+  },
+  {
+   "speaker": "jonas",
+   "mood": "geruehrt",
+   "text": "Alles Gute, Heike. Schön, dass es dich gibt."
+  },
+  {
+   "speaker": "puenktchen",
+   "mood": "geruehrt",
+   "text": "Ich habe das ganze Jahr überlegt, was ich dir schenke. Und dann ist mir eingefallen: Du hast mir ja schon alles geschenkt. Ein Nest. Und dich."
+  },
+  {
+   "speaker": "heike",
+   "mood": "geruehrt",
+   "text": "Ach, ihr Lieben. Mehr als das hier habe ich mir nie gewünscht."
+  },
+  {
+   "speaker": "erzaehler",
+   "mood": "geruehrt",
+   "text": "Und dann singt das ganze Tal. Fridolin zu tief, Clara zu laut und Pünktchen am allerschönsten."
+  }
+ ]
+}

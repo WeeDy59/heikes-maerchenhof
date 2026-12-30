@@ -15,7 +15,7 @@ j~ Margeriten. Die mag sie am liebsten. Sie zupft daran und sagt: „Er liebt mi
 Q Übung macht den Bräutigam | fridolin | craft:apfelpunsch:3, pet:15
 f! Einen Antrag muss man üben! Ich spiele die Berta. Mit Schürze und allem!
 j* Muss das sein?
-f+ Junge, ich habe damals meiner Käthe den Antrag im Schweinestall gemacht. Weil ich vorher nicht geübt hatte!
+f+ Junge, ich habe damals meiner Elsbeth den Antrag im Schweinestall gemacht. Weil ich vorher nicht geübt hatte!
 --
 f~ Er hat vor mir gekniet und kein Wort herausgebracht. Und ich alter Esel habe trotzdem Ja gesagt.
 Q Ein Zettel im Mehl | clara | order:12, sell:60
@@ -74,10 +74,10 @@ k+ Angeln. Schweigen. Und um acht ins Bett.
 --
 j~ Schönster Abend meines Lebens. Bis morgen jedenfalls.
 Q Das große Kochen | fridolin | craft:hochzeitssuppe:5, craft:omas_rotkohl:4
-f+ Eine Hochzeit ohne Hochzeitssuppe ist wie eine Mühle ohne Wind! Mein Rezept ist von meiner Käthe.
+f+ Eine Hochzeit ohne Hochzeitssuppe ist wie eine Mühle ohne Wind! Mein Rezept ist von meiner Elsbeth.
 f~ Ich habe sie seit Jahren nicht gekocht. Allein schmeckt sie nicht. Aber für alle? Für alle schmeckt sie wieder.
 --
-f! Drei Teller hab ich gegessen! Nur zum Prüfen. Käthe hätte gesagt: Mehr Petersilie. Und sie hätte recht gehabt.
+f! Drei Teller hab ich gegessen! Nur zum Prüfen. Elsbeth hätte gesagt: Mehr Petersilie. Und sie hätte recht gehabt.
 Q Fünf Stockwerke Liebe | lotte | craft:hochzeitstorte:1, level:50
 o! Ich habe eine Torte GEZEICHNET! Sie hat fünf Stockwerke, eine Rutsche und einen Balkon!
 h+ Dann fangen wir unten an. Und die Rutsche machen wir aus Zuckerguss.
@@ -284,7 +284,7 @@ e~ In dieser Nacht rauscht der Bach auf der anderen Seite des Berges zum ersten 
 
 ## 27 | Besuch aus dem Apfeltal | 54 | Das ganze Tal
 I
-e+ Drei Tage später rumpelt ein Karren den Hügel herunter. Darauf sitzt eine winzige alte Frau mit einer sehr großen Mütze.
+e+ Drei Tage später rumpelt ein Karren den Hügel herunter. Darauf sitzt eine winzige alte Frau mit einem sehr großen Strohhut.
 J* OMA!
 e~ „Da bist du ja, mein Mädchen“, sagt sie. „Ich habe mir schon gedacht, dass du irgendwo bist, wo es gut riecht.“
 e+ Dann dreht sie sich um. „Und du bist Heike. Du schreibst sehr kurze Briefe. Aber es sind die richtigen.“

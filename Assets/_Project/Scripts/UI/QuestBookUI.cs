@@ -5,15 +5,15 @@ using UnityEngine.UI;
 
 namespace HeikesMaerchenhof
 {
-    /// <summary>Questbuch mit Geschichte, Bitten, Tagesaufgaben, Jahreszeitenfest, Erfolgen und Rosalies Tagebuch.</summary>
+    /// <summary>Questbuch mit Geschichte, Bitten, Tagesaufgaben, Festkalender, Erfolgen und der Lesestube mit Märchen, Post und Tagebuch.</summary>
     public class QuestBookUI : UIWindow
     {
         public static QuestBookUI Instance { get; private set; }
         protected override string Title { get { return "Heikes Questbuch"; } }
         protected override Vector2 Size { get { return new Vector2(1660, 930); } }
 
-        private static readonly string[] Tabs = { "Geschichte", "Bitten", "Heute", "Fest", "Erfolge", "Tagebuch", "Augenblicke" };
-        private int tab;
+        private static readonly string[] Tabs = { "Geschichte", "Bitten", "Heute", "Fest", "Erfolge", "Lesestube", "Augenblicke" };
+        private int tab, shelf;
         private RectTransform tabRoot, content;
         private ScrollRect scroll;
         private float y;
@@ -52,7 +52,7 @@ namespace HeikesMaerchenhof
                 case 2: Daily(); break;
                 case 3: Season(); break;
                 case 4: Achievements(); break;
-                case 5: Diary(); break;
+                case 5: Library(); break;
                 default: Moments(); break;
             }
             UIFactory.SetHeight(content, y + 10);
@@ -64,7 +64,9 @@ namespace HeikesMaerchenhof
             if (t == 1) return s.sideQuests.Exists(q => q.finished);
             if (t == 2) return s.daily.Exists(d => !d.claimed && d.progress >= d.goal.amount);
             if (t == 4) return AchievementSystem.AnyClaimable;
+            if (t == 5) return TaleSystem.Waiting != null;
             if (t != 3) return false;
+            if (AdventSystem.Waiting) return true;
             SeasonEventData e = SeasonEventSystem.Current;
             EventState st = SeasonEventSystem.State;
             for (int i = 0; i < e.tasks.Count; i++) if (st.progress[i] >= e.tasks[i].goal.amount && !st.claimed.Contains(i)) return true;
@@ -94,7 +96,7 @@ namespace HeikesMaerchenhof
             {
                 RectTransform e = Card(260, true);
                 UIFactory.Image("Bild", e, "portrait_rosalie_geruehrt", -600, 0, 210, 230);
-                UIFactory.Text(e, "Das Geheimnis des Erdbeertals ist gelüftet.\nAls Hüterin des Sternensees schreibst du jetzt deine eigene Geschichte weiter.", 100, 0, 1100, 180, 34);
+                UIFactory.Text(e, "Das große Buch vom Märchenhof hat keine letzte Seite.\nJeden Tag schreibst du jetzt selbst eine neue Zeile dazu. Und das ganze Tal liest mit.", 100, 0, 1100, 180, 34);
             }
             else
             {
@@ -191,6 +193,14 @@ namespace HeikesMaerchenhof
             UIFactory.Text(h, e.name, -60, 34, 1000, 56, 42, TextAlignmentOptions.Center, true);
             UIFactory.Text(h, e.text, -60, -28, 1000, 54, 27);
             UIFactory.Button(h, "ui_btn_wood", "Brief lesen", 600, 0, 240, 78, () => LetterUI.Show(e.letter), 28);
+            if (AdventSystem.Active)
+            {
+                RectTransform a = Card(130, AdventSystem.Waiting);
+                UIFactory.Image("Kranz", a, "deco_adventskranz", -670, 0, 104, 104);
+                UIFactory.Text(a, "Der Adventskalender", -170, 24, 860, 48, 33, TextAlignmentOptions.Left, true);
+                UIFactory.Text(a, AdventSystem.Waiting ? "Ein Türchen wartet auf dich!" : "Morgen geht das nächste Türchen auf.", -170, -24, 860, 42, 26, TextAlignmentOptions.Left).color = UIFactory.InkSoft;
+                UIFactory.Button(a, "ui_btn_gold", "Ansehen", 600, 0, 240, 80, () => { Close(); AdventUI.Instance.Open(); }, 30);
+            }
             for (int i = 0; i < e.tasks.Count; i++)
             {
                 int n = i;
@@ -206,6 +216,15 @@ namespace HeikesMaerchenhof
                 Reward(k, 420, 0, 0, t.stars, 0);
                 Button b = UIFactory.Button(k, claimed ? "ui_btn_grey" : "ui_btn_green", claimed ? "Erledigt" : "Abholen", 620, 0, 220, 80, () => { if (SeasonEventSystem.Claim(n)) { AudioManager.Play("quest"); Refresh(); } }, 29);
                 b.interactable = v >= t.goal.amount && !claimed;
+            }
+            RectTransform soon = Card(76);
+            UIFactory.Text(soon, "Bald im Kalender", 0, 0, 1300, 50, 34, TextAlignmentOptions.Center, true);
+            foreach (CalendarSystem.Coming d in CalendarSystem.Next(5))
+            {
+                RectTransform k = Card(112, d.Today);
+                UIFactory.Text(k, d.Today ? "Heute" : CalendarSystem.DateText(d.Date.Day, d.Date.Month), -560, 0, 300, 54, 31, TextAlignmentOptions.Center, true).color = d.Today ? UIFactory.Good : UIFactory.Bad;
+                UIFactory.Text(k, d.Name, 160, 20, 1060, 46, 31, TextAlignmentOptions.Left, true);
+                UIFactory.Text(k, d.Text, 160, -24, 1060, 40, 25, TextAlignmentOptions.Left).color = UIFactory.InkSoft;
             }
         }
 
@@ -252,6 +271,70 @@ namespace HeikesMaerchenhof
                 UIFactory.Text(k, lines[0].text, -80, -24, 1040, 40, 24, TextAlignmentOptions.Left).color = UIFactory.InkSoft;
                 UIFactory.Button(k, "ui_btn_gold", "Noch einmal", 600, 0, 250, 76, () => { Close(); DialogueSystem.Play(m.title, lines); }, 28);
             }
+        }
+
+        /// <summary>Lesestube mit drei Regalen: Märchen, Post und Rosalies Tagebuch.</summary>
+        private void Library()
+        {
+            string[] names = { "Märchen", "Post", "Rosalies Tagebuch" };
+            RectTransform bar = Card(104);
+            for (int i = 0; i < names.Length; i++)
+            {
+                int n = i;
+                UIFactory.Button(bar, i == shelf ? "ui_btn_green" : "ui_btn_wood", names[i], (i - 1) * 480, 0, 460, 80, () => { shelf = n; Refresh(); scroll.verticalNormalizedPosition = 1f; }, 32);
+            }
+            if (shelf == 0) Tales(); else if (shelf == 1) Post(); else Diary();
+        }
+
+        private void Tales()
+        {
+            List<TaleData> all = GameDatabase.Tales.tales;
+            TaleData fresh = TaleSystem.Waiting;
+            RectTransform h = Card(110, true);
+            UIFactory.Image("Buch", h, "item_tagebuch", -670, 0, 96, 96);
+            UIFactory.Text(h, "Märchenstunde: " + GameManager.Save.tales.Count + " von " + all.Count, 0, 16, 1000, 50, 34, TextAlignmentOptions.Center, true);
+            UIFactory.Text(h, fresh != null ? "Jemand hat eine neue Geschichte für dich!" : GameManager.Save.tales.Count >= all.Count ? "Du kennst jetzt alle Märchen des Tals. Vorlesen darf man sie immer wieder." : GameManager.Save.level < 4 ? "Ab Level 4 erzählt dir das Tal seine Märchen." : "Alle paar Tage kennt jemand eine neue Geschichte.", 0, -26, 1000, 36, 24).color = UIFactory.InkSoft;
+            if (fresh != null) Tale(fresh, true);
+            for (int i = GameManager.Save.tales.Count - 1; i >= 0; i--)
+            {
+                TaleData t = all.Find(x => x.id == GameManager.Save.tales[i]);
+                if (t != null) Tale(t, false);
+            }
+        }
+
+        private void Tale(TaleData t, bool fresh)
+        {
+            RectTransform k = Card(134, fresh);
+            UIFactory.Image("Bild", k, "item_" + t.picture, -670, 0, 100, 100);
+            UIFactory.Text(k, t.title, -90, 24, 1020, 48, 33, TextAlignmentOptions.Left, true);
+            UIFactory.Text(k, t.teller == "heike" ? "Von dir selbst erzählt" : "Erzählt von " + GameDatabase.SpeakerName(t.teller), -90, -26, 1020, 40, 25, TextAlignmentOptions.Left).color = UIFactory.InkSoft;
+            UIFactory.Button(k, fresh ? "ui_btn_green" : "ui_btn_wood", fresh ? "Zuhören" : "Noch einmal", 600, 0, 250, 82, () => { Close(); TaleUI.Instance.Tell(t); }, 30);
+        }
+
+        private void Post()
+        {
+            SaveData s = GameManager.Save;
+            int all = s.letters.Count + s.freeLetters;
+            RectTransform h = Card(110, true);
+            UIFactory.Image("Brief", h, "icon_brief", -670, 0, 90, 90);
+            UIFactory.Text(h, all == 0 ? "Die Briefkiste ist noch leer" : all == 1 ? "Ein Brief in der Kiste" : UIFactory.Number(all) + " Briefe in der Kiste", 0, 16, 1000, 50, 34, TextAlignmentOptions.Center, true);
+            UIFactory.Text(h, "Alle ein bis zwei Tage kommt neue Post.", 0, -26, 1000, 36, 24).color = UIFactory.InkSoft;
+            for (int i = s.freeLetters - 1; i >= Mathf.Max(0, s.freeLetters - 20); i--) Letter(PostSystem.Free(i));
+            for (int i = s.letters.Count - 1; i >= 0; i--)
+            {
+                LetterData d = GameDatabase.Letters.letters.Find(x => x.id == s.letters[i]);
+                if (d != null) Letter(PostSystem.Fixed(d));
+            }
+        }
+
+        private void Letter(PostSystem.Letter l)
+        {
+            RectTransform k = Card(120);
+            UIFactory.Image("Absender", k, l.Portrait.Length > 0 ? "portrait_" + l.Portrait + "_froehlich" : "icon_brief", -672, 0, 100, 104);
+            UIFactory.Text(k, l.Sender, -90, 24, 1020, 46, 31, TextAlignmentOptions.Left, true);
+            string first = l.Text.Replace('\n', ' ');
+            UIFactory.Text(k, first.Length > 78 ? first.Substring(0, first.LastIndexOf(' ', 76)) + " …" : first, -90, -24, 1020, 40, 24, TextAlignmentOptions.Left).color = UIFactory.InkSoft;
+            UIFactory.Button(k, "ui_btn_wood", "Lesen", 600, 0, 230, 78, () => LetterUI.Show(l.Text, null, l.Sender, l.Portrait), 30);
         }
 
         private void Diary()

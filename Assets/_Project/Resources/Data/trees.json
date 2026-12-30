@@ -203,6 +203,42 @@
    "growSeconds": 1800,
    "ep": 37,
    "text": "Ein Geschenk aus dem Apfeltal. Damit sich Freunde auch im Dunkeln finden."
+  },
+  {
+   "id": "herzapfelbaum",
+   "name": "Herzapfelbaum",
+   "level": 57,
+   "cost": 13000,
+   "fruit": "herzapfel",
+   "amount": 4,
+   "seconds": 10800,
+   "growSeconds": 1800,
+   "ep": 38,
+   "text": "Aus Mathildes Apfelkern gewachsen. Trägt nur, wo viel gelacht wird."
+  },
+  {
+   "id": "olivenbaum",
+   "name": "Olivenbaum",
+   "level": 64,
+   "cost": 15500,
+   "fruit": "olive",
+   "amount": 4,
+   "seconds": 11400,
+   "growSeconds": 1800,
+   "ep": 39,
+   "text": "Kam mit einem Schiff und wartete hinter dem Schuppen, bis jemand fragte."
+  },
+  {
+   "id": "zuckerwattebaum",
+   "name": "Zuckerwattebaum",
+   "level": 78,
+   "cost": 21000,
+   "fruit": "zuckerwatte",
+   "amount": 4,
+   "seconds": 12600,
+   "growSeconds": 1800,
+   "ep": 41,
+   "text": "Bei Wind sollte man den Mund offen lassen."
   }
  ]
 }

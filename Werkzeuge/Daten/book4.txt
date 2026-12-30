@@ -1,0 +1,459 @@
+## 29 | Siebenundvierzig Briefe | 57 | Heikes Hauptwiese
+I
+e+ Es ist ein ganz gewöhnlicher Morgen. Bis es klingelt. Und zwar so, als würde ein Fahrrad sehr lange lachen.
+u! Post! Guten Morgen! Pauline mein Name, siebzehn Hügel in vierzig Minuten, und nur zweimal in die Hecke gefahren!
+h* Du bist die neue Postbotin? Und was ist mit Emil?
+u+ Onkel Emil ist jetzt im Ruhestand. Er sitzt auf dem Balkon und winkt den Zugvögeln. Er sagt, das ist fast wie Post, nur ohne Treppen.
+u? Aber er hat mir etwas dagelassen. Einen Sack. Siebenundvierzig Briefe, die er nie zustellen konnte. Und nun weiß ich nicht, wohin damit.
+Q An den, der so schön pfeift | pauline | order:14, craft:erdbeerkuchen:4
+u? Hör mal, der erste: „An den, der morgens so schön pfeift.“ Kein Name, keine Straße. Wer soll das sein?
+p! Das bin ICH! … Moment. Pfeifen oder zwitschern?
+h+ Wir fragen einfach herum. Und nehmen Kuchen mit. Mit Kuchen fragt es sich leichter.
+--
+f~ Für mich? Der ist ja von … von meiner Elsbeth. Sie hat ihn mir geschrieben, da kannten wir uns noch gar nicht. „Sie pfeifen falsch, aber sehr fröhlich. Hören Sie bitte nie damit auf.“
+u~ Einer geschafft. Noch sechsundvierzig.
+Q Ein Platz fürs Postrad | pauline | build:deko_postfahrrad:1, water:60
+u+ Mein Fahrrad heißt Luise. Sie ist gelb, sie quietscht, und sie braucht einen Parkplatz, von dem aus sie Blumen sehen kann.
+h? Kann dein Fahrrad denn sehen?
+u! Natürlich nicht. Aber es fährt danach viel besser.
+--
+u+ Perfekt! Weißt du was? Luise kann hier wohnen. Ich habe noch eine Schwester von ihr. Die heißt auch Luise.
+Q An das Mädchen mit den roten Backen | berta | harvest:rose:40, craft:bauernbrot:8
+b? „An das Mädchen mit den roten Backen.“ Kindchen, das kann doch jede sein. Der Wind macht allen rote Backen.
+u? Hinten steht noch etwas drauf. „Du hast mir ein Brötchen geschenkt, als ich nichts hatte. Ich bin jetzt Kapitän. Danke.“
+--
+b~ Ach. Der kleine Junge mit den Löchern in den Schuhen. Das ist fünfzig Jahre her. Ich habe das ganz vergessen.
+h~ Er nicht, Berta.
+Q Der Kern, der warten konnte | mathilde | build:baum_herzapfelbaum:1, harvest:tulpe:20
+m+ Tag, Kindchen. Ich wollte nur schnell fragen, ob du meinen Apfelkern schon gepflanzt hast. Ich bin den Berg extra zu Fuß herunter. Mit Pausen. Und Kuchen.
+h+ Er liegt auf meiner Fensterbank. „Für dein nächstes Abenteuer“, hast du gesagt.
+m! Na, und? Klingelt es denn nicht seit heute Morgen an deiner Tür? Dann ist das Abenteuer da. Hinein mit ihm in die Erde!
+--
+m~ Schau, die Blätter. Wie kleine Herzen. Diese Sorte trägt nur auf Höfen, auf denen viel gelacht wird. Bei mir drüben sind es drei Bäume. Hier bei dir werden es mehr.
+Q Sechsundvierzig, siebenundvierzig | pauline | level:58, collect:herzapfel:4
+u! Zwölf Briefe an einem Tag! Einer war an den Hund vom Schmied! Er hat sich sehr gefreut und ihn dann gegessen!
+u? Weißt du, was komisch ist? In keinem stand etwas Trauriges. Nur Dinge, die jemand schon lange einmal sagen wollte.
+--
+h~ Vielleicht sollte man die nicht so lange aufheben.
+u~ Nein. Deshalb fahre ich ja so schnell.
+Q Der letzte Brief im Sack | puenktchen | craft:kamillentee:5, pet:25
+p? Heike, ganz unten im Sack liegt noch einer. Er ist weiß an den Rändern. Ich habe daran geleckt. Er ist SALZIG!
+h? Salzig? Setzt euch. Ich koche uns einen Tee, und dann machen wir ihn auf.
+--
+u* Da steht „An die Hüterin“. Das bist doch du, Heike! Und als Absender: „Vom Meer.“
+O
+e+ Es wird sehr still in der Küche. Sogar der Wasserkessel hört auf zu summen.
+p* Vom MEER? Ist das wie ein See?
+u+ Wie ein See, der vergessen hat aufzuhören.
+h? Das Papier riecht nach Wind. Und es ist eine Kinderschrift.
+## 30 | Der Brief vom Meer | 59 | Das ganze Tal
+I
+e~ „Liebe Hüterin“, steht da, in großen, schiefen Buchstaben. „Ich heiße Enno. Ich wohne am Meer, in der Muschelbucht.“
+e~ „Früher kamen hier viele Boote. Jetzt kommen keine mehr. Opa sagt, das ist nicht schlimm. Aber er guckt immer so.“
+e~ „Neulich habe ich ein Licht hinter den Bergen gesehen. Kurz, kurz, lang. Habt ihr noch welche übrig?“
+o* Er hat unseren Leuchtturm gesehen! Vom MEER aus!
+h~ Dann hat das Licht noch viel weiter geleuchtet, als wir dachten.
+Q Was Hinnerk verschweigt | hinnerk | fish:20, craft:fischsuppe:5
+k* Muschelbucht? Hast du Muschelbucht gesagt?
+h? Kennst du die?
+k? Nee. Nie gehört. Ich geh angeln.
+--
+r? Er hat „Nie gehört“ gesagt und dabei drei Knoten in seine Mütze gemacht.
+k~ Na gut. Ich bin da geboren, min Deern. Und da wohnt einer, mit dem ich seit vierzig Jahren nicht gesprochen habe. Mein Bruder.
+Q Der dümmste Streit der Welt | rosalie | craft:apfelpunsch:5, craft:raeucherforelle:5
+r! Vierzig Jahre! Und das erfahre ich JETZT? Setz dich. Trink. Erzähl.
+k? Es ging um einen Rollmops. Den letzten. Fiete sagt, ich hätte ihn gegessen. Ich sage, er war es.
+--
+o? Und wer war es wirklich?
+k~ Das ist es ja, Lütte. Ich weiß es nicht mehr. Ich weiß nur noch, dass ich laut war. Und er auch. Und dass ich dann ins Boot gestiegen bin.
+Q Immer am Bach entlang | aurelius | water:70, harvest:vergissmeinnicht:40
+a! Eine Reise ans Meer! Ich habe die Route berechnet! Erst links, dann geradeaus, dann nasse Füße!
+m+ Papperlapapp. Man geht immer am Bach entlang. Jeder Bach will ans Meer. Man muss ihm nur nachlaufen.
+--
+a? Das ist … erstaunlich zutreffend. Dürfte ich das unter meinem Namen veröffentlichen?
+m! Für zwei Stück Kuchen.
+Q Der Apfelkuchen für unterwegs | mathilde | craft:herzapfelkuchen:3, collect:herzapfel:6
+m+ Herzapfelkuchen hält sich eine Woche. Wenn man ihn versteckt. Vor allem vor kleinen roten Vögeln.
+p? Ich weiß überhaupt nicht, wen du meinst.
+--
+m? Es waren drei Kuchen. Jetzt sind es zweieinhalb.
+p* Das war … der Wind.
+Q Ein Dickicht aus Artischocken | jonas | harvest:artischocke:40, clear:6
+j? Der alte Uferweg ist zugewachsen. Mit Disteln. Riesigen Disteln.
+b* Jonas! Das sind doch keine Disteln! Das sind ARTISCHOCKEN! Dass du die mir nicht mit der Sense …!
+--
+b! Ein ganzer Korb voll! Man zupft ein Blatt nach dem anderen ab, und ganz innen sitzt das Herz. Wie bei meinem Mann.
+j~ Hm. Ja. Schmeckt aber gut.
+Q Ein Anker für den Mut | hinnerk | level:60, build:deko_anker:1
+k~ Den hier habe ich damals mitgenommen. Unseren Anker. Von unserem ersten Boot. Wir hatten nur einen, und ich habe ihn einfach eingepackt.
+h? Willst du ihn zurückbringen?
+k? Er ist zu schwer für die Reise. Aber stell ihn hin, wo man ihn sehen kann. Dann überlege ich es mir unterwegs nicht anders.
+--
+k! So. Jetzt fahr ich. Bevor meine Knie es merken.
+O
+e+ Am Gartentor steht das halbe Tal mit Körben, Decken und viel zu vielen Ratschlägen.
+f+ Wir passen auf den Hof auf, Heike. Knut gießt, Frieda zählt, und ich schaue wichtig.
+o! Ich habe alles gepackt! Vier Unterhosen, ein Schulheft und Gurken, falls wir einem Löwen begegnen!
+h~ Na, dann. Immer dem Bach nach.
+## 31 | Immer dem Bach nach | 61 | Die Muschelbucht
+I
+e+ Der Bach wird breiter. Dann wird er langsam. Und dann riecht die Luft auf einmal so, als hätte jemand den Himmel gesalzen.
+p? Was rauscht da so? Ist das ein sehr großer Baum?
+u+ Das ist es, Pünktchen. Das ist das Meer.
+Q Drei Tage Proviant | berta | craft:fischbroetchen:5, craft:honigkuchen:5
+b+ Ich habe für drei Tage gepackt. Für drei Tage und für ein kleines Dorf.
+b? Aber eine Kiste fehlt noch. Schick sie uns nach, ja? Seeluft macht Hunger, sagt der Hinnerk.
+--
+k+ Und Reden macht auch Hunger. Und Schweigen erst recht.
+Q Rosen im Sand | flora | plant:strandrose:8, harvest:strandrose:30
+l* Seht nur. Rosen, die im Sand wachsen. Mit Salz auf den Blättern, und sie blühen trotzdem.
+l~ Sie flüstern anders als unsere. Rauer. Aber sie sagen dasselbe: „Schön, dass jemand vorbeikommt.“
+--
+l+ Ich habe einer von unserem Tal erzählt. Sie möchte mitkommen. Eine Rose, die verreisen will. Das ist selbst mir neu.
+Q Tee mit Aussicht | clara | craft:strandrosentee:4, sell:80
+c+ Diese Aussicht! Und nirgends ein Stand, an dem man dabei etwas trinken kann! Das tut mir in der Seele weh!
+c! Ein Tee aus Strandrosen! Rosa! Den verkaufe ich sogar den Möwen!
+--
+c* Eine Möwe hat wirklich bezahlt. Mit einem Knopf. Ich habe ihr herausgegeben.
+Q Die Muschelbucht | puenktchen | level:62, zone:11
+p* HEIKE! Da ist kein anderes Ufer! Da hört es einfach nicht AUF!
+h~ Nein, Pünktchen. Da hört es nicht auf.
+p? Und wer räumt das nachts alles weg?
+--
+e+ Zwischen Dünen und hohem Gras liegt eine Bucht, rund wie eine Muschel. Ganz hinten steht ein Haus auf Pfählen, und davor hüpft jemand auf und ab.
+Q Der Junge auf dem Steg | enno | fish:15, clear:5
+n* Seid ihr ECHT? Ich habe den Brief vor einem Jahr geschrieben! Ich dachte, den hat ein Fisch gelesen!
+h+ Du musst Enno sein. Ich bin Heike.
+n! Ihr habt ja ALLE mitgebracht! Und einen Vogel! Ich habe nur eine Angel und Opa! Wollt ihr die Angel?
+--
+n+ Du kannst gut angeln! Fast so gut wie ich! Ich habe schon mal einen Stiefel gefangen. Mit einem Krebs drin. Der war sauer.
+Q Zwei, die gern fragen | lotte | pet:30, water:60
+o? Warum ist das Meer salzig? Warum kommt es zweimal am Tag? Und wo ist es, wenn es weg ist?
+n! Weil die Fische weinen, wenn sie lachen! Weil es was vergessen hat! Und bei den anderen!
+o~ … Er hat ALLE beantwortet. Noch nie hat jemand alle beantwortet.
+--
+h~ Ich glaube, Lotte hat soeben einen Freund gefunden.
+p+ Ich glaube, das ganze Tal hört gerade nichts und wundert sich über die Ruhe.
+O
+n? Opa ist im Haus. Er kommt nicht raus. Er hat durch das Fenster geguckt und „Nö“ gesagt.
+k~ Das ist er. Das ist Fiete.
+e+ Hinnerk steht am Strand, die Mütze in beiden Händen, und geht keinen Schritt weiter.
+## 32 | Nö | 63 | Die Muschelbucht
+I
+i? Nö.
+h? Aber wir haben noch gar nichts gesagt!
+i? Ich sag das vorsichtshalber. Wer ist der Kerl da am Strand? Der sieht aus wie einer, der Rollmöpse isst.
+h~ Das ist dein Bruder, Fiete. Er ist drei Tage gelaufen.
+i? Dann kann er ja noch ein bisschen stehen.
+Q Ein Dach mit Meerblick | jonas | repair:fischerhaus:1
+j? Das Haus ist undicht. Links regnet es rein, rechts raus. Darf ich?
+i? Nö. … Na gut. Aber nur links.
+j+ Links fängt bei mir rechts an.
+--
+j! Ganzes Dach neu. Er hat nichts gesagt. Er hat mir aber dreimal einen Nagel gereicht.
+Q Sag ihm, dass … | lotte | craft:kraeuterfisch:4, craft:gurkensalat:5
+i? Lütte. Sag dem Kerl da drüben, er steht in meiner Sonne.
+o! Kapitän Hinnerk! Du stehst in seiner Sonne!
+k? Sag IHM, dass die Sonne allen gehört!
+o! Fiete! Die Sonne gehört allen!
+--
+o~ Das mache ich jetzt seit zwei Stunden. Sie sitzen drei Schritte auseinander. Ich brauche etwas zu trinken.
+Q Frau Petersen | enno | build:stall_robbe:1, feed:robbe:2
+n+ Das ist Frau Petersen! Sie ist eine Robbe! Sie kommt jeden Tag und guckt, ob wir noch da sind!
+h+ Sie sieht aus, als hätte sie eine Meinung.
+n! Hat sie auch! Sie mag Ordnung! Baust du ihr was Schönes? Mit Ball?
+--
+p? Frau Petersen und Frau Direktor dürfen sich niemals begegnen. Die übernehmen sonst das Tal.
+Q Das Bild im Flur | rosalie | craft:strandrosentee:4, level:64
+r? Ich habe Fiete Tee gebracht. Weißt du, was bei ihm im Flur hängt? Ein Bild. Zwei Jungen in einem Boot. Und ein Anker.
+r~ Es ist ganz blank geputzt, Heike. Kein Staubkorn. Vierzig Jahre lang.
+--
+i~ Das hängt da nur, weil da ein Nagel war.
+r+ Aber sicher, Fiete.
+Q Perlen und andere Dinge, die lange brauchen | flora | collect:muschel:8, collect:walnuss:12
+l~ Weißt du, wie eine Perle entsteht? Da ist ein Sandkorn, das piekst. Und die Muschel legt so lange etwas Weiches darum, bis es schön ist.
+h? Und wenn sie das vierzig Jahre lang macht?
+l+ Dann ist es eine sehr große Perle. Man muss sie nur noch aufmachen.
+--
+l+ Frau Petersen hat uns die Muscheln vor die Füße gelegt. Nach Größe sortiert.
+Q Nachts am Steg | hinnerk | fish:15, craft:krebssuppe:4
+k~ Ich kann nicht schlafen, min Deern. Drei Schritte sind weiter als drei Tage.
+h~ Dann geh zwei. Vielleicht geht er den dritten.
+--
+e~ In der Nacht hört Heike Schritte auf dem Steg. Erst zwei. Dann lange nichts. Und dann noch einen, von der anderen Seite.
+O
+i? Du hast den Anker mitgenommen.
+k~ Ja.
+i? Ich bin vierzig Jahre lang abgetrieben, du Dösbaddel. Jedes Mal, wenn ich angeln war.
+k~ Er steht auf Heikes Hof. Zwischen Blumen. Ich hab ihn jeden Sonntag geputzt.
+i~ … Ich hab dein Bild auch geputzt.
+## 33 | Der Rollmops-Frieden | 65 | Die Muschelbucht
+I
+e+ Am Morgen sitzen zwei alte Männer nebeneinander auf dem Steg. Sie reden nicht. Aber sie tun es zusammen.
+n* Opa hat gelächelt. Ich hab es genau gesehen. Es war nur links, aber es war eins!
+b! Dann gibt es jetzt nur eines: ein Friedensessen! Mit Rollmöpsen! So vielen, dass nie wieder einer der letzte ist!
+Q Hundert Rollmöpse | berta | harvest:zwiebel:60, harvest:gurke:60, fish:20
+b+ Zwiebeln, Gurken, Fisch. Mehr ist das nicht. Und darüber streiten sich zwei erwachsene Männer vierzig Jahre!
+k? Es war ein sehr guter Rollmops.
+i? Es war der BESTE.
+--
+b~ Hört ihr das? Sie sind sich einig.
+Q Ein Baum aus dem Süden | clara | build:baum_olivenbaum:2, water:60
+c+ Ein Schiff hat vor Jahren Olivenbäumchen hiergelassen. Sie standen hinter dem Schuppen und haben gewartet, dass jemand fragt.
+c! Ich habe gefragt! Zwei nehmen wir mit, einer bleibt! Und gehandelt habe ich nur aus Gewohnheit!
+--
+c+ Olivenöl, Heike! Damit wird sogar ein alter Schuh zum Festessen! Nicht, dass ich das ausprobiert hätte. Es war ein Handschuh.
+Q Fladen für den Frieden | bruno | craft:olivenbrot:4, craft:ziegenkaese:5
+B! Beim Zirkus galt: Wer sich streitet, muss zusammen ein Brot kneten. Ein einziges. Mit vier Händen.
+i? Der drückt zu doll.
+k? DER drückt zu doll!
+--
+B+ Ich habe die beiden eine Stunde kneten lassen. Es ist das luftigste Brot meines Lebens.
+Q Eine Burg für die Ewigkeit | lotte | build:deko_sandburg:1, clear:5
+o! Enno und ich bauen eine Burg! Mit sieben Türmen! Und einem Zimmer für jeden!
+n? Aber nachts kommt das Wasser und holt sie.
+o+ Dann bauen wir morgen eine neue. Mit einem Zimmer mehr.
+--
+h~ Weißt du, Pünktchen, die beiden haben mehr verstanden als mancher Erwachsene.
+p+ Und Sand im Schnabel. Also, ich. Ich habe Sand im Schnabel.
+Q Der Ehrenplatz | jonas | level:66, build:deko:60
+j? Zwei Brüder, ein Tisch. Ich baue ihn rund. Dann sitzt keiner am Ende.
+j+ Und du machst es schön drum herum. Ein Friedensfest braucht was fürs Auge.
+--
+j~ Sie haben sich nebeneinander gesetzt. Und dann hat Fiete den Teller hochgehalten.
+Q Der letzte Rollmops | fiete | craft:fischpfanne:3, craft:kraeuterkaese:5
+i? Da liegt noch einer. Der letzte.
+k? Nimm du.
+i? Nee, du.
+k~ Nee. Du.
+--
+e* In diesem Augenblick kommt Frau Petersen angerobbt, macht den Hals lang und isst den Rollmops auf.
+i* …
+k* …
+i! Weißt du was, Hinnerk? Ich glaube, die war das auch damals.
+O
+e~ Die beiden lachen, bis ihnen die Tränen kommen. Und dann lachen sie noch ein bisschen weiter, weil es so lange gewartet hat.
+n~ Opa hat jetzt auf beiden Seiten gelächelt.
+k~ Vierzig Jahre, Fiete. Wegen einer Robbe.
+i~ Setz dich, du alter Dösbaddel. Der Kaffee wird kalt.
+## 34 | Die Glocke im Meer | 67 | Die Muschelbucht
+I
+n? Heike? Weißt du, warum keine Boote mehr kommen? Es ist wegen der Glocke.
+i~ Früher hing eine Glocke auf dem Felsen da draußen. Bei Nebel hat sie geläutet, und die Schiffe wussten: Hier ist die Muschelbucht.
+i? Dann kam der Sturm. Seitdem liegt sie auf dem Grund. Und seitdem fahren alle vorbei.
+h! Dann holen wir sie wieder herauf.
+Q Ein Taucher mit Fell | enno | feed:robbe:4, collect:muschel:12
+n! Wir fragen Frau Petersen! Die kann eine Viertelstunde die Luft anhalten! Ich kann bis elf!
+i? Die macht nix umsonst. Die will Fischbrot. Und Respekt.
+--
+n* Sie ist wieder da! Und sie hat was im Maul! Ein Seil! Das alte Glockenseil!
+Q Ein Seil, das hält | greta | harvest:lavendel:60, craft:wollschal:5
+G+ Zum Ziehen braucht man ein Seil und ein Lied! Hau ruck ist kein Lied! Das ist nur laut!
+r+ Wir flechten es aus Wolle, Hanf und allem, was wir haben. In Zöpfen, wie früher die Haare.
+--
+G! Es hält! Knut hat sich drangehängt! Und Frieda! Und dann der Ast nicht mehr!
+Q Hau ruck | knut | craft:gemuesesuppe:8, craft:olivenbrot:5
+K+ Moin. Ich zieh da jetzt mal dran. Aber langsam. Die Glocke soll sich nicht erschrecken.
+K! Wer ziehen will, muss essen. Das hat meine Mutter gesagt. Und die hat mal ein Pferd aus dem Graben geholt. Allein.
+--
+K~ Sie ist oben. Sie ist voller Seepocken und kleiner Fische. Ich habe jedem einzeln Auf Wiedersehen gesagt.
+Q Perlenblumen | flora | harvest:perlenblume:24, plant:perlenblume:8
+l* Wo die Glocke lag, wachsen Blumen aus dem Sand. Ich habe so etwas noch nie gesehen. In jeder Blüte liegt eine Perle aus Licht.
+l+ Sie wachsen auch bei dir, wenn du sie fragst. Aber sie mögen es, wenn man ihnen vom Meer erzählt.
+--
+l~ Reib die Glocke mit ihren Blättern ab. Siehst du? Darunter steht etwas geschrieben.
+Q Was auf der Glocke steht | aurelius | level:68, craft:honigkerze:6
+a? Die Schrift ist sehr alt! Ich benötige Licht, eine Lupe und jemanden, der mir die Brille sucht!
+h+ Sie ist auf deiner Nase, Aurelius.
+a* Tatsächlich! Ein Wunder der Optik!
+--
+a~ „Wer mich hört, der ist nicht allein.“ Das steht da. Mehr nicht. Mehr braucht es auch nicht.
+Q Der erste Glockenschlag | fiete | harvest:klangglocke:30, craft:sternenlicht:4
+i~ Sie hängt wieder. Aber ich trau mich nicht. Was, wenn keiner kommt?
+h~ Und was, wenn doch?
+--
+e~ Der erste Ton geht über das Wasser wie ein großer, runder Stein. Dann der zweite. Dann der dritte.
+n* Opa! Da hinten! SEGEL!
+O
+e+ Es sind elf. Dann siebzehn. Bei dreiundzwanzig hört Enno auf zu zählen, weil er winken muss.
+i~ Die waren die ganze Zeit da. Die haben uns nur nicht gehört.
+k+ Fiete? Heul nicht. Das Meer ist schon salzig genug.
+i~ Heul du doch nicht.
+## 35 | Das Schiff mit den roten Segeln | 69 | Die Muschelbucht
+I
+e+ Das größte der Schiffe hat rote Segel und riecht nach Zimt. Am Bug steht ein Name: „Fernweh“.
+c* Die „Fernweh“. Das gibt es doch nicht. Mit der wollte ich fahren. Damals. Bevor ich in euer Tal kam.
+h? Du wolltest zur See, Clara?
+c~ Ich wollte überallhin, Heike. Nur für eine Nacht wollte ich bleiben. Den Rest kennst du.
+Q Markt am Meer | clara | sell:120, order:16
+c! Dreiundzwanzig Schiffe, und alle haben Hunger! Heike, das wird der größte Markt meines Lebens!
+c+ Bring alles! Bring das, was du nicht mehr magst! Bring sogar Fridolins Hose mit den Punkten!
+--
+f? Meine Hose hat jetzt ein Kapitän aus Portugal. Ich gebe zu, ihm steht sie besser.
+Q Ein Mann mit einem alten Brötchen | berta | craft:bauernbrot:10, craft:butter:6
+e? Der Kapitän der „Fernweh“ hat graue Haare und bleibt vor Bertas Körben stehen, als hätte er einen Geist gesehen.
+b? Junger Mann, was gucken Sie denn so? Hunger?
+e~ „Nicht mehr“, sagt er leise. „Seit einem Brötchen vor fünfzig Jahren nicht mehr. Sie haben noch dieselben roten Backen.“
+--
+b~ Der kleine Junge! Mit den Löchern in den Schuhen! Lass dich anschauen! Du bist ja immer noch zu dünn!
+Q Erbsen zählen | frieda | harvest:zuckererbse:60, plant:zuckererbse:8
+F! Er hat mir Erbsen geschenkt! Zuckererbsen! Hundertvierundvierzig! Ich habe nachgezählt!
+F? Man isst sie mit der Schale. Das heißt, man muss gar nichts wegwerfen. Ich bin noch ganz gerührt.
+--
+F+ Sie wachsen in Reihen! Von ALLEIN! Das sind die ordentlichsten Pflanzen, die ich je getroffen habe!
+Q Der Platz an Bord | clara | craft:erbsensuppe:4, level:70
+c~ Er hat mich gefragt, Heike. Ob ich mitwill. Eine Kajüte mit Fenster. Einmal um die ganze Welt.
+h~ Oh.
+c? Mein Koffer steht seit dreißig Jahren gepackt unter dem Bett. Ich habe ihn nie ausgepackt. Man weiß ja nie.
+--
+e~ An diesem Abend sagt Clara kein Wort. Es ist das Lauteste, was das Tal je von ihr gehört hat.
+Q Ein Wetterhahn, der sich entscheiden muss | jonas | build:deko_wetterhahn:1, craft:fischpfanne:4
+j? Hab ihr was gebaut. Einen Wetterhahn. Der dreht sich in jede Richtung. Und bleibt trotzdem da, wo er wohnt.
+j~ Ich sag das nicht. Ich bau das nur.
+--
+c~ Dieser Schreiner. Vierzig Jahre kriegt er den Mund nicht auf, und dann baut er einem SO etwas.
+Q Leinen los | puenktchen | craft:muschelkette:3, harvest:hortensie:40
+p~ Morgen früh legt die „Fernweh“ ab. Ich habe Clara eine Feder in den Koffer gelegt. Falls sie uns vergisst.
+h~ Dann machen wir ihr eine Kette. Aus Muscheln. Egal, wofür sie sich entscheidet.
+--
+e? Am Morgen steht ein Koffer auf dem Steg. Die roten Segel blähen sich. Und Clara ist nirgends zu sehen.
+O
+o* Sie ist WEG! Ohne Tschüs zu sagen!
+c? Wer ist weg? Kinder, steht nicht herum, helft mir lieber! Der Koffer ist schwer!
+h* Clara! Du bist noch da!
+c+ Natürlich. Ich habe ihm den Koffer verkauft. Leer. Einen guten Preis hat er bezahlt.
+c~ „Nur für eine Nacht“, habe ich gesagt. Weißt du, Heike, es war eben eine sehr, sehr lange Nacht. Und sie gefällt mir immer noch.
+## 36 | Gäste im Frack | 71 | Das Winterwunderland
+I
+e+ Eines Morgens schwimmt etwas Weißes in die Bucht. Es ist flach, es ist kalt, und es stehen sieben kleine Herren im Frack darauf.
+n* Opa! Da ist eine EISSCHOLLE! Mit KELLNERN!
+a! Das sind Pinguine! Höchst weit gereist! Ich schätze, sie haben an einer Kreuzung nicht aufgepasst!
+p? Vögel, die nicht fliegen? Ist das … erlaubt?
+Q Die Eisscholle schmilzt | enno | fish:25, water:80
+n* Die Scholle wird immer kleiner! Vorhin hatten sie noch Platz zum Tanzen! Jetzt stehen sie aufeinander!
+h! Sie brauchen Schnee. Und wir wissen doch, wo welcher liegt. Das ganze Jahr.
+--
+n+ Frau Petersen hat sie an Land geschoben! Einen nach dem anderen! Sie hat dabei geseufzt wie Opa beim Abwasch!
+Q Ein Iglu mit Teich | jonas | build:stall_pinguin:1, feed:pinguin:2
+j+ Ich habe noch nie mit Schnee gebaut. Der splittert wenigstens nicht.
+j? Einen Teich brauchen sie auch. Und einen Wegweiser. Falls sie mal wieder verreisen wollen.
+--
+p~ Einer hat sich vor mir verbeugt. Vor MIR. Ich mag Pinguine. Ich habe sie schon immer gemocht.
+Q Bertram | mathilde | collect:schneekristall:4, craft:kuschelsocken:6
+m* Halt! Der da! Der Kleine! Was hat der auf dem Kopf?
+o* Eine Socke! Links! Blau! Mit LOCH!
+m~ Das … das ist Bertram.
+--
+e~ Der kleine Pinguin nimmt die Socke ab, schaut sie lange an und hält sie Mathilde hin.
+m~ Nein, mein Kleiner. Behalt sie. Sie ist um die halbe Welt gereist, um dich warm zu halten. Mein Bertram hätte das genauso gewollt.
+Q Wer Bertram war | rosalie | craft:apfelpunsch:5, craft:schneelicht:3
+r? Mathilde. „Bertram, hört auf seinen Namen.“ Das war gar kein Scherz, nicht wahr?
+m~ Mein Mann hieß so. Er hat immer nur einen Socken gefunden. Sein Leben lang. Als er nicht mehr da war, hab ich im Schrank den anderen entdeckt. Da hab ich gelacht und geweint, alles auf einmal.
+m~ Und dann hab ich ihn in den Bach geworfen und gedacht: Geh ihn suchen, du dummer Socken.
+--
+r~ Wir haben ein Licht ins Fenster gestellt. Eines aus Schnee, das nicht schmilzt.
+m+ Bertram hätte gesagt: „Tilda, mach das Fenster zu, es zieht.“ So ein Romantiker war der.
+Q Eislaufen für Anfänger | fridolin | pet:35, level:72
+f! Eislaufen! Das konnte ich mal! Aus dem Weg!
+b* FRIDOLIN! Du bist achtzig!
+f+ Eben! Dann hab ich ja sechzig Jahre Übung im Hinfallen!
+--
+f! Ich bin nicht hingefallen! Ich habe mich nur sehr plötzlich hingesetzt! Die Pinguine haben applaudiert!
+Q Ein Ständchen im Schnee | greta | harvest:aurorarose:30, craft:kamillentee:6
+G! Die Pinguine können singen! Na ja. Sie können „Mööp“. Aber im TAKT!
+G+ Das wird das erste Konzert für Kamm, Kochtopf und sieben Frackträger! Wir brauchen Rosen, zum Werfen!
+--
+G~ Das war das schönste „Mööp“ meines Lebens. Knut hat mitgemacht. Zweite Stimme.
+O
+e+ Spät am Abend sitzt Mathilde auf einer Bank im Schnee. Neben ihr sitzt ein kleiner Pinguin mit einer blauen Socke auf dem Kopf.
+m~ Weißt du, Kindchen, ich dachte immer, ich hätte Bertram fortgeschickt. Dabei hat er nur jemanden für mich gesucht.
+h~ Wie soll er denn heißen, der Kleine?
+m+ Na, wie wohl. Bertram. Links, blau, mit Loch.
+## 37 | Rosalie will ans Meer | 73 | Die Muschelbucht
+I
+r? Heike, mein Herz. Ich möchte dich um etwas bitten. Und du sollst nicht gleich Nein sagen.
+r~ Ich habe siebzehn Jahre auf einer Insel in einem See gesessen. Aber das Meer habe ich noch nie gesehen.
+h* Noch nie? Aber du warst doch schon überall!
+r+ Das sage ich immer. Es stimmt nur fast.
+Q Reisefieber | rosalie | craft:wollschal:6, craft:lavendelsaeckchen:6
+r+ Ich brauche ein Tuch gegen den Wind, Lavendel gegen das Schnarchen und Mathilde gegen die Langeweile.
+m? Wer schnarcht denn?
+r+ Du, meine Liebe. Der Lavendel ist für mich. Für die Ohren.
+--
+m! Zwei alte Frauen auf Reisen! Das Meer kann sich warm anziehen!
+Q Die langsamste Kutsche der Welt | mila | feed:pony:4, collect:glueckshufeisen:8
+M+ Die Ponys ziehen den Wagen! Ganz langsam, hab ich ihnen gesagt. Rosalie will alles sehen.
+M? Sie sind jetzt so langsam, dass uns eine Schnecke überholt hat. Zweimal. Es war dieselbe.
+--
+r~ Ich habe jeden Baum gegrüßt. Einige kannten mich noch.
+Q Barfuß | rosalie | clear:5, harvest:strandrose:50
+r? Hilf mir mal mit den Schuhen, Heike. Den Rest kann ich allein.
+e~ Rosalie steht im nassen Sand. Eine Welle kommt, ganz klein und ganz höflich, und legt sich um ihre Füße.
+--
+r~ Oh. … Oh, Heike. Sie ist ja so sanft.
+r~ Ich hatte immer Angst, dass ich zu spät dran bin. Für das Meer. Für dich. Für alles. Und dann bist du da, und das Wasser ist warm.
+Q Der längste Brief | pauline | craft:muschelkette:3, order:16
+u? Rosalie hat mir einen Brief gegeben. Ohne Adresse. Sie sagt, ich wüsste schon, wohin.
+u~ Vorn steht: „An die, die nach uns barfuß hier stehen.“
+--
+u~ Ich habe ihn in eine Flasche gesteckt. Der erste Brief meines Lebens, bei dem ich nicht schnell sein will.
+Q Das Fernrohr am Strand | aurelius | level:74, craft:mondscheintee:4
+a+ Von hier sieht man beide Lichter, Verehrteste! Unseren Leuchtturm hinter den Bergen und Fietes Laterne auf dem Felsen!
+a~ Sie blinken einander zu. Kurz, kurz, lang. Kurz, kurz, lang. Es sieht aus wie ein Gespräch.
+--
+k~ Ist es auch. Fiete sagt „Moin“. Und ich sage „Moin“. Mehr war bei uns noch nie nötig.
+Q Tante und Nichte | heike | harvest:walderdbeere:80, craft:erdbeermarmelade:8
+h? Tante Rosalie? Woher wusstest du eigentlich, dass ich die Richtige bin? Für den Hof?
+r? Willst du die Wahrheit hören? Ich wusste es nicht. Ich habe nur gehofft. Das ist viel schwerer.
+--
+r~ Und als dann diese Flasche kam, mit eurer Marmelade, da habe ich sie gekostet. Und da wusste ich es.
+h~ Weil sie so gut war?
+r+ Weil sie ein bisschen angebrannt war. Meine auch immer.
+O
+e~ In der Dämmerung sitzen zwei Frauen auf einer Düne, in ein einziges Tuch gewickelt.
+r~ Alles, was du liebst, ist da. Weißt du noch? Die siebte Strophe.
+h~ Ich singe sie jeden Tag. Beim Gießen.
+r+ Ich weiß, mein Herz. Ich höre dich doch.
+## 38 | Das Fest der Gezeiten | 75 | Die Muschelbucht
+I
+n! Heute ist die größte Ebbe des Jahres! Das Meer geht GANZ weit weg! Und dann feiern wir auf dem Meeresboden!
+o? Und wenn es zurückkommt?
+i+ Dann feiern wir auf dem Tisch weiter.
+c! Ein Fest mit eingebautem Schluss! Das muss man sich merken!
+Q Der Brunnen der Muscheln | fiete | build:deko_muschelbrunnen:1, collect:muschel:12
+i? Ich hab da noch was im Schuppen. Eine Riesenmuschel. Hat meine Frau mal gefunden. Ich wusste nie, wohin damit.
+i~ Bei dir auf dem Hof, da kommen Leute vorbei. Da soll sie hin.
+--
+i~ Sieht aus, als wär sie da gewachsen. … Danke, min Deern. Sag's keinem, dass ich Danke gesagt hab.
+Q Das Büfett auf dem Meeresgrund | berta | craft:fischpfanne:5, craft:gefuellte_artischocke:5, craft:herzapfelkuchen:4
+b! Alle Mann mit Tellern hinaus! Wir haben sechs Stunden! Danach wird das Geschirr von selbst abgewaschen!
+j+ Praktisch.
+b+ Siehst du? DESHALB habe ich ihn geheiratet.
+--
+b* Da sitzt ein Krebs in meiner Artischocke! … Na, dann guten Appetit, der Herr.
+Q Der große Burgenwettbewerb | lotte | build:deko:66, charme:1050
+o! Es gibt DREI Mannschaften! Die Kinder, die Alten und die Pinguine!
+f! Die Alten gewinnen! Ich habe fünfzig Jahre Erfahrung mit Mehl! Das ist fast dasselbe wie Sand!
+--
+o~ Gewonnen haben die Pinguine. Es war gar keine Burg. Sie haben sich nur hingestellt. Aber sehr schön.
+Q Das Ebbe-Orchester | greta | harvest:klangglocke:40, craft:muschelkette:3
+G+ Man kann auf Muscheln blasen! Auf Eimern trommeln! Und Fiete spielt Säge!
+i? Ich spiel nicht. Ich säge. Klingt nur so.
+--
+G! Das war unser erstes Lied, das ALLE können! Weil es keinen Text hat!
+Q Das Versprechen der Boote | hinnerk | fish:30, level:76
+k+ Ab jetzt fährt die „Seerose“ jede Woche. Erst über den See, dann den Bach hinunter, dann bis hierher. Und zurück.
+i+ Und wenn er nicht kommt, läute ich. So lange, bis er kommt.
+--
+k~ Einen Fahrplan haben wir auch. Da steht nur „Sonntag“ drauf. Den Rest wissen wir ja.
+Q Trockene Füße | enno | craft:kuschelsocken:6, craft:strandrosentee:5
+n* Es kommt wieder! Das Wasser! Schnell! Die Tische! Die Oma!
+m! Ich kann schwimmen, Junge! Rette den Kuchen!
+--
+n~ Alle sind da. Und alle sind nass. Das war das beste Fest von meinem ganzen Leben. Ich bin schon neun.
+O
+e~ Als der Mond aufgeht, ist das Meer wieder da. Es glitzert, als hätte es den ganzen Tag auf diesen Auftritt gewartet.
+p? Heike? Was ist denn das da? Über den Dünen? Das ist kein Glühwürmchen.
+e? Ein winziges Licht taumelt durch die Luft. Es sinkt, steigt, sinkt. Und dann fällt es Heike einfach in die Hände.
+t~ Entschuldigung. Sind … sind Sie die mit den Geschichten?
+l* Linnea?!

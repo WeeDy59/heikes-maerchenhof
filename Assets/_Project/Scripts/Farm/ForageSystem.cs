@@ -43,17 +43,32 @@ namespace HeikesMaerchenhof
                 int y = Random.Range(IsoGrid.Min, IsoGrid.Max + 1);
                 if (!FarmGridManager.CellFree(zone, x, y)) continue;
                 SaveData s = GameManager.Save;
-                s.objects.Add(new PlacedObject { uid = s.nextUid++, id = Id, zone = zone, gx = x, gy = y, crop = finds[Random.Range(0, finds.Count)] });
+                s.objects.Add(new PlacedObject { uid = s.nextUid++, id = Id, zone = zone, gx = x, gy = y, crop = Choose(finds) });
                 return true;
             }
             return false;
         }
 
-        /// <summary>Wie viel eine Fundstelle hergibt: von Günstigem mehr, von Kostbarem weniger, im Pilzwald doppelt.</summary>
+        /// <summary>Was die Geschichte gerade braucht, wächst öfter nach.</summary>
+        private static string Choose(List<string> finds)
+        {
+            string wanted = finds.Find(Wanted);
+            return wanted != null && Random.value < 0.6f ? wanted : finds[Random.Range(0, finds.Count)];
+        }
+
+        /// <summary>Soll Heike dieses Ding gerade für die Geschichte sammeln?</summary>
+        private static bool Wanted(string item)
+        {
+            QuestData q = QuestManager.Main;
+            return q != null && q.goals.Exists(g => g.type == "collect" && g.target == item);
+        }
+
+        /// <summary>Wie viel eine Fundstelle hergibt: von Günstigem mehr, von Kostbarem weniger, im Pilzwald doppelt. Was die Geschichte braucht, gibt es reichlicher.</summary>
         public static int Amount(int zone, string item)
         {
             int price = Mathf.Max(1, GameDatabase.Item(item).price);
-            return Mathf.Clamp(Mathf.RoundToInt(70f / price), 1, 5) * (zone == 8 ? 2 : 1);
+            int n = Mathf.Clamp(Mathf.RoundToInt(70f / price), 1, 5) * (zone == 8 ? 2 : 1);
+            return Wanted(item) ? Mathf.Max(3, n) : n;
         }
 
         public static bool Pick(PlacedObject o)

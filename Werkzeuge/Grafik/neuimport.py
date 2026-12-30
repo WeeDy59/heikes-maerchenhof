@@ -9,7 +9,7 @@ if __name__=='__main__':
     force=re.compile(sys.argv[1]) if len(sys.argv)>1 else None
     for f in sorted(glob.glob(S+'r3/raw/*.png')):
         n=f.split('/')[-1][:-4]
-        if re.match(r'^(zone_|karte|menu|demo|bg_)',n) or n=='heike_ganz': continue
+        if re.match(r'^(zone_|karte|angel|menu|demo|bg_)',n) or n=='heike_ganz': continue
         if n in have and not(force and force.match(n)): continue
         g=[x for x,r in groups if re.match(r,n)]
         if not g: print('?',n); continue

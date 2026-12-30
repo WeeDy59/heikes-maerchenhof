@@ -11,7 +11,7 @@ namespace HeikesMaerchenhof
         private enum Step { Bereit, Wurf, Warten, Biss, Kurbeln, Fang }
 
         public static AngelUI Instance { get; private set; }
-        protected override string Title { get { return spot == "see" ? "Angeln am Spiegelsee" : "Angeln am Bach"; } }
+        protected override string Title { get { return spot == "meer" ? "Angeln am Meer" : spot == "see" ? "Angeln am Spiegelsee" : "Angeln am Bach"; } }
         protected override Vector2 Size { get { return new Vector2(1680, 940); } }
 
         private const float SceneW = 1040, SceneH = 585, Scale = 0.62f;
@@ -90,8 +90,8 @@ namespace HeikesMaerchenhof
 
         public override void Refresh()
         {
-            UIFactory.SetSprite(water, spot == "see" ? "angelsee" : "angelbach");
-            home = spot == "see" ? new Vector2(150, -40) : new Vector2(150, -52);
+            UIFactory.SetSprite(water, spot == "meer" ? "angelmeer" : spot == "see" ? "angelsee" : "angelbach");
+            home = spot != "bach" ? new Vector2(150, -40) : new Vector2(150, -52);
             shown = "";
             if (step != Step.Fang) To(Step.Bereit);
             Book();
@@ -255,10 +255,10 @@ namespace HeikesMaerchenhof
             {
                 FishData f = all[i];
                 FishState s = FishingSystem.State(f.id);
-                Image c = UIFactory.Panel(book, s != null ? "ui_card_sel" : "ui_card_dark", -170 + i % 3 * 170, 266 - i / 3 * 140, 160, 132);
-                Image pic = UIFactory.Image("Fisch", c.transform, "item_" + f.id, 0, 14, 112, 82);
+                Image c = UIFactory.Panel(book, s != null ? "ui_card_sel" : "ui_card_dark", -195 + i % 4 * 130, 270 - i / 4 * 116, 126, 110);
+                Image pic = UIFactory.Image("Fisch", c.transform, "item_" + f.id, 0, 12, 94, 66);
                 if (s == null) pic.color = new Color(0.16f, 0.12f, 0.14f, 0.5f);
-                UIFactory.Text(c.transform, s != null ? s.best + " cm" : f.level > GameManager.Save.level ? "Level " + f.level : "???", 0, -46, 146, 32, 22);
+                UIFactory.Text(c.transform, s != null ? s.best + " cm" : f.level > GameManager.Save.level ? "Level " + f.level : "???", 0, -38, 116, 30, 21);
                 var b = c.gameObject.AddComponent<Button>();
                 b.targetGraphic = c;
                 c.gameObject.AddComponent<CozyButton>();
@@ -268,7 +268,7 @@ namespace HeikesMaerchenhof
 
         private static void About(FishData f, FishState s)
         {
-            string where = (f.spot == "see" ? "Spiegelsee" : "Bach") + (f.time == "nacht" ? ", abends und nachts" : f.time == "tag" ? ", nur bei Tageslicht" : "");
+            string where = (f.spot == "meer" ? "Muschelbucht" : f.spot == "see" ? "Spiegelsee" : "Bach") + (f.time == "nacht" ? ", abends und nachts" : f.time == "tag" ? ", nur bei Tageslicht" : "");
             EventBus.RaiseToast(s != null ? f.name + ": " + s.count + "x gefangen, größter " + s.best + " cm. " + where + "." : "Diesen Fisch kennst du noch nicht. Tipp: " + where + ", ab Level " + f.level + ".", s != null ? "item_" + f.id : "item_pose");
         }
     }

@@ -16,6 +16,25 @@ f! Ihr Hahn.
 f~ Ich habe dir etwas geschnitzt. Eine kleine Mühle. Wenn du pustest, dreht sie sich.
 f~ Mein Großvater sagte: Wer eine Mühle verschenkt, der verschenkt Rückenwind.
 h~ Dann weiß ich jetzt, woher der Wind in meinem Leben kommt.
+5 Der Mehlsack-Rekord
+f+ Als junger Mann habe ich drei Mehlsäcke auf einmal getragen. Einen links, einen rechts, einen auf dem Kopf.
+h* Und wie lange?
+f! Vier Schritte! Der Rest war Winter. Im August.
+6 Elsbeths Stuhl
+f~ Neben dem Mahlstein steht ein Stuhl, auf dem niemand sitzt. Da hat Elsbeth immer gestrickt, während ich gemahlen habe.
+h? Soll ich ein Kissen darauflegen?
+f~ Ach. Setz dich lieber selbst mal hin. Ein Stuhl will besessen werden, hat sie immer gesagt. Sonst wird er wunderlich.
+h~ So? Bequem ist er.
+f~ Ja. Genau so. Jetzt klappert sie gleich viel schöner.
+7 Das Geheimnis vom Pfeifen
+f? Ich sage immer, das Geheimnis vom guten Mehl ist das Pfeifen. Willst du wissen, warum?
+f+ Wer pfeift, kann nicht schimpfen. Probier es aus! Es geht nicht!
+h+ Pffff … So ein verflixter … pffft! Stimmt! Es geht wirklich nicht!
+8 Wer morgens die Mühle weckt
+f~ Heike, ich bin alt. Das ist nicht schlimm, das kommt vom vielen Geburtstagfeiern.
+f~ Aber manchmal denke ich morgens: Noch ein bisschen liegen bleiben. Und dann höre ich drüben dein Gartentor quietschen.
+f+ Dann weiß ich: Sie ist auch schon auf. Und dann springe ich aus dem Bett. Na ja. Ich rolle.
+h~ Ich lasse das Tor so, Fridolin. Ich öle es nie wieder.
 @ berta | erdbeerkuchen, butter, himbeere, ei
 1 Das geheime Notizbuch
 b? Ich habe ein Buch, in dem steht von jedem im Dorf der Lieblingskuchen. Von dir steht da noch nichts.
@@ -33,6 +52,24 @@ b~ Ich habe mein Leben lang für andere gebacken und nie gefragt, was ich selbst
 h? Und? Was hättest du gern?
 b~ Einen Nachmittag wie diesen. Mit dir auf der Bank. Und jemand anderes macht den Kaffee.
 h+ Bleib sitzen. Der Kaffee kommt sofort.
+5 Der Sauerteig Hermine | 23
+b+ Das hier ist Hermine. Mein Sauerteig. Einunddreißig Jahre alt und noch immer sehr lebendig.
+h? Du hast deinem Teig einen Namen gegeben?
+b* Natürlich! Was meinst du, wie sie sonst guckt? Jonas sagt ihr abends auch Gute Nacht. Er denkt, ich höre es nicht.
+6 Das Loch im Käsekuchen
+b? Weißt du, warum in der Mitte von meinem Käsekuchen eine Kuhle ist?
+h? Weil er zusammengefallen ist?
+b! Das ist ein PARKPLATZ. Für die Sahne.
+7 Ein Kuchen für niemanden
+b~ Jeden Freitag backe ich einen Kuchen zu viel. Mit Absicht.
+b~ Irgendwer kommt immer, der ihn braucht. Der eine hat Streit gehabt, der andere hat Husten, und einer hat einfach nur Freitag.
+h~ Und wenn mal keiner kommt?
+b+ Das ist in vierzig Jahren einmal passiert. Da hab ich ihn dir gebracht. Weißt du noch? Dein erster Freitag hier.
+8 Rote Backen
+b~ Die Leute sagen immer: Berta, du hast so gute Laune. Dabei hab ich die gar nicht immer.
+b~ An manchen Tagen hab ich Mehl im Haar und einen Stein im Bauch. Dann komm ich zu dir an den Zaun und tu so, als bräuchte ich Eier.
+h~ Ich weiß, Berta. Du hast selbst sieben Hühner.
+b+ … Acht. Aber deine Eier sind einfach besser.
 @ flora | kamille, mondbeere, lavendelsaeckchen, sternenblume
 1 Zu leise
 l~ Ich spreche so leise, weil ich lange nur mit Moos gesprochen habe. Moos hört sehr gut.
@@ -49,6 +86,25 @@ l~ Wer Schuhe hat, der hat auch einen Weg nach Hause. Das hatte ich vorher nicht
 l+ Feen haben einen zweiten Namen. Den verraten wir nur einem einzigen Menschen.
 h~ Du musst ihn mir nicht sagen.
 l~ Darum möchte ich es ja. Komm näher … So. Jetzt weht er auch in deinem Garten.
+5 Ein Wort für Tau
+l+ Bei uns gibt es siebzehn Wörter für Tau. Eines heißt „der, der noch nicht sicher ist, ob er schon fallen will“.
+h? Und wie sagt man das?
+l~ Man sagt es nicht. Man wartet, bis er fällt, und nickt.
+6 Kunibert hat Besuch
+l* Heike, komm schnell! Kunibert hat einen Nachbarn bekommen! Einen ganz kleinen Pilz!
+h+ Wie heißt er denn?
+l+ Er hat sich noch nicht vorgestellt. Kunibert leuchtet seit gestern besonders streng. Ich glaube, er will ein Vorbild sein.
+7 Die Rosen und die Uhr
+l? Clara hat mir eine Uhr geschenkt. Sie sagt, damit ich pünktlich bin.
+l~ Ich habe sie den Rosen gezeigt. Sie haben sehr gelacht.
+h+ Und bist du jetzt pünktlich?
+l+ Immer. Ich komme genau dann, wenn ich da bin.
+8 Laut
+l~ Ich habe geübt. Ganz allein im Wald. Ich wollte einmal in meinem Leben etwas Lautes sagen.
+h+ Und? Zeig mal!
+l! DANKE, HEIKE!
+p* PIEP! Wer schreit denn hier so?!
+l~ Oh. … Das war schön. Ich glaube, das reicht jetzt für hundert Jahre.
 @ jonas | walnuss, bauernbrot, honigkuchen, birne
 1 Wenige Worte
 j+ Schöner Tag.
@@ -65,6 +121,24 @@ j* … Zwei. Darauf wäre ich nie gekommen.
 j! Hier. Ein Vogelhaus für Pünktchen. Mit Veranda.
 p* EINE VERANDA! ICH HABE EINE VERANDA!
 j~ Ich rede nicht viel. Aber ich dachte, das hier sagt: Danke, dass es euch gibt.
+5 Zwei Brötchen | 23
+j+ Kaufe jetzt keine Brötchen mehr. Wohne ja da.
+h+ Vermisst du es?
+j~ Hab gestern eins gekauft. Aus Gewohnheit. Sie hat mir Rabatt gegeben.
+6 Das Astloch
+j? Die Leute wollen immer Bretter ohne Astloch. Verstehe ich nicht.
+h? Warum denn nicht?
+j~ Da war mal ein Ast. Da hat was angefangen. Das ist doch die beste Stelle am ganzen Brett.
+7 Der Brief an den Großvater
+j~ Hab meinem Großvater einen Brief geschrieben. Er ist schon lange nicht mehr da. Hab ihn unter die Brücke genagelt.
+h~ Was steht darin?
+j~ „Hält.“
+8 Eine ganze Rede
+j! Heike. Ich will was sagen. Hab geübt. Drei Wochen.
+j~ Du hast nie gefragt, warum ich so wenig rede. Alle anderen fragen das. Du hast einfach die Pausen mitgehört.
+j~ Das … das war es.
+h~ Jonas, das waren vier Sätze am Stück!
+j* Ich muss mich setzen.
 @ clara | erdbeermarmelade, rose, honig, fruehlingsstrauss
 1 Handeln will gelernt sein
 c+ Regel Nummer eins: Nie den ersten Preis nehmen!
@@ -81,6 +155,25 @@ c~ An Tagen, an denen ich selbst nicht lächeln kann, macht das Schild es für m
 c~ Weißt du, was ich gestern getan habe? Ich habe die Räder von meinem Karren abmontiert.
 h* Aber dann kannst du ja gar nicht mehr weiterziehen!
 c+ Eben.
+5 Manfred zieht um
+c* Manfred hat eine Blüte! Und noch eine! Der Kaktus hört nicht mehr auf!
+h+ Er braucht wohl einen größeren Topf.
+c~ Dreißig Jahre lang war er im Topf für unterwegs. Klein, leicht, mit Henkel. Heute hab ich ihm einen aus Stein gekauft. Den kann keiner mehr tragen.
+6 Der schlechteste Tausch
+c? Willst du meinen schlechtesten Tausch hören? Ich habe einmal ein Pferd gegen eine Teekanne getauscht.
+h* Clara! Warum denn das?
+c~ Die Frau brauchte das Pferd. Und ich habe gesagt, ich brauche dringend eine Teekanne. Damit sie nicht Danke sagen muss.
+h~ Ist das die Kanne, aus der wir gerade trinken?
+c+ Siehst du. War doch ein sehr guter Tausch.
+7 Sorgen auf dem Markt
+c+ Jeden Samstag nehme ich an meinem Stand auch Sorgen an. Kostet nichts. Man legt sie auf die Waage, und ich sage, was sie wiegen.
+h? Und was wiegen sie so?
+c~ Zu zweit immer nur die Hälfte. Ich habe die Waage dreimal prüfen lassen.
+8 Inventur
+c! Ich habe Inventur gemacht, Heike! Alles gezählt, was mir gehört!
+c~ Ein Karren ohne Räder. Ein Kaktus aus Stein. Eine Teekanne. Und neunundsechzig Leute, die sonntags fragen, wo ich bleibe.
+h~ Das ist eine Menge.
+c~ Ich habe eine neue Spalte aufmachen müssen. „Unverkäuflich.“
 @ lotte | sahneeis, walderdbeere, kuschelsocken, apfel
 1 Wichtige Forschungen
 o! Ich habe erforscht, wie viele Erdbeeren in einen Lotte-Mund passen! Es sind neun!
@@ -98,6 +191,25 @@ o~ Ich habe dir eine Liste geschrieben. Falls dir mal jemand nicht einfällt.
 o! Wenn ich groß bin, werde ich Müllerin-Kapitänin-Sterneguckerin! Und nachmittags Schwan!
 h+ Und welchen Beruf hast du am Wochenende?
 o+ Da bin ich deine Freundin. Das mache ich ja jetzt schon.
+5 Der Stein, der aussieht wie ein Pfannkuchen
+o! Meine Sammlung hat jetzt eine Ausstellung! Eintritt: ein Keks!
+h+ Hier, bitte. Oh, und was ist das hier?
+o~ Das ist der Knopf von dem Tag, an dem du über den Eimer gestolpert bist. Und das ist ein Blatt von dem Tag, an dem es so schön war.
+h? An welchem Tag denn?
+o+ Das musst du raten! Es sind schon elf Blätter!
+6 Lottes Geheimsprache
+o! Ich habe eine Geheimsprache erfunden! „Blubb“ heißt „Guten Morgen“ und „Blubb“ heißt „Kuchen“!
+h? Zweimal dasselbe?
+o+ Ja! Damit es GANZ geheim bleibt! Nicht einmal ich weiß es!
+7 Fragen an den Mond
+o? Ich habe den Mond gefragt, ob er sich nicht langweilt, so allein da oben.
+h? Und was hat er gesagt?
+o~ Nichts. Aber er ist die ganze Nacht vor meinem Fenster geblieben. Ich glaube, er hat sich gefreut, dass mal einer fragt.
+8 Ein Zahn
+o* HEIKE! Mein Zahn ist weg! Er war gerade noch da! Dann kam der Apfel!
+h+ Den legen wir heute Nacht unter dein Kissen.
+o? Und was wünsche ich mir? Ich habe doch schon alles.
+o! Ich weiß es! Ich wünsche mir, dass DU was bekommst!
 @ hinnerk | apfelpunsch, kartoffel, wollschal, butter
 1 Seemannsgarn
 k! Einmal habe ich einen Fisch gefangen, der war sooo groß!
@@ -113,6 +225,23 @@ k+ Wir winken uns immer zu.
 4 Neuer Heimathafen
 k? Ich habe mein Leben lang gedacht, ein Hafen ist ein Ort.
 k~ Stimmt gar nicht. Ein Hafen ist, wenn jemand das Licht anlässt. Danke, min Deern.
+5 Die Seekrankheit
+k~ Ich sag dir jetzt was, das weiß keiner. Ich werde seekrank.
+h* DU? Der Kapitän?
+k~ Jedes Mal. Seit vierzig Jahren. Ich guck dann streng in die Ferne. Alle denken, ich such den Kurs.
+6 Tätowierung
+k? Auf meinem Arm, da war mal ein Anker. So ein stolzer! Jetzt ist der Arm weicher geworden und der Anker auch.
+h+ Er sieht ein bisschen aus wie eine Birne.
+k+ Hab ich auch gedacht. Hat mir gleich viel besser gefallen. Von einer Birne wird man satt.
+7 Rosalies Pfeife
+k~ Sie hat mir meine Pfeife versteckt. Wegen dem Husten. Und mir dafür so ein Ding gegeben, da kommen Seifenblasen raus.
+h+ Und? Rauchst du sie?
+k! Den ganzen Tag! Die Möwen halten mich für einen Zauberer!
+8 Kurs
+k~ Weißt du, was das Schwerste am Steuern ist, min Deern? Nicht der Sturm. Bei Sturm weiß man, was zu tun ist.
+k~ Das Schwerste ist, wenn kein Wind geht. Dann muss man glauben, dass wieder welcher kommt.
+h~ Und wie macht man das?
+k~ Man setzt schon mal das Segel. Und kocht Kaffee. Für zwei. Falls er Besuch mitbringt, der Wind.
 @ aurelius | pfefferminztee, sternenlicht, mondlilie, mondtorte
 1 Der verlegte Stern
 a* Ich habe einen Stern verlegt! Gestern war er noch da!
@@ -129,6 +258,24 @@ a~ Eine Dame mit einer Gießkanne. Und einen Vogel, der nicht stillhalten kann.
 4 Das Einfachste im Universum
 a~ Ich habe fünfzig Jahre lang nach dem Geheimnis des Himmels gesucht. Mit Tabellen, Linsen und viel Tee.
 a~ Heute glaube ich, es ist ganz einfach: Selbst Sterne leuchten nicht für sich allein.
+5 Die Vermessung des Käsekuchens
+a! Ich habe Bertas Käsekuchen vermessen! Durchmesser achtundzwanzig, Höhe sechs, Tiefe unendlich!
+h? Unendlich? Wie das?
+a~ Ich habe bis heute nicht herausgefunden, wie sie es macht, dass man ihn nach drei Tagen noch schmeckt.
+6 Der falsche Komet
+a* Ein Komet! Ich habe die halbe Nacht gezeichnet! Flauschiger Schweif, schwankende Bahn, höchst ungewöhnlich!
+h+ Aurelius … das war Mimi auf dem Dach. Mit einer Laterne am Halsband.
+a? Hm. Dann ist sie der erste Komet, der schnurrt. Ich lasse den Eintrag stehen.
+7 Die Brille
+a? Ich habe mir eine neue Brille gekauft. Jetzt sehe ich auch, was in der Nähe ist.
+a~ Fünfzig Jahre habe ich in die Ferne geschaut. Und wissen Sie, was ich entdeckt habe? Auf meinem Fensterbrett wächst eine Blume. Schon seit Jahren.
+h~ Die habe ich dir im ersten Sommer hingestellt.
+a~ Ich weiß. Ich habe sie sofort in den Katalog aufgenommen. Größe: eins. Helligkeit: außerordentlich.
+8 Ein Stern namens
+a~ Verehrteste, ein Sternengucker darf in seinem Leben genau einen Stern benennen. Ich habe es immer aufgeschoben.
+h? Und jetzt hast du dich entschieden?
+a~ Er steht dort drüben, gleich über Ihrem Dach. Er ist nicht der hellste. Aber er ist der einzige, der jeden Abend als Erster da ist und als Letzter geht.
+a~ Er heißt jetzt Heike.
 @ rosalie | walderdbeere, rosenseife, mondscheintee, erdbeerkuchen
 1 Das Kleid
 r+ Das Erdbeerkleid habe ich mit zwanzig genäht. Es war mein erster Versuch. Der linke Ärmel ist verkehrt herum.
@@ -146,3 +293,193 @@ r~ Immer dasselbe, in anderen Worten: Ich bin stolz auf dich. Auch an den Tagen,
 r~ Die Leute denken, ich hätte dir einen Hof geschenkt. Dabei war es etwas viel Größeres.
 h~ Das ganze Tal?
 r+ Nein, mein Herz. Einen Grund, morgens die Fensterläden aufzustoßen.
+5 Dreizehn Gießkannen
+r+ Weißt du, wie viele Gießkannen ich im Leben kaputt gegossen habe? Zwölf. Deine ist die dreizehnte.
+h? Und warum hält die so gut?
+r~ Weil du sie abends reinholst. Ich habe sie immer draußen vergessen und dann gedacht, der Regen ist schuld.
+6 Der unfertige Schal
+r~ Auf der Insel habe ich einen Schal angefangen. Jeden Abend eine Reihe. Damit die Zeit nicht so lang wird.
+h* Tante Rosalie, der ist ja … der geht dreimal um das Haus!
+r+ Ja. Aber weißt du was? Jetzt passt endlich das ganze Tal darunter.
+7 Tanzen in der Küche
+r! Komm, mein Herz! Leg den Löffel hin! Sie spielen unser Lied!
+h? Es spielt doch gar keiner!
+r+ Das hat mich noch nie gestört.
+e~ Und dann tanzen zwei Frauen durch die Küche, bis die Suppe überkocht und Krümel anfängt mitzusingen.
+8 Was bleibt
+r~ Ich habe lange gedacht, man muss etwas Großes hinterlassen. Ein Haus. Einen Namen. Eine goldene Erdbeere.
+r~ Heute habe ich gesehen, wie du beim Gießen mit der Kanne wackelst, damit auch die in der Ecke etwas abbekommen. Das habe ich genauso gemacht. Und meine Mutter auch.
+h~ Das ist mir nie aufgefallen.
+r~ Siehst du, mein Herz. DAS bleibt.
+@ mathilde | herzapfel, kuschelsocken, apfelmus, goldapfel
+1 Weitspucken
+m+ Die Technik kommt aus dem Bauch, Kindchen! Einatmen, zielen, an jemanden denken, den man nicht leiden kann, und: Pft!
+h+ Aber ich kann doch alle leiden.
+m! Dann wird das nie was. Iss den Apfel lieber auf.
+2 Der Zahn im Glas
+m? Mein Gebiss schläft nachts in einem Wasserglas. Manchmal reden wir noch ein bisschen.
+h? Und was sagt es?
+m+ Nicht viel. Es fehlt ihm an Biss.
+3 Hundert Flaschen
+m~ Weißt du, warum ich Briefe in den Bach geworfen hab? Man wird im Alter ein bisschen durchsichtig, Heike. Die Leute gucken so freundlich durch einen durch.
+m~ Da hab ich gedacht: Irgendwer da unten soll wissen, dass ich da bin.
+h~ Ich habe sie alle aufgehoben, Mathilde. Alle.
+4 Tilda
+m~ Mein Bertram hat immer Tilda zu mir gesagt. Das sagt jetzt keiner mehr.
+h~ Möchtest du, dass ich es sage?
+m~ … Einmal vielleicht. Heute.
+h~ Gute Nacht, Tilda.
+m~ Mach das Fenster zu, es zieht.
+5 Bergsteigen
+m! Zweiundachtzig bin ich und laufe den Berg immer noch in einer Stunde! Und Jette? Die braucht eine Kutsche!
+h+ Sie hat drei Kuchen getragen.
+m+ Ausreden! Ich hatte vier. Drei davon innen.
+6 Die zweite Socke
+m? Man sagt immer, man soll loslassen. So ein Unsinn. Festhalten soll man! Aber locker! Wie einen Vogel!
+p* Bitte sehr locker!
+7 Der Apfelbaum am Zaun
+m~ Den ersten Apfelbaum hab ich mit sechs gepflanzt. Alle haben gelacht. „Da bist du alt, bis der trägt!“
+m! Na und? Jetzt BIN ich alt. Und er trägt!
+8 Großmutter auf Probe
+m? Sag mal. Hast du eigentlich noch eine Oma?
+h~ Nein. Schon lange nicht mehr.
+m~ Hm. Ich hab nämlich noch ein Stück frei. Jette braucht nicht die ganze Mathilde. Sie sagt immer, es ist ein bisschen viel.
+h~ Ich nehme alles, was übrig ist.
+m+ Dann putz dir die Nase, Kindchen. Und zieh dir eine Jacke an.
+@ pauline | bauernbrot, erdbeermarmelade, zitronenlimonade, strandrosentee
+1 Luise und Luise
+u+ Mein Fahrrad heißt Luise. Und mein Ersatzfahrrad heißt auch Luise.
+h? Wird das nicht verwechselt?
+u! Nein! Wenn ich „Luise!“ rufe, kommt sowieso keine von beiden.
+2 Bissige Briefkästen
+u? Weißt du, was das Gefährlichste an meinem Beruf ist? Nicht die Hunde. Die Briefkästen!
+u+ Der von Tante Trude schnappt. Sie hat ihn so eingestellt. Wegen der Rechnungen.
+3 Der nasse Brief
+u~ Einmal ist mir ein Brief in den Bach gefallen. Alles verwischt. Ich bin zu dem Mann gefahren und habe gesagt: Es tut mir leid. Es kann alles Mögliche dringestanden haben.
+u~ Er hat ihn lange angeschaut. Und dann hat er gelächelt und gesagt: „Dann weiß ich schon, was drinstand.“
+4 Post für die Postbotin | 32
+u? Alle bekommen Briefe. Ich trage jeden Tag hundert davon herum. Nur für mich ist nie einer dabei.
+h+ Schau mal ganz unten in deine Tasche.
+u* Da ist … da steht MEIN Name drauf! In deiner Schrift!
+u~ Ich mache ihn noch nicht auf. Ich fahre erst eine Runde damit.
+5 Onkel Emils Regel
+u+ Onkel Emil sagt: Ein guter Postbote bringt nicht nur Briefe, er bringt auch jemanden, der klingelt.
+u~ Manche Leute schreiben sich selbst eine Karte. Damit ich komme. Ich tue dann immer so, als hätte ich nichts gemerkt. Und trinke einen Kaffee mit.
+6 Siebzehn Hügel
+u! Neuer Rekord! Siebzehn Hügel in achtunddreißig Minuten!
+h* Und die Hecke?
+u+ Die war dann in vierzig.
+7 Eine Karte ohne Text
+u? Ich hatte heute eine Karte, da stand nur: „Weißt schon.“ Sonst nichts.
+h+ Und wusste er?
+u~ SIE. Und sie wusste sofort. Sie hat schon mal zwei Teller hingestellt.
+8 Zustellbar
+u~ Früher dachte ich immer: Ich bin nirgends so richtig zu Hause. Ich fahre ja nur vorbei.
+u~ Neulich hat mir jemand etwas geschickt. Auf dem Umschlag stand: „An Pauline. Irgendwo zwischen allen.“
+h~ Und es ist angekommen?
+u~ Nach einer Stunde. Jeder wusste, wo das ist.
+@ enno | zuckerwatte, himbeere, fischbroetchen, sahneeis
+1 Der Krebs im Stiefel
+n! Das ist Kalle! Der Krebs aus dem Stiefel! Er wohnt da immer noch drin!
+h? Ist ihm der Stiefel nicht zu groß?
+n+ Opa sagt, da wächst er noch rein.
+2 Wellen zählen
+n+ Ich zähle jeden Abend die Wellen! Gestern waren es elf!
+h? Nur elf?
+n! Weiter kann ich nicht! Dann fange ich wieder von vorn an! Es waren ganz schön oft elf!
+3 Opas Hände
+n~ Opa sagt nicht viel. Aber wenn es gewittert, dann repariert er immer ganz lange was neben meinem Bett.
+n~ Neulich hat er einen Stuhl repariert, der gar nicht kaputt war. Bis es aufgehört hat zu donnern.
+4 Eine Muschel für dich
+n+ Wenn du die ans Ohr hältst, hörst du das Meer! Dann kannst du es mit nach Hause nehmen!
+h~ Oh, wie es rauscht!
+n~ Und wenn DU reinsprichst, höre ich dich vielleicht. Ich habe die andere.
+5 Schwimmen lernen
+n! Frau Petersen hat mir Schwimmen beigebracht! Sie hat mich einfach reingeschubst!
+h* Und dann?
+n+ Dann ist sie auch reingesprungen. Und dann war es Tauchen.
+6 Der Sturm
+n~ Manchmal hab ich Angst, dass der Sturm die Bucht mitnimmt. Weil er schon so viel mitgenommen hat.
+h~ Weißt du, was ich glaube? Der Sturm nimmt nur, was lose herumliegt. Und du hast ganz viele, die dich festhalten.
+n+ Dann brauche ich noch einen, der Kalle festhält.
+7 Zukunftspläne
+n! Wenn ich groß bin, werde ich Leuchtturm!
+h? Leuchtturmwärter?
+n! Nein! LEUCHTTURM! Dann sehen mich alle!
+8 Kurz, kurz, lang
+n? Weißt du noch, mein Brief? Ich hab geschrieben: „Habt ihr noch Licht übrig?“
+n~ Ich hab gedacht, ihr schickt vielleicht eine Lampe. Und dann seid ihr selber gekommen.
+h~ Lampen waren gerade aus.
+n~ Ist besser so. Lampen können keine Bratkartoffeln.
+@ fiete | olivenbrot, wollschal, fischpfanne, zwiebel
+1 Nö
+i? Nö.
+h? Ich wollte nur Guten Morgen sagen.
+i? Ach so. … Na, dann. Morgen.
+h+ Das war doch schon ganz gut!
+2 Das Wetter
+i? Wird Regen.
+h? Woran siehst du das? An den Möwen? An den Wolken?
+i~ Hab Wäsche draußen.
+3 Der Pullover
+i~ Den Pullover hat meine Frau gestrickt. Der hat ein Loch am Ellenbogen. Da guck ich manchmal durch.
+h? Was siehst du da?
+i~ Den Ellenbogen. … Und sie. Wie sie schimpft, dass da ein Loch ist.
+4 Drei Schritte
+i? Der Hinnerk kommt jetzt jeden Sonntag. Bleibt bis Montag. Redet die ganze Zeit.
+h+ Stört dich das?
+i~ Furchtbar. Letzten Sonntag war er erkältet. Da war es so still. Nächstes Mal hol ich ihn ab.
+5 Der Kapitän der Badewanne
+i! Ich war auch mal Kapitän. Sieben Jahre alt. Badewanne. Mannschaft: eine Ente.
+h+ Und wohin ging die Fahrt?
+i+ Bis das Wasser kalt war. Dann war Meuterei.
+6 Reparieren
+i? Heutzutage schmeißen sie alles weg. Nur weil es kaputt ist.
+i~ Kaputt ist doch erst der Anfang. Ab da kann man was dran machen.
+h~ Gilt das auch für Brüder?
+i~ … Reich mir mal den Hammer.
+7 Gute Nacht am Steg
+i~ Jeden Abend sag ich dem Meer Gute Nacht. Es antwortet nie.
+i+ Aber es ist morgens immer noch da. Mehr Antwort braucht man nicht.
+8 Ein ganzer Satz
+i? Heike. Ich sag das jetzt einmal. Dann nie wieder. Hör gut zu.
+h~ Ich höre.
+i~ Ist schön, wenn du kommst.
+h~ Ach, Fiete …
+i? So. Das war's. Und jetzt schnack nicht so viel, der Fisch wird kalt.
+@ linnea | traumbeere, honigkuchen, mondbeere, zuckerwatteeis
+1 Zu klein für die Tür
+t? Bei den Menschen ist alles so groß! Ich habe heute eine Stunde gebraucht, um in ein Marmeladenglas zu fallen!
+h* Du bist hineingefallen?
+t+ Nein, geklettert. Aber gefallen klingt besser.
+2 Fliegen im Regen
+t~ Bei Regen kann ich nicht fliegen. Ein Tropfen ist für mich wie für dich ein Kürbis.
+h~ Dann komm unter meinen Hut.
+t+ Hier drinnen riecht es nach Erdbeeren und Nachdenken.
+3 Zaubern üben
+t! Ich kann schon zaubern! Schau! Eins, zwei, drei!
+h? Es ist nichts passiert.
+t~ Doch. Du hast hingeschaut. Großmutter sagt, das ist der schwierigste Teil.
+4 Wer wach bleibt
+t~ Als alle geschlafen haben, war ich so allein. Ich habe jedem Gute Nacht gesagt. Zweihundertsieben Mal. Damit keiner denkt, ich hätte ihn vergessen.
+h~ Und wer hat dir Gute Nacht gesagt?
+t~ … Niemand.
+h~ Gute Nacht, Linnea.
+t~ Darf ich das noch mal hören?
+5 Der Führerschein
+t+ Jonas hat mir einen Wagen gebaut! Aus einer Walnuss! Frau Schnecke zieht ihn!
+h+ Und wie schnell seid ihr?
+t! Wir haben gestern ein Gänseblümchen überholt!
+6 Wünsche
+t? Alle fragen immer, ob ich Wünsche erfüllen kann.
+h? Und? Kannst du?
+t+ Nur kleine. Einer hat sich gewünscht, dass ihm jemand den Rücken kratzt. Das hat ganz schön gedauert.
+7 Die Lieblingsgeschichte
+t? Erzählst du mir noch einmal die mit der Marmelade in der Flasche?
+h+ Die kennst du doch schon auswendig!
+t~ Ja. Darum ja.
+8 Mein zweiter Name
+t~ Heike? Feen haben zwei Namen. Tante Flora hat dir ihren schon verraten, stimmt's?
+h~ Ja. Er weht in meinem Garten.
+t~ Ich habe meinen noch niemandem gesagt. Weil ich noch gar keinen habe. Man bekommt ihn erst, wenn man weiß, wohin man gehört.
+t+ Und heute Morgen war er da. Einfach so. Neben dem Frühstück. Komm mal näher …

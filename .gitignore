@@ -47,3 +47,6 @@ Thumbs.db
 # Automatischer Spieltest, nur lokal
 /Assets/_Test/
 /Assets/_Test.meta
+
+# Zwischendateien der Python-Werkzeuge
+__pycache__/

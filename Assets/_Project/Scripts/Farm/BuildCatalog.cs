@@ -53,7 +53,7 @@ namespace HeikesMaerchenhof
                 Add(new BuildDef { Id = b.id, Key = b.id, Name = b.name, Text = b.text, Kind = BuildKind.Building, Level = b.level, Cost = b.cost, W = b.w, H = b.h, Max = b.max, Buyable = b.buyable });
             }
             foreach (DecorationData d in GameDatabase.Decorations.decorations)
-                Add(new BuildDef { Id = "deko_" + d.id, Key = d.id, Name = d.name, Text = d.text, Kind = BuildKind.Decoration, Level = d.level, Cost = d.cost, Stars = d.stars, W = d.size, H = d.size, Charm = d.charm, Season = d.season, Rotatable = d.rotatable, Flat = d.path });
+                Add(new BuildDef { Id = "deko_" + d.id, Key = d.id, Name = d.name, Text = d.text, Kind = BuildKind.Decoration, Level = d.level, Cost = d.cost, Stars = d.stars, W = d.size, H = d.size, Charm = d.charm, Season = d.season, Buyable = d.season != "tag", Rotatable = d.rotatable, Flat = d.path });
             Add(new BuildDef { Id = "obst_unkraut", Name = "Wildes Unkraut", Text = "Zupf, zupf – und schon ist Platz.", Kind = BuildKind.Obstacle, Cost = 4, Buyable = false });
             Add(new BuildDef { Id = "obst_stein", Name = "Moosstein", Text = "Schwer, rund und überraschend freundlich.", Kind = BuildKind.Obstacle, Cost = 10, Buyable = false });
             Add(new BuildDef { Id = "obst_stumpf", Name = "Alter Baumstumpf", Text = "Hier saß bestimmt schon mancher Zwerg.", Kind = BuildKind.Obstacle, Cost = 16, Buyable = false });

@@ -12,7 +12,7 @@ namespace HeikesMaerchenhof
         public const int Columns = 4, Rows = 3;
         public const int Min = -18, Max = 18;
 
-        public static float Top(int zone) { return zone == 5 ? 3.75f : 4.4f; }
+        public static float Top(int zone) { return zone == 5 || zone == 11 ? 3.75f : 4.4f; }
 
         public static Vector2 ToWorld(float gx, float gy) { return new Vector2((gx + gy) * SX, (gy - gx) * SY); }
 

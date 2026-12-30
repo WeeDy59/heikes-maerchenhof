@@ -1162,6 +1162,246 @@
      "amount": 1
     }
    ]
+  },
+  {
+   "id": "gefuellte_artischocke",
+   "workshop": "ws_gemuese",
+   "name": "Gefüllte Artischocke",
+   "level": 58,
+   "seconds": 3000,
+   "amount": 1,
+   "ep": 23,
+   "ingredients": [
+    {
+     "item": "artischocke",
+     "amount": 2
+    },
+    {
+     "item": "ziegenkaese",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "herzapfelkuchen",
+   "workshop": "ws_baeckerei",
+   "name": "Herzapfelkuchen",
+   "level": 59,
+   "seconds": 3300,
+   "amount": 1,
+   "ep": 24,
+   "ingredients": [
+    {
+     "item": "herzapfel",
+     "amount": 2
+    },
+    {
+     "item": "butter",
+     "amount": 1
+    },
+    {
+     "item": "weizen",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "strandrosentee",
+   "workshop": "ws_teestube",
+   "name": "Strandrosentee",
+   "level": 61,
+   "seconds": 2400,
+   "amount": 1,
+   "ep": 20,
+   "ingredients": [
+    {
+     "item": "strandrose",
+     "amount": 2
+    },
+    {
+     "item": "honig",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "olivenbrot",
+   "workshop": "ws_baeckerei",
+   "name": "Olivenbrot",
+   "level": 64,
+   "seconds": 2700,
+   "amount": 1,
+   "ep": 22,
+   "ingredients": [
+    {
+     "item": "weizen",
+     "amount": 3
+    },
+    {
+     "item": "olive",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "fischpfanne",
+   "workshop": "ws_fischer",
+   "name": "Fietes Fischpfanne",
+   "level": 66,
+   "seconds": 3600,
+   "amount": 1,
+   "ep": 25,
+   "ingredients": [
+    {
+     "item": "makrele",
+     "amount": 1
+    },
+    {
+     "item": "olive",
+     "amount": 1
+    },
+    {
+     "item": "tomate",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "muschelkette",
+   "workshop": "ws_binderei",
+   "name": "Muschelkette",
+   "level": 66,
+   "seconds": 3300,
+   "amount": 1,
+   "ep": 24,
+   "ingredients": [
+    {
+     "item": "muschel",
+     "amount": 2
+    },
+    {
+     "item": "perlenblume",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "erbsensuppe",
+   "workshop": "ws_gemuese",
+   "name": "Erbsensuppe",
+   "level": 70,
+   "seconds": 2700,
+   "amount": 1,
+   "ep": 22,
+   "ingredients": [
+    {
+     "item": "zuckererbse",
+     "amount": 3
+    },
+    {
+     "item": "karotte",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "traumbeergelee",
+   "workshop": "ws_marmelade",
+   "name": "Traumbeergelee",
+   "level": 76,
+   "seconds": 3600,
+   "amount": 1,
+   "ep": 25,
+   "ingredients": [
+    {
+     "item": "traumbeere",
+     "amount": 3
+    }
+   ]
+  },
+  {
+   "id": "schneelicht",
+   "workshop": "ws_kerzen",
+   "name": "Schneelicht",
+   "level": 71,
+   "seconds": 3900,
+   "amount": 1,
+   "ep": 26,
+   "ingredients": [
+    {
+     "item": "schneekristall",
+     "amount": 1
+    },
+    {
+     "item": "honig",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "zuckerwatteeis",
+   "workshop": "ws_kaeserei",
+   "name": "Zuckerwatteeis",
+   "level": 78,
+   "seconds": 3600,
+   "amount": 1,
+   "ep": 25,
+   "ingredients": [
+    {
+     "item": "zuckerwatte",
+     "amount": 2
+    },
+    {
+     "item": "milch",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "maerchenmantel",
+   "workshop": "ws_strickstube",
+   "name": "Märchenmantel",
+   "level": 86,
+   "seconds": 7200,
+   "amount": 1,
+   "ep": 37,
+   "ingredients": [
+    {
+     "item": "wolkenwolle",
+     "amount": 2
+    },
+    {
+     "item": "alpakawolle",
+     "amount": 1
+    },
+    {
+     "item": "traumbeere",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "id": "morgensternkuchen",
+   "workshop": "ws_baeckerei",
+   "name": "Morgensternkuchen",
+   "level": 92,
+   "seconds": 5400,
+   "amount": 1,
+   "ep": 31,
+   "ingredients": [
+    {
+     "item": "morgenstern",
+     "amount": 2
+    },
+    {
+     "item": "butter",
+     "amount": 1
+    },
+    {
+     "item": "ei",
+     "amount": 1
+    }
+   ]
   }
  ]
 }

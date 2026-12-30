@@ -26,7 +26,9 @@ namespace HeikesMaerchenhof
             new Landmark { Id = "sonnenhaus", Repair = "", Good = "bld_sonnenhaus", Broken = "", Zone = 7, Pos = new Vector2(-4f, 5.7f) },
             new Landmark { Id = "riesenbaum", Repair = "", Good = "bld_riesenbaum", Broken = "", Zone = 8, Pos = new Vector2(2.6f, 6.75f) },
             new Landmark { Id = "schneehuette", Repair = "", Good = "bld_schneehuette", Broken = "", Zone = 9, Pos = new Vector2(3.8f, 5.75f) },
-            new Landmark { Id = "apfelhaus", Repair = "", Good = "bld_apfelhaus", Broken = "", Zone = 10, Pos = new Vector2(-1.2f, 6.85f) }
+            new Landmark { Id = "apfelhaus", Repair = "", Good = "bld_apfelhaus", Broken = "", Zone = 10, Pos = new Vector2(-1.2f, 6.85f) },
+            new Landmark { Id = "fischerhaus", Repair = "fischerhaus", Good = "bld_fischerhaus", Broken = "bld_fischerhaus_alt", Zone = 11, Pos = new Vector2(-4.6f, 5.0f) },
+            new Landmark { Id = "feenbaum", Repair = "feenbaum", Good = "bld_feenbaum", Broken = "bld_feenbaum_alt", Zone = 12, Pos = new Vector2(1.4f, 6.3f) }
         };
 
         private SpriteRenderer background;
@@ -111,16 +113,16 @@ namespace HeikesMaerchenhof
                     int h = Mix(zone, x, y);
                     if (h % 100 >= (zone >= 7 ? 80 : 72)) continue; // hinter dem Hof ist es noch dichter zugewachsen
                     // Büsche, Farne und hohes Gras überwiegen; Bäumchen, Felsen und Stämme setzen Akzente.
-                    int[] mix = zone == 8 ? DeepWood : zone == 7 ? Meadow : Usual;
+                    int[] mix = zone == 8 || zone == 12 ? DeepWood : zone == 7 || zone == 11 ? Meadow : Usual;
                     SpriteRenderer r = NewSprite("Wild", wildRoot);
-                    r.sprite = Art.Get((zone == 9 ? "wild_schnee_" : "wild_") + mix[h / 100 % mix.Length]);
+                    r.sprite = Art.Get((zone == 9 ? "wild_schnee_" : zone == 12 ? "wild_fee_" : "wild_") + mix[h / 100 % mix.Length]);
                     if (Art.Wind != null) r.sharedMaterial = Art.Wind;
                     Vector2 w = IsoGrid.ToWorld(x, y);
                     r.transform.position = new Vector3(w.x + (h / 7 % 21 - 10) * 0.016f, w.y + (h / 11 % 21 - 10) * 0.008f, 0f);
                     r.flipX = h / 13 % 2 == 0;
                     r.sortingOrder = IsoGrid.SortOrder(r.transform.position.y);
                     if (zone == 3 || zone == 6) r.color = new Color(0.86f, 0.88f, 1f, 1f);
-                    else if (zone == 7) r.color = new Color(1f, 0.96f, 0.72f, 1f);
+                    else if (zone == 7 || zone == 11) r.color = new Color(1f, 0.96f, 0.72f, 1f);
                     wild[parcel].Add(r);
                 }
             }

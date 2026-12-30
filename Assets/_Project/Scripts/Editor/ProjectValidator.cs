@@ -40,9 +40,9 @@ namespace HeikesMaerchenhof.EditorTools
         {
             int before = Problems.Count;
             GameDatabase.EnsureLoaded();
-            foreach (string f in new[] { "items", "crops", "trees", "animals", "workshops", "buildings", "decorations", "levels", "zones", "story_chapters", "friends", "diary", "events", "achievements", "customers", "side_quests", "tips", "fish", "helpers", "pets", "moments", "github_config" })
+            foreach (string f in new[] { "items", "crops", "trees", "animals", "workshops", "buildings", "decorations", "levels", "zones", "story_chapters", "friends", "diary", "events", "achievements", "customers", "side_quests", "tips", "fish", "helpers", "pets", "moments", "letters", "tales", "calendar", "github_config" })
                 if (Resources.Load<TextAsset>("Data/" + f) == null) Problems.Add("Datei fehlt: Resources/Data/" + f + ".json");
-            if (GameDatabase.Story.chapters.Count < 28) Problems.Add("Die Geschichte ist nicht vollständig geladen.");
+            if (GameDatabase.Story.chapters.Count < 48) Problems.Add("Die Geschichte ist nicht vollständig geladen.");
             foreach (ChapterData c in GameDatabase.Story.chapters)
                 foreach (QuestData q in c.quests)
                     if (q.goals.Count == 0 || q.start.Count == 0 || q.done.Count == 0) Problems.Add("Aufgabe unvollständig: " + q.id);
@@ -64,9 +64,9 @@ namespace HeikesMaerchenhof.EditorTools
                 Need(BuildCatalog.SpriteKey(d, new PlacedObject { id = d.Id, rotated = d.Rotatable, level = 3, ready = 1 }));
             }
             foreach (ZoneData z in GameDatabase.Zones.zones) Need("zone_" + z.id);
-            for (int i = 0; i < 6; i++) { Need("wild_" + i); Need("wild_schnee_" + i); }
-            foreach (string k in new[] { "bld_sonnenhaus", "bld_riesenbaum", "bld_schneehuette", "bld_apfelhaus" }) Need(k);
-            foreach (string who in new[] { "heike", "heike_hut", "fridolin", "berta", "flora", "jonas", "clara", "lotte", "hinnerk", "aurelius", "rosalie", "puenktchen" })
+            for (int i = 0; i < 6; i++) { Need("wild_" + i); Need("wild_schnee_" + i); Need("wild_fee_" + i); }
+            foreach (string k in new[] { "bld_sonnenhaus", "bld_riesenbaum", "bld_schneehuette", "bld_apfelhaus", "bld_fischerhaus", "bld_fischerhaus_alt", "bld_feenbaum", "bld_feenbaum_alt", "karte", "karte2" }) Need(k);
+            foreach (string who in new[] { "heike", "heike_hut", "fridolin", "berta", "flora", "jonas", "clara", "lotte", "hinnerk", "aurelius", "rosalie", "mathilde", "pauline", "enno", "fiete", "linnea", "puenktchen" })
                 foreach (string mood in new[] { "froehlich", "neugierig", "geruehrt", "stolz", "ueberrascht" }) Need("portrait_" + who + "_" + mood);
             foreach (HelperData h in GameDatabase.Helpers.helpers)
             {
@@ -75,7 +75,7 @@ namespace HeikesMaerchenhof.EditorTools
             }
             foreach (PetData p in GameDatabase.Pets.pets) for (int f = 0; f < 6; f++) Need("ani_" + p.id + "_" + f);
             foreach (FishData f in GameDatabase.Fish.fish) Need("item_" + f.id);
-            foreach (string k in new[] { "angelbach", "angelsee", "item_steg", "item_pose", "item_helfer", "heike_angeln_0", "heike_angeln_3", "heike_hut_angeln_0", "heike_hut_angeln_3" }) Need(k);
+            foreach (string k in new[] { "angelbach", "angelsee", "angelmeer", "item_steg", "item_pose", "item_helfer", "heike_angeln_0", "heike_angeln_3", "heike_hut_angeln_0", "heike_hut_angeln_3" }) Need(k);
             foreach (SpriteSpec s in StorybookSpriteGenerator.AllSpecs) Need(s.Key);
             if (lib.windMaterial == null || lib.shimmerMaterial == null || lib.waterMaterial == null) Problems.Add("Ein Material fehlt in der Bildbibliothek.");
             if (Problems.Count == before) ok.Add("Bilder (" + lib.keys.Count + ")");

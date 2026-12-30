@@ -11,6 +11,7 @@ namespace HeikesMaerchenhof
                 case "charme": return DecorationSystem.Charm;
                 case "diary": return s.diaryPages;
                 case "friend": int n = 0; foreach (FriendState f in s.friends) n += f.episodes; return n;
+                case "tale": return s.tales.Count;
                 case "fishbook": return s.fish.Count;
                 case "quest": return QuestManager.FinishedMainQuests;
                 default: return GameManager.Counter(a.goal);

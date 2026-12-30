@@ -250,7 +250,7 @@ namespace HeikesMaerchenhof
                 SideQuestTemplate t = pool[Random.Range(0, pool.Count)];
                 GoalData g = MakeGoal(t.type, 1f);
                 if (g == null) continue;
-                return new SideQuestState { giver = t.giver, title = t.title, start = t.start, done = t.done, goal = g, taler = RewardTaler(g, 1.5f), ep = Mathf.Max(8, LevelSystem.Needed(s.level) / 16) };
+                return new SideQuestState { giver = t.giver, title = t.title, start = t.start, done = t.done, goal = g, taler = RewardTaler(g, 1.5f), ep = Mathf.Max(8, LevelSystem.Worth(s.level) / 16) };
             }
             return null;
         }
@@ -332,7 +332,7 @@ namespace HeikesMaerchenhof
                 if (g == null) continue;
                 if (t.type != "harvest") g.target = "";
                 string name = t.type == "harvest" ? GameDatabase.ItemName(g.target, 2) : "";
-                s.daily.Add(new DailyTaskState { goal = g, text = string.Format(t.text, g.amount, name), taler = RewardTaler(g, 1.2f), ep = Mathf.Max(8, LevelSystem.Needed(s.level) / 18) });
+                s.daily.Add(new DailyTaskState { goal = g, text = string.Format(t.text, g.amount, name), taler = RewardTaler(g, 1.2f), ep = Mathf.Max(8, LevelSystem.Worth(s.level) / 18) });
             }
             EventBus.RaiseQuests();
         }

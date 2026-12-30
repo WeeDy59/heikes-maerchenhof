@@ -239,6 +239,36 @@
    "ep": 38,
    "text": "Sie kommen nur zu Menschen, die noch staunen können.",
    "petText": "Das Einhorn legt seinen Kopf an deine Schulter."
+  },
+  {
+   "id": "robbe",
+   "name": "Robbe",
+   "plural": "Robben",
+   "stable": "Robbenbucht",
+   "level": 63,
+   "cost": 22000,
+   "product": "muschel",
+   "amount": 2,
+   "feed": "fischbrot",
+   "seconds": 10200,
+   "ep": 41,
+   "text": "Sie liegt gern in der Sonne und hat zu allem eine Meinung.",
+   "petText": "Die Robbe legt dir ganz ernst eine Flosse auf den Fuß."
+  },
+  {
+   "id": "pinguin",
+   "name": "Pinguin",
+   "plural": "Pinguine",
+   "stable": "Pinguin-Iglu",
+   "level": 71,
+   "cost": 28000,
+   "product": "schneekristall",
+   "amount": 2,
+   "feed": "fischbrot",
+   "seconds": 11400,
+   "ep": 44,
+   "text": "Kleine Herren im Frack, die an einer Kreuzung nicht aufgepasst haben.",
+   "petText": "Der Pinguin verbeugt sich und sagt: „Mööp.“"
   }
  ]
 }

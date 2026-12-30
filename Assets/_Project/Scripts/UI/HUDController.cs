@@ -62,7 +62,7 @@ namespace HeikesMaerchenhof
             level = UIFactory.Text(face.transform, "1", 0, 0, 80, 70, 46, TextAlignmentOptions.Center, true);
             Image plate = UIFactory.Panel(tl, "ui_pill", 330, -52, 380, 62);
             plate.transform.SetAsFirstSibling();
-            title = UIFactory.Text(plate.transform, "", 14, 3, 320, 46, 27, TextAlignmentOptions.Center, true);
+            title = UIFactory.Text(plate.transform, "", 14, 3, 296, 46, 27, TextAlignmentOptions.Center, true);
             ep = UIFactory.Progress(tl, 322, -106, 350, 36, "ui_bar_fill_gold", 22);
 
             RectTransform tr = Corner("Oben rechts", 1, 1);
@@ -155,7 +155,7 @@ namespace HeikesMaerchenhof
             if (tick > 0f || !GameManager.Ready || root == null) return;
             tick = 0.5f;
             SaveData s = GameManager.Save;
-            badgeQuest.gameObject.SetActive(QuestManager.AnyClaimable || AchievementSystem.AnyClaimable);
+            badgeQuest.gameObject.SetActive(QuestManager.AnyClaimable || AchievementSystem.AnyClaimable || AdventSystem.Waiting || TaleSystem.Waiting != null);
             badgeGift.gameObject.SetActive(DailyRewardSystem.Available);
             badgeFriends.gameObject.SetActive(s.friends.Exists(f => FriendshipSystem.EpisodeReady(f.id)));
             badgeHelper.gameObject.SetActive(HelperSystem.AnyIdle);

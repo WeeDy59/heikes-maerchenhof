@@ -433,6 +433,69 @@
    "text": "Wer sie gießt, bekommt ein kleines Konzert."
   },
   {
+   "id": "artischocke",
+   "name": "Artischocke",
+   "plural": "Artischocken",
+   "category": "feld",
+   "price": 59,
+   "level": 58,
+   "text": "Blatt für Blatt ein kleines Geduldspiel, und ganz innen sitzt das Herz."
+  },
+  {
+   "id": "strandrose",
+   "name": "Strandrose",
+   "plural": "Strandrosen",
+   "category": "feld",
+   "price": 62,
+   "level": 61,
+   "text": "Blüht im Sand, trotzt dem Wind und duftet nach Ferien."
+  },
+  {
+   "id": "perlenblume",
+   "name": "Perlenblume",
+   "plural": "Perlenblumen",
+   "category": "feld",
+   "price": 84,
+   "level": 66,
+   "text": "In jeder Blüte liegt eine Perle aus Licht. Sie mag Geschichten vom Meer."
+  },
+  {
+   "id": "zuckererbse",
+   "name": "Zuckererbse",
+   "plural": "Zuckererbsen",
+   "category": "feld",
+   "price": 66,
+   "level": 69,
+   "text": "Wächst in schnurgeraden Reihen. Frieda ist völlig begeistert."
+  },
+  {
+   "id": "traumbeere",
+   "name": "Traumbeere",
+   "plural": "Traumbeeren",
+   "category": "feld",
+   "price": 87,
+   "level": 76,
+   "text": "Wer davon nascht, findet mit geschlossenen Augen ins Feental."
+  },
+  {
+   "id": "regenbogenrose",
+   "name": "Regenbogenrose",
+   "plural": "Regenbogenrosen",
+   "category": "feld",
+   "price": 93,
+   "level": 84,
+   "text": "Sie wächst dort, wo jemand gleichzeitig lacht und weint."
+  },
+  {
+   "id": "morgenstern",
+   "name": "Morgenstern",
+   "plural": "Morgensterne",
+   "category": "feld",
+   "price": 96,
+   "level": 90,
+   "text": "Öffnet sich genau in der Minute zwischen Nacht und Tag."
+  },
+  {
    "id": "apfel",
    "name": "Apfel",
    "plural": "Äpfel",
@@ -586,6 +649,33 @@
    "text": "Frisch gepflückt vom Laternenbaum."
   },
   {
+   "id": "herzapfel",
+   "name": "Herzapfel",
+   "plural": "Herzäpfel",
+   "category": "obst",
+   "price": 46,
+   "level": 57,
+   "text": "Frisch gepflückt vom Herzapfelbaum."
+  },
+  {
+   "id": "olive",
+   "name": "Olive",
+   "plural": "Oliven",
+   "category": "obst",
+   "price": 48,
+   "level": 64,
+   "text": "Frisch gepflückt vom Olivenbaum."
+  },
+  {
+   "id": "zuckerwatte",
+   "name": "Zuckerwatte",
+   "plural": "Zuckerwatte",
+   "category": "obst",
+   "price": 50,
+   "level": 78,
+   "text": "Frisch gepflückt vom Zuckerwattebaum."
+  },
+  {
    "id": "ei",
    "name": "Ei",
    "plural": "Eier",
@@ -728,6 +818,24 @@
    "price": 76,
    "level": 34,
    "text": "Ein Hauch davon, und alles glitzert."
+  },
+  {
+   "id": "muschel",
+   "name": "Muschel",
+   "plural": "Muscheln",
+   "category": "tier",
+   "price": 81,
+   "level": 63,
+   "text": "Wer sie ans Ohr hält, nimmt das Meer mit nach Hause."
+  },
+  {
+   "id": "schneekristall",
+   "name": "Schneekristall",
+   "plural": "Schneekristalle",
+   "category": "tier",
+   "price": 86,
+   "level": 71,
+   "text": "Schmilzt nicht. Er hat beschlossen zu bleiben."
   },
   {
    "id": "hofmist",
@@ -881,6 +989,60 @@
    "price": 400,
    "level": 34,
    "text": "Nach jedem Sommerregen bekommt er eine Farbe dazu."
+  },
+  {
+   "id": "hering",
+   "name": "Hering",
+   "plural": "Heringe",
+   "category": "fisch",
+   "price": 110,
+   "level": 62,
+   "text": "Schwimmt nie allein. Er hat dreitausend Cousins."
+  },
+  {
+   "id": "scholle",
+   "name": "Scholle",
+   "plural": "Schollen",
+   "category": "fisch",
+   "price": 150,
+   "level": 62,
+   "text": "Liegt flach und tut so, als wäre sie ein Teppich."
+  },
+  {
+   "id": "makrele",
+   "name": "Makrele",
+   "plural": "Makrelen",
+   "category": "fisch",
+   "price": 190,
+   "level": 62,
+   "text": "Trägt Wellen auf dem Rücken, damit sie ihr Zuhause nicht vergisst."
+  },
+  {
+   "id": "krabbe",
+   "name": "Strandkrabbe",
+   "plural": "Strandkrabben",
+   "category": "fisch",
+   "price": 230,
+   "level": 64,
+   "text": "Läuft seitwärts, weil es dort auch schön ist."
+  },
+  {
+   "id": "seepferdchen",
+   "name": "Seepferdchen",
+   "plural": "Seepferdchen",
+   "category": "fisch",
+   "price": 380,
+   "level": 66,
+   "text": "Das kleinste Pony der Welt. Mila möchte ihm einen Sattel nähen."
+  },
+  {
+   "id": "mondfisch",
+   "name": "Mondfisch",
+   "plural": "Mondfische",
+   "category": "fisch",
+   "price": 460,
+   "level": 68,
+   "text": "Rund, freundlich und ein bisschen verschlafen. Der Mond ist sein Onkel."
   },
   {
    "id": "futter_koerner",
@@ -1069,7 +1231,7 @@
    "category": "leckerei",
    "price": 237,
    "level": 15,
-   "text": "Nach Käthes Rezept. Mit viel Petersilie und noch mehr Liebe."
+   "text": "Nach Elsbeths Rezept. Mit viel Petersilie und noch mehr Liebe."
   },
   {
    "id": "feigensenf",
@@ -1394,6 +1556,114 @@
    "price": 206,
    "level": 34,
    "text": "Ein eingefangenes Funkeln. Es ist freiwillig geblieben."
+  },
+  {
+   "id": "gefuellte_artischocke",
+   "name": "Gefüllte Artischocke",
+   "plural": "Gefüllte Artischocken",
+   "category": "leckerei",
+   "price": 368,
+   "level": 58,
+   "text": "Außen Blätter, innen Käse, und in der Mitte ein Herz."
+  },
+  {
+   "id": "herzapfelkuchen",
+   "name": "Herzapfelkuchen",
+   "plural": "Herzapfelkuchen",
+   "category": "leckerei",
+   "price": 303,
+   "level": 59,
+   "text": "Hält sich eine Woche, wenn man ihn gut versteckt."
+  },
+  {
+   "id": "strandrosentee",
+   "name": "Strandrosentee",
+   "plural": "Strandrosentee",
+   "category": "leckerei",
+   "price": 251,
+   "level": 61,
+   "text": "Rosa wie der Abendhimmel über dem Meer."
+  },
+  {
+   "id": "olivenbrot",
+   "name": "Olivenbrot",
+   "plural": "Olivenbrote",
+   "category": "leckerei",
+   "price": 195,
+   "level": 64,
+   "text": "Geknetet mit vier Händen und einem alten Streit."
+  },
+  {
+   "id": "fischpfanne",
+   "name": "Fietes Fischpfanne",
+   "plural": "Fischpfannen",
+   "category": "leckerei",
+   "price": 429,
+   "level": 66,
+   "text": "Fiete sagt: „Schmeckt.“ Mehr Lob gibt es nicht."
+  },
+  {
+   "id": "muschelkette",
+   "name": "Muschelkette",
+   "plural": "Muschelketten",
+   "category": "leckerei",
+   "price": 390,
+   "level": 66,
+   "text": "Ein kleines Stück Meer zum Umhängen."
+  },
+  {
+   "id": "erbsensuppe",
+   "name": "Erbsensuppe",
+   "plural": "Erbsensuppen",
+   "category": "leckerei",
+   "price": 340,
+   "level": 70,
+   "text": "Genau abgezählt, damit jeder gleich viele Erbsen bekommt."
+  },
+  {
+   "id": "traumbeergelee",
+   "name": "Traumbeergelee",
+   "plural": "Traumbeergelees",
+   "category": "leckerei",
+   "price": 413,
+   "level": 76,
+   "text": "Ein Löffel davon, und die Nacht wird weich."
+  },
+  {
+   "id": "schneelicht",
+   "name": "Schneelicht",
+   "plural": "Schneelichter",
+   "category": "leckerei",
+   "price": 205,
+   "level": 71,
+   "text": "Ein Licht aus Schnee, das nicht schmilzt."
+  },
+  {
+   "id": "zuckerwatteeis",
+   "name": "Zuckerwatteeis",
+   "plural": "Zuckerwatteeis",
+   "category": "leckerei",
+   "price": 215,
+   "level": 78,
+   "text": "Eine Wolke in der Waffel."
+  },
+  {
+   "id": "maerchenmantel",
+   "name": "Märchenmantel",
+   "plural": "Märchenmäntel",
+   "category": "leckerei",
+   "price": 549,
+   "level": 86,
+   "text": "Er passt immer genau der, für die er gemacht wurde."
+  },
+  {
+   "id": "morgensternkuchen",
+   "name": "Morgensternkuchen",
+   "plural": "Morgensternkuchen",
+   "category": "leckerei",
+   "price": 465,
+   "level": 92,
+   "text": "Er leuchtet so hell, dass man beim Essen keine Lampe braucht."
   }
  ]
 }

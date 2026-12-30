@@ -199,6 +199,11 @@ namespace HeikesMaerchenhof
             if (s.season == null) s.season = new EventState();
             if (s.seasons == null) s.seasons = new List<EventState>();
             if (s.settings == null) s.settings = new SettingsData();
+            if (s.letters == null) s.letters = new List<string>();
+            if (s.tales == null) s.tales = new List<string>();
+            if (s.days == null) s.days = new List<string>();
+            if (s.adventDoors == null) s.adventDoors = new List<int>();
+            if (s.adventShown == null) s.adventShown = "";
             s.level = Mathf.Max(1, s.level);
             s.taler = Mathf.Max(0, s.taler);
         }

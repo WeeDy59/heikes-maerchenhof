@@ -74,7 +74,7 @@ namespace HeikesMaerchenhof
         public static void AskRepair(string id)
         {
             RepairData r = GameDatabase.Repair(id);
-            string pic = id == "brunnen" ? "bld_well" : id == "bruecke" ? "bld_bridge" : id == "quelle" ? "bld_quelle" : id == "bootshaus" ? "bld_boathouse" : "bld_observatory";
+            string pic = id == "brunnen" ? "bld_well" : id == "bruecke" ? "bld_bridge" : id == "quelle" ? "bld_quelle" : id == "bootshaus" ? "bld_boathouse" : id == "sternwarte" ? "bld_observatory" : "bld_" + id;
             Ask(r.name, r.text, pic, "Reparieren", () =>
             {
                 if (!ZoneManager.Repair(id)) return;

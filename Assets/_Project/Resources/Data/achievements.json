@@ -177,7 +177,8 @@
     4,
     7,
     11,
-    15
+    15,
+    21
    ],
    "text": "Entdecke {0} verschiedene Fische."
   },
@@ -201,7 +202,9 @@
     2,
     8,
     20,
-    36
+    36,
+    70,
+    112
    ],
    "text": "Erlebe {0} Freundschaftsgeschichten."
   },
@@ -214,9 +217,35 @@
     36,
     60,
     120,
-    168
+    168,
+    228,
+    288
    ],
    "text": "Erlebe {0} Aufgaben der Geschichte."
+  },
+  {
+   "id": "post",
+   "name": "Die volle Briefkiste",
+   "goal": "post",
+   "steps": [
+    3,
+    15,
+    40,
+    80
+   ],
+   "text": "Bekomme {0} Briefe."
+  },
+  {
+   "id": "maerchen",
+   "name": "Es war einmal",
+   "goal": "tale",
+   "steps": [
+    2,
+    8,
+    16,
+    24
+   ],
+   "text": "Lies {0} Märchen."
   },
   {
    "id": "augenblicke",
@@ -226,7 +255,9 @@
     3,
     10,
     20,
-    37
+    37,
+    60,
+    80
    ],
    "text": "Erlebe {0} kleine Hofgeschichten."
   }

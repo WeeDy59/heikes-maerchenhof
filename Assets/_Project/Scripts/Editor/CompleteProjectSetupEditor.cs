@@ -572,6 +572,9 @@ namespace HeikesMaerchenhof.EditorTools
             Window<AngelUI>(ui);
             Window<ZoneMapUI>(ui);
             Window<GiftUI>(ui);
+            Window<AdventUI>(ui);
+            Window<TaleUI>(ui);
+            Window<BirthdayUI>(ui);
             Window<ProfileUI>(ui);
             Window<SettingsUI>(ui);
             Window<DialogueUI>(ui);

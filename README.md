@@ -2,9 +2,18 @@
 
 Ein gemütliches Hofspiel fürs Handy, mit viel Liebe gemacht. Kein echtes Geld, keine Werbung, keine Zeitnot, komplett auf Deutsch.
 
-Heike erbt ein kleines, windschiefes Häuschen im Erdbeertal. Drumherum: Wildnis, ein kaputter Brunnen und ein sehr gesprächiger Vogel. Alles Weitere baut sie selbst auf: Beete, Bäume, Ställe, Werkstuben und ein ganzes Tal voller Freunde. Die Geschichte hat drei Bücher mit zusammen 28 Kapiteln, dazu viele kleine Hofgeschichten zwischendurch.
+Heike erbt ein kleines, windschiefes Häuschen im Erdbeertal. Drumherum: Wildnis, ein kaputter Brunnen und ein sehr gesprächiger Vogel. Alles Weitere baut sie selbst auf: Beete, Bäume, Ställe, Werkstuben und ein ganzes Tal voller Freunde. Die Geschichte hat fünf Bücher mit zusammen 48 Kapiteln und 288 Aufgaben. Dazu kommen 112 Freundschaftsgeschichten, 80 kleine Augenblicke, 24 Märchen und viel Post.
 
-**Neu in 1.1.0:** acht Helfer, die gegen Stundenlohn mitarbeiten (auch bei geschlossenem Spiel), Hund und Katze, Angeln, vier neue zugewachsene Gebiete, nachwachsende Fundstellen in der Wildnis, acht neue Kapitel, ein Neujahrsfest (28. Dezember bis 10. Januar) mit Feuerwerk, Geschenk und einem Glücksschweinchen, das alle paar Stunden etwas Schönes versteckt, und viele neue Pflanzen, Tiere, Rezepte und Dekorationen.
+**Neu in 1.1.0:**
+- acht Helfer, die gegen Stundenlohn mitarbeiten, auch bei geschlossenem Spiel
+- fünf neue Freunde, dazu Hund, Katze, Robben und Pinguine
+- zwanzig neue Kapitel und sechs neue zugewachsene Gebiete, darunter die Muschelbucht am Meer und das Feental, mit einem zweiten Kartenblatt
+- Angeln am Bach, am See und am Meer mit einem Fischbuch für 21 Arten
+- Lesestube mit Märchenstunde, Briefkiste und Rosalies Tagebuch
+- 24 besondere Tage im Jahr, ein Adventskalender, ein Neujahrsfest mit Feuerwerk und Glücksschweinchen und eine Feier zu Heikes Geburtstag (Datum in den Einstellungen, bleibt nur auf dem Handy)
+- viele neue Pflanzen, Bäume, Tiere, Rezepte und Dekorationen
+
+Alles steckt schon in der App und läuft ohne Internet. Man muss also monatelang nichts aktualisieren.
 
 ---
 

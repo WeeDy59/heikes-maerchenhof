@@ -39,7 +39,7 @@ namespace HeikesMaerchenhof
             Image star = UIFactory.Image("Stern", body, "icon_ep", -410, 130, 300, 300);
             CozyTween.Pop(star.transform, 0.2f, 0.7f);
             UIFactory.Text(star.transform, level.ToString(), 0, 0, 170, 130, 90, TextAlignmentOptions.Center, true);
-            UIFactory.Text(body, LevelSystem.Title, -410, -50, 380, 90, 32, TextAlignmentOptions.Center, true);
+            UIFactory.Text(body, LevelSystem.Title, -396, -50, 330, 90, 32, TextAlignmentOptions.Center, true);
             UIFactory.Price(body, info.taler, 0, -470, -130, 34);
             if (info.stars > 0) UIFactory.Price(body, 0, info.stars, -290, -130, 34);
             List<KeyValuePair<string, string>> news = LevelSystem.Unlocks(level);

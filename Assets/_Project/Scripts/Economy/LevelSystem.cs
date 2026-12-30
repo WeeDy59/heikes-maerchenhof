@@ -13,6 +13,28 @@ namespace HeikesMaerchenhof
             return l[l.Count - 1].ep + (level - l.Count) * 500;
         }
 
+        /// <summary>Maßstab für Belohnungen. Er wächst langsamer als der Bedarf, damit es auch nach Monaten noch Neues freizuschalten gibt.</summary>
+        public static int Worth(int level)
+        {
+            List<LevelData> l = GameDatabase.Levels.levels;
+            if (level <= l.Count) return Mathf.Max(1, l[level - 1].worth);
+            return l[l.Count - 1].worth + (level - l.Count) * 100;
+        }
+
+        /// <summary>Wartet die Geschichte schon auf das nächste Level? Dann zählt alles dreifach, damit niemand lange festhängt.</summary>
+        public static bool StoryWaits
+        {
+            get
+            {
+                SaveData s = GameManager.Save;
+                ChapterData c = QuestManager.Chapter;
+                if (c == null) return false;
+                if (s.questIndex < 0) return s.level < c.level;
+                QuestData q = QuestManager.Main;
+                return q != null && q.goals.Exists(g => g.type == "level" && g.amount > s.level);
+            }
+        }
+
         public static LevelData Info(int level)
         {
             List<LevelData> l = GameDatabase.Levels.levels;
@@ -24,6 +46,8 @@ namespace HeikesMaerchenhof
             get
             {
                 SaveData s = GameManager.Save;
+                if (s.chapter > 48) return "Heike vom Märchenhof";
+                if (s.chapter > 38) return "Das Herz des Tals";
                 if (s.chapter > 28) return "Die gute Seele des Tals";
                 if (s.chapter > 20) return "Hüterin des Sternensees";
                 if (s.chapter > 10) return "Meisterin des Erdbeertals";
@@ -45,6 +69,7 @@ namespace HeikesMaerchenhof
             if (Share < 1f) amount = Mathf.Max(1, Mathf.RoundToInt(amount * Share));
             if (Saving) { Saved += amount; return; }
             SaveData s = GameManager.Save;
+            if (StoryWaits) amount *= 3;
             PlacedObject house = s.objects.Find(o => o.id == "haus");
             if (house != null && house.level > 1)
             {

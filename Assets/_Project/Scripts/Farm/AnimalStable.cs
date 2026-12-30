@@ -47,7 +47,7 @@ namespace HeikesMaerchenhof
         {
             if (!IsReady(o)) return false;
             AnimalData a = Kind(o);
-            float want = (a.amount + (o.level - 1)) * (o.zone == 5 ? 1.2f : 1f);
+            float want = (a.amount + (o.level - 1)) * (o.zone == 5 || o.zone == 11 ? 1.2f : 1f);
             int n = Mathf.FloorToInt(want) + (Random.value < want - Mathf.Floor(want) ? 1 : 0);
             o.start = o.ready = 0;
             InventoryManager.Add(a.product, n);

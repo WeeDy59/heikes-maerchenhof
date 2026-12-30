@@ -21,7 +21,7 @@ namespace HeikesMaerchenhof
     [Serializable] public class BuildingList { public List<BuildingData> buildings = new List<BuildingData>(); public List<UpgradeData> upgrades = new List<UpgradeData>(); }
     [Serializable] public class DecorationData { public string id, name, season, text; public int level, cost, stars, charm, size; public bool rotatable, path; }
     [Serializable] public class DecorationList { public List<DecorationData> decorations = new List<DecorationData>(); }
-    [Serializable] public class LevelData { public int level, ep, taler, stars; public string title; }
+    [Serializable] public class LevelData { public int level, ep, worth, taler, stars; public string title; }
     [Serializable] public class LevelList { public List<LevelData> levels = new List<LevelData>(); }
     [Serializable] public class ZoneData { public int id, level, cost, parcelCost, parcelLevel, needs, chapter; public string name, text, bonus; public List<string> finds = new List<string>(); public List<DialogueLine> hello = new List<DialogueLine>(); }
     [Serializable] public class RepairData { public string id, name, text; public int zone, cost, level; }
@@ -45,7 +45,7 @@ namespace HeikesMaerchenhof
         public List<DialogueLine> outro = new List<DialogueLine>();
     }
     [Serializable] public class ChapterList { public List<ChapterData> chapters = new List<ChapterData>(); }
-    [Serializable] public class EpisodeData { public string title; public List<DialogueLine> lines = new List<DialogueLine>(); }
+    [Serializable] public class EpisodeData { public string title; public int chapter; public List<DialogueLine> lines = new List<DialogueLine>(); }
     [Serializable] public class FriendData { public string id, name, text; public int chapter; public List<string> gifts = new List<string>(); public List<EpisodeData> episodes = new List<EpisodeData>(); }
     [Serializable] public class FriendList { public List<FriendData> friends = new List<FriendData>(); }
     [Serializable] public class DiaryPage { public string title, text; }
@@ -67,6 +67,14 @@ namespace HeikesMaerchenhof
     [Serializable] public class HelperList { public List<HelperData> helpers = new List<HelperData>(); }
     [Serializable] public class PetData { public string id, name, house, title, find; public int level; public List<DialogueLine> lines = new List<DialogueLine>(); public List<string> texts = new List<string>(); }
     [Serializable] public class PetList { public List<PetData> pets = new List<PetData>(); }
+    [Serializable] public class LetterData { public string id, sender, portrait, text; public int chapter; public ItemStack gift = new ItemStack(); }
+    [Serializable] public class LetterList { public List<LetterData> letters = new List<LetterData>(); public List<string> hello = new List<string>(), middle = new List<string>(), bye = new List<string>(); }
+    [Serializable] public class TaleData { public string id, title, teller, picture; public List<string> pages = new List<string>(); }
+    [Serializable] public class TaleList { public List<TaleData> tales = new List<TaleData>(); }
+    /// <summary>Ein besonderer Tag: fester Kalendertag, Abstand zu Ostern oder der wievielte Sonntag eines Monats.</summary>
+    [Serializable] public class DayData { public string id, name, text, decoration, effect; public int date, easter, month, weekday, nth, length, chapter; public List<ItemStack> gifts = new List<ItemStack>(); public List<DialogueLine> lines = new List<DialogueLine>(); }
+    [Serializable] public class DoorData { public int day; public ItemStack gift = new ItemStack(); public string text; }
+    [Serializable] public class CalendarList { public List<DayData> days = new List<DayData>(); public List<DoorData> advent = new List<DoorData>(); public List<DialogueLine> birthday = new List<DialogueLine>(); }
     [Serializable] public class TipList { public List<string> tips = new List<string>(); }
 
     /// <summary>Lädt alle Datenbanken aus Resources/Data (auf jedem Gerät sofort verfügbar, ganz ohne Dateipfade).</summary>
@@ -93,6 +101,9 @@ namespace HeikesMaerchenhof
         public static FishList Fish { get; private set; }
         public static HelperList Helpers { get; private set; }
         public static PetList Pets { get; private set; }
+        public static LetterList Letters { get; private set; }
+        public static TaleList Tales { get; private set; }
+        public static CalendarList Calendar { get; private set; }
 
         private static readonly Dictionary<string, ItemData> items = new Dictionary<string, ItemData>();
         private static readonly Dictionary<string, CropData> crops = new Dictionary<string, CropData>();
@@ -128,6 +139,9 @@ namespace HeikesMaerchenhof
             Fish = Load<FishList>("fish");
             Helpers = Load<HelperList>("helpers");
             Pets = Load<PetList>("pets");
+            Letters = Load<LetterList>("letters");
+            Tales = Load<TaleList>("tales");
+            Calendar = Load<CalendarList>("calendar");
             Index(items, Items.items, x => x.id);
             Index(crops, Crops.crops, x => x.id);
             Index(trees, Trees.trees, x => x.id);

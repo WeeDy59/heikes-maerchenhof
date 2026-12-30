@@ -194,3 +194,152 @@ J* Oh. Dann war das vorhin gar kein Apfel.
 j~ Ich habe oben am Weg eine Bank gebaut. Mit Blick auf euer Tal.
 J+ Und Oma hat danebengestellt, was sie hatte. Einen Küchenstuhl. Mit Blick auf ihres.
 h~ Da werden bald viele Leute sitzen und „Ach“ sagen.
+# Die sprechende Vogelscheuche | 8 | hafer 6
+h? Pünktchen, warum steht die Vogelscheuche heute woanders?
+p+ Sie wollte auch mal was sehen!
+h? Und hat sie das gesagt?
+p! Sie hat nicht Nein gesagt!
+# Der Apfel der Versöhnung | 12 | apfel 3 | hund katze
+e+ {hund} und {katze} haben sich gestritten. Um einen Sonnenfleck.
+h+ Rückt doch einfach ein bisschen zusammen.
+e~ Eine Stunde später liegen beide darin. Der Fleck ist längst weitergewandert, aber das ist ihnen nicht aufgefallen.
+# Regen auf dem Dach | 15 | pfefferminze 6
+h~ Hörst du den Regen, Pünktchen? Ich mag das Geräusch.
+p? Es klingt wie ganz viele kleine Leute, die applaudieren.
+h+ Und wem applaudieren sie?
+p~ Uns. Weil wir heute alles geschafft haben. Und das, was wir nicht geschafft haben, auch.
+# Fridolin sucht seine Brille | 16 | walnuss 3
+f? Heike, hast du meine Brille gesehen?
+h+ Auf deiner Stirn, Fridolin.
+f+ Ah! Dann suche ich jetzt nur noch, was ich lesen wollte.
+# Das Gurkenglas | 17 | gurkensalat 1
+b? Kindchen, kriegst du das Glas auf? Ich drehe schon den ganzen Morgen.
+j+ Darf ich?
+e+ Es macht plopp. Jonas geht wieder. Berta schaut ihm nach und dreht das Glas heimlich wieder zu.
+b+ Man muss den Männern auch mal was gönnen.
+# Knut erschrickt | 19 | kartoffel 8 | knut
+K* Huch!
+h? Was ist denn, Knut?
+K~ Ein Marienkäfer. Er ist auf mir gelandet. Jetzt darf ich mich nicht bewegen.
+e+ Knut steht so bis zum Abendbrot. Der Marienkäfer ist längst weg. Aber sicher ist sicher.
+# Der Brief an die Sonne | 20 | sonnenblume 6 | lotte
+o! Ich habe der Sonne einen Brief geschrieben! Ich habe ihn auf die Wiese gelegt, mit der Schrift nach oben!
+h? Und was steht darin?
+o~ „Danke. Du musst nicht jeden Tag kommen. Aber es wäre schön.“
+# Anton und die Zeit | 24 | pflaume 4 | anton
+A+ Weißt du, Mädchen, ich hab nie Eile gehabt. Und war trotzdem immer fertig.
+h? Wie macht man das?
+A! Man hört einfach auf, wenn es dunkel wird.
+# Drei Hüte | 27 | alpakawolle 1 | gebiet5
+k? Min Deern, welcher Hut ist seriöser? Der hier? Oder der?
+h+ Der mit der Blume.
+k* Da war doch gar keine … ROSALIE!
+# Brunos Kochstunde | 29 | ofengemuese 1 | bruno
+B! Und jetzt werfen wir die Paprika hoch! Und fangen sie mit dem Topf!
+h* Ich habe sie! Ich habe sie wirklich!
+B+ Bravo! Und nun das Ei.
+h? … Bruno?
+# Greta hat Schluckauf | 31 | himbeere 8 | greta
+G* La la — hicks — la!
+h+ Oh je. Halt mal die Luft an!
+G! Nein, warte! Das passt genau in den — hicks — Refrain!
+# Der Mann, der nur schauen wollte | 33 | rose 6
+e+ Am Zaun steht ein Wanderer. Er schaut schon eine ganze Weile.
+h+ Möchten Sie hereinkommen?
+e~ „Nein, danke“, sagt er. „Ich wollte nur mal sehen, ob es so etwas noch gibt.“ Dann lächelt er und geht weiter. Ein kleines bisschen aufrechter.
+# Oskar oben | 35 | birne 6 | oskar
+O! Heike! Ich bin so hoch, ich sehe das Mittagessen von MORGEN!
+h+ Und was gibt es?
+O? Suppe! Aber sie ist noch weit weg!
+# Das verkehrte Rezept | 37 | mondtorte 1
+b* Ich habe Salz und Zucker verwechselt! Die ganze Torte!
+j~ Schmeckt.
+b? Du isst das schon das dritte Stück!
+j~ Schmeckt nach dir.
+b~ … Ach, du. Gib mir auch eins. Igitt. Ist das schrecklich. Noch eins.
+# Rosalie probiert den Aufzug | 39 | pfirsich 4 | gebiet6
+a! Mein Sternenaufzug! Zwei Seile, ein Korb und die Gesetze der Physik!
+e+ Der Korb steigt. Der Korb hält. Der Korb schaukelt.
+a? Er sollte dort oben eigentlich nicht stehen bleiben.
+h+ Dann reiche ich dir den Tee mit der Heugabel hoch.
+# Mila und das Echo | 41 | glueckshufeisen 1 | mila
+M? Die Ponys glauben, hinter dem Hügel wohnen andere Ponys. Weil es immer zurückwiehert.
+h+ Und hast du es ihnen erklärt?
+M~ Nein. Sie freuen sich doch so, dass immer jemand antwortet.
+# Die Medaille | 43 | gold_erdbeere 4
+p! Achtung! Preisverleihung! Heike bekommt die Goldene Kartoffel für den besten Donnerstag!
+h* Oh! Danke! Aber heute ist doch gar nicht …
+p! NICHT die Rede unterbrechen!
+# Friedas Reihe | 47 | karotte 12 | frieda
+F* Heike! Da ist eine Karotte außerhalb der Reihe!
+h+ Vielleicht wollte sie mal raus.
+F~ … Ich habe ihr einen kleinen Zaun gemacht. Jetzt ist sie eine eigene Reihe.
+# Ein Stuhl zu viel | 49 | honigkuchen 2
+b? Ich habe einen Teller zu viel hingestellt. Wer fehlt denn?
+h+ Keiner. Alle sind da.
+b+ Dann lasse ich ihn stehen. Irgendwer kommt immer.
+e~ Es klopft.
+# Hinnerk lernt stricken | 51 | wollschal 1 | hinnerk
+k! Zwei rechts, zwei links! Das ist wie Knoten, nur weicher!
+r+ Was wird es denn?
+k? Es sollte ein Topflappen werden. Jetzt hat es Ärmel.
+# Der letzte Regen im April | 53 | hortensie 8
+h~ Wie frisch es riecht. Als hätte jemand die Welt gewaschen.
+p+ Und zum Trocknen hingehängt! Da drüben hängt der Regenbogen noch auf der Leine!
+# Pauline und die Abkürzung | 59 | lavendel 10 | pauline
+u! Abkürzung!
+e* Man hört eine Klingel, ein Rascheln und dann sehr viele Blätter.
+u+ Guten Morgen, Heike! Die Hecke ist übrigens jetzt auch eine Tür!
+# Mathilde zählt Falten | 61 | herzapfel 3 | mathilde
+m? Schau mal, die hier. Die ist vom Lachen. Und die auch. Und die ist von Jette.
+h+ Von Jette?
+m! Von dem Tag, als sie den Ziegenbock ins Rathaus gelassen hat! Die ist auch vom Lachen. Aber erst seit später.
+# Sand im Schuh | 64 | muschel 2 | gebiet11
+h+ Ich habe schon wieder Sand im Schuh. Seit Tagen.
+p? Schüttel ihn doch aus!
+h~ Lieber nicht. Dann ist das Meer ja weg.
+# Fiete lacht | 66 | makrele 2 | gebiet11 fiete
+n! Opa hat heute dreimal gelacht!
+i? Zweimal.
+n! Und dann noch einmal, als er gesagt hat, zweimal!
+# Ebbe und Flut | 67 | strandrose 8 | gebiet11 enno
+n? Wo geht das Meer eigentlich hin, wenn es weg ist?
+h? Hm. Vielleicht besucht es jemanden.
+n~ Dann ist es aber gut, dass es immer wieder nach Hause kommt.
+# Robbe mit Meinung | 69 | hering 3 | gebiet11 fiete
+i? Frau Petersen liegt auf meinem Platz.
+h+ Sag ihr doch, sie soll rücken.
+i~ Hab ich. Jetzt lieg ich auf ihrem.
+# Clara und die Möwe | 70 | olive 4
+c? Diese Möwe kommt jeden Tag und bezahlt mit einem Knopf. Heute hat sie ZWEI gebracht.
+h+ Vielleicht möchte sie etwas Größeres.
+c~ Nein. Ich glaube, der zweite war Trinkgeld.
+# Pinguinpost | 75 | schneekristall 1 | pauline
+u! Ich habe einen neuen Kollegen! Er ist klein, er ist pünktlich, und er trägt schon Uniform!
+e+ Hinter Pauline watschelt ein Pinguin mit einer sehr kleinen Tasche.
+u? Er kann nur leider nicht Fahrrad fahren. Er sitzt im Korb und winkt.
+# Der Traum der Schnecke | 79 | traumbeere 2 | gebiet12 linnea
+t+ Frau Schnecke hat geträumt, sie wäre schnell!
+h? Und? Wie war es?
+t~ Sie sagt, sie hat fast nichts gesehen. Sie ist froh, dass sie wieder wach ist.
+# Zu laut geniest | 81 | zuckerwatte 3 | gebiet12 linnea
+h* Hatschi!
+e* Dreihundert Schmetterlinge fliegen auf, vier Pilze fallen um, und Onkel Falter landet in der Teekanne.
+t! GESUNDHEIT! Das war die größte Neuigkeit seit einer Woche!
+# Jonas' kleinste Tür | 83 | walnuss 6 | gebiet12
+j~ Hab eine Tür gebaut. Für einen Käfer. Er hat dreimal geklingelt, um zu gucken, ob sie funktioniert.
+h+ Und?
+j! Er wohnt da jetzt.
+# Lotte liest vor | 85 | mondscheintee 1 | gebiet12 lotte
+o~ „… und dann sagte der Bär …“ Heike, sie sind eingeschlafen. Alle! Habe ich etwas falsch gemacht?
+h~ Nein, Lotte. Das ist jetzt wieder gewöhnliches Schlafen. Das ist das gute.
+o+ Dann lese ich ganz leise weiter. Für den Bären.
+# Warum immer morgens | 88 | morgensternkuchen 1
+p? Heike, warum gehst du eigentlich jeden Morgen zuerst zu den Hühnern?
+h+ Weil sie Hunger haben.
+p~ Und dann?
+h~ Und dann ist schon wieder Tag. Und das ist doch schön.
+# Ein sehr alter Zaun | 91 | herzapfel 6
+f~ Schau, Heike. Der Pfosten da am Tor. Auf dem hat Pünktchen gesessen, als du gekommen bist.
+h~ Er ist ein bisschen schief geworden.
+f+ Ich hab dem Jonas verboten, ihn gerade zu machen. Manche Sachen müssen genau so bleiben.

@@ -23,9 +23,10 @@ namespace HeikesMaerchenhof
         // Wer sich in welchem Gebiet am wohlsten fühlt
         private static readonly string[][] Home =
         {
-            new[] { "fridolin", "berta", "clara" }, new[] { "jonas", "berta" }, new[] { "flora" }, new[] { "clara", "rosalie", "jonas" },
+            new[] { "fridolin", "berta", "clara", "pauline" }, new[] { "jonas", "berta" }, new[] { "flora" }, new[] { "clara", "rosalie", "jonas" },
             new[] { "hinnerk", "lotte" }, new[] { "aurelius", "lotte" },
-            new[] { "fridolin", "berta" }, new[] { "flora", "lotte" }, new[] { "rosalie", "aurelius" }, new[] { "jonas", "clara" }
+            new[] { "fridolin", "berta" }, new[] { "flora", "lotte" }, new[] { "rosalie", "aurelius" }, new[] { "jonas", "clara", "mathilde" },
+            new[] { "enno", "fiete", "hinnerk" }, new[] { "linnea", "flora", "clara" }
         };
 
         private void Awake() { Instance = this; }
@@ -43,7 +44,7 @@ namespace HeikesMaerchenhof
         private static float PathY(float x)
         {
             int z = GameManager.Save.currentZone;
-            return (z == 5 ? 4.2f : 4.85f) + 0.12f * Mathf.Sin(x * 0.6f + z);
+            return (z == 5 || z == 11 ? 4.2f : 4.85f) + 0.12f * Mathf.Sin(x * 0.6f + z);
         }
 
         private Person Add(string key, float x)

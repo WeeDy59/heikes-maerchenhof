@@ -65,6 +65,9 @@ namespace HeikesMaerchenhof
                 UIFactory.Button(f, s.season == ids[i] ? "ui_btn_green" : "ui_btn_wood", names[i], -555 + i * 222, -42, 212, 74, () => { s.season = ids[n]; Changed(); Refresh(); }, 27);
             }
 
+            RectTransform g = Row("Heikes Geburtstag", s.birthDay > 0 ? CalendarSystem.DateText(s.birthDay, s.birthMonth) + ". Das ganze Tal feiert mit!" : "Verrate ihn, dann feiert das ganze Tal mit dir");
+            UIFactory.Button(g, "ui_btn_wood", s.birthDay > 0 ? "Ändern" : "Eintragen", 510, 0, 260, 76, () => BirthdayUI.Instance.Open(), 29);
+
             RectTransform b = Row("Hof sichern oder umziehen", "Mit diesem Code nimmst du deinen Hof auf ein neues Handy mit.", 300);
             code = UIFactory.Input(b, "Sicherungscode hier einfügen", 0, 4, 1280, 96, null, true);
             UIFactory.Button(b, "ui_btn_gold", "Code kopieren", -420, -96, 380, 80, () =>

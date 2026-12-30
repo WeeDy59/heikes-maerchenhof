@@ -1,0 +1,130 @@
+@ koenige | Heilige Drei Könige | 0106 | 1 | | goldapfel 3, honigkerze 1 | funkeln | Drei Könige und ein Vogel stehen vor der Tür.
+e* Es klopft. Vor der Tür stehen drei Könige. Einer trägt Fridolins Mütze, einer hat Mehl im Bart, und einer ist auffallend klein und rot.
+f! Wir sind die drei Weisen!
+b+ Zwei Weise und ein Vogel.
+p! Wir bringen Gold, Kerzen und HUNGER!
+h~ Dann kommt mal herein, ihr Weisen. Der Kakao ist schon warm.
+@ knuddeltag | Weltknuddeltag | 0121 | 1 | | flauschwolle 4, kuschelsocken 1 | herzen | An diesem Tag wird geknuddelt. Alle. Ohne Ausnahme.
+p! Heike! Heute ist Weltknuddeltag! Das ist ECHT! Das habe ich mir nicht ausgedacht!
+h+ Und was macht man da?
+p+ Man knuddelt! Erst die Hühner, dann die Schafe, dann den Müller. Den Igel nur mit Handschuhen.
+h~ Und wer knuddelt dich?
+p~ … Das hatte ich gehofft, dass du fragst.
+@ lichtmess | Lichtmess | 0202 | 1 | | honigkerze 2, lavendelkerze 1 | funkeln | Die Tage werden wieder länger.
+h? Riecht ihr das? Es ist noch kalt, aber irgendetwas ist anders.
+p! Der Tag ist heute einen ganzen Hahnenschrei länger als gestern! Ich habe es nachgemessen!
+e~ Auf Heikes Fensterbank steht ein Körbchen mit Kerzen. Daran hängt ein Zettel: „Falls der Winter noch ein bisschen trödelt.“
+@ fasching | Rosenmontag | ostern-48 | 1 | | orange 5, sahneeis 1 | konfetti | Heute darf jeder sein, was er möchte.
+p! Rate, als was ich verkleidet bin!
+h? Du hast eine Karotte auf dem Schnabel. Bist du … ein Schneemann?
+p* Ich bin ein TUKAN!
+e+ Hinter ihm watschelt Frau Direktor vorbei. Sie trägt eine sehr kleine Krawatte und geht als sie selbst.
+h+ Helau, ihr zwei. Oder Alaaf. Hauptsache, es gibt Krapfen.
+@ valentin | Valentinstag | 0214 | 1 | | rose 8, erdbeerkuchen 1 | herzen | Ein Tag für alle, die man lieb hat.
+e+ Am Gartentor hängt ein Strauß Rosen. Ohne Namen. Nur mit einem kleinen Zettel.
+h? „Für die, die immer an alle denkt.“ Von wem ist der denn?
+p? Ich weiß nichts. Ich habe nur beim Binden geholfen. Und beim Schreiben. Und beim Aufhängen.
+h~ Ach, Pünktchen.
+p~ Fast das ganze Tal hat unterschrieben. Aber dann war kein Platz mehr, und wir haben die Namen wieder abgeschnitten.
+@ glueckstag | Tag des Glücks und Frühlingsanfang | 0320 | 2 | | tulpe 12, gluecksklee 2 | blueten | Der Frühling klopft an.
+p! Er ist DA! Der Frühling! Er steht hinter der Scheune und zieht sich noch die Schuhe an!
+h* Tatsächlich, die ersten Knospen! Und die Luft ist ganz weich.
+p? Und Tag des Glücks ist auch noch! Beides auf einmal! Wo ist denn das Glück, Heike?
+h~ Das sitzt gerade auf meiner Schulter und fragt mir Löcher in den Bauch.
+@ april | Der erste April | 0401 | 1 | | hofmist 5, sahneeis 1 | konfetti | Heute sollte man Pünktchen lieber nicht alles glauben.
+p* HEIKE! Schnell! Auf dem Dach sitzt ein ELEFANT!
+h* Was? Wo?!
+p! APRIL, APRIL! Es ist nur eine Giraffe!
+h+ … Pünktchen.
+e+ Heike schaut vorsichtshalber trotzdem nach. Auf dem Dach steht ein Eisbecher. Mit Schirmchen.
+p+ Der ist echt. Ich bin ja kein Unmensch.
+@ ostern | Ostern | ostern+0 | 2 | osternest | ei 12, honigkuchen 1 | blueten | Frau Direktor hat einen großen Auftritt.
+e+ Am Ostermorgen ist der ganze Hof voller bunter Eier. In den Gummistiefeln, im Brunnen und eines in Heikes Kaffeetasse.
+h+ Frohe Ostern! War der Osterhase hier?
+p! Der Osterhase? Pah! Das war Frau Direktor! Sie hat die ganze Nacht Anweisungen gegeben!
+e* Frau Direktor steht auf dem Zaun, völlig unbeteiligt, mit einem Fleck blauer Farbe am Schnabel.
+h~ Danke, Frau Direktor. Das ist das schönste Osterfest seit Langem.
+@ erdtag | Tag der Erde | 0422 | 1 | | feenduenger 1, sonnenblume 8 | blueten | Ein Dankeschön an alles, was wächst.
+h~ Weißt du, Pünktchen, manchmal lege ich einfach die Hand auf die Erde. Dann ist es, als ob sie atmet.
+p? Und was sagt sie?
+h+ Sie sagt: „Danke für das Wasser.“ Und: „Nimm bitte den Fuß da weg, da wächst was.“
+@ maifest | Tanz in den Mai | 0501 | 2 | maibaum | fruehlingsstrauss 1, zitrone 4 | blueten | Das Tal stellt den Maibaum auf.
+f! Der Maibaum steht! Kerzengerade!
+j? Zwei Grad links.
+f! KERZENGERADE, hab ich gesagt!
+h+ Er ist wunderschön, mit all den Bändern. Und wer tanzt zuerst?
+p! ICH! Ich habe als Einziger keine Füße, auf die man treten kann! Also, doch. Aber sehr kleine!
+f~ Der ist für deinen Hof, Heike. Such ihm ein hübsches Plätzchen. Ruhig ein bisschen schief.
+@ muttertag | Muttertag | 5.so.2 | 2 | muttertagsherz | rose 12, erdbeerkuchen 1, honig 2 | herzen | Für die beste Mama der Welt.
+e~ An diesem Morgen ist der Hof ganz leise. Kein Gackern, kein Klappern. Sogar Pünktchen geht auf Zehenspitzen.
+p~ Pssst. Heike. Mach mal die Tür auf. Aber langsam.
+e~ Vor der Haustür liegt ein großes Herz aus lauter Blumen. Und davor stehen alle: der Müller, die Bäckerin, die Hühner, das ganze Tal.
+r~ Weißt du, mein Herz, es gibt Menschen, die gießen ihr Leben lang andere. Und fragen nie, wer sie selbst gießt.
+p~ Heute sind wir dran. Danke für jedes Frühstück. Danke für jedes „Zieh dich warm an“. Und dafür, dass du immer das Licht anlässt.
+h~ Jetzt habt ihr mich. Jetzt weine ich in den Kaffee.
+p+ Und hinter diesem Herz steckt noch jemand. Jemand, der dich ganz besonders lieb hat. Du weißt schon, wer.
+@ bienentag | Weltbienentag | 0520 | 1 | | honig 4, honigklee 6 | blueten | Heute summt es besonders stolz.
+p? Heike, warum tragen die Bienen heute alle Krönchen?
+h+ Weil Weltbienentag ist. Ohne sie gäbe es keine Kirschen, keine Äpfel und keine Erdbeeren.
+p* KEINE ERDBEEREN?! Achtung, alle Mann salutieren! Da kommt eine!
+@ pfingsten | Pfingsten | ostern+49 | 2 | | pfirsich 4, pfingstrose 4 | blueten | Ein langes, sonniges Wochenende.
+b+ Kindchen, es ist Pfingsten. Da wird nicht gearbeitet. Da wird draußen gefrühstückt!
+h? Und wer gießt?
+b! Der Himmel! Schau, er übt schon. Und jetzt setz dich hin, es gibt Pfirsiche.
+@ kindertag | Kindertag | 0601 | 1 | | sahneeis 2, zuckerwatte 2 | konfetti | Heute sind alle Kind. Auch die Großen.
+p! Heute ist Kindertag! Alle müssen heute mindestens einmal hüpfen!
+h? Auch die Erwachsenen?
+p! VOR ALLEM die Erwachsenen! Fridolin hat schon! Man hat es bis zur Mühle gehört!
+h+ Na gut. Eins, zwei, drei … Hui!
+@ johannis | Johannisnacht | 0624 | 2 | | sternenblume 6, mondbeere 8 | funkeln | Die kürzeste Nacht des Jahres gehört den Glühwürmchen.
+e~ In dieser Nacht wird es fast gar nicht dunkel. Über der Wiese tanzen Hunderte von Glühwürmchen.
+l~ Heute darf man sich etwas wünschen, ohne es zu sagen. Die Glühwürmchen schreiben es in die Luft, und keiner kann es lesen.
+p? Ich kann ein bisschen Glühwürmisch. Da steht … „Kuchen“.
+l+ Das ist deiner, Pünktchen.
+@ freundschaft | Tag der Freundschaft | 0730 | 1 | | erdbeermarmelade 2, zitronenlimonade 1 | herzen | Einfach, weil es euch gibt.
+e+ Auf Heikes Gartentisch steht eine Kanne Limonade mit siebzehn Strohhalmen.
+f+ Einer für jeden! Damit wir nicht so weit auseinandersitzen müssen!
+h~ Und worauf trinken wir?
+p! Darauf, dass wir einander gefunden haben! Und darauf, dass noch welche übrig ist!
+@ katzentag | Weltkatzentag | 0808 | 1 | | hering 2, milch 6 | herzen | Die Katzen haben beschlossen, dass heute ihr Tag ist.
+p? Heike, warum liegen heute überall Katzen? Auf dem Zaun, im Korb, in der Schubkarre?
+h+ Weil heute Weltkatzentag ist.
+p? Und was machen die da?
+h~ Dasselbe wie immer. Aber heute feierlich.
+@ kinderfest | Drachenfest | 0920 | 2 | | apfel 10, apfelmus 1 | laub | Der Herbstwind möchte spielen.
+p* Heike! Da oben ist einer, der sieht aus wie ich! Aber mit Schnur!
+h+ Das ist ein Drachen, Pünktchen. Den haben die Kinder gebastelt. Nach deinem Vorbild.
+p~ Nach MEINEM? … Er hat einen sehr schönen Schwanz. Ich werde ihm ein bisschen das Fliegen erklären.
+@ erntedank | Erntedank | 10.so.1 | 2 | | kuerbis 8, bauernbrot 2, weizen 20 | laub | Volle Körbe und ein großes Danke.
+e~ Auf dem Hof steht ein langer Tisch. Darauf liegt von allem etwas: Brot, Äpfel, Kürbisse und eine sehr kleine Karotte mit Schleife.
+f~ Früher haben wir an diesem Tag Danke gesagt. Der Sonne, dem Regen und dem, der die Arbeit gemacht hat.
+h~ Dann sage ich Danke, dass ihr alle da seid.
+f+ Und wir sagen Danke, dass du alles gegossen hast. So. Und jetzt wird gegessen, sonst wird die Suppe rührselig.
+@ halloween | Halloween | 1031 | 1 | kuerbislaterne | gluehkuerbis 4, zuckerwatte 2 | funkeln | Es spukt! Ein kleines bisschen!
+e? Es ist dunkel. Es raschelt. Und dann schwebt ein weißes Bettlaken über den Hof.
+p! BUUUH! Ich bin ein GESPENST!
+h* Huch! Ein Gespenst! Und es hat rote Füße!
+p? … Du hast dich erschreckt, oder? Ein bisschen?
+h+ Ganz fürchterlich. Hier, Süßes. Damit du nicht noch mehr spukst.
+@ martin | Sankt Martin | 1111 | 1 | | laternenblume 2, honigkuchen 2 | funkeln | Laternen ziehen durch das Tal.
+e~ Eine lange Reihe kleiner Lichter schlängelt sich durch das Tal. Vorneweg geht Knut und singt so tief, dass die Laternen wackeln.
+p! Ich habe meine Laterne selbst gebastelt! Sie ist ein Wurm!
+h~ Sie ist wunderschön. Weißt du, warum wir das feiern? Weil einer einmal seinen Mantel geteilt hat.
+p~ Dann bekommst du die Hälfte von meinem Honigkuchen. Die mit dem Zuckerguss.
+@ nikolaus | Nikolaus | 1206 | 2 | nikolausstiefel | walnuss 8, apfel 8, honigkuchen 2 | funkeln | Hast du deine Stiefel geputzt?
+e+ Vor Heikes Tür stehen fünf Paar Stiefel, vier winzige Schuhe und ein einzelner Hühnerstrumpf.
+h+ Na, wer hat denn hier heute Nacht geputzt?
+p! ALLE! Und schau! Nüsse! Äpfel! Und in Frau Direktors Strumpf ist ein Brief, da steht drauf: „Sehr brav. Meistens.“
+h? Und wer war der Nikolaus?
+e~ Hinter der Scheune verschwindet ein großer, stiller Mann mit Sägespänen am roten Mantel.
+@ heiligabend | Heiligabend | 1224 | 1 | | hochzeitssuppe 1, honigkerze 3, alpakadecke 1 | schnee | Ein Licht in jedem Fenster.
+e~ Der Schnee fällt so leise, als wollte er niemanden stören. In jedem Fenster im Tal brennt ein Licht.
+p~ Heike? Letztes Jahr um diese Zeit habe ich dieses Dach noch ganz allein angeschaut.
+h~ Und jetzt?
+p~ Jetzt sitzen darunter so viele, dass ich kaum einen Platz auf der Lampe finde.
+r~ Komm herein, mein Herz. Die Suppe ist heiß, der Tisch ist lang, und es fehlt keiner mehr.
+h~ Frohe Weihnachten, ihr Lieben. Schön, dass es euch gibt.
+@ weihnachten | Weihnachten | 1225 | 2 | | goldkonfituere 1, kuschelsocken 2, orange 6 | schnee | Ausschlafen, Kekse und noch mal ausschlafen.
+p! Wach auf! Wach auf! Da liegt was unter dem Baum! Ich habe NICHT hineingeschaut! Es ist Marmelade!
+h+ Frohe Weihnachten, Pünktchen. Schau mal, für dich ist auch etwas dabei.
+p* Ein SCHAL! In GENAU meiner Größe! Den ziehe ich nie wieder aus! Außer im Sommer! Vielleicht!

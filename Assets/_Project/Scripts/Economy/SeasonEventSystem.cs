@@ -77,7 +77,7 @@ namespace HeikesMaerchenhof
             st.claimed.Add(i);
             int lv = GameManager.Save.level;
             GameManager.Earn(60 + 30 * lv, t.stars);
-            LevelSystem.AddEp(LevelSystem.Needed(lv) / 10);
+            LevelSystem.AddEp(LevelSystem.Worth(lv) / 10);
             if (st.claimed.Count == Current.tasks.Count) { GameManager.Earn(0, 5); InventoryManager.Add("zaubergiesskanne", 3); EventBus.RaiseToast("Alle Festaufgaben geschafft! 5 Sternentaler für dich!", "icon_fest"); }
             GameManager.SaveSoon();
             return true;

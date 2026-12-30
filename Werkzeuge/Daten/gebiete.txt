@@ -24,3 +24,16 @@ h~ Es ist wunderschön, Jette.
 J+ Oma sagt, die Wiese am Bach ist für dich. Sie ist nur ein bisschen zugewachsen.
 p* EIN BISSCHEN?
 J! Na, dann haben wir ja etwas zu tun. Oma hat schon Kuchen in den Ofen geschoben.
+# 11 | Muschelbucht
+e* Hinter der letzten Düne hört das Land einfach auf. Und dann kommt nur noch Blau.
+p? Heike? Ist das alles Wasser? Wer hat denn da den Hahn nicht zugedreht?
+h~ Das ist das Meer, Pünktchen. Hör mal, wie es atmet.
+n! Hier könnt ihr bauen, so viel ihr wollt! Es ist bloß ein bisschen zugewachsen! Mit Sand!
+i? Und wer mit Schuhen in mein Haus kommt, der fegt.
+# 12 | Feental
+e~ Rosa Bäume, Nebel wie Zuckerwatte und eine Stille, die ganz leise schnarcht.
+t+ Das hier ist das Feental. Eigentlich ist es viel lauter. Bitte entschuldigt.
+h~ Es ist wunderschön, Linnea. Wie ein Traum, aus dem man nicht aufwachen möchte.
+l~ Eben, Heike. Eben.
+p? Darf man hier etwas pflanzen? Oder ist das dann im Traum weg?
+t+ Es ist dann in ALLEN Träumen!

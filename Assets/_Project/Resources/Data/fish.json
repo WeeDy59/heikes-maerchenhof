@@ -169,6 +169,78 @@
    "text": "Nach jedem Sommerregen bekommt er eine Farbe dazu."
   },
   {
+   "id": "hering",
+   "name": "Hering",
+   "spot": "meer",
+   "time": "",
+   "level": 62,
+   "weight": 30,
+   "pulls": 1,
+   "min": 18,
+   "max": 35,
+   "text": "Schwimmt nie allein. Er hat dreitausend Cousins."
+  },
+  {
+   "id": "scholle",
+   "name": "Scholle",
+   "spot": "meer",
+   "time": "",
+   "level": 62,
+   "weight": 22,
+   "pulls": 2,
+   "min": 25,
+   "max": 60,
+   "text": "Liegt flach und tut so, als wäre sie ein Teppich."
+  },
+  {
+   "id": "makrele",
+   "name": "Makrele",
+   "spot": "meer",
+   "time": "",
+   "level": 62,
+   "weight": 20,
+   "pulls": 3,
+   "min": 25,
+   "max": 55,
+   "text": "Trägt Wellen auf dem Rücken, damit sie ihr Zuhause nicht vergisst."
+  },
+  {
+   "id": "krabbe",
+   "name": "Strandkrabbe",
+   "spot": "meer",
+   "time": "",
+   "level": 64,
+   "weight": 13,
+   "pulls": 3,
+   "min": 6,
+   "max": 15,
+   "text": "Läuft seitwärts, weil es dort auch schön ist."
+  },
+  {
+   "id": "seepferdchen",
+   "name": "Seepferdchen",
+   "spot": "meer",
+   "time": "tag",
+   "level": 66,
+   "weight": 7,
+   "pulls": 5,
+   "min": 8,
+   "max": 22,
+   "text": "Das kleinste Pony der Welt. Mila möchte ihm einen Sattel nähen."
+  },
+  {
+   "id": "mondfisch",
+   "name": "Mondfisch",
+   "spot": "meer",
+   "time": "nacht",
+   "level": 68,
+   "weight": 6,
+   "pulls": 6,
+   "min": 90,
+   "max": 260,
+   "text": "Rund, freundlich und ein bisschen verschlafen. Der Mond ist sein Onkel."
+  },
+  {
    "id": "theodor",
    "name": "Der alte Theodor",
    "spot": "see",

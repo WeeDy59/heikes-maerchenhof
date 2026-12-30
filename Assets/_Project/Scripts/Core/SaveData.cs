@@ -38,6 +38,8 @@ namespace HeikesMaerchenhof
         public float music = 0.8f, nature = 0.7f, sfx = 0.9f, musicPause;
         public bool bigFont, haptics = true, alwaysSunny, batterySaver;
         public string season = "auto";
+        /// <summary>Heikes Geburtstag, 0 = noch nicht verraten.</summary>
+        public int birthDay, birthMonth;
     }
 
     [Serializable]
@@ -86,5 +88,12 @@ namespace HeikesMaerchenhof
         public long nextMoment, nextFind, nextLuck;
         public List<EventState> seasons = new List<EventState>();
         public bool fishingKnown;
+        // Post, Märchenstunde, besondere Tage und Adventskalender
+        public List<string> letters = new List<string>(), tales = new List<string>(), days = new List<string>();
+        public int freeLetters, adventYear;
+        public List<int> adventDoors = new List<int>();
+        public long nextLetter, nextTale;
+        public string adventShown = "";
+        public bool birthdayAsked;
     }
 }

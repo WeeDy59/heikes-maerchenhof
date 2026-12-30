@@ -9,7 +9,7 @@ def plot(w,h,wet):
     g=plants.G(w*3+h); plants.soil(g,-w/2,-h/2,w/2,h/2,wet=wet); g.build()
 for w,h in((1,1),(1,2),(2,1),(2,2)):
     for wet in(0,1): job(f'plot_{w}x{h}'+('_wet' if wet else ''),lambda w=w,h=h,wet=wet:plot(w,h,wet),ppu=128,shadow=False,spp=32)
-for m in('buildings','animals','people','decos','items','land','neu2','neu3','neu4'):
+for m in('buildings','animals','people','decos','items','land','neu2','neu3','neu4','neu5'):
     try: __import__(m).register(job)
     except ModuleNotFoundError as e:
         if e.name!=m: raise

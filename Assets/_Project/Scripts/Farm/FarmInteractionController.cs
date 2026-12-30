@@ -373,7 +373,9 @@ namespace HeikesMaerchenhof
                 case "sonnenhaus": EventBus.RaiseToast("In der Feldscheune duftet es nach Stroh und warmem Brot.", "item_weizen"); break;
                 case "riesenbaum": EventBus.RaiseToast("Der alte Baum knarrt gemütlich. Drinnen kocht jemand Tee.", "item_waldpilz"); break;
                 case "schneehuette": EventBus.RaiseToast("In der Hütte brennt der Kamin, und auf dem Tisch steht heißer Kakao.", "item_kuschelsocken"); break;
-                case "apfelhaus": EventBus.RaiseToast("Oma Mathilde winkt aus dem Fenster. Sie hat schon wieder Kuchen im Ofen.", "item_apfelmus"); break;
+                case "apfelhaus": if (FriendshipSystem.IsKnown("mathilde")) FriendsUI.Instance.OpenFor("mathilde"); else EventBus.RaiseToast("Oma Mathilde winkt aus dem Fenster. Sie hat schon wieder Kuchen im Ofen.", "item_apfelmus"); break;
+                case "fischerhaus": if (FriendshipSystem.IsKnown("fiete")) FriendsUI.Instance.OpenFor("fiete"); else EventBus.RaiseToast("Links ein neues Dach, rechts ein neues Dach, und drinnen riecht es nach Seife und Meer.", "item_muschel"); break;
+                case "feenbaum": if (FriendshipSystem.IsKnown("linnea")) FriendsUI.Instance.OpenFor("linnea"); else EventBus.RaiseToast("Hinter der kleinen Tür kichert jemand.", "item_feenorchidee"); break;
                 default: EventBus.RaiseToast("Die alte Obsthütte duftet nach Äpfeln und Sommer.", "item_apfel"); break;
             }
         }

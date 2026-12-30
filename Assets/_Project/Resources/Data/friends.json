@@ -14,6 +14,7 @@
    "episodes": [
     {
      "title": "Die Mäuse von der Mühle",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "fridolin",
@@ -34,6 +35,7 @@
     },
     {
      "title": "Der Kamm",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "fridolin",
@@ -59,6 +61,7 @@
     },
     {
      "title": "Der große Wettstreit",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "fridolin",
@@ -79,6 +82,7 @@
     },
     {
      "title": "Ein Müllersegen",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "fridolin",
@@ -94,6 +98,105 @@
        "speaker": "heike",
        "mood": "geruehrt",
        "text": "Dann weiß ich jetzt, woher der Wind in meinem Leben kommt."
+      }
+     ]
+    },
+    {
+     "title": "Der Mehlsack-Rekord",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "fridolin",
+       "mood": "froehlich",
+       "text": "Als junger Mann habe ich drei Mehlsäcke auf einmal getragen. Einen links, einen rechts, einen auf dem Kopf."
+      },
+      {
+       "speaker": "heike",
+       "mood": "ueberrascht",
+       "text": "Und wie lange?"
+      },
+      {
+       "speaker": "fridolin",
+       "mood": "stolz",
+       "text": "Vier Schritte! Der Rest war Winter. Im August."
+      }
+     ]
+    },
+    {
+     "title": "Elsbeths Stuhl",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "fridolin",
+       "mood": "geruehrt",
+       "text": "Neben dem Mahlstein steht ein Stuhl, auf dem niemand sitzt. Da hat Elsbeth immer gestrickt, während ich gemahlen habe."
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Soll ich ein Kissen darauflegen?"
+      },
+      {
+       "speaker": "fridolin",
+       "mood": "geruehrt",
+       "text": "Ach. Setz dich lieber selbst mal hin. Ein Stuhl will besessen werden, hat sie immer gesagt. Sonst wird er wunderlich."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "So? Bequem ist er."
+      },
+      {
+       "speaker": "fridolin",
+       "mood": "geruehrt",
+       "text": "Ja. Genau so. Jetzt klappert sie gleich viel schöner."
+      }
+     ]
+    },
+    {
+     "title": "Das Geheimnis vom Pfeifen",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "fridolin",
+       "mood": "neugierig",
+       "text": "Ich sage immer, das Geheimnis vom guten Mehl ist das Pfeifen. Willst du wissen, warum?"
+      },
+      {
+       "speaker": "fridolin",
+       "mood": "froehlich",
+       "text": "Wer pfeift, kann nicht schimpfen. Probier es aus! Es geht nicht!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Pffff … So ein verflixter … pffft! Stimmt! Es geht wirklich nicht!"
+      }
+     ]
+    },
+    {
+     "title": "Wer morgens die Mühle weckt",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "fridolin",
+       "mood": "geruehrt",
+       "text": "Heike, ich bin alt. Das ist nicht schlimm, das kommt vom vielen Geburtstagfeiern."
+      },
+      {
+       "speaker": "fridolin",
+       "mood": "geruehrt",
+       "text": "Aber manchmal denke ich morgens: Noch ein bisschen liegen bleiben. Und dann höre ich drüben dein Gartentor quietschen."
+      },
+      {
+       "speaker": "fridolin",
+       "mood": "froehlich",
+       "text": "Dann weiß ich: Sie ist auch schon auf. Und dann springe ich aus dem Bett. Na ja. Ich rolle."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Ich lasse das Tor so, Fridolin. Ich öle es nie wieder."
       }
      ]
     }
@@ -113,6 +216,7 @@
    "episodes": [
     {
      "title": "Das geheime Notizbuch",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "berta",
@@ -133,6 +237,7 @@
     },
     {
      "title": "Der verbrannte Kuchen",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "berta",
@@ -148,6 +253,7 @@
     },
     {
      "title": "Jonas und die Brötchen",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "berta",
@@ -168,6 +274,7 @@
     },
     {
      "title": "Teig muss ruhen",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "berta",
@@ -190,6 +297,100 @@
        "text": "Bleib sitzen. Der Kaffee kommt sofort."
       }
      ]
+    },
+    {
+     "title": "Der Sauerteig Hermine",
+     "chapter": 23,
+     "lines": [
+      {
+       "speaker": "berta",
+       "mood": "froehlich",
+       "text": "Das hier ist Hermine. Mein Sauerteig. Einunddreißig Jahre alt und noch immer sehr lebendig."
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Du hast deinem Teig einen Namen gegeben?"
+      },
+      {
+       "speaker": "berta",
+       "mood": "ueberrascht",
+       "text": "Natürlich! Was meinst du, wie sie sonst guckt? Jonas sagt ihr abends auch Gute Nacht. Er denkt, ich höre es nicht."
+      }
+     ]
+    },
+    {
+     "title": "Das Loch im Käsekuchen",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "berta",
+       "mood": "neugierig",
+       "text": "Weißt du, warum in der Mitte von meinem Käsekuchen eine Kuhle ist?"
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Weil er zusammengefallen ist?"
+      },
+      {
+       "speaker": "berta",
+       "mood": "stolz",
+       "text": "Das ist ein PARKPLATZ. Für die Sahne."
+      }
+     ]
+    },
+    {
+     "title": "Ein Kuchen für niemanden",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "berta",
+       "mood": "geruehrt",
+       "text": "Jeden Freitag backe ich einen Kuchen zu viel. Mit Absicht."
+      },
+      {
+       "speaker": "berta",
+       "mood": "geruehrt",
+       "text": "Irgendwer kommt immer, der ihn braucht. Der eine hat Streit gehabt, der andere hat Husten, und einer hat einfach nur Freitag."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Und wenn mal keiner kommt?"
+      },
+      {
+       "speaker": "berta",
+       "mood": "froehlich",
+       "text": "Das ist in vierzig Jahren einmal passiert. Da hab ich ihn dir gebracht. Weißt du noch? Dein erster Freitag hier."
+      }
+     ]
+    },
+    {
+     "title": "Rote Backen",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "berta",
+       "mood": "geruehrt",
+       "text": "Die Leute sagen immer: Berta, du hast so gute Laune. Dabei hab ich die gar nicht immer."
+      },
+      {
+       "speaker": "berta",
+       "mood": "geruehrt",
+       "text": "An manchen Tagen hab ich Mehl im Haar und einen Stein im Bauch. Dann komm ich zu dir an den Zaun und tu so, als bräuchte ich Eier."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Ich weiß, Berta. Du hast selbst sieben Hühner."
+      },
+      {
+       "speaker": "berta",
+       "mood": "froehlich",
+       "text": "… Acht. Aber deine Eier sind einfach besser."
+      }
+     ]
     }
    ]
   },
@@ -207,6 +408,7 @@
    "episodes": [
     {
      "title": "Zu leise",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "flora",
@@ -227,6 +429,7 @@
     },
     {
      "title": "Der Lieblingspilz",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "flora",
@@ -247,6 +450,7 @@
     },
     {
      "title": "Warum Feen Schuhe tragen",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "flora",
@@ -262,6 +466,7 @@
     },
     {
      "title": "Ein Name im Wind",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "flora",
@@ -277,6 +482,105 @@
        "speaker": "flora",
        "mood": "geruehrt",
        "text": "Darum möchte ich es ja. Komm näher … So. Jetzt weht er auch in deinem Garten."
+      }
+     ]
+    },
+    {
+     "title": "Ein Wort für Tau",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "flora",
+       "mood": "froehlich",
+       "text": "Bei uns gibt es siebzehn Wörter für Tau. Eines heißt „der, der noch nicht sicher ist, ob er schon fallen will“."
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Und wie sagt man das?"
+      },
+      {
+       "speaker": "flora",
+       "mood": "geruehrt",
+       "text": "Man sagt es nicht. Man wartet, bis er fällt, und nickt."
+      }
+     ]
+    },
+    {
+     "title": "Kunibert hat Besuch",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "flora",
+       "mood": "ueberrascht",
+       "text": "Heike, komm schnell! Kunibert hat einen Nachbarn bekommen! Einen ganz kleinen Pilz!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Wie heißt er denn?"
+      },
+      {
+       "speaker": "flora",
+       "mood": "froehlich",
+       "text": "Er hat sich noch nicht vorgestellt. Kunibert leuchtet seit gestern besonders streng. Ich glaube, er will ein Vorbild sein."
+      }
+     ]
+    },
+    {
+     "title": "Die Rosen und die Uhr",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "flora",
+       "mood": "neugierig",
+       "text": "Clara hat mir eine Uhr geschenkt. Sie sagt, damit ich pünktlich bin."
+      },
+      {
+       "speaker": "flora",
+       "mood": "geruehrt",
+       "text": "Ich habe sie den Rosen gezeigt. Sie haben sehr gelacht."
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Und bist du jetzt pünktlich?"
+      },
+      {
+       "speaker": "flora",
+       "mood": "froehlich",
+       "text": "Immer. Ich komme genau dann, wenn ich da bin."
+      }
+     ]
+    },
+    {
+     "title": "Laut",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "flora",
+       "mood": "geruehrt",
+       "text": "Ich habe geübt. Ganz allein im Wald. Ich wollte einmal in meinem Leben etwas Lautes sagen."
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Und? Zeig mal!"
+      },
+      {
+       "speaker": "flora",
+       "mood": "stolz",
+       "text": "DANKE, HEIKE!"
+      },
+      {
+       "speaker": "puenktchen",
+       "mood": "ueberrascht",
+       "text": "PIEP! Wer schreit denn hier so?!"
+      },
+      {
+       "speaker": "flora",
+       "mood": "geruehrt",
+       "text": "Oh. … Das war schön. Ich glaube, das reicht jetzt für hundert Jahre."
       }
      ]
     }
@@ -296,6 +600,7 @@
    "episodes": [
     {
      "title": "Wenige Worte",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "jonas",
@@ -316,6 +621,7 @@
     },
     {
      "title": "Der schiefe Stuhl",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "jonas",
@@ -331,6 +637,7 @@
     },
     {
      "title": "Ein Brötchen am Tag",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "jonas",
@@ -351,6 +658,7 @@
     },
     {
      "title": "Das Vogelhaus",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "jonas",
@@ -366,6 +674,100 @@
        "speaker": "jonas",
        "mood": "geruehrt",
        "text": "Ich rede nicht viel. Aber ich dachte, das hier sagt: Danke, dass es euch gibt."
+      }
+     ]
+    },
+    {
+     "title": "Zwei Brötchen",
+     "chapter": 23,
+     "lines": [
+      {
+       "speaker": "jonas",
+       "mood": "froehlich",
+       "text": "Kaufe jetzt keine Brötchen mehr. Wohne ja da."
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Vermisst du es?"
+      },
+      {
+       "speaker": "jonas",
+       "mood": "geruehrt",
+       "text": "Hab gestern eins gekauft. Aus Gewohnheit. Sie hat mir Rabatt gegeben."
+      }
+     ]
+    },
+    {
+     "title": "Das Astloch",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "jonas",
+       "mood": "neugierig",
+       "text": "Die Leute wollen immer Bretter ohne Astloch. Verstehe ich nicht."
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Warum denn nicht?"
+      },
+      {
+       "speaker": "jonas",
+       "mood": "geruehrt",
+       "text": "Da war mal ein Ast. Da hat was angefangen. Das ist doch die beste Stelle am ganzen Brett."
+      }
+     ]
+    },
+    {
+     "title": "Der Brief an den Großvater",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "jonas",
+       "mood": "geruehrt",
+       "text": "Hab meinem Großvater einen Brief geschrieben. Er ist schon lange nicht mehr da. Hab ihn unter die Brücke genagelt."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Was steht darin?"
+      },
+      {
+       "speaker": "jonas",
+       "mood": "geruehrt",
+       "text": "„Hält.“"
+      }
+     ]
+    },
+    {
+     "title": "Eine ganze Rede",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "jonas",
+       "mood": "stolz",
+       "text": "Heike. Ich will was sagen. Hab geübt. Drei Wochen."
+      },
+      {
+       "speaker": "jonas",
+       "mood": "geruehrt",
+       "text": "Du hast nie gefragt, warum ich so wenig rede. Alle anderen fragen das. Du hast einfach die Pausen mitgehört."
+      },
+      {
+       "speaker": "jonas",
+       "mood": "geruehrt",
+       "text": "Das … das war es."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Jonas, das waren vier Sätze am Stück!"
+      },
+      {
+       "speaker": "jonas",
+       "mood": "ueberrascht",
+       "text": "Ich muss mich setzen."
       }
      ]
     }
@@ -385,6 +787,7 @@
    "episodes": [
     {
      "title": "Handeln will gelernt sein",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "clara",
@@ -405,6 +808,7 @@
     },
     {
      "title": "Der Handkarren",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "clara",
@@ -425,6 +829,7 @@
     },
     {
      "title": "Das Lächeln auf dem Preisschild",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "clara",
@@ -440,6 +845,7 @@
     },
     {
      "title": "Angekommen",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "clara",
@@ -455,6 +861,105 @@
        "speaker": "clara",
        "mood": "froehlich",
        "text": "Eben."
+      }
+     ]
+    },
+    {
+     "title": "Manfred zieht um",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "clara",
+       "mood": "ueberrascht",
+       "text": "Manfred hat eine Blüte! Und noch eine! Der Kaktus hört nicht mehr auf!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Er braucht wohl einen größeren Topf."
+      },
+      {
+       "speaker": "clara",
+       "mood": "geruehrt",
+       "text": "Dreißig Jahre lang war er im Topf für unterwegs. Klein, leicht, mit Henkel. Heute hab ich ihm einen aus Stein gekauft. Den kann keiner mehr tragen."
+      }
+     ]
+    },
+    {
+     "title": "Der schlechteste Tausch",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "clara",
+       "mood": "neugierig",
+       "text": "Willst du meinen schlechtesten Tausch hören? Ich habe einmal ein Pferd gegen eine Teekanne getauscht."
+      },
+      {
+       "speaker": "heike",
+       "mood": "ueberrascht",
+       "text": "Clara! Warum denn das?"
+      },
+      {
+       "speaker": "clara",
+       "mood": "geruehrt",
+       "text": "Die Frau brauchte das Pferd. Und ich habe gesagt, ich brauche dringend eine Teekanne. Damit sie nicht Danke sagen muss."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Ist das die Kanne, aus der wir gerade trinken?"
+      },
+      {
+       "speaker": "clara",
+       "mood": "froehlich",
+       "text": "Siehst du. War doch ein sehr guter Tausch."
+      }
+     ]
+    },
+    {
+     "title": "Sorgen auf dem Markt",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "clara",
+       "mood": "froehlich",
+       "text": "Jeden Samstag nehme ich an meinem Stand auch Sorgen an. Kostet nichts. Man legt sie auf die Waage, und ich sage, was sie wiegen."
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Und was wiegen sie so?"
+      },
+      {
+       "speaker": "clara",
+       "mood": "geruehrt",
+       "text": "Zu zweit immer nur die Hälfte. Ich habe die Waage dreimal prüfen lassen."
+      }
+     ]
+    },
+    {
+     "title": "Inventur",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "clara",
+       "mood": "stolz",
+       "text": "Ich habe Inventur gemacht, Heike! Alles gezählt, was mir gehört!"
+      },
+      {
+       "speaker": "clara",
+       "mood": "geruehrt",
+       "text": "Ein Karren ohne Räder. Ein Kaktus aus Stein. Eine Teekanne. Und neunundsechzig Leute, die sonntags fragen, wo ich bleibe."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Das ist eine Menge."
+      },
+      {
+       "speaker": "clara",
+       "mood": "geruehrt",
+       "text": "Ich habe eine neue Spalte aufmachen müssen. „Unverkäuflich.“"
       }
      ]
     }
@@ -474,6 +979,7 @@
    "episodes": [
     {
      "title": "Wichtige Forschungen",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "lotte",
@@ -494,6 +1000,7 @@
     },
     {
      "title": "Der Brief nach Hause",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "lotte",
@@ -514,6 +1021,7 @@
     },
     {
      "title": "Angst im Dunkeln",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "lotte",
@@ -534,6 +1042,7 @@
     },
     {
      "title": "Wenn ich groß bin",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "lotte",
@@ -549,6 +1058,105 @@
        "speaker": "lotte",
        "mood": "froehlich",
        "text": "Da bin ich deine Freundin. Das mache ich ja jetzt schon."
+      }
+     ]
+    },
+    {
+     "title": "Der Stein, der aussieht wie ein Pfannkuchen",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "lotte",
+       "mood": "stolz",
+       "text": "Meine Sammlung hat jetzt eine Ausstellung! Eintritt: ein Keks!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Hier, bitte. Oh, und was ist das hier?"
+      },
+      {
+       "speaker": "lotte",
+       "mood": "geruehrt",
+       "text": "Das ist der Knopf von dem Tag, an dem du über den Eimer gestolpert bist. Und das ist ein Blatt von dem Tag, an dem es so schön war."
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "An welchem Tag denn?"
+      },
+      {
+       "speaker": "lotte",
+       "mood": "froehlich",
+       "text": "Das musst du raten! Es sind schon elf Blätter!"
+      }
+     ]
+    },
+    {
+     "title": "Lottes Geheimsprache",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "lotte",
+       "mood": "stolz",
+       "text": "Ich habe eine Geheimsprache erfunden! „Blubb“ heißt „Guten Morgen“ und „Blubb“ heißt „Kuchen“!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Zweimal dasselbe?"
+      },
+      {
+       "speaker": "lotte",
+       "mood": "froehlich",
+       "text": "Ja! Damit es GANZ geheim bleibt! Nicht einmal ich weiß es!"
+      }
+     ]
+    },
+    {
+     "title": "Fragen an den Mond",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "lotte",
+       "mood": "neugierig",
+       "text": "Ich habe den Mond gefragt, ob er sich nicht langweilt, so allein da oben."
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Und was hat er gesagt?"
+      },
+      {
+       "speaker": "lotte",
+       "mood": "geruehrt",
+       "text": "Nichts. Aber er ist die ganze Nacht vor meinem Fenster geblieben. Ich glaube, er hat sich gefreut, dass mal einer fragt."
+      }
+     ]
+    },
+    {
+     "title": "Ein Zahn",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "lotte",
+       "mood": "ueberrascht",
+       "text": "HEIKE! Mein Zahn ist weg! Er war gerade noch da! Dann kam der Apfel!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Den legen wir heute Nacht unter dein Kissen."
+      },
+      {
+       "speaker": "lotte",
+       "mood": "neugierig",
+       "text": "Und was wünsche ich mir? Ich habe doch schon alles."
+      },
+      {
+       "speaker": "lotte",
+       "mood": "stolz",
+       "text": "Ich weiß es! Ich wünsche mir, dass DU was bekommst!"
       }
      ]
     }
@@ -568,6 +1176,7 @@
    "episodes": [
     {
      "title": "Seemannsgarn",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "hinnerk",
@@ -588,6 +1197,7 @@
     },
     {
      "title": "Knotenkunde",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "hinnerk",
@@ -608,6 +1218,7 @@
     },
     {
      "title": "Der stille Morgen",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "hinnerk",
@@ -623,6 +1234,7 @@
     },
     {
      "title": "Neuer Heimathafen",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "hinnerk",
@@ -633,6 +1245,95 @@
        "speaker": "hinnerk",
        "mood": "geruehrt",
        "text": "Stimmt gar nicht. Ein Hafen ist, wenn jemand das Licht anlässt. Danke, min Deern."
+      }
+     ]
+    },
+    {
+     "title": "Die Seekrankheit",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "hinnerk",
+       "mood": "geruehrt",
+       "text": "Ich sag dir jetzt was, das weiß keiner. Ich werde seekrank."
+      },
+      {
+       "speaker": "heike",
+       "mood": "ueberrascht",
+       "text": "DU? Der Kapitän?"
+      },
+      {
+       "speaker": "hinnerk",
+       "mood": "geruehrt",
+       "text": "Jedes Mal. Seit vierzig Jahren. Ich guck dann streng in die Ferne. Alle denken, ich such den Kurs."
+      }
+     ]
+    },
+    {
+     "title": "Tätowierung",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "hinnerk",
+       "mood": "neugierig",
+       "text": "Auf meinem Arm, da war mal ein Anker. So ein stolzer! Jetzt ist der Arm weicher geworden und der Anker auch."
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Er sieht ein bisschen aus wie eine Birne."
+      },
+      {
+       "speaker": "hinnerk",
+       "mood": "froehlich",
+       "text": "Hab ich auch gedacht. Hat mir gleich viel besser gefallen. Von einer Birne wird man satt."
+      }
+     ]
+    },
+    {
+     "title": "Rosalies Pfeife",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "hinnerk",
+       "mood": "geruehrt",
+       "text": "Sie hat mir meine Pfeife versteckt. Wegen dem Husten. Und mir dafür so ein Ding gegeben, da kommen Seifenblasen raus."
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Und? Rauchst du sie?"
+      },
+      {
+       "speaker": "hinnerk",
+       "mood": "stolz",
+       "text": "Den ganzen Tag! Die Möwen halten mich für einen Zauberer!"
+      }
+     ]
+    },
+    {
+     "title": "Kurs",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "hinnerk",
+       "mood": "geruehrt",
+       "text": "Weißt du, was das Schwerste am Steuern ist, min Deern? Nicht der Sturm. Bei Sturm weiß man, was zu tun ist."
+      },
+      {
+       "speaker": "hinnerk",
+       "mood": "geruehrt",
+       "text": "Das Schwerste ist, wenn kein Wind geht. Dann muss man glauben, dass wieder welcher kommt."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Und wie macht man das?"
+      },
+      {
+       "speaker": "hinnerk",
+       "mood": "geruehrt",
+       "text": "Man setzt schon mal das Segel. Und kocht Kaffee. Für zwei. Falls er Besuch mitbringt, der Wind."
       }
      ]
     }
@@ -652,6 +1353,7 @@
    "episodes": [
     {
      "title": "Der verlegte Stern",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "aurelius",
@@ -672,6 +1374,7 @@
     },
     {
      "title": "Zwei linke Pantoffeln",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "aurelius",
@@ -692,6 +1395,7 @@
     },
     {
      "title": "Das Sternbild",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "aurelius",
@@ -712,6 +1416,7 @@
     },
     {
      "title": "Das Einfachste im Universum",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "aurelius",
@@ -722,6 +1427,100 @@
        "speaker": "aurelius",
        "mood": "geruehrt",
        "text": "Heute glaube ich, es ist ganz einfach: Selbst Sterne leuchten nicht für sich allein."
+      }
+     ]
+    },
+    {
+     "title": "Die Vermessung des Käsekuchens",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "aurelius",
+       "mood": "stolz",
+       "text": "Ich habe Bertas Käsekuchen vermessen! Durchmesser achtundzwanzig, Höhe sechs, Tiefe unendlich!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Unendlich? Wie das?"
+      },
+      {
+       "speaker": "aurelius",
+       "mood": "geruehrt",
+       "text": "Ich habe bis heute nicht herausgefunden, wie sie es macht, dass man ihn nach drei Tagen noch schmeckt."
+      }
+     ]
+    },
+    {
+     "title": "Der falsche Komet",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "aurelius",
+       "mood": "ueberrascht",
+       "text": "Ein Komet! Ich habe die halbe Nacht gezeichnet! Flauschiger Schweif, schwankende Bahn, höchst ungewöhnlich!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Aurelius … das war Mimi auf dem Dach. Mit einer Laterne am Halsband."
+      },
+      {
+       "speaker": "aurelius",
+       "mood": "neugierig",
+       "text": "Hm. Dann ist sie der erste Komet, der schnurrt. Ich lasse den Eintrag stehen."
+      }
+     ]
+    },
+    {
+     "title": "Die Brille",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "aurelius",
+       "mood": "neugierig",
+       "text": "Ich habe mir eine neue Brille gekauft. Jetzt sehe ich auch, was in der Nähe ist."
+      },
+      {
+       "speaker": "aurelius",
+       "mood": "geruehrt",
+       "text": "Fünfzig Jahre habe ich in die Ferne geschaut. Und wissen Sie, was ich entdeckt habe? Auf meinem Fensterbrett wächst eine Blume. Schon seit Jahren."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Die habe ich dir im ersten Sommer hingestellt."
+      },
+      {
+       "speaker": "aurelius",
+       "mood": "geruehrt",
+       "text": "Ich weiß. Ich habe sie sofort in den Katalog aufgenommen. Größe: eins. Helligkeit: außerordentlich."
+      }
+     ]
+    },
+    {
+     "title": "Ein Stern namens",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "aurelius",
+       "mood": "geruehrt",
+       "text": "Verehrteste, ein Sternengucker darf in seinem Leben genau einen Stern benennen. Ich habe es immer aufgeschoben."
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Und jetzt hast du dich entschieden?"
+      },
+      {
+       "speaker": "aurelius",
+       "mood": "geruehrt",
+       "text": "Er steht dort drüben, gleich über Ihrem Dach. Er ist nicht der hellste. Aber er ist der einzige, der jeden Abend als Erster da ist und als Letzter geht."
+      },
+      {
+       "speaker": "aurelius",
+       "mood": "geruehrt",
+       "text": "Er heißt jetzt Heike."
       }
      ]
     }
@@ -741,6 +1540,7 @@
    "episodes": [
     {
      "title": "Das Kleid",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "rosalie",
@@ -761,6 +1561,7 @@
     },
     {
      "title": "Barfuß",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "rosalie",
@@ -781,6 +1582,7 @@
     },
     {
      "title": "Was ich dir sagen wollte",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "rosalie",
@@ -801,6 +1603,7 @@
     },
     {
      "title": "Das Erbe",
+     "chapter": 0,
      "lines": [
       {
        "speaker": "rosalie",
@@ -816,6 +1619,1045 @@
        "speaker": "rosalie",
        "mood": "froehlich",
        "text": "Nein, mein Herz. Einen Grund, morgens die Fensterläden aufzustoßen."
+      }
+     ]
+    },
+    {
+     "title": "Dreizehn Gießkannen",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "rosalie",
+       "mood": "froehlich",
+       "text": "Weißt du, wie viele Gießkannen ich im Leben kaputt gegossen habe? Zwölf. Deine ist die dreizehnte."
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Und warum hält die so gut?"
+      },
+      {
+       "speaker": "rosalie",
+       "mood": "geruehrt",
+       "text": "Weil du sie abends reinholst. Ich habe sie immer draußen vergessen und dann gedacht, der Regen ist schuld."
+      }
+     ]
+    },
+    {
+     "title": "Der unfertige Schal",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "rosalie",
+       "mood": "geruehrt",
+       "text": "Auf der Insel habe ich einen Schal angefangen. Jeden Abend eine Reihe. Damit die Zeit nicht so lang wird."
+      },
+      {
+       "speaker": "heike",
+       "mood": "ueberrascht",
+       "text": "Tante Rosalie, der ist ja … der geht dreimal um das Haus!"
+      },
+      {
+       "speaker": "rosalie",
+       "mood": "froehlich",
+       "text": "Ja. Aber weißt du was? Jetzt passt endlich das ganze Tal darunter."
+      }
+     ]
+    },
+    {
+     "title": "Tanzen in der Küche",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "rosalie",
+       "mood": "stolz",
+       "text": "Komm, mein Herz! Leg den Löffel hin! Sie spielen unser Lied!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Es spielt doch gar keiner!"
+      },
+      {
+       "speaker": "rosalie",
+       "mood": "froehlich",
+       "text": "Das hat mich noch nie gestört."
+      },
+      {
+       "speaker": "erzaehler",
+       "mood": "geruehrt",
+       "text": "Und dann tanzen zwei Frauen durch die Küche, bis die Suppe überkocht und Krümel anfängt mitzusingen."
+      }
+     ]
+    },
+    {
+     "title": "Was bleibt",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "rosalie",
+       "mood": "geruehrt",
+       "text": "Ich habe lange gedacht, man muss etwas Großes hinterlassen. Ein Haus. Einen Namen. Eine goldene Erdbeere."
+      },
+      {
+       "speaker": "rosalie",
+       "mood": "geruehrt",
+       "text": "Heute habe ich gesehen, wie du beim Gießen mit der Kanne wackelst, damit auch die in der Ecke etwas abbekommen. Das habe ich genauso gemacht. Und meine Mutter auch."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Das ist mir nie aufgefallen."
+      },
+      {
+       "speaker": "rosalie",
+       "mood": "geruehrt",
+       "text": "Siehst du, mein Herz. DAS bleibt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mathilde",
+   "name": "Oma Mathilde",
+   "chapter": 29,
+   "text": "Spuckt Apfelkerne weiter als jede andere.",
+   "gifts": [
+    "herzapfel",
+    "kuschelsocken",
+    "apfelmus",
+    "goldapfel"
+   ],
+   "episodes": [
+    {
+     "title": "Weitspucken",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "mathilde",
+       "mood": "froehlich",
+       "text": "Die Technik kommt aus dem Bauch, Kindchen! Einatmen, zielen, an jemanden denken, den man nicht leiden kann, und: Pft!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Aber ich kann doch alle leiden."
+      },
+      {
+       "speaker": "mathilde",
+       "mood": "stolz",
+       "text": "Dann wird das nie was. Iss den Apfel lieber auf."
+      }
+     ]
+    },
+    {
+     "title": "Der Zahn im Glas",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "mathilde",
+       "mood": "neugierig",
+       "text": "Mein Gebiss schläft nachts in einem Wasserglas. Manchmal reden wir noch ein bisschen."
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Und was sagt es?"
+      },
+      {
+       "speaker": "mathilde",
+       "mood": "froehlich",
+       "text": "Nicht viel. Es fehlt ihm an Biss."
+      }
+     ]
+    },
+    {
+     "title": "Hundert Flaschen",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "mathilde",
+       "mood": "geruehrt",
+       "text": "Weißt du, warum ich Briefe in den Bach geworfen hab? Man wird im Alter ein bisschen durchsichtig, Heike. Die Leute gucken so freundlich durch einen durch."
+      },
+      {
+       "speaker": "mathilde",
+       "mood": "geruehrt",
+       "text": "Da hab ich gedacht: Irgendwer da unten soll wissen, dass ich da bin."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Ich habe sie alle aufgehoben, Mathilde. Alle."
+      }
+     ]
+    },
+    {
+     "title": "Tilda",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "mathilde",
+       "mood": "geruehrt",
+       "text": "Mein Bertram hat immer Tilda zu mir gesagt. Das sagt jetzt keiner mehr."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Möchtest du, dass ich es sage?"
+      },
+      {
+       "speaker": "mathilde",
+       "mood": "geruehrt",
+       "text": "… Einmal vielleicht. Heute."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Gute Nacht, Tilda."
+      },
+      {
+       "speaker": "mathilde",
+       "mood": "geruehrt",
+       "text": "Mach das Fenster zu, es zieht."
+      }
+     ]
+    },
+    {
+     "title": "Bergsteigen",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "mathilde",
+       "mood": "stolz",
+       "text": "Zweiundachtzig bin ich und laufe den Berg immer noch in einer Stunde! Und Jette? Die braucht eine Kutsche!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Sie hat drei Kuchen getragen."
+      },
+      {
+       "speaker": "mathilde",
+       "mood": "froehlich",
+       "text": "Ausreden! Ich hatte vier. Drei davon innen."
+      }
+     ]
+    },
+    {
+     "title": "Die zweite Socke",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "mathilde",
+       "mood": "neugierig",
+       "text": "Man sagt immer, man soll loslassen. So ein Unsinn. Festhalten soll man! Aber locker! Wie einen Vogel!"
+      },
+      {
+       "speaker": "puenktchen",
+       "mood": "ueberrascht",
+       "text": "Bitte sehr locker!"
+      }
+     ]
+    },
+    {
+     "title": "Der Apfelbaum am Zaun",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "mathilde",
+       "mood": "geruehrt",
+       "text": "Den ersten Apfelbaum hab ich mit sechs gepflanzt. Alle haben gelacht. „Da bist du alt, bis der trägt!“"
+      },
+      {
+       "speaker": "mathilde",
+       "mood": "stolz",
+       "text": "Na und? Jetzt BIN ich alt. Und er trägt!"
+      }
+     ]
+    },
+    {
+     "title": "Großmutter auf Probe",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "mathilde",
+       "mood": "neugierig",
+       "text": "Sag mal. Hast du eigentlich noch eine Oma?"
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Nein. Schon lange nicht mehr."
+      },
+      {
+       "speaker": "mathilde",
+       "mood": "geruehrt",
+       "text": "Hm. Ich hab nämlich noch ein Stück frei. Jette braucht nicht die ganze Mathilde. Sie sagt immer, es ist ein bisschen viel."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Ich nehme alles, was übrig ist."
+      },
+      {
+       "speaker": "mathilde",
+       "mood": "froehlich",
+       "text": "Dann putz dir die Nase, Kindchen. Und zieh dir eine Jacke an."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pauline",
+   "name": "Postbotin Pauline",
+   "chapter": 29,
+   "text": "Siebzehn Hügel, zwei Fahrräder und nie ein Brief zu spät.",
+   "gifts": [
+    "bauernbrot",
+    "erdbeermarmelade",
+    "zitronenlimonade",
+    "strandrosentee"
+   ],
+   "episodes": [
+    {
+     "title": "Luise und Luise",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "pauline",
+       "mood": "froehlich",
+       "text": "Mein Fahrrad heißt Luise. Und mein Ersatzfahrrad heißt auch Luise."
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Wird das nicht verwechselt?"
+      },
+      {
+       "speaker": "pauline",
+       "mood": "stolz",
+       "text": "Nein! Wenn ich „Luise!“ rufe, kommt sowieso keine von beiden."
+      }
+     ]
+    },
+    {
+     "title": "Bissige Briefkästen",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "pauline",
+       "mood": "neugierig",
+       "text": "Weißt du, was das Gefährlichste an meinem Beruf ist? Nicht die Hunde. Die Briefkästen!"
+      },
+      {
+       "speaker": "pauline",
+       "mood": "froehlich",
+       "text": "Der von Tante Trude schnappt. Sie hat ihn so eingestellt. Wegen der Rechnungen."
+      }
+     ]
+    },
+    {
+     "title": "Der nasse Brief",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "pauline",
+       "mood": "geruehrt",
+       "text": "Einmal ist mir ein Brief in den Bach gefallen. Alles verwischt. Ich bin zu dem Mann gefahren und habe gesagt: Es tut mir leid. Es kann alles Mögliche dringestanden haben."
+      },
+      {
+       "speaker": "pauline",
+       "mood": "geruehrt",
+       "text": "Er hat ihn lange angeschaut. Und dann hat er gelächelt und gesagt: „Dann weiß ich schon, was drinstand.“"
+      }
+     ]
+    },
+    {
+     "title": "Post für die Postbotin",
+     "chapter": 32,
+     "lines": [
+      {
+       "speaker": "pauline",
+       "mood": "neugierig",
+       "text": "Alle bekommen Briefe. Ich trage jeden Tag hundert davon herum. Nur für mich ist nie einer dabei."
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Schau mal ganz unten in deine Tasche."
+      },
+      {
+       "speaker": "pauline",
+       "mood": "ueberrascht",
+       "text": "Da ist … da steht MEIN Name drauf! In deiner Schrift!"
+      },
+      {
+       "speaker": "pauline",
+       "mood": "geruehrt",
+       "text": "Ich mache ihn noch nicht auf. Ich fahre erst eine Runde damit."
+      }
+     ]
+    },
+    {
+     "title": "Onkel Emils Regel",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "pauline",
+       "mood": "froehlich",
+       "text": "Onkel Emil sagt: Ein guter Postbote bringt nicht nur Briefe, er bringt auch jemanden, der klingelt."
+      },
+      {
+       "speaker": "pauline",
+       "mood": "geruehrt",
+       "text": "Manche Leute schreiben sich selbst eine Karte. Damit ich komme. Ich tue dann immer so, als hätte ich nichts gemerkt. Und trinke einen Kaffee mit."
+      }
+     ]
+    },
+    {
+     "title": "Siebzehn Hügel",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "pauline",
+       "mood": "stolz",
+       "text": "Neuer Rekord! Siebzehn Hügel in achtunddreißig Minuten!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "ueberrascht",
+       "text": "Und die Hecke?"
+      },
+      {
+       "speaker": "pauline",
+       "mood": "froehlich",
+       "text": "Die war dann in vierzig."
+      }
+     ]
+    },
+    {
+     "title": "Eine Karte ohne Text",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "pauline",
+       "mood": "neugierig",
+       "text": "Ich hatte heute eine Karte, da stand nur: „Weißt schon.“ Sonst nichts."
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Und wusste er?"
+      },
+      {
+       "speaker": "pauline",
+       "mood": "geruehrt",
+       "text": "SIE. Und sie wusste sofort. Sie hat schon mal zwei Teller hingestellt."
+      }
+     ]
+    },
+    {
+     "title": "Zustellbar",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "pauline",
+       "mood": "geruehrt",
+       "text": "Früher dachte ich immer: Ich bin nirgends so richtig zu Hause. Ich fahre ja nur vorbei."
+      },
+      {
+       "speaker": "pauline",
+       "mood": "geruehrt",
+       "text": "Neulich hat mir jemand etwas geschickt. Auf dem Umschlag stand: „An Pauline. Irgendwo zwischen allen.“"
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Und es ist angekommen?"
+      },
+      {
+       "speaker": "pauline",
+       "mood": "geruehrt",
+       "text": "Nach einer Stunde. Jeder wusste, wo das ist."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "enno",
+   "name": "Enno",
+   "chapter": 31,
+   "text": "Zählt Wellen, am liebsten bis elf.",
+   "gifts": [
+    "zuckerwatte",
+    "himbeere",
+    "fischbroetchen",
+    "sahneeis"
+   ],
+   "episodes": [
+    {
+     "title": "Der Krebs im Stiefel",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "enno",
+       "mood": "stolz",
+       "text": "Das ist Kalle! Der Krebs aus dem Stiefel! Er wohnt da immer noch drin!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Ist ihm der Stiefel nicht zu groß?"
+      },
+      {
+       "speaker": "enno",
+       "mood": "froehlich",
+       "text": "Opa sagt, da wächst er noch rein."
+      }
+     ]
+    },
+    {
+     "title": "Wellen zählen",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "enno",
+       "mood": "froehlich",
+       "text": "Ich zähle jeden Abend die Wellen! Gestern waren es elf!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Nur elf?"
+      },
+      {
+       "speaker": "enno",
+       "mood": "stolz",
+       "text": "Weiter kann ich nicht! Dann fange ich wieder von vorn an! Es waren ganz schön oft elf!"
+      }
+     ]
+    },
+    {
+     "title": "Opas Hände",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "enno",
+       "mood": "geruehrt",
+       "text": "Opa sagt nicht viel. Aber wenn es gewittert, dann repariert er immer ganz lange was neben meinem Bett."
+      },
+      {
+       "speaker": "enno",
+       "mood": "geruehrt",
+       "text": "Neulich hat er einen Stuhl repariert, der gar nicht kaputt war. Bis es aufgehört hat zu donnern."
+      }
+     ]
+    },
+    {
+     "title": "Eine Muschel für dich",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "enno",
+       "mood": "froehlich",
+       "text": "Wenn du die ans Ohr hältst, hörst du das Meer! Dann kannst du es mit nach Hause nehmen!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Oh, wie es rauscht!"
+      },
+      {
+       "speaker": "enno",
+       "mood": "geruehrt",
+       "text": "Und wenn DU reinsprichst, höre ich dich vielleicht. Ich habe die andere."
+      }
+     ]
+    },
+    {
+     "title": "Schwimmen lernen",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "enno",
+       "mood": "stolz",
+       "text": "Frau Petersen hat mir Schwimmen beigebracht! Sie hat mich einfach reingeschubst!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "ueberrascht",
+       "text": "Und dann?"
+      },
+      {
+       "speaker": "enno",
+       "mood": "froehlich",
+       "text": "Dann ist sie auch reingesprungen. Und dann war es Tauchen."
+      }
+     ]
+    },
+    {
+     "title": "Der Sturm",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "enno",
+       "mood": "geruehrt",
+       "text": "Manchmal hab ich Angst, dass der Sturm die Bucht mitnimmt. Weil er schon so viel mitgenommen hat."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Weißt du, was ich glaube? Der Sturm nimmt nur, was lose herumliegt. Und du hast ganz viele, die dich festhalten."
+      },
+      {
+       "speaker": "enno",
+       "mood": "froehlich",
+       "text": "Dann brauche ich noch einen, der Kalle festhält."
+      }
+     ]
+    },
+    {
+     "title": "Zukunftspläne",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "enno",
+       "mood": "stolz",
+       "text": "Wenn ich groß bin, werde ich Leuchtturm!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Leuchtturmwärter?"
+      },
+      {
+       "speaker": "enno",
+       "mood": "stolz",
+       "text": "Nein! LEUCHTTURM! Dann sehen mich alle!"
+      }
+     ]
+    },
+    {
+     "title": "Kurz, kurz, lang",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "enno",
+       "mood": "neugierig",
+       "text": "Weißt du noch, mein Brief? Ich hab geschrieben: „Habt ihr noch Licht übrig?“"
+      },
+      {
+       "speaker": "enno",
+       "mood": "geruehrt",
+       "text": "Ich hab gedacht, ihr schickt vielleicht eine Lampe. Und dann seid ihr selber gekommen."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Lampen waren gerade aus."
+      },
+      {
+       "speaker": "enno",
+       "mood": "geruehrt",
+       "text": "Ist besser so. Lampen können keine Bratkartoffeln."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fiete",
+   "name": "Fiete",
+   "chapter": 32,
+   "text": "Sagt erst einmal Nö. Und meint oft Ja.",
+   "gifts": [
+    "olivenbrot",
+    "wollschal",
+    "fischpfanne",
+    "zwiebel"
+   ],
+   "episodes": [
+    {
+     "title": "Nö",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "fiete",
+       "mood": "neugierig",
+       "text": "Nö."
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Ich wollte nur Guten Morgen sagen."
+      },
+      {
+       "speaker": "fiete",
+       "mood": "neugierig",
+       "text": "Ach so. … Na, dann. Morgen."
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Das war doch schon ganz gut!"
+      }
+     ]
+    },
+    {
+     "title": "Das Wetter",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "fiete",
+       "mood": "neugierig",
+       "text": "Wird Regen."
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Woran siehst du das? An den Möwen? An den Wolken?"
+      },
+      {
+       "speaker": "fiete",
+       "mood": "geruehrt",
+       "text": "Hab Wäsche draußen."
+      }
+     ]
+    },
+    {
+     "title": "Der Pullover",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "fiete",
+       "mood": "geruehrt",
+       "text": "Den Pullover hat meine Frau gestrickt. Der hat ein Loch am Ellenbogen. Da guck ich manchmal durch."
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Was siehst du da?"
+      },
+      {
+       "speaker": "fiete",
+       "mood": "geruehrt",
+       "text": "Den Ellenbogen. … Und sie. Wie sie schimpft, dass da ein Loch ist."
+      }
+     ]
+    },
+    {
+     "title": "Drei Schritte",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "fiete",
+       "mood": "neugierig",
+       "text": "Der Hinnerk kommt jetzt jeden Sonntag. Bleibt bis Montag. Redet die ganze Zeit."
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Stört dich das?"
+      },
+      {
+       "speaker": "fiete",
+       "mood": "geruehrt",
+       "text": "Furchtbar. Letzten Sonntag war er erkältet. Da war es so still. Nächstes Mal hol ich ihn ab."
+      }
+     ]
+    },
+    {
+     "title": "Der Kapitän der Badewanne",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "fiete",
+       "mood": "stolz",
+       "text": "Ich war auch mal Kapitän. Sieben Jahre alt. Badewanne. Mannschaft: eine Ente."
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Und wohin ging die Fahrt?"
+      },
+      {
+       "speaker": "fiete",
+       "mood": "froehlich",
+       "text": "Bis das Wasser kalt war. Dann war Meuterei."
+      }
+     ]
+    },
+    {
+     "title": "Reparieren",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "fiete",
+       "mood": "neugierig",
+       "text": "Heutzutage schmeißen sie alles weg. Nur weil es kaputt ist."
+      },
+      {
+       "speaker": "fiete",
+       "mood": "geruehrt",
+       "text": "Kaputt ist doch erst der Anfang. Ab da kann man was dran machen."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Gilt das auch für Brüder?"
+      },
+      {
+       "speaker": "fiete",
+       "mood": "geruehrt",
+       "text": "… Reich mir mal den Hammer."
+      }
+     ]
+    },
+    {
+     "title": "Gute Nacht am Steg",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "fiete",
+       "mood": "geruehrt",
+       "text": "Jeden Abend sag ich dem Meer Gute Nacht. Es antwortet nie."
+      },
+      {
+       "speaker": "fiete",
+       "mood": "froehlich",
+       "text": "Aber es ist morgens immer noch da. Mehr Antwort braucht man nicht."
+      }
+     ]
+    },
+    {
+     "title": "Ein ganzer Satz",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "fiete",
+       "mood": "neugierig",
+       "text": "Heike. Ich sag das jetzt einmal. Dann nie wieder. Hör gut zu."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Ich höre."
+      },
+      {
+       "speaker": "fiete",
+       "mood": "geruehrt",
+       "text": "Ist schön, wenn du kommst."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Ach, Fiete …"
+      },
+      {
+       "speaker": "fiete",
+       "mood": "neugierig",
+       "text": "So. Das war's. Und jetzt schnack nicht so viel, der Fisch wird kalt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "linnea",
+   "name": "Linnea",
+   "chapter": 39,
+   "text": "Passt in eine Teetasse und hat Platz für alle Geschichten.",
+   "gifts": [
+    "traumbeere",
+    "honigkuchen",
+    "mondbeere",
+    "zuckerwatteeis"
+   ],
+   "episodes": [
+    {
+     "title": "Zu klein für die Tür",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "linnea",
+       "mood": "neugierig",
+       "text": "Bei den Menschen ist alles so groß! Ich habe heute eine Stunde gebraucht, um in ein Marmeladenglas zu fallen!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "ueberrascht",
+       "text": "Du bist hineingefallen?"
+      },
+      {
+       "speaker": "linnea",
+       "mood": "froehlich",
+       "text": "Nein, geklettert. Aber gefallen klingt besser."
+      }
+     ]
+    },
+    {
+     "title": "Fliegen im Regen",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "linnea",
+       "mood": "geruehrt",
+       "text": "Bei Regen kann ich nicht fliegen. Ein Tropfen ist für mich wie für dich ein Kürbis."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Dann komm unter meinen Hut."
+      },
+      {
+       "speaker": "linnea",
+       "mood": "froehlich",
+       "text": "Hier drinnen riecht es nach Erdbeeren und Nachdenken."
+      }
+     ]
+    },
+    {
+     "title": "Zaubern üben",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "linnea",
+       "mood": "stolz",
+       "text": "Ich kann schon zaubern! Schau! Eins, zwei, drei!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Es ist nichts passiert."
+      },
+      {
+       "speaker": "linnea",
+       "mood": "geruehrt",
+       "text": "Doch. Du hast hingeschaut. Großmutter sagt, das ist der schwierigste Teil."
+      }
+     ]
+    },
+    {
+     "title": "Wer wach bleibt",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "linnea",
+       "mood": "geruehrt",
+       "text": "Als alle geschlafen haben, war ich so allein. Ich habe jedem Gute Nacht gesagt. Zweihundertsieben Mal. Damit keiner denkt, ich hätte ihn vergessen."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Und wer hat dir Gute Nacht gesagt?"
+      },
+      {
+       "speaker": "linnea",
+       "mood": "geruehrt",
+       "text": "… Niemand."
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Gute Nacht, Linnea."
+      },
+      {
+       "speaker": "linnea",
+       "mood": "geruehrt",
+       "text": "Darf ich das noch mal hören?"
+      }
+     ]
+    },
+    {
+     "title": "Der Führerschein",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "linnea",
+       "mood": "froehlich",
+       "text": "Jonas hat mir einen Wagen gebaut! Aus einer Walnuss! Frau Schnecke zieht ihn!"
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Und wie schnell seid ihr?"
+      },
+      {
+       "speaker": "linnea",
+       "mood": "stolz",
+       "text": "Wir haben gestern ein Gänseblümchen überholt!"
+      }
+     ]
+    },
+    {
+     "title": "Wünsche",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "linnea",
+       "mood": "neugierig",
+       "text": "Alle fragen immer, ob ich Wünsche erfüllen kann."
+      },
+      {
+       "speaker": "heike",
+       "mood": "neugierig",
+       "text": "Und? Kannst du?"
+      },
+      {
+       "speaker": "linnea",
+       "mood": "froehlich",
+       "text": "Nur kleine. Einer hat sich gewünscht, dass ihm jemand den Rücken kratzt. Das hat ganz schön gedauert."
+      }
+     ]
+    },
+    {
+     "title": "Die Lieblingsgeschichte",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "linnea",
+       "mood": "neugierig",
+       "text": "Erzählst du mir noch einmal die mit der Marmelade in der Flasche?"
+      },
+      {
+       "speaker": "heike",
+       "mood": "froehlich",
+       "text": "Die kennst du doch schon auswendig!"
+      },
+      {
+       "speaker": "linnea",
+       "mood": "geruehrt",
+       "text": "Ja. Darum ja."
+      }
+     ]
+    },
+    {
+     "title": "Mein zweiter Name",
+     "chapter": 0,
+     "lines": [
+      {
+       "speaker": "linnea",
+       "mood": "geruehrt",
+       "text": "Heike? Feen haben zwei Namen. Tante Flora hat dir ihren schon verraten, stimmt's?"
+      },
+      {
+       "speaker": "heike",
+       "mood": "geruehrt",
+       "text": "Ja. Er weht in meinem Garten."
+      },
+      {
+       "speaker": "linnea",
+       "mood": "geruehrt",
+       "text": "Ich habe meinen noch niemandem gesagt. Weil ich noch gar keinen habe. Man bekommt ihn erst, wenn man weiß, wohin man gehört."
+      },
+      {
+       "speaker": "linnea",
+       "mood": "froehlich",
+       "text": "Und heute Morgen war er da. Einfach so. Neben dem Frühstück. Komm mal näher …"
       }
      ]
     }

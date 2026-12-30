@@ -167,6 +167,76 @@
    "title": "Wie früher",
    "start": "Ich hätte solche Lust auf etwas, das nach zu Hause schmeckt.",
    "done": "Genau so. Ein bisschen schief und voller Liebe."
+  },
+  {
+   "giver": "mathilde",
+   "type": "collect",
+   "title": "Mathildes Obstkorb",
+   "start": "Kindchen, mein Korb ist leer, und mit leerem Korb laufe ich schief.",
+   "done": "So. Jetzt laufe ich wieder gerade. Na ja. Fast."
+  },
+  {
+   "giver": "mathilde",
+   "type": "craft",
+   "title": "Für den Berg",
+   "start": "Ich muss heute noch über den Berg. Mit nichts im Magen? Das kannst du mir nicht antun!",
+   "done": "Ich nehme die Hälfte für unterwegs. Und die andere Hälfte jetzt."
+  },
+  {
+   "giver": "pauline",
+   "type": "order",
+   "title": "Eilige Zustellung",
+   "start": "Heike! Alle fragen, wann deine Lieferungen kommen! Und ich bin nur eine! Mit zwei Luisen!",
+   "done": "Zugestellt! Und ich habe nur EINE Hecke mitgenommen!"
+  },
+  {
+   "giver": "pauline",
+   "type": "sell",
+   "title": "Paketwetter",
+   "start": "Bei schönem Wetter verschicken alle Pakete. Hilfst du mir, die Körbe voll zu machen?",
+   "done": "Luise quietscht schon vor Freude! Oder wegen der Kette. Danke!"
+  },
+  {
+   "giver": "enno",
+   "type": "fish",
+   "title": "Weiter als elf",
+   "start": "Ich will heute mehr Fische fangen als elf! Aber ab elf brauche ich Hilfe beim Zählen!",
+   "done": "Das waren ja VIEL mehr! Ich habe zweimal bis elf gezählt und dann noch ein bisschen!"
+  },
+  {
+   "giver": "enno",
+   "type": "collect",
+   "title": "Schätze suchen",
+   "start": "Ich sammle Schätze! Schätze sind Sachen, die man mag. Bringst du mir welche?",
+   "done": "Boah! Die kommen in den Stiefel! Kalle passt darauf auf!"
+  },
+  {
+   "giver": "fiete",
+   "type": "fish",
+   "title": "Fisch",
+   "start": "Brauch Fisch.",
+   "done": "Guter Fisch."
+  },
+  {
+   "giver": "fiete",
+   "type": "craft",
+   "title": "Nix Besonderes",
+   "start": "Hätt gern was Warmes. Muss nix Besonderes sein. … Kann aber.",
+   "done": "Hm. War was Besonderes. Sag's keinem."
+  },
+  {
+   "giver": "linnea",
+   "type": "harvest",
+   "title": "Ein Blütenbett",
+   "start": "Mein Bett ist verwelkt! Das passiert, wenn man in Blumen schläft. Hilfst du mir, ein neues zu machen?",
+   "done": "Es ist so weich! Und wenn ich mich umdrehe, duftet es!"
+  },
+  {
+   "giver": "linnea",
+   "type": "water",
+   "title": "Der leise Regen",
+   "start": "Wenn du gießt, setze ich mich manchmal heimlich unter ein Blatt. Das klingt so schön. Gießt du heute ein bisschen mehr?",
+   "done": "Das war das schönste Konzert der Woche! Ich bin nur ein kleines bisschen nass."
   }
  ],
  "daily": [

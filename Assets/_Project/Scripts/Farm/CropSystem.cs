@@ -32,6 +32,7 @@ namespace HeikesMaerchenhof
         {
             float s = c.seconds;
             if (c.magic && (zone == 3 || zone == 6)) s *= 0.8f;
+            if (c.magic && zone == 12) s *= 0.75f;
             return Mathf.Max(5, Mathf.RoundToInt(s));
         }
 
@@ -133,6 +134,7 @@ namespace HeikesMaerchenhof
             float n = c.yieldAmount * (o.id == "plot_2x2" ? 3f : o.id == "plot_1x2" ? 1.75f : 1f);
             if (o.zone == 2 && c.berry || o.zone == 7 && !c.berry && !c.magic) n *= 1.15f;
             if (c.magic && (o.zone == 3 || o.zone == 6)) n *= 1.15f;
+            if (c.magic && o.zone == 12) n *= 1.25f;
             if (o.doubled) n *= 2f;
             int whole = Mathf.FloorToInt(n + 0.001f);
             return roll && Random.value < n - whole ? whole + 1 : whole;

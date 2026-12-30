@@ -313,6 +313,105 @@
      "text": "Na, dann haben wir ja etwas zu tun. Oma hat schon Kuchen in den Ofen geschoben."
     }
    ]
+  },
+  {
+   "id": 11,
+   "name": "Die Muschelbucht",
+   "level": 62,
+   "cost": 130000,
+   "text": "Wo der Bach endlich ankommt und das Land aufhört.",
+   "bonus": "Im Meer beißen besondere Fische, und Tiere schenken dir hier 20 % mehr.",
+   "parcelCost": 15000,
+   "parcelLevel": 62,
+   "needs": 8,
+   "chapter": 31,
+   "finds": [
+    "strandrose",
+    "hering",
+    "schwanenfeder",
+    "lavendel",
+    "margerite",
+    "muschel"
+   ],
+   "hello": [
+    {
+     "speaker": "erzaehler",
+     "mood": "ueberrascht",
+     "text": "Hinter der letzten Düne hört das Land einfach auf. Und dann kommt nur noch Blau."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "neugierig",
+     "text": "Heike? Ist das alles Wasser? Wer hat denn da den Hahn nicht zugedreht?"
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Das ist das Meer, Pünktchen. Hör mal, wie es atmet."
+    },
+    {
+     "speaker": "enno",
+     "mood": "stolz",
+     "text": "Hier könnt ihr bauen, so viel ihr wollt! Es ist bloß ein bisschen zugewachsen! Mit Sand!"
+    },
+    {
+     "speaker": "fiete",
+     "mood": "neugierig",
+     "text": "Und wer mit Schuhen in mein Haus kommt, der fegt."
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Das Feental",
+   "level": 78,
+   "cost": 190000,
+   "text": "Man findet es nur mit geschlossenen Augen.",
+   "bonus": "Magische Pflanzen wachsen hier 25 % schneller und tragen 25 % mehr.",
+   "parcelCost": 20000,
+   "parcelLevel": 78,
+   "needs": 8,
+   "chapter": 39,
+   "finds": [
+    "traumbeere",
+    "feenorchidee",
+    "mondbeere",
+    "regenbogenstaub",
+    "wolkenwolle",
+    "zuckerwatte"
+   ],
+   "hello": [
+    {
+     "speaker": "erzaehler",
+     "mood": "geruehrt",
+     "text": "Rosa Bäume, Nebel wie Zuckerwatte und eine Stille, die ganz leise schnarcht."
+    },
+    {
+     "speaker": "linnea",
+     "mood": "froehlich",
+     "text": "Das hier ist das Feental. Eigentlich ist es viel lauter. Bitte entschuldigt."
+    },
+    {
+     "speaker": "heike",
+     "mood": "geruehrt",
+     "text": "Es ist wunderschön, Linnea. Wie ein Traum, aus dem man nicht aufwachen möchte."
+    },
+    {
+     "speaker": "flora",
+     "mood": "geruehrt",
+     "text": "Eben, Heike. Eben."
+    },
+    {
+     "speaker": "puenktchen",
+     "mood": "neugierig",
+     "text": "Darf man hier etwas pflanzen? Oder ist das dann im Traum weg?"
+    },
+    {
+     "speaker": "linnea",
+     "mood": "froehlich",
+     "text": "Es ist dann in ALLEN Träumen!"
+    }
+   ]
   }
  ],
  "repairs": [
@@ -360,6 +459,24 @@
    "level": 34,
    "items": [],
    "text": "Eine neue Linse, damit der Himmel wieder näher rückt."
+  },
+  {
+   "id": "fischerhaus",
+   "name": "Fietes Fischerhaus",
+   "zone": 11,
+   "cost": 60000,
+   "level": 62,
+   "items": [],
+   "text": "Links ein neues Dach, rechts ein neues Dach und in der Mitte zwei Brüder."
+  },
+  {
+   "id": "feenbaum",
+   "name": "Der Feenbaum",
+   "zone": 12,
+   "cost": 85000,
+   "level": 78,
+   "items": [],
+   "text": "Neue Treppen, sehr kleine Türen und ganz oben ein sehr großes Buch."
   }
  ]
 }

@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace HeikesMaerchenhof
 {
-    /// <summary>Erzählt „Das Geheimnis des Erdbeertals“: 28 Kapitel, 168 Aufgaben, dazu Tagebuchseiten und Freundschaften.</summary>
+    /// <summary>Erzählt „Das Geheimnis des Erdbeertals“ und wie es danach weitergeht: 48 Kapitel, 288 Aufgaben, dazu Tagebuchseiten und Freundschaften.</summary>
     public class StoryManager : MonoBehaviour
     {
         public static StoryManager Instance { get; private set; }
@@ -31,7 +31,7 @@ namespace HeikesMaerchenhof
             ForageSystem.Tick();
             QuestManager.Tick();
             CustomerOrderSystem.Tick();
-            if (!UIWindow.AnyOpen && !DialogueSystem.Busy && GameManager.Save.letterRead && !Advance() && !NewYearSystem.Tick() && !PetSystem.Tick()) MomentSystem.Tick();
+            if (!UIWindow.AnyOpen && !DialogueSystem.Busy && GameManager.Save.letterRead && !Advance() && !NewYearSystem.Tick() && !CalendarSystem.Tick() && !PostSystem.Tick() && !PetSystem.Tick()) MomentSystem.Tick();
         }
 
         /// <summary>Ein Schritt in der Geschichte, sofern einer ansteht.</summary>
@@ -91,7 +91,9 @@ namespace HeikesMaerchenhof
                 if (c.number == 10) extra = "\nDu bist jetzt die Meisterin des Erdbeertals!";
                 if (c.number == 20) extra = "\nDu bist jetzt die Hüterin des Sternensees!";
                 if (c.number == 24) extra = "\nDer Zirkus Sternenzelt kommt jetzt jeden Sommer wieder.";
-                if (c.number == 28) extra = "\nHundert Lichter brennen, und eines davon ist deins. Dein Hof lebt für immer weiter.";
+                if (c.number == 28) extra = "\nHundert Lichter brennen, und eines davon ist deins. Aber wer klopft denn da am Gartentor?";
+                if (c.number == 38) extra = "\nVom Bach bis ans Meer: Du bist jetzt das Herz des Tals!";
+                if (c.number == 48) extra = "\nDas große Buch hat keine letzte Seite. Dein Hof lebt für immer weiter, und jeden Tag schreibst du eine neue Zeile dazu.";
                 if (RewardPresenter != null) RewardPresenter("Kapitel " + c.number + " geschafft!", "„" + c.title + "“" + extra, c.rewardTaler, c.rewardStars, 0);
                 EventBus.RaiseQuests();
                 GameManager.SaveSoon();
@@ -125,7 +127,7 @@ namespace HeikesMaerchenhof
     /// <summary>Hofgeschichten: kleine Augenblicke, die zwischendurch von selbst passieren, wenn gerade nichts anderes ansteht.</summary>
     public static class MomentSystem
     {
-        private const int First = 480, Between = 1200;
+        private const int First = 480, Between = 1500;
 
         public static bool Seen(string id) { return GameManager.Save.moments.Contains(id); }
 
@@ -137,7 +139,7 @@ namespace HeikesMaerchenhof
             return m.helpers.TrueForAll(HelperSystem.IsHired) && m.pets.TrueForAll(p => PetSystem.State(p) != null);
         }
 
-        /// <summary>Etwa alle zwanzig Minuten eine Geschichte, nie zwei hintereinander.</summary>
+        /// <summary>Etwa alle fünfundzwanzig Minuten eine Geschichte, nie zwei hintereinander.</summary>
         public static bool Tick()
         {
             SaveData s = GameManager.Save;
@@ -171,10 +173,10 @@ namespace HeikesMaerchenhof
         }
     }
 
-    /// <summary>Freundschaft mit den Bewohnern: Geschenke, Gefallen und je vier kleine Geschichten.</summary>
+    /// <summary>Freundschaft mit den Bewohnern: Geschenke, Gefallen und je acht kleine Geschichten.</summary>
     public static class FriendshipSystem
     {
-        public static readonly int[] Steps = { 2, 5, 9, 14 };
+        public static readonly int[] Steps = { 2, 5, 9, 14, 20, 27, 35, 44 };
 
         public static FriendState State(string id) { return GameManager.Save.friends.Find(f => f.id == id); }
 
@@ -194,7 +196,7 @@ namespace HeikesMaerchenhof
             if (!CanGift(id) || !f.gifts.Contains(item) || !InventoryManager.Remove(item, 1)) return false;
             State(id).lastGiftDay = GameTime.Today;
             AddHeart(id);
-            LevelSystem.AddEp(Mathf.Max(5, LevelSystem.Needed(GameManager.Save.level) / 40));
+            LevelSystem.AddEp(Mathf.Max(5, LevelSystem.Worth(GameManager.Save.level) / 40));
             GameManager.SaveSoon();
             return true;
         }
@@ -211,7 +213,7 @@ namespace HeikesMaerchenhof
         public static bool EpisodeReady(string id)
         {
             FriendState s = State(id);
-            return s != null && s.episodes < Steps.Length && s.hearts >= Steps[s.episodes];
+            return s != null && s.episodes < Steps.Length && s.hearts >= Steps[s.episodes] && GameManager.Save.chapter > GameDatabase.Friend(id).episodes[s.episodes].chapter;
         }
 
         public static void PlayEpisode(string id, Action done)
@@ -223,7 +225,7 @@ namespace HeikesMaerchenhof
             {
                 s.episodes++;
                 GameManager.Earn(0, 1 + s.episodes);
-                LevelSystem.AddEp(LevelSystem.Needed(GameManager.Save.level) / 12);
+                LevelSystem.AddEp(LevelSystem.Worth(GameManager.Save.level) / 12);
                 if (StoryManager.RewardPresenter != null) StoryManager.RewardPresenter("Freundschaft", "„" + e.title + "“", 0, 1 + s.episodes, 0);
                 GameManager.SaveSoon();
                 if (done != null) done();

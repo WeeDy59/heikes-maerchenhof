@@ -5,7 +5,7 @@ using UnityEngine.UI;
 
 namespace HeikesMaerchenhof
 {
-    /// <summary>Freundschaftsbuch: täglich ein kleines Geschenk, vier Geschichten je Person.</summary>
+    /// <summary>Freundschaftsbuch: täglich ein kleines Geschenk, acht Geschichten je Person.</summary>
     public class FriendsUI : UIWindow
     {
         public static FriendsUI Instance { get; private set; }
@@ -15,6 +15,7 @@ namespace HeikesMaerchenhof
         private RectTransform content, side;
         private ScrollRect scroll;
         private string selected = "fridolin";
+        private int part = -1;
 
         protected override void Awake() { Instance = this; }
 
@@ -24,7 +25,7 @@ namespace HeikesMaerchenhof
             side = UIFactory.Rect("Freund", frame, 290, -34, 960, 750);
         }
 
-        public void OpenFor(string id) { selected = id; Open(); }
+        public void OpenFor(string id) { selected = id; part = -1; Open(); }
 
         public override void Refresh()
         {
@@ -50,7 +51,7 @@ namespace HeikesMaerchenhof
                 var b = card.gameObject.AddComponent<Button>();
                 b.targetGraphic = card;
                 card.gameObject.AddComponent<CozyButton>();
-                b.onClick.AddListener(() => { selected = f.id; Refresh(); });
+                b.onClick.AddListener(() => { selected = f.id; part = -1; Refresh(); });
             }
             UIFactory.SetHeight(content, 10 + all.Count * 152);
             Side();
@@ -63,7 +64,7 @@ namespace HeikesMaerchenhof
             if (f == null) return;
             UIFactory.Panel(side, "ui_card", 0, 0, 970, 750, false);
             bool known = FriendshipSystem.IsKnown(f.id);
-            Image face = UIFactory.Image("Bild", side, "portrait_" + f.id + (known ? "_froehlich" : "_neugierig"), -300, 170, 330, 370);
+            Image face = UIFactory.Image("Bild", side, "portrait_" + f.id + (known ? "_froehlich" : "_neugierig"), -300, 204, 300, 322);
             if (!known)
             {
                 face.color = new Color(0.25f, 0.18f, 0.16f, 0.55f);
@@ -71,18 +72,31 @@ namespace HeikesMaerchenhof
                 return;
             }
             FriendState s = FriendshipSystem.State(f.id);
-            UIFactory.Text(side, f.name, 160, 300, 560, 60, 42, TextAlignmentOptions.Center, true);
-            UIFactory.Text(side, f.text, 160, 200, 560, 130, 27).color = UIFactory.InkSoft;
+            UIFactory.Text(side, f.name, 160, 316, 560, 60, 42, TextAlignmentOptions.Center, true);
+            UIFactory.Text(side, f.text, 160, 222, 560, 120, 27).color = UIFactory.InkSoft;
             int step = s.episodes;
-            UIFactory.Bar bar = UIFactory.Progress(side, 160, 96, 500, 46, "ui_bar_fill", 25);
-            if (step < 4) bar.Set(s.hearts / (float)FriendshipSystem.Steps[step], Mathf.Min(s.hearts, FriendshipSystem.Steps[step]) + " von " + FriendshipSystem.Steps[step] + " Herzen");
+            UIFactory.Bar bar = UIFactory.Progress(side, 160, 122, 500, 46, "ui_bar_fill", 25);
+            if (step < FriendshipSystem.Steps.Length) bar.Set(s.hearts / (float)FriendshipSystem.Steps[step], Mathf.Min(s.hearts, FriendshipSystem.Steps[step]) + " von " + FriendshipSystem.Steps[step] + " Herzen");
             else bar.Set(1f, "Freunde fürs Leben");
-            for (int i = 0; i < 4; i++)
+            if (part < 0) part = step < 4 ? 0 : 1;
+            for (int i = 0; i < 2; i++)
+            {
+                int p = i;
+                Image t = UIFactory.Panel(side, part == i ? "ui_tab_on" : "ui_tab", i == 0 ? -232 : 232, 26, 440, 66);
+                var tb = t.gameObject.AddComponent<Button>();
+                tb.targetGraphic = t;
+                t.gameObject.AddComponent<CozyButton>();
+                tb.onClick.AddListener(() => { part = p; Side(); });
+                TextMeshProUGUI l = UIFactory.Text(t.transform, i == 0 ? "Geschichten 1 bis 4" : "Geschichten 5 bis 8", 0, 0, 400, 44, 26, TextAlignmentOptions.Center, true);
+                if (part != i) l.color = UIFactory.Cream;
+            }
+            for (int i = part * 4; i < part * 4 + 4; i++)
             {
                 int n = i;
+                bool later = i >= step && GameManager.Save.chapter <= f.episodes[i].chapter;
                 bool read = i < step;
                 bool ready = i == step && FriendshipSystem.EpisodeReady(f.id);
-                Button b = UIFactory.Button(side, ready ? "ui_btn_gold" : read ? "ui_btn_wood" : "ui_btn_grey", read || ready ? f.episodes[i].title : "Geschichte " + (i + 1), i % 2 == 0 ? -232 : 232, -72 - i / 2 * 92, 446, 82, () =>
+                Button b = UIFactory.Button(side, ready ? "ui_btn_gold" : read ? "ui_btn_wood" : "ui_btn_grey", read || ready ? f.episodes[i].title : later ? "Nach Kapitel " + f.episodes[i].chapter : "Geschichte " + (i + 1), i % 2 == 0 ? -232 : 232, -58 - i % 4 / 2 * 90, 446, 82, () =>
                 {
                     Close();
                     if (n < s.episodes) DialogueSystem.Play(f.episodes[n].title, f.episodes[n].lines);
@@ -91,13 +105,13 @@ namespace HeikesMaerchenhof
                 b.interactable = read || ready;
             }
             bool can = FriendshipSystem.CanGift(f.id);
-            UIFactory.Text(side, can ? "Heute etwas schenken? Darüber freut sich " + f.name + " besonders:" : "Das heutige Geschenk hat große Freude gemacht. Morgen wieder!", 0, -236, 900, 42, 26);
+            UIFactory.Text(side, can ? "Heute etwas schenken? Darüber freut sich " + f.name + " besonders:" : "Das heutige Geschenk hat große Freude gemacht. Morgen wieder!", 0, -218, 900, 42, 26);
             for (int i = 0; i < f.gifts.Count; i++)
             {
                 string g = f.gifts[i];
                 int have = InventoryManager.Count(g);
                 float x = (i - (f.gifts.Count - 1) * 0.5f) * 150;
-                Image card = UIFactory.Panel(side, "ui_card_sel", x, -312, 136, 104);
+                Image card = UIFactory.Panel(side, "ui_card_sel", x, -306, 136, 104);
                 Image pic = UIFactory.Image(g, card.transform, "item_" + g, -20, 0, 80, 76);
                 if (have == 0 || !can) pic.color = new Color(1, 1, 1, 0.45f);
                 UIFactory.Text(card.transform, have.ToString(), 42, -20, 50, 34, 26);

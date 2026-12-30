@@ -1,0 +1,462 @@
+## 39 | Ein Licht, das stolpert | 77 | Heikes Hauptwiese
+I
+e+ Auf Heikes Küchentisch, zwischen Zuckerdose und Kerze, sitzt eine sehr kleine Fee in einer Teetasse und wärmt sich die Füße.
+l~ Linnea. Du bist ja ganz allein geflogen. Den ganzen weiten Weg.
+t~ Nicht ganz geflogen, Tante Flora. Ein Stück bin ich gefallen. Aber in die richtige Richtung.
+o* TANTE? Flora ist eine TANTE?
+l~ Ich komme aus dem Feental, Lotte. Hinter dem Pilzwald, hinter dem Nebel, hinter dem letzten Schlaflied. Ich habe nur nie davon erzählt.
+Q Eine Suppe für eine Fee | berta | craft:erbsensuppe:3, craft:honigkuchen:5
+b* Die ist ja noch dünner als alle anderen zusammen! Womit füttert man so etwas?
+t? Mit einer Geschichte. Aber Suppe geht auch.
+b! Eine Erbse! Eine einzige Erbse hat sie geschafft!
+--
+t+ Danke. Jetzt bin ich so rund, dass ich gerade fliege. Vorher bin ich immer im Kreis geflogen.
+Q Das Tal, das einschläft | linnea | craft:kamillentee:6, harvest:lavendel:60
+t~ Bei uns schlafen alle ein. Erst die Glockenblumen. Dann die Schmetterlinge, mitten in der Luft. Und gestern sogar Großmutter Morgentau. Mit dem Löffel in der Hand.
+h? Sind sie krank?
+t~ Nein. Es erzählt nur niemand mehr Geschichten. Feen leben doch davon.
+--
+l~ Früher kamen Menschen ins Feental und erzählten. Dann vergaßen sie den Weg. Und eine von uns ging los, um neue Geschichten zu holen. Sie hat versprochen, bald wiederzukommen.
+h~ Das warst du, Flora.
+Q Floras Schuhe | flora | craft:lavendelsaeckchen:6, pet:35
+l~ Ich wollte ja zurück. Aber erst wollte ich noch eine Geschichte hören. Und noch eine. Und dann hatte ich Schuhe an, Heike. Und Freunde.
+l~ Ich habe mich geschämt. Und je länger man sich schämt, desto weiter wird der Weg.
+h~ Hinnerk hat vierzig Jahre für drei Schritte gebraucht. Du bist noch gut in der Zeit.
+--
+l~ Du hast recht. Ich ziehe die Schuhe an. Die sind schließlich dafür da.
+Q Beeren, von denen man träumt | linnea | harvest:traumbeere:24, plant:traumbeere:8
+t+ Ich habe Traumbeeren mitgebracht. Wer davon isst, findet das Feental. Allerdings nur mit geschlossenen Augen.
+p? Mit geschlossenen Augen fliegen? Das habe ich schon probiert. Da war ein Fenster.
+--
+p! Ich habe eine gegessen! Ich habe einen rosa Baum gesehen! Und ganz viele Leute, die schnarchen!
+t* Das ist es! Das ist zu Hause!
+Q Der Weg mit geschlossenen Augen | puenktchen | level:78, zone:12
+e~ Alle halten sich an den Händen. Alle machen die Augen zu. Pünktchen sitzt auf Heikes Schulter und blinzelt nur ein ganz kleines bisschen.
+h? Riecht ihr das? Wie … wie Kinderzimmer. Kurz vor dem Einschlafen.
+--
+e~ Als Heike die Augen öffnet, stehen rosa Bäume um sie herum. Und es ist so still, dass man die Blütenblätter fallen hört.
+Q Auf Zehenspitzen | lotte | clear:6, water:70
+o? Warum flüstern wir eigentlich? Wir WOLLEN sie doch wecken!
+h* Stimmt.
+o! HALLO! AUFWACHEN! FRÜHSTÜCK!
+--
+e+ Ein einziges Gänseblümchen öffnet ein Auge, gähnt und dreht sich auf die andere Seite.
+O
+t~ So geht es nicht. Man muss ihnen einen Grund geben.
+h? Einen Grund zum Aufwachen?
+t~ Ja. Sie wollen wissen, wie es weitergeht.
+## 40 | Das schlafende Tal | 79 | Das Feental
+I
+e~ Im Feental schläft alles. Eine Schnecke schläft mitten im Schritt. Ein Bach schläft und gluckst dabei. Und in jeder zweiten Blüte liegt jemand und schnarcht sehr leise und sehr melodisch.
+p* Da! Ein Schmetterling! Der hängt einfach in der Luft!
+t+ Das ist Onkel Falter. Er wollte nur kurz blinzeln.
+Q Der Feenbaum | jonas | repair:feenbaum:1
+j~ So einen Baum hab ich noch nie gesehen. Der ist hohl. Und trotzdem lebt er. Mit Türen drin. Ganz kleinen.
+j? Die Treppe ist morsch und das Dach voller Laub. Ich brauche kleineres Werkzeug. Viel kleineres.
+--
+j! Ich habe mit einer Stecknadel genagelt und mit einer Nagelfeile gehobelt. Schönste Arbeit meines Lebens. Und keiner hat mir reingeredet. Alle geschlafen.
+Q Decken für zweihundert Blüten | clara | craft:alpakadecke:4, craft:wollschal:6
+c+ Wer schläft, der friert! Aus einer Alpakadecke werden fünfzig Feendecken! Ich habe es ausgerechnet!
+c? Wem stelle ich die in Rechnung? … Ach was. Ich schreibe es in den Schnee.
+--
+c~ Eine von ihnen hat im Schlaf gelächelt. Das nehme ich als Anzahlung.
+Q Ein Häuschen auf deinem Hof | linnea | build:deko_feenhaus:1, craft:honigkerze:7
+t? Darf ich bei dir wohnen, Heike? Nur solange alle schlafen? Es ist ein bisschen unheimlich, wenn man als Einzige wach ist.
+h~ Natürlich darfst du das. Und danach auch.
+--
+t+ Es hat eine Tür! Und ein Fenster! Und wenn ich winke, kann mich Pünktchen von seiner Veranda aus sehen!
+Q Das leere Buch | aurelius | level:80, harvest:sternenblume:50
+a* Verehrteste! Im Feenbaum, ganz oben! Ein Buch! So groß wie eine Tür!
+a? Ich habe jede Seite betrachtet. Mit Lupe, bei Kerzenschein und kopfüber. Es steht NICHTS darin!
+--
+t~ Das ist das Märchenbuch. Früher war es voll. Aber Geschichten, die keiner mehr erzählt, die verblassen.
+Q Ein Pult für das große Buch | jonas | build:deko_riesenbuch:1, collect:walnuss:20
+j+ Leere Seiten sind nicht schlimm. Ein leeres Brett ist auch nicht schlimm. Man muss nur anfangen.
+j? Ich baue ein Pult. Eins für dort und eins für deinen Hof. Falls dir beim Gießen was einfällt.
+--
+h? Mir? Jonas, ich schreibe doch keine Märchen. Ich ziehe Karotten aus der Erde.
+j~ Hm. Ist kein großer Unterschied.
+Q Drei Wörter | lotte | craft:traumbeergelee:3
+o? Heike? Wie fangen Märchen an?
+h+ Na, das weißt du doch. „Es war einmal …“
+--
+e* Ein Klingen geht durch das Tal. Ganz fein. Und direkt neben Lottes Schuh macht eine kleine blaue Blume die Augen auf.
+O
+t* Sie ist wach! Frau Vergissmeinnicht ist WACH!
+e+ Die kleine Blume schaut Lotte an, sehr aufmerksam, und wartet.
+o? Was will sie denn?
+t~ Sie will wissen, wie es weitergeht.
+o~ Oh. … Oh! Heike! Wir brauchen Geschichten! GANZ viele!
+## 41 | Es war einmal | 81 | Das Feental
+I
+f! Geschichten? Sagt das doch gleich! Ich habe achtzig Jahre davon!
+b+ Und davon sind mindestens drei wahr.
+f! VIER!
+h+ Dann fangen wir an. Jeder erzählt eine. Und wir schauen, wer aufwacht.
+Q Der Müller und der Wind | fridolin | harvest:traumweizen:40, craft:bauernbrot:10
+f~ Es war einmal ein Müller, der hatte den Wind zum Freund. Aber der Wind war nie zu Hause. Da baute der Müller ihm vier Stühle und stellte sie im Kreis auf.
+f~ Und der Wind setzte sich, erst auf den einen, dann auf den nächsten und immer so weiter. Und so ist die erste Mühle entstanden.
+--
+e* Der Bach macht die Augen auf und beginnt zu fließen. Elf Feen setzen sich auf und fragen, ob noch Brot da ist.
+Q Die kürzeste Geschichte der Welt | jonas | build:deko:72, craft:rosenkranz:4
+j? Muss ich?
+o! Ja!
+j~ Na gut. Es war einmal ein Schreiner. Dann kam Berta. Ende.
+--
+e~ Ein ganzes Beet Rosen wacht auf. Die Schnecke auch. Sie weint.
+b~ „Dann kam Berta.“ Komm her, du.
+Q Der Kapitän und die Meerjungfrau | hinnerk | fish:30, craft:muschelkette:3
+k! Es war einmal ein Kapitän, der hat eine Meerjungfrau gefangen! Mit bloßen Händen! Sie war dreißig Meter lang!
+i? War sie nicht.
+k? Zwanzig.
+i? Es war ein Stiefel, Hinnerk.
+--
+e+ Die Schmetterlinge wachen auf, weil sie so lachen müssen. Onkel Falter fällt vor Schreck ins Moos.
+Q Das Märchen vom Preis | clara | sell:150, order:18
+c+ Es war einmal eine Händlerin, die verkaufte alles, was sie hatte. Zuletzt nur noch ihr Lächeln. Und das Seltsame war: Je mehr sie davon weggab, desto mehr lag am Abend in der Kasse.
+--
+t* Das Glühwürmchenregiment ist wach! Alle vierzig! Sie wollen wissen, was ein Lächeln kostet!
+c+ Für euch? Heute umsonst!
+Q Zwei Pantoffeln | aurelius | level:82, craft:mondscheintee:5
+a? Es waren einmal zwei linke Pantoffeln. Beide suchten den rechten. Sie suchten auf dem Mars, sie suchten auf der Venus …
+p? Und? Haben sie ihn gefunden?
+a~ Nein. Aber sie stellten fest, dass sie sehr gut nebeneinanderpassten.
+--
+e~ Drei Sternschnuppen, die auf einem Ast geschlafen haben, wachen auf und klatschen.
+Q Und dann kam der Hunger | puenktchen | craft:erdbeermarmelade:10, harvest:walderdbeere:100
+p! Es war einmal ein Vogel. Der war sehr mutig und sehr schön. Und er hatte Hunger. Da aß er einen Krümel. Und dann noch einen. Und dann …
+h? Pünktchen, wie lange geht das?
+p+ Es waren sehr viele Krümel!
+--
+t+ Der ganze Westhang ist wach! Die sagen allerdings, sie brauchen jetzt Frühstück.
+O
+e+ Am Abend summt das halbe Feental. In jeder Blüte sitzt jemand und tuschelt.
+t~ Und schau, Heike! Im Buch! Da steht etwas! Sechs Seiten sind voll!
+e? Doch als die Sonne untergeht, klappt neben Heike eine Blüte wieder zu. Dann noch eine. Dann zehn.
+h* Aber wir haben ihnen doch Geschichten erzählt!
+## 42 | Das kleinste Wort | 83 | Das Feental
+I
+t~ Sie sind wieder eingeschlafen. Fast alle. Nur Frau Vergissmeinnicht ist noch wach. Aber die kann auch nichts vergessen.
+a? Rätselhaft! Ich habe Tabellen angelegt! Elf Geschichten! Und jedes Mal, exakt nach dem letzten Wort, beginnen sie zu gähnen!
+h? Nach dem letzten Wort? Was war denn das letzte Wort?
+o* … „Ende“.
+Q Eine Stimme aus dem Kelch | flora | harvest:feenorchidee:40, craft:mondscheintee:5
+l~ In der größten Blüte schläft Großmutter Morgentau. Sie hat das Buch geschrieben. Sie wüsste, was zu tun ist.
+l? Wenn ich ihr Tee hinstelle, so wie früher … vielleicht hört sie es dampfen.
+--
+e~ „Zu heiß“, murmelt es aus dem Kelch. Dann ist es wieder still.
+l~ Das sagt sie immer. Heike! Das hat sie IMMER gesagt!
+Q Eine Geschichte in Schuhen | flora | craft:kuschelsocken:7, craft:lavendelkerze:5
+l~ Ich erzähle ihr meine. Die Geschichte, die ich mich nie zu erzählen getraut habe.
+l~ Es war einmal eine Fee, die versprach, bald wiederzukommen. Und dann fand sie es anderswo so schön, dass sie traurig wurde. Weil man nicht an zwei Orten gleichzeitig zu Hause sein kann.
+h~ Doch, Flora. Kann man. Frag mal Clara. Frag Hinnerk. Frag Mathilde.
+--
+l~ … und da merkte die Fee, dass sie gar nicht weggegangen war. Sie hatte nur das Zuhause größer gemacht.
+Q Morgentau | linnea | level:84, harvest:kristallmohn:60
+t? Ihre Augenlider haben gewackelt! Tante Flora, schnell, sag, dass du da bist!
+l~ Ich bin da, Großmutter. Ich habe mich ein wenig verspätet.
+--
+e~ Eine sehr alte, sehr zarte Stimme sagt: „Schöne Schuhe, Kind.“ Und dann, noch leiser: „Nimm das Wort heraus.“
+Q Das Wort, das weg muss | lotte | clear:5, craft:erbsensuppe:5
+o! Sie meint „Ende“! Wir müssen das ENDE herausnehmen! Aus ALLEN Geschichten!
+f? Aber eine Geschichte ohne Ende, das ist wie ein Brot ohne … ohne …
+b? Ohne Rand?
+f* Nein. Ohne Rand wäre es eigentlich ganz gemütlich.
+--
+o+ Ich habe es überall durchgestrichen. Sogar in Opas Zeitung. Und auf der Klopapierrolle.
+Q Was kommt statt Ende? | bruno | craft:traumbeergelee:4, craft:gefuellte_artischocke:5
+B? Beim Zirkus haben wir nie „Ende“ gesagt. Wenn der Vorhang fiel, dann rief die Direktorin etwas anderes.
+h? Was denn?
+B~ „Bis morgen!“ Und dann sind alle nach Hause gegangen und haben sich gefreut.
+--
+B! Probiert es aus! Aber mit Gefühl! Und mit etwas im Magen!
+Q Und wenn sie nicht gestorben sind | puenktchen | craft:schneelicht:4, pet:40
+p! Ich habe meine Geschichte noch einmal erzählt! Und am Schluss habe ich gesagt: „Und morgen hatte er WIEDER Hunger!“
+--
+t* Heike. Es ist Mitternacht. Und sie sind alle noch WACH. Sie streiten, was es wohl morgen für Krümel gibt!
+O
+l~ Darum also. Wer „Ende“ hört, der darf einschlafen. Wer „morgen“ hört, der hat einen Grund, die Augen wieder aufzumachen.
+h~ So habe ich das noch nie gesehen. Aber es stimmt. Bei mir sind es die Hühner.
+o? Heike? Darf ich dich etwas fragen? Es ist Nummer fünfhundertvierzehn.
+h+ Ich dachte, dir wären die Fragen ausgegangen!
+o~ Ja. Die hier wollte ich eigentlich behalten. … Ist schon gut. Nicht so wichtig.
+## 43 | Frage fünfhundertvierzehn | 85 | Heikes Hauptwiese
+I
+e+ Lotte hat heute noch nichts gefragt. Gar nichts. Nicht einmal, warum der Himmel oben ist.
+f? Sie hat auch ihr Brötchen nicht aufgegessen. Heike, ich mache mir Sorgen.
+p~ Sie sitzt im Kirschbaum und guckt. Einfach nur gucken! So kenne ich sie gar nicht!
+Q Der Brief unter dem Kissen | pauline | order:16, craft:kamillentee:6
+u~ Ich habe ihr letzte Woche einen Brief gebracht. Von ihren Eltern. Sie hat ihn gelesen, zusammengefaltet und gesagt: „Falsche Adresse.“
+u? Aber es war die richtige. Bei Adressen irre ich mich nie. Nur bei Hecken.
+--
+h~ Danke, Pauline. Dann gehe ich mal klettern.
+Q Im Kirschbaum | heike | collect:kirsche:30, craft:sahneeis:5
+h? Ist hier oben noch frei?
+o~ … Die Ferien sind zu Ende, Heike. Sie sind schon ganz lange zu Ende. Ich habe es nur keinem gesagt.
+o~ Mama schreibt, sie holen mich ab. Ich muss wieder in die Schule. In die Stadt. Da gibt es gar keine Hühner.
+--
+o~ Das ist die Frage. Nummer fünfhundertvierzehn: „Muss ich wirklich wieder weg?“
+h~ Ich weiß es nicht, mein Schatz. Aber ich weiß, dass du sie nicht allein beantworten musst.
+Q Fridolin schreibt einen Brief | fridolin | harvest:vergissmeinnicht:60, craft:herzapfelkuchen:4
+f~ Ich bin ihr Großvater. Ich hätte es merken müssen. Aber es war so schön, morgens ihre Füße auf der Treppe zu hören.
+f? Hilf mir mal, Heike. Wie schreibt man seinem eigenen Sohn, dass man ihn auch vermisst? Nicht nur sie?
+--
+f~ Siebenmal hab ich angefangen. Beim achten Mal hab ich einfach geschrieben: „Komm heim, Junge. Es gibt Suppe.“
+Q Rosen in allen Farben | flora | harvest:regenbogenrose:24, plant:regenbogenrose:8
+l~ Im Feental blüht eine Rose, die hat alle Farben auf einmal. Großmutter Morgentau sagt, sie wächst nur bei Leuten, die gleichzeitig lachen und weinen.
+o? Kann man das denn?
+l+ Das ist das Schwerste, was es gibt. Und das Schönste. Pflanzen wir ein paar?
+--
+o~ Ich habe gelacht, weil eine Biene geniest hat. Und geweint, weil … na ja. Da ist sie aufgegangen. Zack.
+Q Lottes letzter Tag | enno | level:86, build:deko:76, pet:40
+n~ Lotte hat gesagt, sie fährt morgen. Ich bin den ganzen Weg gerannt. Und geschwommen. Und auf Frau Petersen geritten.
+n! Dann machen wir jetzt alles, was Spaß macht! An einem Tag! Los!
+--
+n~ Ich hab ihr meinen besten Stein geschenkt. Der sieht aus wie ein Stein. Aber ein guter.
+Q Zwei Koffer | berta | craft:hochzeitssuppe:6, craft:olivenbrot:5
+b? Da kommt eine Kutsche den Hügel herunter. Mit einem Mann, der pfeift wie Fridolin. Falsch, aber fröhlich.
+b* Und ich habe nur für dreißig gekocht! Schnell, Heike! Teller!
+--
+e~ Fridolin steht in der Tür der Mühle. Sein Sohn steht davor. Es sagt niemand etwas. Aber die Mühle, die sonst nie stehen bleibt, bleibt einen Augenblick stehen.
+O
+e+ Drei Teller Suppe später ist es dunkel. Lottes Mama schaut aus dem Fenster auf all die Lichter im Tal.
+e~ „Wir wollten sie abholen“, sagt sie. „Und jetzt habe ich zum ersten Mal seit Jahren keine Kopfschmerzen.“
+o? Mama? Warum steht ihr eigentlich mit ZWEI Koffern da? Und mit der Stehlampe?
+e~ Ihr Papa wird ein bisschen rot. „Na ja“, sagt er. „In Opas Brief stand doch: Komm heim.“
+## 44 | Die Schule unter den rosa Bäumen | 87 | Das Feental
+I
+o! SIE BLEIBEN! ALLE! Mit STEHLAMPE!
+f~ Mein Junge will die Mühle lernen. Mit fünfundvierzig. Ich habe gesagt: Dann beeil dich mal, ich bin erst achtzig.
+e+ Und Lottes Mama ist Lehrerin. Sie schaut sich im Tal um und fragt: „Wo ist denn hier die Schule?“
+h* Äh …
+Q Stühle in allen Größen | jonas | craft:honigkerze:7, collect:haselnuss:30
+j+ Wo könnte die hin? Der Feenbaum hat unten einen großen Raum. Und die Feen wollen sowieso den ganzen Tag was hören.
+j! Zwanzig Stühle für Kinder. Zweihundert für Feen. Und einen für Bruno, der hält das aus.
+--
+j~ Einen hab ich extra schief gemacht. Für den, der gern kippelt.
+Q Rechnen mit Frieda | frieda | harvest:zuckererbse:80, plant:zuckererbse:12
+F! Ich unterrichte RECHNEN! Mit Erbsen! Erst zählen, dann essen! Wer sich verzählt, darf nochmal essen!
+F? Komisch. Seit heute verzählen sich alle.
+--
+F+ Enno kann bis tausend! Vorher konnte er bis elf! Er hat vor Freude die Rechenaufgabe verschluckt!
+Q Erdkunde mit nassen Füßen | aurelius | fish:30, water:90
+a! Wir bestimmen heute den Mittelpunkt der Welt! Mit Zollstock und Kreide!
+n? Und wo ist der?
+a~ Nach meinen Berechnungen … genau dort, wo Heike gerade Kuchen abstellt.
+--
+o+ Wir haben ein Kreuz auf den Boden gemalt. Da darf jetzt keiner mehr drauftreten. Außer mit Kuchen.
+Q Musik mit Greta | greta | build:deko_spieluhr:1, harvest:klangglocke:50
+G! Eine Spieluhr! So groß wie ich! Aus dem Dachboden der Feen! Sie kann ZWEI Lieder!
+G? Das eine kennen wir. Das andere hört mittendrin auf. Als ob jemand noch daran schreibt.
+--
+G~ Die Kinder haben einfach weitergesungen. Jeder etwas anderes. Es hat alles gepasst.
+Q Das Klassenfoto | clara | level:88, craft:rosenkranz:5
+c+ Alle zusammenrücken! Die Großen nach hinten! Die Feen nach vorn! Gurke, Pfoten runter! … Wer hat den Löwen eingeladen?
+B~ Der Zirkus ist auf der Durchreise. Er wollte auch mal zur Schule.
+--
+c! Auf dem Bild haben alle die Augen offen. ALLE. Im Feental! Das hätte vor ein paar Wochen niemand geglaubt.
+Q Hausaufgaben | lotte | craft:zuckerwatteeis:4, collect:schneekristall:10
+o? Heike? Wir haben etwas auf. Alle sollen aufschreiben, was sie einmal werden wollen.
+o~ Und ich habe sieben Seiten geschrieben. Und am Schluss alles durchgestrichen und nur einen Satz stehen lassen.
+--
+h~ „So wie Heike.“ … Ach, Lotte. Jetzt habe ich Eis im Auge.
+O
+e+ Am Abend sitzt Heike auf dem Boden des Klassenzimmers und blättert im großen Märchenbuch. Es ist schon ziemlich voll.
+t~ Vierzig Seiten! Von allen ist etwas dabei! Von Berta, von Fiete, sogar von der Schnecke!
+t? Nur von dir nicht, Heike.
+h? Von mir? Ach, Linnea. Ich habe doch gar keine Geschichte. Ich gieße nur.
+## 45 | Ich gieße nur | 89 | Heikes Hauptwiese
+I
+p* Sie hat gesagt, sie hat keine GESCHICHTE! Alle Mann zusammenkommen! Notfall! NOTFALL!
+r? Hat sie das wirklich gesagt?
+t~ Ja. Und dann hat sie die Karotten gegossen.
+r~ Dann wird es Zeit, dass ihr das mal jemand erklärt. Ohne dass sie es merkt. Sonst winkt sie wieder ab.
+Q Was Berta weiß | berta | craft:erdbeerkuchen:6, craft:butter:8
+b+ Kindchen, back doch mal wieder den Kuchen vom Anfang. Den ersten. Weißt du noch?
+h+ Natürlich. „Und dann gib hinein, was nur du hast.“
+b~ Genau. Und jetzt überleg mal: Wer hat davor zuletzt an diesem Tisch gesessen? Niemand. Und wer sitzt heute da?
+--
+b~ Hundertvier Leute. Ich hab gezählt. Und du sagst, du gießt nur.
+Q Was Hinnerk weiß | hinnerk | craft:fischpfanne:5, craft:krebssuppe:5
+k~ Min Deern, ich hab da mal eine gekannt, die hat an einem Steg gesessen und mich gefragt, ob wir nicht rausfahren.
+k~ Ich hab gesagt: Nee. Und sie hat nicht geschimpft. Sie hat mir Bratkartoffeln gemacht.
+--
+k~ Ein ganzes Boot voller Leute hab ich seitdem heimgebracht. Wegen Bratkartoffeln. Denk da mal drüber nach.
+Q Was Pauline weiß | pauline | order:18, craft:fruehlingsstrauss:7
+u? Ich habe mal nachgezählt. Weißt du, an wen im ganzen Land die meisten Dankesbriefe gehen? Nicht an den König.
+h+ Wir haben doch gar keinen König.
+u! Siehst du! Da wäre er nämlich beleidigt!
+--
+u~ Den Sack hier habe ich nur kurz bei dir abgestellt. Er ist etwas schwer. Es steht überall dein Name drauf.
+Q Was Fiete weiß | fiete | collect:muschel:12, craft:strandrosentee:6
+i? Ich sag nur eins. Bei uns kam ein Jahr lang keiner. Und dann kamst du. Mit Gurken.
+i? Du hast nix Großes gesagt. Du hast gefragt, ob das Dach dicht ist.
+--
+i~ Mehr Geschichte braucht kein Mensch. … So. Genug geredet. Reicht bis Ostern.
+Q Eine Nacht mit leerem Papier | heike | level:90, harvest:zauberlavendel:50
+h? Na gut. Ich versuche es. „Es war einmal eine Frau, die …“ Nein. „Es war einmal ein Garten …“ Nein. „Es war einmal …“
+p+ Du hast schon vier Seiten!
+h~ Das ist alles durchgestrichen, Pünktchen.
+p! Aber sehr ordentlich!
+--
+h~ Weißt du, was komisch ist? Mir fällt nichts über mich ein. Nur über euch.
+Q Die Sterne am Morgen | flora | plant:morgenstern:8, harvest:morgenstern:20
+l+ Es gibt eine Blume, die öffnet sich in der Minute zwischen Nacht und Tag. Morgenstern heißt sie. Sie wächst nur bei Menschen, die lange wach geblieben sind. Für jemand anderen.
+l~ Du müsstest ganze Felder davon haben.
+--
+e~ Der erste Morgenstern geht auf, während Heike am Küchentisch schläft. Mit der Wange auf dem leeren Papier.
+O
+p? Sie schläft. Sie hat Tinte auf der Nase. Soll ich sie wecken?
+r~ Nein. Lass sie. Sie hat es ja schon geschrieben. Jeden Tag ein Stück. Nur eben nicht mit Tinte.
+o! Dann schreiben WIR es auf! Bevor sie aufwacht!
+p! Und ich fange an! Ich war schließlich zuerst da! Auf dem Pfosten!
+## 46 | Alle schreiben | 91 | Das ganze Tal
+I
+e+ Seit drei Tagen verstecken alle etwas, sobald Heike um die Ecke kommt. Fridolin hat Tinte an der Mütze, und Jonas grüßt wieder Zaunpfähle.
+h? Was ist denn hier los? Habt ihr Geheimnisse vor mir?
+f! NEIN!
+c! KEINESWEGS!
+i? Doch.
+i? … Was? Ihr habt gesagt, ich soll nix sagen. Hab ich ja auch nicht.
+Q Ablenkung mit Mantel | rosalie | craft:maerchenmantel:1, harvest:wolkenwolle:30
+r+ Mein Herz, geh doch bitte ein bisschen stricken. Sehr lange. Und sehr weit weg vom Feenbaum.
+h? Für wen ist denn der Mantel?
+r! Für … eine Dame. Ungefähr deine Größe. Genau deine Größe.
+--
+r~ Zieh ihn doch mal über. Nur zur Probe. Ach. Ja. Der gehört schon jemandem.
+Q Ein Fass Tinte | oskar | harvest:blaubeere:80, collect:holunderbeere:30
+O! Wir brauchen TINTE! Ganz viel! Blaubeeren und Holunder! Fragt nicht, wofür!
+h? Wofür?
+O* Für … Kuchen! Blauen! Kuchen!
+--
+O+ Ich bin jetzt bis zu den Ellenbogen blau. Berta hat gefragt, ob mir kalt ist.
+Q Knuts Seite | knut | water:100, harvest:tulpe:60
+K~ Heike. Du hörst Leuten gut zu. Darf ich dir was vorlesen? Es ist über … jemanden, den du nicht kennst.
+K~ „Als ich kam, hab ich gesagt, ich rede mit Blumen. Und sie hat nicht gelacht. Sie hat gefragt, was die Blumen sagen.“
+--
+h~ Das ist schön, Knut. Diese Person hätte ich gern gekannt.
+K~ Ja. Das sag ich ihr.
+Q Mathilde diktiert | mathilde | collect:herzapfel:20, craft:apfelmus:8
+m! Schreib, Junge! „Sie schreibt kurze Briefe. Aber es sind die richtigen.“ Punkt. Nein, Ausrufezeichen! Nein, Kuchenfleck!
+n? Wie schreibt man Kuchenfleck?
+m+ Man isst Kuchen. Der Rest kommt von allein.
+--
+n+ Unsere Seite klebt ein bisschen. Aber man kann sie gut riechen.
+Q Verräterische Fußspuren | anton | level:92, clear:6
+A? Mädchen, da führen blaue Fußspuren von deinem Hof bis ins Feental. Ganz viele. Auch welche von einem Vogel.
+p* Das waren … Enten! Blaue Enten!
+A+ Lass uns ein bisschen aufräumen. Und du schaust am besten nicht so genau hin.
+--
+A~ Ich bin schlecht im Schwindeln. Fünfzig Sommer geerntet, da lernt man so was nicht. Aber freuen kann ich mich gut.
+Q Warum Kuchen nie eine Ausrede ist | berta | craft:morgensternkuchen:2, craft:herzapfelkuchen:5
+b* Oskar hat gesagt, es gibt blauen Kuchen? Dann muss es jetzt auch welchen geben! Heike, bring Morgensterne!
+b! Er leuchtet! Er LEUCHTET, Kindchen! Man braucht zum Essen keine Lampe!
+--
+h? Berta. Sag mir ehrlich: Was macht ihr da alle?
+b~ Etwas, das wir schon lange hätten tun sollen. Komm am Sonntag ins Feental. Und zieh den Mantel an.
+O
+e~ In der Nacht brennt im Feenbaum noch lange Licht. Man hört Federn kratzen, jemanden kichern und Fiete, der sagt: „Nö. So war das nicht. Das war viel schöner.“
+t~ Die letzte Seite, Tante Flora. Was schreiben wir auf die letzte Seite?
+l+ Gar nichts, Linnea.
+t* Gar nichts?
+l~ Wart's ab.
+## 47 | Sonntag im Feental | 93 | Das Feental
+I
+e+ Es ist Sonntag. Aus allen Richtungen kommen Leute: über die Brücke, über den Berg, über das Meer. Dreiundzwanzig Schiffe liegen in der Bucht, und ein Löwe trägt eine Schleife.
+p+ Keine Sorge, Heike! Es ist ein ganz normaler Sonntag! Mit elfhundert Leuten!
+h* Elfhundert?!
+p! Und ich habe eine Liste! Und diesmal habe ich sie NICHT gegessen!
+Q Ein Riesenrad für den Überblick | jonas | build:deko_riesenrad:1
+j~ Damit du alles sehen kannst. Von ganz oben. Weil man von unten manchmal nicht merkt, wie groß was geworden ist.
+j+ Ich hab acht Monate daran gebaut. Im Schuppen. Hab immer gesagt, ich mach Stühle.
+--
+h~ Jonas … Man sieht ja ALLES. Den Hof. Die Mühle. Den Turm. Sogar das Meer.
+j~ Ja. War mal Wildnis. Alles.
+Q Ein Regenbogen auf Bestellung | linnea | build:deko_regenbogen:1, harvest:regenbogenrose:40
+t+ Die Feen möchten dir etwas schenken. Sie haben zusammengelegt. Jede eine Farbe.
+t? Wo möchtest du ihn denn hinhaben? Man kann ihn umstellen. Er ist gut erzogen.
+--
+p? Kann man darauf rutschen?
+t+ Alle haben gefragt, ob man darauf rutschen kann. Ja. Kann man.
+Q Elfhundert Kuchengabeln | berta | craft:morgensternkuchen:3, craft:hochzeitstorte:2, craft:zuckerwatteeis:5
+b! Ich habe vier Öfen, zwei Schwiegersöhne, die gar nicht meine sind, und siebzehn Rührlöffel! Wer hat noch Hände?
+m! Ich! Zwei! Und die sind gewaschen!
+--
+b~ Weißt du, Heike, früher habe ich immer Angst gehabt, dass es nicht reicht. Heute weiß ich: Es reicht immer. Man muss nur einen Stuhl mehr hinstellen.
+Q Ein Lied aus vier Tälern | greta | harvest:klangglocke:60, craft:sternenkranz:7
+G* Heike! Im Feental gibt es DASSELBE Lied! Und die am Meer kennen es auch! Unseres, das vom Apfeltal, das vom Meer und das der Feen!
+r~ Vier Täler. Eine Melodie. Und jeder dachte, sie gehört nur ihm.
+--
+G~ Wir singen es heute alle zusammen. Jeder mit seinen eigenen Wörtern. Es klingt wie ein ganz großer, freundlicher Haufen.
+Q Auf Großmutter Morgentaus Schoß | flora | level:94, craft:traumbeergelee:6
+l~ Sie ist wach, Heike. Ganz wach. Sie möchte dich kennenlernen.
+e~ Großmutter Morgentau ist so klein, dass sie in einer Rose sitzt, und so alt, dass die Rose sie Kindchen nennt.
+e~ „Du also“, sagt sie. „Du bist die, die nur gießt. Weißt du, Kind: Alles, was lebt, ist einmal von jemandem gegossen worden.“
+--
+h~ Darauf … darauf weiß ich nichts zu sagen.
+e+ „Musst du auch nicht. Trink deinen Tee. Er ist zu heiß.“
+Q Setz dich, Heike | lotte | craft:maerchenmantel:1, craft:schneelicht:5
+o! So. Du setzt dich jetzt HIER hin. Auf den Stuhl mit dem Kissen. Und du stehst nicht auf! Auch nicht zum Abräumen!
+h? Aber …
+o! NEIN!
+--
+o~ Und jetzt mach die Augen zu. Das können hier alle gut. Aber nicht einschlafen.
+O
+e~ Es wird still im Feental. Aber es ist keine schlafende Stille. Es ist die andere. Die, kurz bevor etwas anfängt.
+t~ Du kannst die Augen aufmachen, Heike.
+h* Das ist … das große Buch. Aber es ist ja ganz voll!
+o~ Wir haben es aufgeschrieben. Alle zusammen. Lies mal vorne. Was auf dem Umschlag steht.
+## 48 | Das Buch ohne Ende | 95 | Das ganze Tal
+I
+h~ „Heikes Märchenhof“.
+e~ Heike legt die Hand auf den Umschlag. Er ist warm, wie ein Stein, auf dem jemand lange in der Sonne gesessen hat.
+r~ Du hast gesagt, du hättest keine Geschichte, mein Herz. Da haben wir gedacht: Wir lesen sie dir einfach vor.
+p! Ich zuerst! Ich habe die erste Seite! Alle leise! Piep! … Ähem.
+p~ „Hinter dem letzten Hügel, dort, wo die Landkarten einfach aufhören, liegt ein Tal, das nach Erdbeeren duftet …“
+Q Seite eins | puenktchen | harvest:walderdbeere:120, craft:erdbeermarmelade:12
+p~ „… und an einem hellen Frühlingsmorgen öffnete sich quietschend ein altes Gartentor. Da stand Heike. Und ich habe auf dem Pfosten gesessen und gewusst: Die bleibt.“
+h~ Das hast du nie gesagt.
+p~ Ich habe es dir doch vorgesungen. Jeden Morgen. Du dachtest immer, das wäre Gezwitscher.
+--
+p+ Jetzt brauchen wir Erdbeeren. Geschichten machen Hunger. Vor allem die, in denen ich vorkomme.
+Q Seite siebzehn | jonas | craft:erdbeerkuchen:6, build:deko:80
+j~ „Sie hat nie gesagt: Trau dich. Sie hat gesagt: Kauf zwei Brötchen.“ Das ist meine Seite. Sie ist kurz.
+b~ Es ist die beste. Nach meiner.
+--
+b~ Auf meiner steht nur ein Rezept. „Man nehme: eine Heike. Mehr braucht es nicht.“
+Q Seite vierzig | fiete | craft:fischpfanne:6, fish:35
+i~ Ich hab auch eine. „Sie kam, und da war das Dach dicht.“
+k~ Und meine geht: „Sie hat gefragt, wie lange das Licht schon blinkt. Danach hab ich wieder schwimmen gelernt. Also, mit Boot.“
+--
+n? Meine ist nur ein Bild. Das bin ich. Und das seid ihr alle. Ich brauchte sehr viel Papier.
+Q Seite hundert | lotte | level:96, craft:zuckerwatteeis:6
+o~ „Meine Lieblingsfrage war: Bist du morgen noch da? Und sie hat nie Ja gesagt. Sie hat gesagt: Die Hühner müssen gefüttert werden. Und dann war sie immer da.“
+--
+h~ Lotte. Komm mal her.
+o~ Du weinst ja. Und du lachst. Pass auf, gleich wächst hier eine Rose.
+Q Ein Platz in der Mitte | rosalie | build:deko_heikestatue:1, charme:1400
+r~ Das ganze Tal hat zusammengelegt. Jonas hat geschnitzt, Fiete hat geschimpft, und die Feen haben poliert.
+h* Das … das bin ja ICH! Mit der Gießkanne!
+r~ Damit jeder, der herkommt, gleich sieht, wer hier angefangen hat. Mit einem einzigen Beet.
+--
+r~ Weißt du, was unten eingeritzt ist? Ein kleines Herz. Wie auf der Kanne. Das macht man bei uns so. Bei den Sachen, die bleiben.
+Q Die letzte Seite | heike | harvest:morgenstern:40, craft:morgensternkuchen:3, order:20
+t~ Jetzt kommt die letzte Seite, Heike. Schau.
+h? Sie ist … leer.
+l~ Ja. Sie ist für dich. Du darfst daraufschreiben, was du möchtest. Nur ein Wort nicht.
+--
+e~ Heike nimmt die Feder. Es wird so still, dass man die Schnecke atmen hört. Dann schreibt sie drei Wörter. Ganz ruhig. Ohne etwas durchzustreichen.
+h~ „Und morgen früh …“
+O
+e~ Im selben Augenblick wächst hinten im Buch eine neue leere Seite. Und dahinter noch eine. Und noch eine. So weit man blättern kann.
+t* Es hört nicht auf! Heike! Das Buch hört nicht mehr AUF!
+m~ Siehst du, Kindchen. Und das alles aus einem einzigen Apfelkern.
+r~ Weißt du noch, was ich dir in den ersten Brief geschrieben habe? „Der Hof braucht jemanden, der ihn lieb hat.“
+h~ Ich dachte immer, ich passe auf den Hof auf. Dabei hat er die ganze Zeit auf mich aufgepasst.
+f~ Beim Mehlstaub. Jetzt ist mir schon wieder Mehl ins Auge gekommen. Mir und elfhundert anderen.
+o? Heike? Ist die Geschichte JETZT zu Ende?
+e~ Heike schaut auf das Tal. Auf die Mühle, den See, die Berge, das Meer. Auf alle, die da sitzen und noch ein Stück Kuchen möchten.
+h+ Nein, Lotte. Schau mal ins Buch. Was steht denn da?
+o~ „Und morgen früh …“
+p! … müssen die HÜHNER gefüttert werden!
+e~ Und genau so war es.

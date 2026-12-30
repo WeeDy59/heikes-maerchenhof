@@ -15,25 +15,37 @@ namespace HeikesMaerchenhof
         private static readonly Vector2[] Spots = 
         {
             new Vector2(0.47f, 0.40f), new Vector2(0.15f, 0.36f), new Vector2(0.17f, 0.65f), new Vector2(0.84f, 0.38f), new Vector2(0.82f, 0.68f), new Vector2(0.50f, 0.86f),
-            new Vector2(0.33f, 0.13f), new Vector2(0.82f, 0.13f), new Vector2(0.16f, 0.88f), new Vector2(0.84f, 0.88f)
+            new Vector2(0.33f, 0.13f), new Vector2(0.82f, 0.13f), new Vector2(0.16f, 0.88f), new Vector2(0.84f, 0.88f),
+            new Vector2(0.45f, 0.45f), new Vector2(0.77f, 0.40f) // zweites Kartenblatt
         };
+        private const int FirstPage = 10;
         private RectTransform map, pins;
+        private Image picture;
+        private bool second;
+        private Button turn;
 
         protected override void Awake() { Instance = this; }
 
         protected override void Build()
         {
             Image m = UIFactory.Image("Karte", frame, "karte", 0, -26, 1290, 820);
+            picture = m;
             map = m.rectTransform;
             pins = UIFactory.Rect("Orte", map, 0, 0, 10, 10);
+            turn = UIFactory.Button(frame, "ui_btn_gold", "Weiter zum Meer", 0, -448, 460, 88, () => { second = !second; AudioManager.Play("seite"); Refresh(); }, 32, "icon_karte");
         }
+
+        public override void Open() { second = GameManager.Save.currentZone > FirstPage; base.Open(); }
 
         public override void Refresh()
         {
+            UIFactory.SetSprite(picture, second ? "karte2" : "karte");
+            UIFactory.Label(turn).text = second ? "Zurück ins Tal" : "Weiter zum Meer";
             UIFactory.Clear(pins);
             foreach (ZoneData zd in GameDatabase.Zones.zones)
             {
                 ZoneData z = zd;
+                if (z.id > FirstPage != second) continue;
                 Vector2 s = Spots[z.id - 1];
                 float x = (s.x - 0.5f) * 1290;
                 float y = (s.y - 0.5f) * 820;

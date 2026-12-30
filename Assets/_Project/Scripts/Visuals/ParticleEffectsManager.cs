@@ -157,15 +157,17 @@ namespace HeikesMaerchenhof
         }
 
         /// <summary>Blütenregen über den ganzen Bildschirm, zum Beispiel beim Level-Aufstieg.</summary>
-        public void PetalRain(int n)
+        public void PetalRain(int n) { Rain(n, "fx_bluete_rosa", "fx_bluete_weiss", "fx_bluete_rot"); }
+
+        /// <summary>Lässt beliebige Bildchen über den ganzen Bildschirm rieseln.</summary>
+        public void Rain(int n, params string[] kinds)
         {
             if (FarmCameraController.Instance == null) return;
             Camera c = FarmCameraController.Instance.Cam;
             Vector2 m = c.transform.position;
             float h = c.orthographicSize;
             float w = h * c.aspect;
-            string[] kinds = { "fx_bluete_rosa", "fx_bluete_weiss", "fx_bluete_rot" };
-            for (int i = 0; i < n; i++) Emit(kinds[i % 3], m + new Vector2(Random.Range(-w, w), h + Random.Range(0f, h)), new Vector2(Random.Range(-0.3f, 0.3f), -Random.Range(1.2f, 2.4f)), 0f, Random.Range(2.5f, 4f), Random.Range(0.7f, 1.4f), 0f, Random.Range(-90f, 90f), 0.25f, 26000);
+            for (int i = 0; i < n; i++) Emit(kinds[i % kinds.Length], m + new Vector2(Random.Range(-w, w), h + Random.Range(0f, h)), new Vector2(Random.Range(-0.3f, 0.3f), -Random.Range(1.2f, 2.4f)), 0f, Random.Range(2.5f, 4f), Random.Range(0.7f, 1.4f), 0f, Random.Range(-90f, 90f), 0.25f, 26000);
         }
     }
 }

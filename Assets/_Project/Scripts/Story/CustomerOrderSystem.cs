@@ -53,7 +53,7 @@ namespace HeikesMaerchenhof
                 o.look = man ? "npc_gast2" : StorybookSpriteGenerator.StableHash(o.customer) % 2 == 0 ? "npc_gast1" : "npc_gast3";
             }
             o.taler = Mathf.RoundToInt(worth * 1.75f + 10 + s.level * 3);
-            o.ep = Mathf.Max(6, Mathf.RoundToInt(LevelSystem.Needed(s.level) * 0.035f + worth * 0.05f));
+            o.ep = Mathf.Max(6, Mathf.RoundToInt(LevelSystem.Worth(s.level) * 0.035f + worth * 0.05f));
             return o;
         }
 
