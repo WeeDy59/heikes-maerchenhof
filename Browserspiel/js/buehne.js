@@ -3,28 +3,28 @@ import * as THREE from './three.module.min.js';
 import { U, wenn, modell, fernform, gibt } from './modelle.js';
 const { sin, cos, PI, random, floor, min, max, hypot } = Math;
 
+const ZELLE = 24;
 export class Buehne {
-  constructor(szene, stoff, guete) { this.szene = szene; this.stoff = stoff; this.sorten = new Map(); this.neu = true; this.v = new THREE.Vector3(); this.f = new THREE.Frustum(); this.M = new THREE.Matrix4(); this.letzt = new THREE.Vector3(1e9, 0, 0); this.lr = new THREE.Vector3(); this.weit = [52, 66, 84][guete]; this.nah = [11, 17, 26][guete]; this.zahl = 0; }
-  sorte(n) {
-    let s = this.sorten.get(n); if (s) return s; this.sorten.set(n, s = { n, d: [], form: null, nah: null, fern: null }); if (!gibt(n) && !modell(n)) { console.warn('Modell fehlt: ' + n); return s; }
-    s.wartet = true; return s;
-  }
-  hole(s) { if (!s.wartet) return; s.wartet = false; wenn(s.n, g => { s.form = g; this.neu = true; }); }
-  /** Stellt ein Ding auf und gibt es zurueck; o: {weit, klein, schatten} */
-  stelle(n, x, y, z, ry = 0, g = 1, o = {}) { const d = { n, m: new Float32Array(16), x, y, z, ry, g, gy: o.gy || 1, da: true, weit: o.weit || 1, r: 0 }; this.rechne(d); this.sorte(n).d.push(d); this.neu = true; return d; }
+  constructor(szene, stoff, guete) { this.szene = szene; this.stoff = stoff; this.sorten = new Map(); this.zellen = new Map(); this.neu = true; this.v = new THREE.Vector3(); this.f = new THREE.Frustum(); this.M = new THREE.Matrix4(); this.letzt = new THREE.Vector3(1e9, 0, 0); this.lr = new THREE.Vector3(); this.weit = [52, 66, 84][guete]; this.nah = [11, 17, 26][guete]; this.sicht = [150, 230, 330][guete]; this.zahl = 0; }
+  sorte(n) { let s = this.sorten.get(n); if (s) return s; this.sorten.set(n, s = { n, zahl: 0, form: null, L: [[], [], []], netze: [null, null, null] }); if (!gibt(n) && !modell(n)) { console.warn('Modell fehlt: ' + n); return s; } s.wartet = true; return s; }
+  hole(s) { if (!s.wartet) return; s.wartet = false; wenn(s.n, g => { s.form = g; s.r0 = g.boundingSphere.radius + g.boundingSphere.center.length(); this.neu = true; }); }
+  /** Stellt ein Ding auf und gibt es zurueck; o: {weit, gy, fern = auch noch am Horizont zu sehen} */
+  stelle(n, x, y, z, ry = 0, g = 1, o = {}) { const d = { n, m: new Float32Array(16), x, y, z, ry, g, gy: o.gy || 1, da: true, weit: o.weit || 1, fern: !!o.fern, s: this.sorte(n) }; this.rechne(d); d.s.zahl++; const k = floor(x / ZELLE) * 1000 + floor(z / ZELLE); let c = this.zellen.get(k); if (!c) this.zellen.set(k, c = { x: (floor(x / ZELLE) + .5) * ZELLE, z: (floor(z / ZELLE) + .5) * ZELLE, y: y, d: [] }); d.c = c; c.y = (c.y * c.d.length + y) / (c.d.length + 1); c.d.push(d); this.neu = true; return d; }
   rechne(d) { const s = sin(d.ry) * d.g, c = cos(d.ry) * d.g; d.m.set([c, 0, -s, 0, 0, d.g * d.gy, 0, 0, s, 0, c, 0, d.x, d.y, d.z, 1]); this.neu = true; }
-  weg(d) { const s = this.sorten.get(d.n), i = s.d.indexOf(d); if (i >= 0) { s.d[i] = s.d[s.d.length - 1]; s.d.pop(); } this.neu = true; }
-  netz(s, art, n) { let k = s[art]; const form = art === 'nah' ? s.form : fernform(s.n); if (!k || k.instanceMatrix.count < n) { if (k) { this.szene.remove(k); k.dispose(); } k = s[art] = new THREE.InstancedMesh(form, this.stoff, max(4, floor(n * 1.6))); k.frustumCulled = false; k.matrixAutoUpdate = false; k.castShadow = art === 'nah'; k.receiveShadow = true; this.szene.add(k); } return k; }
+  weg(d) { const l = d.c.d, i = l.indexOf(d); if (i >= 0) { l[i] = l[l.length - 1]; l.pop(); d.s.zahl--; } this.neu = true; }
+  netz(s, art, n) { let k = s.netze[art]; if (!k || k.instanceMatrix.count < n) { if (k) { this.szene.remove(k); k.dispose(); } k = s.netze[art] = new THREE.InstancedMesh(art === 0 ? s.form : fernform(s.n, art === 1 ? 13 : 5), this.stoff, max(4, floor(n * 1.6))); k.frustumCulled = false; k.matrixAutoUpdate = false; k.castShadow = art === 0; k.receiveShadow = art < 2; this.szene.add(k); } return k; }
+  neueForm(n, g) { const s = this.sorten.get(n); if (!s) return; s.netze.forEach((k, i) => { if (k) { this.szene.remove(k); k.dispose(); s.netze[i] = null; } }); s.form = g; s.wartet = false; s.r0 = g.boundingSphere.radius + g.boundingSphere.center.length(); this.neu = true; }
   aktualisiere(cam, held) {
     cam.getWorldDirection(this.v); if (!this.neu && this.letzt.distanceToSquared(cam.position) < .5 && this.lr.distanceToSquared(this.v) < .0025) return; this.neu = false; this.letzt.copy(cam.position); this.lr.copy(this.v);
-    this.f.setFromProjectionMatrix(this.M.multiplyMatrices(cam.projectionMatrix, cam.matrixWorldInverse)); const P = this.f.planes, hx = held.x, hz = held.z; let summe = 0;
-    for (const s of this.sorten.values()) {
-      let a = 0, b = 0; const D = s.d; if (!D.length && !s.nah && !s.fern) continue; if (s.wartet) { for (const d of D) if (hypot(d.x - hx, d.z - hz) < this.weit * d.weit) { this.hole(s); break; } continue; } if (!s.form) continue;
-      const r0 = s.form.boundingSphere.radius + s.form.boundingSphere.center.length(), L = s.liste ||= []; L.length = 0;
-      for (const d of D) { if (!d.da) continue; const e = hypot(d.x - hx, d.z - hz); if (e > this.weit * d.weit) continue; const r = r0 * d.g + 3; let drin = true; for (let i = 0; i < 4; i++) { const q = P[i]; if (q.normal.x * d.x + q.normal.y * d.y + q.normal.z * d.z + q.constant < -r) { drin = false; break; } } if (!drin) continue; if (e < this.nah + r0 * d.g * 2) { a++; L.push(d.m, null); } else { b++; L.push(null, d.m); } }
-      const N = a ? this.netz(s, 'nah', a) : s.nah, F = b ? this.netz(s, 'fern', b) : s.fern; let i = 0, j = 0; for (let k = 0; k < L.length; k += 2) if (L[k]) N.instanceMatrix.array.set(L[k], 16 * i++); else F.instanceMatrix.array.set(L[k + 1], 16 * j++);
-      for (const [q, n] of [[N, a], [F, b]]) if (q) { q.count = n; q.visible = n > 0; if (n) { q.instanceMatrix.clearUpdateRanges(); q.instanceMatrix.addUpdateRange(0, n * 16); q.instanceMatrix.needsUpdate = true; } } summe += a + b;
-    } this.zahl = summe;
+    this.f.setFromProjectionMatrix(this.M.multiplyMatrices(cam.projectionMatrix, cam.matrixWorldInverse)); const P = this.f.planes, hx = held.x, hz = held.z, W = this.weit, F = this.sicht; let summe = 0; for (const s of this.sorten.values()) s.L[0].length = s.L[1].length = s.L[2].length = 0;
+    for (const c of this.zellen.values()) {
+      const e0 = hypot(c.x - hx, c.z - hz); if (e0 > F + 17 || !c.d.length) continue; let drin = true; for (let i = 0; i < 4; i++) { const q = P[i]; if (q.normal.x * c.x + q.normal.y * (c.y + 2) + q.normal.z * c.z + q.constant < -25) { drin = false; break; } } if (!drin) continue; const nurFern = e0 - 17 > W * 1.3, genau = e0 < 60;
+      for (const d of c.d) {
+        if (!d.da || nurFern && !d.fern) continue; const s = d.s, e = hypot(d.x - hx, d.z - hz); if (e > W * d.weit && (!d.fern || e > F)) continue; if (s.wartet) { if (e < W) this.hole(s); continue; } if (!s.form) continue;
+        if (genau) { const r = s.r0 * d.g + 3; let da = true; for (let i = 0; i < 4; i++) { const q = P[i]; if (q.normal.x * d.x + q.normal.y * d.y + q.normal.z * d.z + q.constant < -r) { da = false; break; } } if (!da) continue; } s.L[e < this.nah + s.r0 * d.g * 1.6 ? 0 : e < W * .72 ? 1 : 2].push(d.m);
+      }
+    }
+    for (const s of this.sorten.values()) for (let a = 0; a < 3; a++) { const L = s.L[a], n = L.length; if (!n && !s.netze[a]) continue; const q = n ? this.netz(s, a, n) : s.netze[a]; q.count = n; q.visible = n > 0; if (!n) continue; const Z = q.instanceMatrix.array; for (let i = 0; i < n; i++) Z.set(L[i], i * 16); q.instanceMatrix.clearUpdateRanges(); q.instanceMatrix.addUpdateRange(0, n * 16); q.instanceMatrix.needsUpdate = true; summe += n; } this.zahl = summe;
   }
 }
 

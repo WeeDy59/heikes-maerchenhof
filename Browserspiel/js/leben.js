@@ -1,6 +1,6 @@
 // Regeln fuer alle, die auf dem Hof leben und vorbeikommen: Helfer, Hund und Katze, Kundschaft, Markt, Fische, Geschenke und Glueck.
 import { D, S, daten, ware, warenname, sprecher, melde, sag, jetzt, heute, Uhr, still, streu, wahl, ganz, klemme, wuerfle, zahl, zaehle, kannZahlen, zahle, verdiene, menge, lege, nimm, gib, Erfahrung, speichereBald, T } from './kern.js';
-import { Beet, Obst, Stall, Fund, FUND, SCHWEIN, ort, Raster } from './hof.js';
+import { Beet, Obst, Stall, Fund, FUND, SCHWEIN, ort, Raster, gewaesser } from './hof.js';
 const { floor, round, max, min, random, sqrt } = Math;
 export const Geschichte = { herstellbar: () => false, bekannt: () => false, herz: () => {}, jahresfest: () => null, spiele: (t, l, f) => f && f() };   // wird von geschichte.js gefuellt
 
@@ -79,7 +79,7 @@ export const Markt = {
 // ---------------------------------------------------------------- Angeln
 export const Angeln = {
   frei: () => S.level >= 4, stand: id => S.fish.find(f => f.id === id), bekannt(id) { return !!this.stand(id); }, brot: () => menge('fischbrot'), brotpreis: () => 40 + S.level * 3, dunkel: () => Uhr.phase === 'nacht' || Uhr.phase === 'abend',
-  platz: z => z === 1 || z === 8 || z === 10 ? 'bach' : z === 4 ? (S.repairs.includes('quelle') ? 'bach' : '') : z === 5 ? 'see' : z === 11 ? 'meer' : '',
+  platz(x, z) { const g = gewaesser(x, z); return g === 'quellbach' ? (S.repairs.includes('quelle') ? 'bach' : '') : g; },
   kaufe() { if (!zahle(this.brotpreis())) return false; lege('fischbrot', 10); speichereBald(); return true; }, willkommen() { if (S.fishingKnown) return false; S.fishingKnown = true; lege('fischbrot', 12); speichereBald(); return true; },
   beisst(f, p) { return f.spot === p && f.level <= S.level && (!f.time || (f.time === 'nacht') === this.dunkel()); },
   wer(p) { const l = D.fish.fish.filter(f => this.beisst(f, p)), g = f => f.weight * (this.bekannt(f.id) ? 1 : 1.8); let r = random() * l.reduce((s, f) => s + g(f), 0); for (const f of l) { r -= g(f); if (r <= 0) return f; } return l[l.length - 1]; },

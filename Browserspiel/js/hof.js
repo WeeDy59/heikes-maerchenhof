@@ -4,12 +4,10 @@ const { floor, round, max, min, random } = Math;
 const erlebt = (art, ziel, n) => melde('fortschritt', art, ziel, n);
 
 // ---------------------------------------------------------------- Lage: jedes Gebiet hat ein Feld aus 24 x 24 Kaestchen, 4 x 3 Landstuecke. Reihe 0 liegt vorn (Sueden).
-export const KACHEL = 48, FELD = 24, SPALTEN = 4, REIHEN = 3;
-export const GEBIETSLAGE = { 9: [0, 0], 6: [1, 0], 3: [2, 0], 12: [3, 0], 7: [0, 1], 1: [1, 1], 2: [2, 1], 8: [3, 1], 10: [0, 2], 4: [1, 2], 5: [2, 2], 11: [3, 2] };
-export const mitte = z => ({ x: (GEBIETSLAGE[z][0] - 1.5) * KACHEL, z: (GEBIETSLAGE[z][1] - 1) * KACHEL });
+import { mitte, gebietBei, gewaesser } from './karte.js'; export { mitte, gebietBei, gewaesser };
+export const FELD = 24, SPALTEN = 4, REIHEN = 3;
 export const weltort = (zone, gx, gy, w = 1, h = 1) => { const m = mitte(zone); return { x: m.x - FELD / 2 + gx + w / 2, y: 0, z: m.z + FELD / 2 - gy - h / 2 }; };
 export const kaestchen = (zone, x, z) => { const m = mitte(zone); return [floor(x - m.x + FELD / 2), floor(m.z + FELD / 2 - z)]; };
-export const gebietBei = (x, z) => { const a = klemme(floor(x / KACHEL + 2), 0, 3), b = klemme(floor(z / KACHEL + 1.5), 0, 2); return +Object.keys(GEBIETSLAGE).find(k => GEBIETSLAGE[k][0] === a && GEBIETSLAGE[k][1] === b); };
 export const imFeld = (gx, gy) => gx >= 0 && gy >= 0 && gx < FELD && gy < FELD;
 export const landstueck = (gx, gy) => imFeld(gx, gy) ? floor(gy / 8) * SPALTEN + floor(gx / 6) : -1;
 export const landmitte = (zone, p) => weltort(zone, p % SPALTEN * 6, floor(p / SPALTEN) * 8, 6, 8);

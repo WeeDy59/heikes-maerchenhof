@@ -102,12 +102,12 @@ export async function paketLaden(datei, melde) {
 /** Vereinfachte Form fuer die Ferne: Ecken in Kaestchen zusammenfassen */
 const grob = new Map();
 export function fernform(n, k = 13) {
-  if (grob.has(n)) return grob.get(n); const g = fertig.get(n); if (!g) return null; const t = g.index.count / 3; if (t < 420) { grob.set(n, g); return g; }
+  const kl = n + '|' + k; if (grob.has(kl)) return grob.get(kl); const g = fertig.get(n); if (!g) return null; const t = g.index.count / 3; if (t < (k < 9 ? 60 : 420)) { grob.set(kl, g); return g; }
   const p = g.attributes.position.array, q = g.attributes.normal.array, c = g.attributes.farbe.array, a = g.attributes.art.array, ix = g.index.array, b = g.boundingBox, w = Math.max(b.max.x - b.min.x, b.max.y - b.min.y, b.max.z - b.min.z) / k, m = new Map(), neu = new Uint32Array(p.length / 3), S = [];
-  for (let i = 0; i < neu.length; i++) { const s = Math.floor((p[i * 3] - b.min.x) / w) + 64 * Math.floor((p[i * 3 + 1] - b.min.y) / w) + 4096 * Math.floor((p[i * 3 + 2] - b.min.z) / w) + 262144 * (a[i] * 8 + (q[i * 3 + 1] > 60 ? 1 : 0) + (q[i * 3] > 0 ? 2 : 0) + (q[i * 3 + 2] > 0 ? 4 : 0)); let j = m.get(s); if (j === undefined) { m.set(s, j = S.length); S.push([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, a[i]]); } neu[i] = j; const v = S[j]; v[0]++; for (let r = 0; r < 3; r++) { v[1 + r] += p[i * 3 + r]; v[4 + r] += q[i * 3 + r]; v[7 + r] += c[i * 4 + r]; } }
+  for (let i = 0; i < neu.length; i++) { const s = Math.floor((p[i * 3] - b.min.x) / w) + 64 * Math.floor((p[i * 3 + 1] - b.min.y) / w) + 4096 * Math.floor((p[i * 3 + 2] - b.min.z) / w) + (k < 9 ? 0 : 262144) * (a[i] * 8 + (q[i * 3 + 1] > 60 ? 1 : 0) + (q[i * 3] > 0 ? 2 : 0) + (q[i * 3 + 2] > 0 ? 4 : 0)); let j = m.get(s); if (j === undefined) { m.set(s, j = S.length); S.push([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, a[i]]); } neu[i] = j; const v = S[j]; v[0]++; for (let r = 0; r < 3; r++) { v[1 + r] += p[i * 3 + r]; v[4 + r] += q[i * 3 + r]; v[7 + r] += c[i * 4 + r]; } }
   const I = [], da = new Set(); for (let i = 0; i < ix.length; i += 3) { const x = neu[ix[i]], y = neu[ix[i + 1]], z = neu[ix[i + 2]]; if (x === y || y === z || x === z) continue; const s = [x, y, z].sort((e, f) => e - f).join(); if (da.has(s)) continue; da.add(s); I.push(x, y, z); }
   const N = S.length, P = new Float32Array(N * 3), Q = new Int8Array(N * 3), A = new Uint8Array(N), C = new Uint8Array(N * 4); S.forEach((v, i) => { const l = Math.hypot(v[4], v[5], v[6]) || 1; for (let r = 0; r < 3; r++) { P[i * 3 + r] = v[1 + r] / v[0]; Q[i * 3 + r] = v[4 + r] / l * 127; C[i * 4 + r] = v[7 + r] / v[0]; } C[i * 4 + 3] = 255; A[i] = v[10]; });
-  const e = I.length / 3 < t * .75 ? geometrie(P, Q, A, C, new Uint16Array(I)) : g; grob.set(n, e); return e;
+  const e = I.length / 3 < t * .75 ? geometrie(P, Q, A, C, new Uint16Array(I)) : g; grob.set(kl, e); return e;
 }
 
 // Verschneite und verzauberte Wildnis entsteht aus der gewoehnlichen
@@ -116,7 +116,7 @@ const urform = n => { for (const k in wandel) if (n.startsWith(k)) return ['wild
 function gewandelt(n, g, f) { const c = g.attributes.farbe.array.slice(), q = g.attributes.normal.array; for (let i = 0; i < c.length / 4; i++) f([c[i * 4] / 255, c[i * 4 + 1] / 255, c[i * 4 + 2] / 255], q[i * 3 + 1] / 127).forEach((v, k) => c[i * 4 + k] = v * 255); const z = geometrie(g.attributes.position.array, q, g.attributes.art.array, c, g.index.array); fertig.set(n, z); return z; }
 export const gibt = n => paket.has(n) || fertig.has(n) || !!urform(n);
 export const modell = n => fertig.get(n);
-export function setzeModell(n, g) { fertig.set(n, g); }
+export function setzeModell(n, g) { fertig.set(n, g); for (const k of [...grob.keys()]) if (k.startsWith(n + '|')) grob.delete(k); }
 /** Ruft f auf, sobald das Modell da ist (sofort, wenn es schon geladen ist). */
 export function wenn(n, f) {
   const g = fertig.get(n); if (g) { f(g); return; }
