@@ -1,7 +1,7 @@
 // Laedt die 3D-Modelle und liefert das gemeinsame Material (gemalte Farben, Glanz, Wind, Lichtsaum).
 import * as THREE from './three.module.min.js';
 
-export const U = { zeit: { value: 0 }, wind: { value: 1 }, nass: { value: 0 }, nacht: { value: 0 }, held: { value: new THREE.Vector3() } };
+export const U = { zeit: { value: 0 }, wind: { value: 1 }, nass: { value: 0 }, nacht: { value: 0 }, held: { value: new THREE.Vector3() }, heldV: { value: new THREE.Vector3(0, 0, -5) }, loch: { value: 0 } };
 
 /** Ein Material fuer alles: Farbe je Ecke, Art der Flaeche je Ecke (0 matt, 1 Laub, 2 Glanz, 3 Metall, 4 Licht, 5 Wasser, 6 Glas). */
 export function stoff(o = {}) {
@@ -9,7 +9,7 @@ export function stoff(o = {}) {
   if (o.depthWrite === false) m.depthWrite = false;
   m.userData.u = o.u || {};
   m.onBeforeCompile = s => {
-    Object.assign(s.uniforms, { zeit: U.zeit, wind: U.wind, nacht: U.nacht }, m.userData.u);
+    Object.assign(s.uniforms, { zeit: U.zeit, wind: U.wind, nacht: U.nacht, heldV: U.heldV, loch: U.loch }, m.userData.u);
     s.vertexShader = s.vertexShader
       .replace('#include <common>', `#include <common>
         attribute vec4 farbe; attribute float art; varying vec3 vFarbe; varying float vArt; varying vec3 vBlick; varying vec3 vN2;
@@ -31,10 +31,11 @@ export function stoff(o = {}) {
         vBlick = -mvPosition.xyz;`);
     s.fragmentShader = s.fragmentShader
       .replace('#include <common>', `#include <common>
-        varying vec3 vFarbe; varying float vArt; varying vec3 vBlick; varying vec3 vN2; uniform float nacht; uniform float zeit;
+        varying vec3 vFarbe; varying float vArt; varying vec3 vBlick; varying vec3 vN2; uniform float nacht; uniform float zeit; uniform vec3 heldV; uniform float loch;
         ${o.kopfF || ''}`)
       .replace('#include <color_fragment>', `#include <color_fragment>
-        diffuseColor.rgb *= vFarbe; ${o.farbeF || ''}`)
+        diffuseColor.rgb *= vFarbe; ${o.farbeF || ''}
+        ${o.durchsicht ? `if (loch > .01) { vec3 pv = -vBlick; float tt = dot(pv, heldV) / dot(heldV, heldV); if (tt < .97 && tt > 0.) { float ab = length(pv - heldV * tt), dd = smoothstep(.30 + tt * .75, .16 + tt * .42, ab) * smoothstep(.97, .86, tt) * loch; vec2 g = mod(floor(gl_FragCoord.xy), 4.); float bay = fract(dot(g, vec2(.5, .3125)) + mod(g.x * g.y, 3.) * .21); if (dd > bay * .96 + .04) discard; } }` : ''}`)
       .replace('#include <normal_fragment_begin>', `vec3 normal = normalize(vNormal); vec3 nonPerturbedNormal = normal;`)
       .replace('#include <opaque_fragment>', `
         vec3 bl = normalize(vBlick), nn = normalize(vNormal); float rand = pow(1. - clamp(dot(bl, nn), 0., 1.), 3.);
@@ -50,7 +51,7 @@ export function stoff(o = {}) {
         ${o.endeF || ''}
         #include <opaque_fragment>`);
   };
-  m.customProgramCacheKey = () => JSON.stringify([o.vor, o.nach, o.kopfV, o.kopfF, o.farbeF, o.endeF, o.ruhig]);
+  m.customProgramCacheKey = () => JSON.stringify([o.vor, o.nach, o.kopfV, o.kopfF, o.farbeF, o.endeF, o.ruhig, o.durchsicht]);
   return m;
 }
 
@@ -98,12 +99,28 @@ export async function paketLaden(datei, melde) {
   laden.set(datei, v); v.catch(() => {}); return v;
 }
 
-export const gibt = n => paket.has(n) || fertig.has(n);
+/** Vereinfachte Form fuer die Ferne: Ecken in Kaestchen zusammenfassen */
+const grob = new Map();
+export function fernform(n, k = 13) {
+  if (grob.has(n)) return grob.get(n); const g = fertig.get(n); if (!g) return null; const t = g.index.count / 3; if (t < 420) { grob.set(n, g); return g; }
+  const p = g.attributes.position.array, q = g.attributes.normal.array, c = g.attributes.farbe.array, a = g.attributes.art.array, ix = g.index.array, b = g.boundingBox, w = Math.max(b.max.x - b.min.x, b.max.y - b.min.y, b.max.z - b.min.z) / k, m = new Map(), neu = new Uint32Array(p.length / 3), S = [];
+  for (let i = 0; i < neu.length; i++) { const s = Math.floor((p[i * 3] - b.min.x) / w) + 64 * Math.floor((p[i * 3 + 1] - b.min.y) / w) + 4096 * Math.floor((p[i * 3 + 2] - b.min.z) / w) + 262144 * (a[i] * 8 + (q[i * 3 + 1] > 60 ? 1 : 0) + (q[i * 3] > 0 ? 2 : 0) + (q[i * 3 + 2] > 0 ? 4 : 0)); let j = m.get(s); if (j === undefined) { m.set(s, j = S.length); S.push([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, a[i]]); } neu[i] = j; const v = S[j]; v[0]++; for (let r = 0; r < 3; r++) { v[1 + r] += p[i * 3 + r]; v[4 + r] += q[i * 3 + r]; v[7 + r] += c[i * 4 + r]; } }
+  const I = [], da = new Set(); for (let i = 0; i < ix.length; i += 3) { const x = neu[ix[i]], y = neu[ix[i + 1]], z = neu[ix[i + 2]]; if (x === y || y === z || x === z) continue; const s = [x, y, z].sort((e, f) => e - f).join(); if (da.has(s)) continue; da.add(s); I.push(x, y, z); }
+  const N = S.length, P = new Float32Array(N * 3), Q = new Int8Array(N * 3), A = new Uint8Array(N), C = new Uint8Array(N * 4); S.forEach((v, i) => { const l = Math.hypot(v[4], v[5], v[6]) || 1; for (let r = 0; r < 3; r++) { P[i * 3 + r] = v[1 + r] / v[0]; Q[i * 3 + r] = v[4 + r] / l * 127; C[i * 4 + r] = v[7 + r] / v[0]; } C[i * 4 + 3] = 255; A[i] = v[10]; });
+  const e = I.length / 3 < t * .75 ? geometrie(P, Q, A, C, new Uint16Array(I)) : g; grob.set(n, e); return e;
+}
+
+// Verschneite und verzauberte Wildnis entsteht aus der gewoehnlichen
+const wandel = { wild_schnee_: (c, ny) => { const t = ny > .15 ? Math.min(1, .35 + ny * .8) : .12; return [c[0] * (1 - t) + .97 * t, c[1] * (1 - t) + .985 * t, c[2] * (1 - t) + t]; }, wild_fee_: c => c[1] > c[0] * .98 && c[1] > c[2] ? [c[0] * .62 + c[2] * .25, c[1] * .93, c[1] * .86] : [c[0] * .92, c[1] * .82, Math.min(1, c[2] * .6 + c[0] * .5)] };
+const urform = n => { for (const k in wandel) if (n.startsWith(k)) return ['wild_' + n.slice(-1), wandel[k]]; return null; };
+function gewandelt(n, g, f) { const c = g.attributes.farbe.array.slice(), q = g.attributes.normal.array; for (let i = 0; i < c.length / 4; i++) f([c[i * 4] / 255, c[i * 4 + 1] / 255, c[i * 4 + 2] / 255], q[i * 3 + 1] / 127).forEach((v, k) => c[i * 4 + k] = v * 255); const z = geometrie(g.attributes.position.array, q, g.attributes.art.array, c, g.index.array); fertig.set(n, z); return z; }
+export const gibt = n => paket.has(n) || fertig.has(n) || !!urform(n);
 export const modell = n => fertig.get(n);
 export function setzeModell(n, g) { fertig.set(n, g); }
 /** Ruft f auf, sobald das Modell da ist (sofort, wenn es schon geladen ist). */
 export function wenn(n, f) {
   const g = fertig.get(n); if (g) { f(g); return; }
+  const u = urform(n); if (u) { wenn(u[0], b => f(fertig.get(n) || gewandelt(n, b, u[1]))); return; }
   if (!paket.has(n)) return;
   if (!warten.has(n)) warten.set(n, []); warten.get(n).push(f); paketLaden(paket.get(n)).catch(() => {});
 }
