@@ -10,6 +10,7 @@ namespace HeikesMaerchenhof
         public static OrdersUI Instance { get; private set; }
         protected override string Title { get { return "Kundschaft am Stand"; } }
         protected override Vector2 Size { get { return new Vector2(1680, 880); } }
+        protected override PlacedObject MoveTarget { get { return GameManager.Save.objects.Find(o => o.id == "stand" && o.zone == GameManager.Save.currentZone); } }
         private RectTransform body;
 
         protected override void Awake() { Instance = this; }

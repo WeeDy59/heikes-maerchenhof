@@ -21,12 +21,16 @@ namespace HeikesMaerchenhof
         private RectTransform root;
         private Image shade;
         private bool built;
+        private Button moveButton;
 
         protected abstract string Title { get; }
         protected virtual Vector2 Size { get { return new Vector2(1500, 900); } }
         protected virtual string FrameSprite { get { return "ui_panel"; } }
         protected virtual bool CanClose { get { return true; } }
         protected virtual bool HasRibbon { get { return true; } }
+
+        /// <summary>Gehört das Fenster zu einem Gebäude auf dem Hof, bekommt es oben links den Knopf „Verschieben“ (null = keiner).</summary>
+        protected virtual PlacedObject MoveTarget { get { return null; } }
 
         protected virtual void Awake() { }
 
@@ -55,7 +59,15 @@ namespace HeikesMaerchenhof
             }
             Build();
             if (CanClose) UIFactory.Round(frame, "red", "icon_schliessen", Size.x * 0.5f - 34, Size.y * 0.5f - 34, 104, Close);
+            moveButton = UIFactory.Button(frame, "ui_btn_wood", "Verschieben", -Size.x * 0.5f + 134, Size.y * 0.5f - 22, 300, 84, MoveBuilding, 30, "icon_verschieben");
             root.gameObject.SetActive(false);
+        }
+
+        private void MoveBuilding()
+        {
+            PlacedObject o = MoveTarget;
+            Close();
+            if (o != null && BuildMode.Instance != null) BuildMode.Instance.StartMove(o);
         }
 
         /// <summary>Feste Teile des Fensters (einmalig).</summary>
@@ -74,6 +86,7 @@ namespace HeikesMaerchenhof
             AudioManager.Ducked = true;
             AudioManager.Play("auf");
             Refresh();
+            moveButton.gameObject.SetActive(MoveTarget != null);
             group.alpha = 0f;
             CozyTween.Fade(group, 1f, 0.16f);
             CozyTween.Pop(frame, 0.86f, 0.3f);

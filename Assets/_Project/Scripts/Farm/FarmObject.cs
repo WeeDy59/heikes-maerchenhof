@@ -151,6 +151,24 @@ namespace HeikesMaerchenhof
             return p.x > b.min.x + mx && p.x < b.max.x - mx && p.y > b.min.y * 0.7f && p.y < b.max.y * 0.9f;
         }
 
+        /// <summary>Genauer als HitsTall: Nur der sichtbare Umriss zählt, nicht die durchsichtigen Ecken des Bildes.</summary>
+        public bool HitsShape(Vector2 world)
+        {
+            if (!HitsTall(world)) return false;
+            Vector2 p = world - (Vector2)transform.position;
+            if (bubble != null && bubble.gameObject.activeSelf && (p - (Vector2)bubble.transform.localPosition).sqrMagnitude < 0.2f) return true;
+            Vector2[] v = body.sprite.vertices;
+            ushort[] t = body.sprite.triangles;
+            for (int i = 0; i + 2 < t.Length; i += 3)
+            {
+                float a = Side(p, v[t[i]], v[t[i + 1]]), b = Side(p, v[t[i + 1]], v[t[i + 2]]), c = Side(p, v[t[i + 2]], v[t[i]]);
+                if (a >= 0f && b >= 0f && c >= 0f || a <= 0f && b <= 0f && c <= 0f) return true;
+            }
+            return false;
+        }
+
+        private static float Side(Vector2 p, Vector2 a, Vector2 b) { return (b.x - a.x) * (p.y - a.y) - (b.y - a.y) * (p.x - a.x); }
+
         public void SetTint(Color c)
         {
             foreach (SpriteRenderer r in GetComponentsInChildren<SpriteRenderer>(true)) r.color = c;

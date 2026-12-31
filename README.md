@@ -4,6 +4,8 @@ Ein gemütliches Hofspiel fürs Handy, mit viel Liebe gemacht. Kein echtes Geld,
 
 Heike erbt ein kleines, windschiefes Häuschen im Erdbeertal. Drumherum: Wildnis, ein kaputter Brunnen und ein sehr gesprächiger Vogel. Alles Weitere baut sie selbst auf: Beete, Bäume, Ställe, Werkstuben und ein ganzes Tal voller Freunde. Die Geschichte hat fünf Bücher mit zusammen 48 Kapiteln und 288 Aufgaben. Dazu kommen 112 Freundschaftsgeschichten, 80 kleine Augenblicke, 24 Märchen und viel Post.
 
+**Neu in 1.1.1:** Scheune, Markt, Verkaufsstand, Mühle, Werkstuben und Brunnen haben jetzt auch einen Knopf „Verschieben“. Beim Antippen zählt nur noch, was man wirklich sieht. Post, Festtage, Geburtstag und Neujahrsgeschenk kommen jetzt ab dem zweiten Kapitel an.
+
 **Neu in 1.1.0:**
 - acht Helfer, die gegen Stundenlohn mitarbeiten, auch bei geschlossenem Spiel
 - fünf neue Freunde, dazu Hund, Katze, Robben und Pinguine

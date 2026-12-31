@@ -24,7 +24,14 @@ namespace HeikesMaerchenhof
         private ScrollRect scroll;
         private Button sortButton;
 
+        private PlacedObject from;
+
+        // Über den Knopf unten rechts geöffnet, meint „Verschieben“ die Scheune, sonst das angetippte Gebäude.
+        protected override PlacedObject MoveTarget { get { return from ?? GameManager.Save.objects.Find(o => o.id == "scheune" && o.zone == GameManager.Save.currentZone); } }
+
         protected override void Awake() { Instance = this; }
+        public void OpenFor(PlacedObject o) { from = o; Open(); }
+        protected override void OnClosed() { from = null; }
 
         protected override void Build()
         {

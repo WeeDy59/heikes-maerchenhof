@@ -90,10 +90,17 @@ namespace HeikesMaerchenhof
             int gx, gy;
             IsoGrid.ToCell(world, out gx, out gy);
             PlacedObject direct = At(GameManager.Save.currentZone, gx, gy);
-            FarmObject best = direct != null ? View(direct.uid) : null;
+            FarmObject ground = direct != null ? View(direct.uid) : null;
+            // Zuerst zählt nur, was man wirklich sieht. Sonst schnappt ein großes Gebäude dem Nachbarn dahinter den Tipp weg.
+            FarmObject best = Topmost(world, ground, true);
+            return best != null ? best : Topmost(world, ground, false);
+        }
+
+        private FarmObject Topmost(Vector2 world, FarmObject best, bool exact)
+        {
             foreach (FarmObject v in views.Values)
             {
-                if (v == null || !v.gameObject.activeSelf || !v.HitsTall(world)) continue;
+                if (v == null || !v.gameObject.activeSelf || !(exact ? v.HitsShape(world) : v.HitsTall(world))) continue;
                 if (best == null || best.Def.Flat && best.Def.Kind != BuildKind.Plot || v.Order > best.Order && !(best.Def.Kind == BuildKind.Plot && v.Def.Kind != BuildKind.Plot && v.Def.W == 1)) best = v;
             }
             return best;

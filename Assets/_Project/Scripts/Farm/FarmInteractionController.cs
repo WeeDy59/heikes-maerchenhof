@@ -329,13 +329,13 @@ namespace HeikesMaerchenhof
                     return;
                 case BuildKind.Obstacle: ConfirmPopup.AskObstacle(o); return;
                 case BuildKind.Building:
-                    if (o.id == "scheune") BarnUI.Instance.Open();
+                    if (o.id == "scheune" || o.id == "markt") BarnUI.Instance.OpenFor(o);
                     else if (o.id == "stand") OrdersUI.Instance.Open();
-                    else if (o.id == "markt") BarnUI.Instance.Open();
                     else if (o.id == "kompost" && FarmObject.CompostReady(o) > 0) { FarmObject.CollectCompost(o); AudioManager.Play("plopp"); }
                     else if (o.id == "brunnen")
                     {
                         if (!GameManager.Save.repairs.Contains("brunnen")) ConfirmPopup.AskRepair("brunnen");
+                        else if (GameManager.Save.water >= CropSystem.TankSize) ObjectInfoUI.Instance.OpenFor(o); // Kanne schon voll: Infokarte mit „Verschieben“
                         else { CropSystem.RefillTank(); AudioManager.Play("wasser"); EventBus.RaiseToast("Deine Gießkanne ist wieder randvoll.", "icon_wasser"); }
                     }
                     else ObjectInfoUI.Instance.OpenFor(o);

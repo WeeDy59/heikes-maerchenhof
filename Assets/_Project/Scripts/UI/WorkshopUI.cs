@@ -13,6 +13,7 @@ namespace HeikesMaerchenhof
         protected override Vector2 Size { get { return new Vector2(1660, 940); } }
 
         protected PlacedObject target;
+        protected override PlacedObject MoveTarget { get { return target; } }
         private RectTransform content, queue;
         private ScrollRect scroll;
         private readonly List<UIFactory.Bar> bars = new List<UIFactory.Bar>();
