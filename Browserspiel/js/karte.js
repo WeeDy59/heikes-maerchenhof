@@ -13,6 +13,8 @@ export const GEGEND = {
 };
 export const mitte = z => GEGEND[z];
 export function gebietBei(x, z) { let b = 1e9, r = 1; const u = x + (rauschen(x * .045 + 3, z * .045) - .5) * 34, v = z + (rauschen(x * .045 + 60, z * .045 + 9) - .5) * 34; for (const k in GEGEND) { const g = GEGEND[k]; if (abs(x - g.x) < 19 && abs(z - g.z) < 24) return +k; const d = (u - g.x) ** 2 + (v - g.z) ** 2; if (d < b) { b = d; r = +k; } } return r; }
+/** Lichtung fuer den Mondmarkt */
+export const MONDMARKT = { x: -56, z: -60, r: 11 };
 export const RING = 14.9;
 /** Ein Tor je Feld: Ort und Richtung (quer = der Bogen steht von Ost nach West) */
 export const TORE = Object.entries(GEGEND).map(([k, g]) => ({ zone: +k, x: g.x + [0, 1, 0, -1][g.tor] * 14.2, z: g.z + [1, 0, -1, 0][g.tor] * 14.2, quer: g.tor % 2 ? 0 : 1, nx: [0, 1, 0, -1][g.tor], nz: [1, 0, -1, 0][g.tor] }));

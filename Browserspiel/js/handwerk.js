@@ -59,7 +59,7 @@ export const Handwerk = {
   // ------------------------------------------------------------ Natur: Baeume, Felsen, Buesche. Schluessel -> Zeit, zu der es nachgewachsen ist
   weg(k) { const n = S.werk && S.werk.natur[k]; return !!n && n > jetzt(); },
   leer(k) { return this.weg('h' + k); },
-  merk(k, s) { this.stand().natur[k] = jetzt() + s; },
+  merk(k, s) { this.stand().natur[k] = jetzt() + round(s * (this.segen && this.segen() ? .5 : 1)); },
   raeumeAuf() { const n = this.stand().natur, j = jetzt(); for (const k in n) if (n[k] <= j) delete n[k]; },
   schlaege(o) { const a = this.hat('axt'), h = this.hat('hacke'); return o.art === 'baum' ? [0, 5, 4, 3, 2][a] + (o.zauber ? 1 : 0) : [0, 4, 3, 2, 1][h] + (o.sorte === 'stein' ? 0 : 1); },
   /** Was laesst sich hier tun? {tat, text} oder {grund} */
@@ -100,7 +100,7 @@ export const WERKBUCH = [
   { titel: 'Eisenzeit', text: 'Zeit für ordentliches Werkzeug!', ziele: [[H('axt'), 2, 'Eisenaxt bauen', 'werk_axt_2'], [H('hacke'), 2, 'Eisenspitzhacke bauen', 'werk_hacke_2']] },
   { titel: 'Gut zu Fuß', text: 'Das Tal ist groß. Mit guten Stiefeln bist du viel schneller überall.', ziele: [[H('stiefel'), 1, 'Wanderstiefel bauen', 'werk_stiefel_1']] },
   { titel: 'Flatterhafte Freunde', text: 'Mit einem Kescher kannst du Falter und Käfer fangen. Schleich dich langsam an, dann bleiben sie sitzen!', ziele: [[H('kescher'), 1, 'Kescher bauen', 'werk_kescher_1'], [Z('falter'), 3, 'Falter fangen', 'falter_zitronenfalter']] },
-  { titel: 'Unter freiem Himmel', text: 'Bau dir ein Zelt und schlag es irgendwo draußen im Tal auf. Das geht über die Karte.', ziele: [[() => S.werk.zelt ? 1 : 0, 1, 'Zelt bauen', 'werk_zelt'], [Z('lager'), 1, 'Lager aufschlagen', 'icon_karte']] },
+  { titel: 'Unter freiem Himmel', text: 'Bau dir ein Zelt und schlag es irgendwo draußen im Tal auf. Das geht über „Mein Tal“.', ziele: [[() => S.werk.zelt ? 1 : 0, 1, 'Zelt bauen', 'werk_zelt'], [Z('lager'), 1, 'Lager aufschlagen', 'icon_karte']] },
   { titel: 'Blumen für den Wald', text: 'Bau einen Blütenbogen und beschenke ein paar Waldtiere mit duftenden Blüten. Sie bedanken sich mit Federn und Fellflocken.', ziele: [[H('bogen'), 1, 'Blütenbogen bauen', 'werk_bogen_1'], [Z('pirsch'), 3, 'Waldtiere beglücken', 'item_flocke']] },
   { titel: 'Einmal fliegen', text: 'Bau einen Gleiter, steig auf einen Hügel, spring und segle über das Tal!', ziele: [[H('gleiter'), 1, 'Stoffgleiter bauen', 'werk_gleiter_1'], [Z('gleitflug'), 1, 'Vom Hügel segeln', 'icon_karte']] },
   { titel: 'Das Funkeln im Berg', text: 'Hoch oben in den Hügeln und tief im Wald glitzern Bergkristalle. Deine Eisenspitzhacke schafft sie.', ziele: [[Z('fund:kristall'), 8, 'Bergkristalle abbauen', 'item_kristall']] },

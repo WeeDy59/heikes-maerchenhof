@@ -79,7 +79,7 @@ export const Beet = {
   leer(o) { return this.ist(o) && !o.crop; }, reif(o) { return this.ist(o) && !!o.crop && o.ready <= jetzt(); }, waechst(o) { return this.ist(o) && !!o.crop && o.ready > jetzt(); },
   stufe(o) { if (!o.crop) return -1; const n = jetzt(); if (o.ready <= n) return 3; const t = (n - o.start) / max(1, o.ready - o.start); return t < .2 ? 0 : t < .55 ? 1 : 2; },
   frei: c => c.storyOnly ? S.chapter > 10 || Beet.gebraucht(c.id) : c.level <= S.level, gebraucht: () => false,
-  dauer(c, zone) { let s = c.seconds; if (c.magic && (zone === 3 || zone === 6)) s *= .8; if (c.magic && zone === 12) s *= .75; return max(5, round(s)); },
+  dauer(c, zone) { let s = c.seconds; if (c.magic && (zone === 3 || zone === 6)) s *= .8; if (c.magic && zone === 12) s *= .75; if (this.segen && this.segen()) s *= .95; return max(5, round(s)); },
   saee(o, id) {
     const c = daten('pflanze', id); if (!c || !this.leer(o) || !this.frei(c)) return false; let p = c.seedCost * this.saatgut(o); if (id === 'walderdbeere' && !kannZahlen(p)) p = 0;   // Niemand bleibt je stecken
     if (!zahle(p)) { sag('Für diese Samen fehlen noch ein paar Hof-Taler.', 'icon_taler'); return false; }

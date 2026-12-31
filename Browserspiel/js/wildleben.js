@@ -4,6 +4,7 @@ import { Bau, farbe, dunkel } from './figur.js';
 import { stoff, setzeModell } from './modelle.js';
 import { gebietBei, RANDX, RANDZ } from './karte.js';
 import { FALTER, WILDTIERE, Koennen, Naturbuch } from './koennen.js';
+import { Wunschbaum } from './tal.js';
 import { Handwerk } from './handwerk.js';
 import { S, menge, nimm, melde } from './kern.js';
 import { Tier } from './leute.js';
@@ -32,9 +33,9 @@ export class Wildleben {
       if (this.f.length < 7) { const o = this.waehle(FALTER, Z), p = o && this.platz(P, 9, 24); if (p) { const m = new THREE.Mesh(falterform(o), this.stoff); m.scale.setScalar(o.art === 'gluehwurm' ? .8 : o.art === 'kaefer' ? .9 : .85); W.szene.add(m); this.f.push({ o, m, x: p[0], z: p[1], y: 0, hx: p[0], hz: p[1], zx: p[0], zz: p[1], t: random() * 5, ruh: 1, a: random() * 6, hoch: .5 }); } }
       if (this.t.length < 4 && random() < .6) { const o = this.waehle(WILDTIERE, Z), p = o && this.platz(P, 24, 44, true); if (p) { const k = new Tier(o.id); k.scale.multiplyScalar(o.g); W.szene.add(k); this.t.push({ o, k, x: p[0], z: p[1], a: random() * 6, ruh: 2, zx: p[0], zz: p[1], v: 0, froh: 0, treffer: 0 }); } }
     }
-    const rennt = held.v > 3.2 || held.luft, kunst = Koennen.stufe('falter'), ks = Handwerk.hat('kescher');
+    const luftig = Wunschbaum.segen('luft') ? .7 : 1, rennt = held.v > 3.2 || held.luft, kunst = Koennen.stufe('falter'), ks = Handwerk.hat('kescher');
     for (let i = this.f.length - 1; i >= 0; i--) {
-      const e = this.f[i], d = hypot(e.x - P.x, e.z - P.z), scheu = max(.7, (rennt ? 4.2 : 1.9) + e.o.selten * .25 - kunst * .05 - ks * .28); e.t += dt; if (!e.flucht && d < scheu && !held.arbeit) { e.flucht = 1.6; const a = atan2(e.x - P.x, e.z - P.z) + (random() - .5); e.zx = e.x + sin(a) * 7; e.zz = e.z + cos(a) * 7; e.ruh = 0; }
+      const e = this.f[i], d = hypot(e.x - P.x, e.z - P.z), scheu = luftig * max(.7, (rennt ? 4.2 : 1.9) + e.o.selten * .25 - kunst * .05 - ks * .28); e.t += dt; if (!e.flucht && d < scheu && !held.arbeit) { e.flucht = 1.6; const a = atan2(e.x - P.x, e.z - P.z) + (random() - .5); e.zx = e.x + sin(a) * 7; e.zz = e.z + cos(a) * 7; e.ruh = 0; }
       if (e.flucht) { e.flucht -= dt; if (e.flucht <= 0) { e.flucht = 0; e.hx = e.x; e.hz = e.z; } } const sitzt = e.ruh > 0; if (sitzt) { if ((e.ruh -= dt) <= 0) { const w = random() * 6.28, r = 1 + random() * 3; e.zx = e.hx + cos(w) * r; e.zz = e.hz + sin(w) * r; } } else { const dx = e.zx - e.x, dz = e.zz - e.z, l = hypot(dx, dz), v = (e.flucht ? 4.6 : e.o.art === 'kaefer' ? .7 : 1.25) * dt; e.a = atan2(dx, dz); if (l < v + .05) { e.ruh = e.o.art === 'gluehwurm' ? .3 : 2 + random() * 4; } else { e.x += dx / l * v; e.z += dz / l * v; } }
       const fl = e.o.art !== 'kaefer' || e.flucht, ziel = !fl ? .0 : sitzt && e.o.art === 'falter' ? .30 : .75 + sin(e.t * 2.3) * .16; e.hoch += (ziel - e.hoch) * min(1, dt * 2.5); e.y = max(-.1, W.gelaende.h(e.x, e.z)) + max(0, e.hoch); e.m.position.set(e.x + (fl && !sitzt ? sin(e.t * 5) * .06 : 0), e.y + (fl && !sitzt ? sin(e.t * 9) * .04 : 0), e.z); e.m.rotation.y = e.a; const s = e.o.art === 'kaefer' ? .9 : .85; if (e.o.art === 'falter') e.m.scale.set(s * (.30 + .70 * abs(cos(e.t * (sitzt ? 1.4 : 13)))), s, s);
       if (d > 34) { W.szene.remove(e.m); this.f.splice(i, 1); } else if (e.o.art === 'gluehwurm' && random() < dt * 2) W.funken.eins(e.x, e.y + .05, e.z, { farbe: '#eaff8a', gross: .22, dauer: .8, deck: .5 }); else if (e.o.selten > 2 && random() < dt * 2.5) W.funken.eins(e.x, e.y, e.z, { form: 'stern', farbe: e.o.farben[0], gross: .09, dauer: .9, fall: .4 });

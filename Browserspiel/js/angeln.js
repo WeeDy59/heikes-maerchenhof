@@ -3,8 +3,11 @@ import * as THREE from './three.module.min.js';
 import { S, D, daten, ware, warenname, zahl, sag, menge, kannZahlen } from './kern.js';
 import { Angeln } from './leben.js';
 import { el, bild, knopf, fenster, balken, frage, preis } from './teile.js';
+import { Handwerk } from './handwerk.js';
+import { Koennen } from './koennen.js';
+import { Wunschbaum } from './tal.js';
 import { Klang } from './klang.js';
-const { sin, cos, PI, random, min, max, hypot } = Math, kl = (n, h) => Klang.spiele(n, h); let A = null, ui = null, pose = null;
+const { sin, cos, PI, random, min, max, hypot, floor } = Math, kl = (n, h) => Klang.spiele(n, h); let A = null, ui = null, pose = null;
 const ORT = { bach: 'Angeln am Bach', see: 'Angeln am Spiegelsee', meer: 'Angeln am Meer' };
 export function angeln(u, spot, wo) {
   ui = u; const Sp = u.spiel, h = Sp.held; if (A) return; if (Angeln.willkommen()) sag('Pünktchen hat dir eine Schale Fischbrot hingestellt. Petri Heil!', 'item_fischbrot'); const g = new THREE.Group(), m = (r, f, y) => { const k = new THREE.Mesh(new THREE.SphereGeometry(r, 14, 10), new THREE.MeshLambertMaterial({ color: f })); k.position.y = y; g.add(k); return k; }; m(.055, '#d8323a', .02); m(.05, '#fff6ea', -.012); const st = new THREE.Mesh(new THREE.CylinderGeometry(.008, .008, .1), new THREE.MeshLambertMaterial({ color: '#4a2f1d' })); st.position.y = .1; g.add(st); g.visible = false; Sp.szene.add(g);
@@ -31,8 +34,8 @@ export function fischbuch() { fenster({ titel: 'Fischbuch ' + S.fish.length + ' 
 export function ende() { if (!A) return; const Sp = ui.spiel; Sp.szene.remove(A.g, A.l, A.ring); A.tafel.remove(); ui.wurzel.classList.remove('angelt'); A = Sp.angel = null; Sp.kamera.film = null; Sp.held.k.setzePose('steht'); Sp.speichere(); }
 export function angeltakt(dt) {
   if (!A) return; const h = ui.spiel.held, W = -.21; A.zeit = (A.zeit || 0) + dt; const sp = A.schritt; pose ||= new THREE.Vector3(); const spitze = pose.set(h.p.x + sin(h.dreh) * .62, h.p.y + .82, h.p.z + cos(h.dreh) * .62); if (sp !== 'fang' && h.k.pose !== (sp === 'kurbeln' ? 'ziehen' : 'angeln')) h.k.setzePose(sp === 'kurbeln' ? 'ziehen' : 'angeln');
-  if (sp === 'wurf') { A.t -= dt; const t = min(1, 1 - A.t / .6); A.g.position.set(spitze.x + (A.wo[0] - spitze.x) * t, spitze.y + (W - spitze.y) * t + sin(t * PI) * .7, spitze.z + (A.wo[1] - spitze.z) * t); if (A.t <= 0) { kl('platsch'); ui.spiel.welt.funken.tropfen({ x: A.wo[0], y: W, z: A.wo[1] }, 10); A.schritt = 'warten'; A.t = 2 + random() * 3.5; zeig(); } }
-  else if (sp === 'warten') { A.t -= dt; A.g.position.set(A.wo[0], W + sin(A.zeit * 2.4) * .015, A.wo[1]); if (A.t <= 0) { A.fisch = Angeln.wer(A.spot); if (!A.fisch) { A.t = 3; return; } A.schritt = 'biss'; A.t = 3.2; kl('platsch', 1.3); ui.spiel.brumm(); zeig(); } }
+  if (sp === 'wurf') { A.t -= dt; const t = min(1, 1 - A.t / .6); A.g.position.set(spitze.x + (A.wo[0] - spitze.x) * t, spitze.y + (W - spitze.y) * t + sin(t * PI) * .7, spitze.z + (A.wo[1] - spitze.z) * t); if (A.t <= 0) { kl('platsch'); ui.spiel.welt.funken.tropfen({ x: A.wo[0], y: W, z: A.wo[1] }, 10); A.schritt = 'warten'; A.t = (2 + random() * 3.5) * (Wunschbaum.segen('wasser') ? .6 : 1) * (1 - Handwerk.hat('angel') * .12); zeig(); } }
+  else if (sp === 'warten') { A.t -= dt; A.g.position.set(A.wo[0], W + sin(A.zeit * 2.4) * .015, A.wo[1]); if (A.t <= 0) { A.fisch = Angeln.wer(A.spot); if (!A.fisch) { A.t = 3; return; } A.fisch = { ...A.fisch, pulls: max(2, A.fisch.pulls - floor(Handwerk.hat('angel') * .8)) }; A.schritt = 'biss'; A.t = 3.2; kl('platsch', 1.3); ui.spiel.brumm(); zeig(); } }
   else if (sp === 'biss') { A.t -= dt; A.g.position.set(A.wo[0] + sin(A.zeit * 31) * .02, W - .06 + sin(A.zeit * 23) * .05, A.wo[1]); if (random() < dt * 9) ui.spiel.welt.funken.tropfen({ x: A.wo[0], y: W, z: A.wo[1] }, 2); if (A.t <= 0) weg(); }
   else if (sp === 'kurbeln') { A.t -= dt; const n = A.zug / A.fisch.pulls * .55; A.g.position.set(A.wo[0] + (h.p.x - A.wo[0]) * n + sin(A.zeit * 11) * .12, W, A.wo[1] + (h.p.z - A.wo[1]) * n + cos(A.zeit * 9) * .12); if (A.t <= 0) weg(); }
   if (A.g.visible) { const p = A.l.geometry.attributes.position, q = A.g.position, locker = sp === 'kurbeln' || sp === 'biss' ? .03 : .22; for (let i = 0; i <= 12; i++) { const t = i / 12; p.setXYZ(i, spitze.x + (q.x - spitze.x) * t, spitze.y + (q.y + .1 - spitze.y) * t - sin(t * PI) * locker, spitze.z + (q.z - spitze.z) * t); } p.needsUpdate = true; A.ring.visible = sp !== 'wurf'; const r = (A.zeit * (sp === 'biss' ? 2.4 : .5)) % 1; A.ring.position.set(q.x, W + .015, q.z); A.ring.scale.setScalar(.08 + r * .5); A.ring.material.opacity = .5 * (1 - r); }
