@@ -29,6 +29,8 @@ namespace HeikesMaerchenhof
             tick -= Time.deltaTime;
             if (tick > 0f || !GameManager.Ready) return;
             tick = 0.6f;
+            // Ab dem zweiten Kapitel kennt sich Heike aus: Erst dann kommen Post, Feste, Geburtstag und das Neujahrsgeschenk.
+            if (GameManager.Save.chapter > 1) GameManager.Save.tutorialDone = true;
             DecorationSystem.Tick();
             ForageSystem.Tick();
             QuestManager.Tick();
