@@ -102,6 +102,8 @@ namespace HeikesMaerchenhof
 
         public static void DeleteAll()
         {
+            // Erst warten, bis ein Speichern im Hintergrund fertig ist. Sonst käme der alte Hof gleich wieder.
+            lock (fileLock)
             foreach (string file in new[] { MainFile, BackupFile, TempFile })
             {
                 try { if (File.Exists(file)) File.Delete(file); }

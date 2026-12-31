@@ -50,7 +50,7 @@ namespace HeikesMaerchenhof
             }
             UIFactory.Clear(body);
             UIFactory.Image("Pünktchen", body, "portrait_puenktchen_froehlich", -410, 40, 300, 340);
-            UIFactory.Text(body, "Schön, dass du wieder da bist!\n" + GameTime.Format(away) + " ist es her.", 160, 236, 720, 100, 32);
+            UIFactory.Text(body, "Schön, dass du wieder da bist!\n" + GameTime.Format(away - away % 60) + " ist es her.", 160, 236, 720, 100, 32);
             var rows = new List<KeyValuePair<string, string>>();
             if (ripe > 0) rows.Add(new KeyValuePair<string, string>("icon_ernte", ripe == 1 ? "Ein Beet ist reif" : ripe + " Beete sind reif"));
             if (trees > 0) rows.Add(new KeyValuePair<string, string>("item_apfel", trees == 1 ? "Ein Baum trägt Früchte" : trees + " Bäume tragen Früchte"));

@@ -50,3 +50,6 @@ Thumbs.db
 
 # Zwischendateien der Python-Werkzeuge
 __pycache__/
+
+# Zwischendateien vom Android-Bau
+/.utmp/
