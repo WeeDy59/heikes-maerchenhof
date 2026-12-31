@@ -16,7 +16,7 @@ export function stoff(o = {}) {
         uniform float zeit, wind;
         ${o.kopfV || ''}`)
       .replace('#include <begin_vertex>', `#include <begin_vertex>
-        vFarbe = farbe.rgb * farbe.rgb; vArt = art;
+        vFarbe = farbe.rgb * farbe.rgb; vArt = art; if (art > .5 && art < 1.5) vFarbe *= mix(vec3(.70, .80, .84), vec3(1.20, 1.14, .86), smoothstep(-.7, .9, normal.y));
         ${o.vor || ''}
         #ifdef USE_INSTANCING
           vec3 ort = (modelMatrix * instanceMatrix * vec4(position, 1.)).xyz;
@@ -39,13 +39,13 @@ export function stoff(o = {}) {
       .replace('#include <normal_fragment_begin>', `vec3 normal = normalize(vNormal); vec3 nonPerturbedNormal = normal;`)
       .replace('#include <opaque_fragment>', `
         vec3 bl = normalize(vBlick), nn = normalize(vNormal); float rand = pow(1. - clamp(dot(bl, nn), 0., 1.), 3.);
-        outgoingLight += diffuseColor.rgb * rand * (vArt > .5 && vArt < 1.5 ? .10 : .30) * (1. - nacht * .7);
+        outgoingLight += diffuseColor.rgb * rand * (vArt > .5 && vArt < 1.5 ? .14 : .34) * (1. - nacht * .7);
         #if NUM_DIR_LIGHTS > 0
           vec3 hv = normalize(bl + directionalLights[0].direction); float gl = max(dot(nn, hv), 0.);
           if (vArt > 1.5 && vArt < 2.5) outgoingLight += directionalLights[0].color * (.16 * pow(gl, 46.) + .05 * pow(gl, 9.));
           else if (vArt > 2.5 && vArt < 3.5) outgoingLight = outgoingLight * .92 + directionalLights[0].color * diffuseColor.rgb * (.55 * pow(gl, 22.)) + diffuseColor.rgb * rand * .5;
           else if (vArt > 4.5) outgoingLight += directionalLights[0].color * .3 * pow(gl, 60.) + vec3(.10, .16, .20) * rand;
-          else if (vArt > .5 && vArt < 1.5) outgoingLight += diffuseColor.rgb * directionalLights[0].color * .10 * pow(max(dot(-bl, directionalLights[0].direction), 0.), 3.);
+          else if (vArt > .5 && vArt < 1.5) outgoingLight += diffuseColor.rgb * directionalLights[0].color * vec3(1.1, 1.1, .7) * .20 * pow(max(dot(-bl, directionalLights[0].direction), 0.), 2.5);
         #endif
         if (vArt > 3.5 && vArt < 4.5) outgoingLight = diffuseColor.rgb * (1.05 + nacht * 1.1);
         ${o.endeF || ''}

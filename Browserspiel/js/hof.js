@@ -87,11 +87,12 @@ export const Beet = {
     if (!Uhr.fest && Uhr.regen) this.nass(o); melde('ding', o); speichereBald(); return true;
   },
   nass(o) { const c = daten('pflanze', o.crop); if (!c) return; o.watered = true; o.ready = max(jetzt(), o.ready - round(this.dauer(c, o.zone) * .25)); },
-  kanne: () => S.repairs.includes('brunnen') ? 60 : 30,
+  kanne: () => (S.repairs.includes('brunnen') ? 60 : 30) + [0, 20, 50, 90, 150][S.werk && S.werk.kanne || 0],
   giesse(o, eigene) {
     if (!this.waechst(o) || o.watered) return false; if (!eigene && S.water <= 0) { S.water = this.kanne(); sag('Du hast frisches Wasser geschöpft.', 'icon_wasser'); } if (!eigene) S.water--;
     const id = o.crop; this.nass(o); zaehle('water'); Erfahrung.dazu(1); erlebt('water', id, 1); melde('geldbeutel'); melde('ding', o); speichereBald(); return true;
   },
+  extra(id, n) { lege(id, n); speichereBald(); },
   fuelle() { S.water = this.kanne(); melde('geldbeutel'); },
   regen() { for (const o of S.objects) if (this.waechst(o) && !o.watered) { this.nass(o); melde('ding', o); } },
   duenge(o, was) {
@@ -146,9 +147,9 @@ export const Ausbau = {
 
 // ---------------------------------------------------------------- Hindernisse und Fundstellen
 export const Wildnis = {
-  gefunden: () => {}, braucht: () => false,
+  gefunden: () => {}, braucht: () => false, gratis: () => false,
   raeume(o) {
-    if (o.id === FUND) return Fund.pfluecke(o); const d = bauplan(o.id); if (!d || d.art !== Art.Wild) return false; if (!zahle(d.cost)) { sag('Dafür fehlen noch ' + (d.cost - S.taler) + ' Hof-Taler.', 'icon_taler'); return false; }
+    if (o.id === FUND) return Fund.pfluecke(o); const d = bauplan(o.id); if (!d || d.art !== Art.Wild) return false; if (!this.gratis(o.id) && !zahle(d.cost)) { sag('Dafür fehlen noch ' + (d.cost - S.taler) + ' Hof-Taler.', 'icon_taler'); return false; }
     const p = ort(o); Raster.weg(o); Erfahrung.dazu(3 + floor(S.level / 2), p); zaehle('clear'); this.gefunden(1); if (o.id === 'obst_unkraut') { lege('hofmist', 1); melde('gewonnen', 'hofmist', 1, p); } else if (random() < .2) { lege('feenduenger', 1); melde('gewonnen', 'feenduenger', 1, p); } erlebt('clear', o.id, 1); melde('hof'); speichereBald(); return true;
   },
   anzahl: () => S.objects.filter(o => o.id.startsWith('obst_') && o.id !== FUND).length,

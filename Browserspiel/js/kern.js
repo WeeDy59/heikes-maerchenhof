@@ -29,6 +29,7 @@ export function dauer(s) {
 }
 
 // ---------------------------------------------------------------- Texte und Daten
+const extra = []; export const zusatzwaren = l => { extra.push(...l); };
 let rohtext = ''; export let D = null; const karte = {};
 export const saubererName = (t, laenge = 16) => String(t || '').replace(/[<>{}|\\"„“\n\r\t]/g, '').replace(/\s+/g, ' ').trim().slice(0, laenge);
 export const genitiv = n => n + (/[sxzß]$/i.test(n) ? '’' : 's');
@@ -41,7 +42,7 @@ export const T = t => setzeEin(t, held());
 export const held = () => S ? S.held : { name: 'Mia', hof: 'Märchenhof', anrede: 'sie' };
 export function textLaden(t) { rohtext = t; datenAuffrischen(); }
 export function datenAuffrischen() {
-  D = JSON.parse(setzeEin(rohtext, held())); const m = (n, l, k = 'id') => karte[n] = new Map(l.map(x => [x[k], x]));
+  D = JSON.parse(setzeEin(rohtext, held())); D.items.items.push(...extra); const m = (n, l, k = 'id') => karte[n] = new Map(l.map(x => [x[k], x]));
   m('ware', D.items.items); m('pflanze', D.crops.crops); m('baum', D.trees.trees); m('tier', D.animals.animals); m('stube', D.workshops.workshops); m('rezept', D.workshops.recipes); m('deko', D.decorations.decorations);
   m('gebiet', D.zones.zones); m('bau', D.zones.repairs); m('freund', D.friends.friends); m('fisch', D.fish.fish); m('helfer', D.helpers.helpers); m('haustier', D.pets.pets); m('kapitel', D.story_chapters.chapters, 'number'); melde('texte');
 }
@@ -60,6 +61,7 @@ export const leererStand = () => ({
   chapter: 1, questIndex: -1, quest: { id: '', values: [] }, sideQuests: [], nextSideQuest: 0, dailyDay: '', daily: [], orders: [], nextOrder: 0, friends: [], diaryPages: 0, findings: 0,
   achievements: [], lastGiftDay: '', giftIndex: 0, nextCharmGift: 0, nextPassiveEp: 0, letterRead: false, tutorialDone: false, tipps: [], lastCrop: 'walderdbeere', helpers: [], helperTick: 0, helperCrop: '', pets: [], fish: [], fishLetters: 0,
   moments: [], nextMoment: 0, nextFind: 0, nextLuck: 0, seasons: [], fishingKnown: false, letters: [], tales: [], days: [], freeLetters: 0, adventYear: 0, adventDoors: [], nextLetter: 0, nextTale: 0, adventShown: '', birthdayAsked: false,
+  werk: null,
   settings: { music: .7, nature: .7, sfx: .8, bigFont: false, haptics: true, alwaysSunny: false, quality: 'auto', stick: true, season: 'auto', birthDay: 0, birthMonth: 0 }
 });
 

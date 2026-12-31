@@ -4,9 +4,9 @@ import { stoff, geometrie } from './modelle.js';
 
 const { sin, cos, PI, abs, sqrt, max, min, round } = Math;
 const K = { matt: 0, laub: 1, glanz: 2, metall: 3, licht: 4, glas: 6 };
-const farbe = h => { const c = new THREE.Color(h); return [c.r, c.g, c.b]; };
+export const farbe = h => { const c = new THREE.Color(h); return [c.r, c.g, c.b]; };
 const misch = (a, b, t) => [0, 1, 2].map(i => a[i] * (1 - t) + b[i] * t);
-const dunkel = (c, t = .3) => c.map(x => x * (1 - t)), hell = (c, t = .3) => misch(c, [1, .95, .82], t);
+export const dunkel = (c, t = .3) => c.map(x => x * (1 - t)), hell = (c, t = .3) => misch(c, [1, .95, .82], t);
 const WEISS = farbe('#fffaf0'), ROT = farbe('#d8323a'), GOLD = farbe('#f5b83a'), BRAUN = farbe('#7a4e2c'), AUGE = farbe('#2c1c1c'), BLATT = farbe('#5f9e33'), BLATTH = farbe('#8fc248'), STROH = farbe('#f3d38a');
 
 // Knochen: Name, Elternteil, Drehpunkt (x rechts, y oben, z nach vorn)
@@ -15,7 +15,7 @@ const KNOCHEN = [['becken', -1, 0, HUEFTE, 0], ['brust', 0, 0, HUEFTE + .06, 0],
   ['beinL', 0, -.052, HUEFTE + .02, 0], ['schienL', 7, -.052, .145, 0], ['beinR', 0, .052, HUEFTE + .02, 0], ['schienR', 9, .052, .145, 0], ['augen', 2, 0, KOPF, .14], ['froh', 2, 0, KOPF, .14], ['laecheln', 2, 0, KOPF - .066, .13], ['mund', 2, 0, KOPF - .066, .13], ['zopf', 2, 0, KOPF - .02, -.08], ['fluegelL', 1, -.03, .5, -.07], ['fluegelR', 1, .03, .5, -.07]];
 const B = Object.fromEntries(KNOCHEN.map((k, i) => [k[0], i]));
 
-class Bau {
+export class Bau {
   constructor() { this.p = []; this.n = []; this.c = []; this.k = []; this.b = []; this.w = []; this.ix = []; this.m = [new THREE.Matrix4()]; this.z = 1; }
   zufall() { this.z = (this.z * 16807) % 2147483647; return this.z / 2147483647; }
   rein(m) { this.m.push(this.m[this.m.length - 1].clone().multiply(m)); return this; }
@@ -256,9 +256,12 @@ function geraet(n) {
 }
 
 // ---------------------------------------------------------------- Mensch: Form, Knochen und Bewegung
+export const werkzeugwahl = { axt: 1, hacke: 1, sichel: 1, kanne: 0, angel: 0, gleiter: 1, kescher: 1, bogen: 1 }; let werkzeugholer = () => null; export const holeWerkzeug = f => { werkzeugholer = f; };
 const haltung = {   // Arme als [vor, seitlich] in Grad: links, rechts
   steht: { a: [[8, 12], [8, 12]] }, saeen: { a: [[35, 10], [62, 20]], lehn: 9, kopf: 12, geraet: 'saat', hand: 'L', wackel: 14 }, giessen: { a: [[20, 14], [62, 10]], lehn: 8, kopf: 12, geraet: 'kanne', hand: 'R', wackel: 5 }, ernten: { a: [[66, 8], [66, 8]], lehn: 10, kopf: 8, geraet: 'korb', hand: 'R', wackel: 10, mund: 1 },
   streicheln: { a: [[20, 14], [72, 12]], lehn: 15, kopf: 7, froh: 1, wackel: 12 }, jubel: { a: [[170, 28], [170, 28]], mund: 1, froh: 1, huepf: .16 }, angeln: { a: [[40, -6], [58, -4]], geraet: 'angel', hand: 'R', kopf: 6, wackel: 1.5 }, ziehen: { a: [[66, -6], [96, -4]], lehn: -9, geraet: 'angel', hand: 'R', mund: 1, wackel: 5 },
+  hacken: { a: [[60, -8], [60, -4]], geraet: 'axt', hand: 'R', hieb: 1, lehn: 4 }, picken: { a: [[60, -8], [60, -4]], geraet: 'hacke', hand: 'R', hieb: 1, lehn: 7 }, maehen: { a: [[30, 16], [70, 10]], geraet: 'sichel', hand: 'R', schwung: 1, lehn: 14, kopf: 8 }, sammeln: { a: [[58, 4], [58, 4]], lehn: 26, kopf: 6, wackel: 12 }, ruetteln: { a: [[86, 2], [86, 2]], lehn: 4, wackel: 16, mund: 1 }, springen: { a: [[60, 40], [60, 40]], mund: 1, beine: 30 }, gleiten: { a: [[172, 10], [172, 10]], geraet: 'gleiter', hand: 'O', lehn: 20, beine: -22, froh: 0 }, klettern: { a: [[150, 6], [150, 6]], kraxel: 1, kopf: -12 },
+  fangen: { a: [[20, 12], [80, 8]], geraet: 'kescher', hand: 'R', hieb: 1, lehn: 6 }, zielen: { a: [[88, 26], [92, -10]], geraet: 'bogen', hand: 'R', kopf: 0 }, essen: { a: [[20, 10], [112, -14]], wackel: 10, mund: 1 }, sitzen: { a: [[24, 6], [24, 6]] },
   winken: { a: [[8, 12], [158, 26]], mund: 1, froh: 1, wackel: 22, wackelR: 1 }, bauen: { a: [[60, 10], [84, 8]], lehn: 6, wackel: 26 }, reden: { a: [[24, 18], [34, 20]], wackel: 7 }
 };
 let stoffMensch = null;
@@ -276,7 +279,8 @@ export class Mensch extends THREE.Group {
     this.netz = new THREE.SkinnedMesh(f, this.eigenesMaterial || (stoffMensch ||= stoff())); this.netz.castShadow = true; this.netz.receiveShadow = true; this.netz.frustumCulled = false; this.innen.add(this.netz); this.netz.updateMatrixWorld(true); this.netz.bind(new THREE.Skeleton(this.knochen), this.netz.matrixWorld);
     this.innen.scale.setScalar(this.aussehen.groesse); this.nimm(null);
   }
-  nimm(n) { if (this.geraetName === n && this.geraetNetz) return; if (this.geraetNetz) { this.geraetNetz.removeFromParent(); this.geraetNetz = null; } this.geraetName = n; if (!n) return; const h = Object.values(haltung).find(x => x.geraet === n), m = new THREE.Mesh(geraet(n), stoffMensch || (stoffMensch = stoff())); m.castShadow = true; m.position.set(0, -.125, .0); if (n === 'kanne') m.rotation.x = 1.15; if (n === 'korb') m.rotation.x = 1.2; if (n === 'angel') m.rotation.x = 1.0; if (n === 'saat') m.rotation.x = 1; this.knochen[B[h.hand === 'L' ? 'unterL' : 'unterR']].add(m); this.geraetNetz = m; }
+  nimm(n) { if (n && werkzeugwahl[n] !== undefined) { const st = werkzeugwahl[n]; if (st > 0) { const kn = n + '|' + st; if (this.geraetName === kn && this.geraetNetz) return; if (this.geraetNetz) this.geraetNetz.removeFromParent(); this.geraetName = kn; const m = this.geraetNetz = new THREE.Mesh(werkzeugholer(n, st), stoffMensch || (stoffMensch = stoff())); m.castShadow = true; const o = Object.values(haltung).find(x => x.geraet === n).hand === 'O'; if (o) { m.position.set(0, .36, 0); this.knochen[B.brust].add(m); m.scale.setScalar(1.5); m.position.set(0, .82, .05); } else { m.position.set(0, -.125, 0); if (n === 'kanne') m.rotation.x = 1.15; if (n === 'angel' || n === 'kescher') m.rotation.x = n === 'angel' ? 1 : .25; this.knochen[B.unterR].add(m); } return; } if (!['kanne', 'angel'].includes(n)) n = null; }
+    if (this.geraetName === n && this.geraetNetz) return; if (this.geraetNetz) { this.geraetNetz.removeFromParent(); this.geraetNetz = null; } this.geraetName = n; if (!n) return; const h = Object.values(haltung).find(x => x.geraet === n), m = new THREE.Mesh(geraet(n), stoffMensch || (stoffMensch = stoff())); m.castShadow = true; m.position.set(0, -.125, .0); if (n === 'kanne') m.rotation.x = 1.15; if (n === 'korb') m.rotation.x = 1.2; if (n === 'angel') m.rotation.x = 1.0; if (n === 'saat') m.rotation.x = 1; this.knochen[B[h.hand === 'L' ? 'unterL' : 'unterR']].add(m); this.geraetNetz = m; }
   setzePose(p) { if (this.pose === p) return; this.pose = p; this.posenZeit = 0; const h = haltung[p] || haltung.steht; this.nimm(h.geraet || null); }
   /** Wie hoch die Handspitze der Angel gerade ist (Welt) */
   rutenspitze(v) { if (!this.geraetNetz) return this.getWorldPosition(v); return this.geraetNetz.localToWorld(v.set(.02, .60, .80)); }
@@ -285,10 +289,11 @@ export class Mensch extends THREE.Group {
     const lauf = min(1, this.tempo / 1.6), rennt = max(0, min(1, (this.tempo - 2.4) / 2)); this.schritt = (this.schritt || 0) + dt * (5.2 + this.tempo * 2.1) * (this.tempo > .05 ? 1 : 0); const s = sin(this.schritt), schwung = lauf * (30 + rennt * 16);
     const w = h.wackel ? sin(this.posenZeit * (h.wackelR ? 9 : 7)) * h.wackel : 0, atem = sin(t * 1.9), frei = this.pose === 'steht' || this.pose === 'reden';
     let aL = [...h.a[0]], aR = [...h.a[1]]; if (this.tempo > .05 && frei) { aL = [6 - schwung * s, 12]; aR = [6 + schwung * s, 12]; } else { aR[h.wackelR ? 1 : 0] += w; if (h.wackel > 9 || this.pose === 'reden') aL[0] += w * (this.pose === 'reden' ? -.7 : .5); if (this.pose === 'reden') { aL[0] += sin(t * 2.3) * 6; aR[0] += sin(t * 1.7) * 9; } aL[1] += atem * .8; aR[1] += atem * .8; }
-    const arm = (n, a, q) => { const b = k[B[n]], u = k[B[n] + 1]; b.rotation.x = weich(n + 'x', -a[0] * R); b.rotation.z = weich(n + 'z', q * a[1] * R); u.rotation.x = weich(n + 'u', -(28 + rennt * 40 * (this.tempo > .05 ? 1 : 0)) * R); }; arm('armL', aL, -1); arm('armR', aR, 1);
+    let gs = g; if (h.hieb) { const p = (this.posenZeit / (this.hiebdauer || .62)) % 1, u = p < .42 ? 60 + 95 * sin(p / .42 * PI / 2) : p < .62 ? 155 - 137 * ((p - .42) / .20) ** 1.6 : 18 + 42 * ((p - .62) / .38) ** 2; aR[0] = u; aL[0] = u - 6; gs = min(1, dt * 40); } if (h.kraxel) { const q = sin(t * 6) * (this.tempo > .1 ? 34 : 4); aL[0] += q; aR[0] -= q; }
+    const arm = (n, a, q) => { const b = k[B[n]], u = k[B[n] + 1]; b.rotation.x = I[n + 'x'] = I[n + 'x'] === undefined ? -a[0] * R : I[n + 'x'] + (-a[0] * R - I[n + 'x']) * gs; b.rotation.z = weich(n + 'z', q * a[1] * R); u.rotation.x = weich(n + 'u', -(28 + rennt * 40 * (this.tempo > .05 ? 1 : 0)) * R); }; arm('armL', aL, -1); arm('armR', aR, 1);
     const bein = (n, a) => { k[B[n]].rotation.x = weich(n, -a * R); k[B[n] + 1].rotation.x = weich(n + 'k', max(0, -a) * (.9 + rennt * .8) * R + (this.sitzt ? 1.5 : 0)); }; const hu = h.huepf ? abs(sin(this.posenZeit * 7)) : 0;
-    if (this.sitzt) { k[B.beinL].rotation.x = k[B.beinR].rotation.x = weich('beinL', -1.45); bein('x', 0); } else { bein('beinL', schwung * s - hu * 24); bein('beinR', -schwung * s + hu * 20); }
-    k[0].position.y = weich('huefte', HUEFTE + (this.sitzt ? -.13 : 0)) + hu * (h.huepf || 0) + lauf * abs(cos(this.schritt)) * (.018 + rennt * .02); k[B.becken].rotation.y = lauf * s * .10; k[B.brust].rotation.y = -lauf * s * .14;
+    if (this.sitzt) { k[B.beinL].rotation.x = k[B.beinR].rotation.x = weich('beinL', -1.45); bein('x', 0); } else if (h.beine) { bein('beinL', h.beine); bein('beinR', -h.beine * .6); } else if (h.kraxel) { const q = sin(t * 6) * (this.tempo > .1 ? 40 : 0); bein('beinL', 20 + q); bein('beinR', 20 - q); } else { bein('beinL', schwung * s - hu * 24); bein('beinR', -schwung * s + hu * 20); }
+    k[0].position.y = weich('huefte', HUEFTE + (this.sitzt ? -.13 : 0)) + hu * (h.huepf || 0) + lauf * abs(cos(this.schritt)) * (.018 + rennt * .02); k[B.becken].rotation.y = lauf * s * .10; k[B.brust].rotation.y = -lauf * s * .14 + (h.schwung ? weich('dreher', .75 * cos(min(1, this.posenZeit / .5) * PI)) : 0);
     k[B.brust].rotation.x = weich('lehn', ((h.lehn || 0) + lauf * 4 + rennt * 8) * R); k[B.brust].scale.setScalar(1 + atem * .006); const kp = k[B.kopf]; kp.rotation.x = weich('kopf', ((h.kopf || 0) - (this.stimmung === 'stolz' ? 5 : 0) + (this.stimmung === 'geruehrt' ? 5 : 0)) * R) + (this.redet ? sin(t * 6.1) * .035 : 0); kp.rotation.y = weich('blick', this.blick || 0) + sin(t * .7) * .05; kp.rotation.z = weich('neige', this.stimmung === 'neugierig' ? .14 : 0) + sin(t * 1.1) * .02;
     this.blinzel -= dt; if (this.blinzel < -.13) this.blinzel = 1.6 + Math.random() * 3.4; const froh = h.froh || this.stimmung === 'froh', zu = froh ? 1 : this.blinzel < 0 ? .92 : 0; k[B.augen].scale.set(1, max(.02, 1 - zu) * (this.stimmung === 'ueberrascht' ? 1.14 : 1), froh ? .02 : 1); k[B.augen].position.z = k[B.augen].userData.ruhe.z - (froh ? .06 : 0); k[B.froh].scale.setScalar(froh ? 1 : .001);
     const auf = h.mund || this.redet || this.stimmung === 'ueberrascht', oeff = this.redet ? .35 + .65 * abs(sin(t * 11) * sin(t * 4.3 + 1)) : this.stimmung === 'ueberrascht' ? .8 : 1; k[B.mund].scale.set(auf ? (this.stimmung === 'ueberrascht' ? .6 : 1) : .001, auf ? oeff : .001, auf ? 1 : .001); k[B.laecheln].scale.setScalar(auf ? .001 : 1);
